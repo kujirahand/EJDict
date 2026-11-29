@@ -40,7 +40,7 @@ Union of Soviet Socialist Republics	ソビエト社会主義共和国連邦(ソ�
 Unitarian	一神論者;ユニテリアン派の信者
 United Arab Emirates	アラブ首長国連邦
 United Arab Republic	アラブ連合共和国(現在のエジプトアラブ共和国(the Arab Republic of Egypt)の旧名;《略》UAR,U.A.R.)
-United Kingdom	『イギリス連合王国』(英本国のこと;大ブリテンと北アイルランドとの連国王国;公式名は the United Kingdom of Great Britain and Northern Ireland;《略》UK)
+United Kingdom	『イギリス連合王国』(英本国のこと;大ブリテンと北アイルランドとの連合王国;公式名は the United Kingdom of Great Britain and Northern Ireland;《略》UK)
 United Nations	『国際連合』(1945年 San Francisco において世界50か国の共同署名により発足した国際的連盟で,かつての国際連盟(the League of Nations)に代わる新たな機関;本部は New York 市にある;《略》UN,U.N.)
 United States,United States of America	『アメリカ合衆国』,米国
 Univ.	University
@@ -372,7 +372,7 @@ underweight	重量不足の / 標準以下の重量
 underwent	undergoの過去
 underworld	暗黒街,悪の世界 / 《しばしば U-》(ギリシア,ローマの神話の)あの世,冥土
 underwrite	…の費用負担を承諾する / 〈保険証書〉に署名する / …に保険をつける / 《おもに過去分詞形で》…の下に書く;〈文書など〉に署名する / 〈株式・債券など〉を引き受ける / 保険業を営む
-underwriter	保険業者 / 証巻引受業者
+underwriter	保険業者 / 証券引受業者
 undeserved	(賞罰・批判などを)受けるに値しない,不当な
 undesirable	好ましくない,望ましくない / 好ましくない人
 undetected	見つけられない,発見されない
@@ -540,10 +540,10 @@ union	〈U〉(…の,の間の)『結合』,合同,合併;調和,一致《+of(be
 union shop	ユニオンショップ(全従業員が労働組合に加入する制度の企業体)
 unionism	(特に)労働組合主義 / 《U-》(特に米国南北戦争時の)連邦主義 / 《英》連合主義(大英帝国時代に全属領を中央政府に統合しようとした政策)
 unionist	労働組合員,労働組合主義者 / 《U-》《米》(南北戦争のとき南北分離に反対して)連邦主義者 / 《U-》《英》(アイルランド独立に反対した)統一党員
-unionize,unionise	…を労働組合に組織する;…を労働組合に加入させる / …を労動組合の規約に従わせる
+unionize,unionise	…を労働組合に組織する;…を労働組合に加入させる / …を労働組合の規約に従わせる
 unique	『ただ一つしかない』,唯一[無二]の / 『比類のない』,無比の,卓絶した / 《話》『珍しい』(rare);独特の,特異な
 unisex	(デザイン・スタイルなどが)男女両方の共通の / 男女両用であること
-unisexual	(動植物が)単位の,雌雄いずれかの器官しかない
+unisexual	(動植物が)単性の,雌雄いずれかの器官しかない
 unison	(…との)一致,調和《+with+名》 / ユニゾン,同音;斉唱
 unit	《集合的に》『構成単位』;(学習の)『単元』;(全体を構成する)部門,部隊 / (特定用途の)設備[一式],器具[一そろい] / (測定基準としての)『単位』;(…の)単位《+of+名》,(…する)単位《+for doing》 / 正の最小整数(1)
 unit pricing	単位価格表示
@@ -647,7 +647,7 @@ unpremeditated	前もって考えてない,故意でない
 unprepared	準備なしの,即席の;(…の)用意(覚悟)ができていない《+for+名》
 unpretentious	もったいぶらない,見えを張らない,控え目の
 unprincipled	無節操な,定見のない;不道徳な,破廉恥な
-unprintable	印刷(出刷)に不適当な
+unprintable	印刷(出版)に不適当な
 unprofessional	職業の習慣(倫理)に反する / 専門的でない,専門外の,しろうとの
 unprofitable	利益がない,もうからない / 成果(実り)のない,むだな
 unprompted	(特に言動が)自発的な,自由意志の
@@ -782,7 +782,7 @@ untinged	なんの兆候も示さない
 untiring	疲れない,疲れを知らない / たゆまない,不屈の
 unto	…に,の方へ,まで(to)
 untold	話されない,明らかにされない / 数え切れない,計り知れない
-untouchable	触れてはならない / 遠すぎて手が届かない;統制の及ばない / (不愉快で)触れる気になれない;さわると危険な / 不可触賎民(インドの最下層民)
+untouchable	触れてはならない / 遠すぎて手が届かない;統制の及ばない / (不愉快で)触れる気になれない;さわると危険な / 不可触賤民(インドの最下層民)
 untouched	触れられない / 使われていない;食べられていない / 心を動かされない,感動を受けない
 untoward	都合の悪い,不運な / 始末に負えない,強情な
 untrained	訓練を受けていない,練習を積んでない
@@ -832,7 +832,7 @@ upbeat	(音楽で)上拍,弱拍 / 陽気な,楽天的な
 upbraid	(…で)〈人〉をひどくしかる;〈人〉を非難する《+名〈人〉+with(for)+名(doing)》
 upbringing	(子供の時に受けた)教育,しつけ
 upchuck	吐く,もどす / …を吐く,もどす
-upcoming	なって来る,やがて起こる(現れる),まもなく公開される
+upcoming	やって来る,やがて起こる(現れる),まもなく公開される
 upcountry	内陸の,奥地の(から来た) / 内陸に(で),奥地へ(で)
 update	…を最新のものにする / 最新情報
 updraft	上昇気流,上向き通風
@@ -894,7 +894,7 @@ uptown	(都心から離れた)山の手,住宅地域 / ({名}{副}とアクセ�
 upturn	(価格などの)上昇;(事業などの)好転《+in+名》
 upturned	先が上を向いた / 《名詞の前にのみ用いて》ひっくり返った,掘り返された
 upward	『上のほうへ』,上向きに / (地位・階級などが)『上位へ』 / (数量などが)…以上,さらに多く / (…から)以降 / (大都市・水源・内陸)のほうへ / 『上向きの』,上昇する
-upward mobility	経済的・社会的な地位向上に傾向(可能性)
+upward mobility	経済的・社会的な地位向上の傾向(可能性)
 upwards	=upward
 uracil	ウラシル(核酸の加水分解で得られる針状結晶)
 uraemia	=uremia

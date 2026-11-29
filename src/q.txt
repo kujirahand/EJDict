@@ -14,7 +14,7 @@ Queen Ann's lace	野生ニンジン(小さい白い花が集まりレース状�
 Queen's Bench	the ... (英法)女王治世下の王座部
 Queen's Counsel	(女王陛下の)勅撰弁護士
 Queen's English	the... (女王治世中の)純正(標準)英語
-Quinquagesma	四旬節直前の日曜日
+Quinquagesima	四旬節直前の日曜日
 Quito	キト(南米エクアドルの首都)
 Quonset hut	かまぼこ[形]小屋(宿舎)の商標名 (米軍)かまぼこ形兵舎,かまぼこ形の住宅
 q.	quart
@@ -83,7 +83,7 @@ quarter	〈C〉(…の)『4分の1』《+『of』+『名』》 / 〈C〉(時間�
 quarter day	四半期支払日
 quarter horse	短距離競走馬,クォーターホース 1/4マイル競争用に改良された馬
 quarter light	(車の)脇窓(前横にある外気を入れるための通常三角形の小窓)
-quarter note	(音楽の)4分音符(《英》crotcher)
+quarter note	(音楽の)4分音符(《英》crotchet)
 quarter sessions	四季裁判所(年に4回開廷される地方裁判所で民事訴訟や小さな刑事裁判を行う)
 quarterback	(フットボールで)クォーターバック(centerとhalfbackの間のポジション)
 quarterdeck	後甲板(最後尾マストと船尾の間の間;おもに高級船員用)
@@ -142,7 +142,7 @@ quick time	速歩(1分間に120歩以上の軍隊の行進)
 quick-change	(俳優などが)早変りする
 quick-freeze	〈食料品〉を急速に冷凍する
 quick-tempered	短気な,怒りっぽい
-quick-witted	気転のきく,機敏な;理解の早い,頭の回転の早い
+quick-witted	機転のきく,機敏な;理解の早い,頭の回転の早い
 quicken	…を『速める』,急がせる(hasten)《+『up』+『名,』+『名』+『up』》 / …を『刺激する』 / 《古・文》…をよみがえらせる,生き返らせる,活気づかせる / 『速度が速くなる』《+『up』》 / 《古・文》活気づく,生き返る,生き生きする
 quickie	てっとり早く作ったもの,やっつけ仕事,速成品
 quicklime	生石灰

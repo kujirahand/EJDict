@@ -420,7 +420,7 @@ imperious	横柄な,ごう慢な / 一刻も猶予のならない,緊急の
 imperishable	不滅の,不朽の
 impermanence	永続しないこと,一時性
 impermanent	永続しない,一時的な
-impermeable	しみ通らない;(水・光・風などを)通とない《+『to』+『名』》
+impermeable	しみ通らない;(水・光・風などを)通さない《+『to』+『名』》
 impermissible	許せない
 impers.	impersonal
 impersonal	特定の人に関係のない,一般的な / 個人的な感情に支配されない / 人格をもたない,人間でない / (動詞・構文が)非人称の
@@ -451,7 +451,7 @@ implode	内側に破裂する;〈破裂子音が〉内破する
 implore	〈許しなど〉を『懇願する』;〈人〉に懇願する
 imploring	嘆願の,哀願する
 implosion	内部への破裂;(破裂子音の)内破
-imply	…を『ほのめかす』,暗に示す / …を意味を含む,…[の存在]を当然の前提とする
+imply	…を『ほのめかす』,暗に示す / …の意味を含む,…[の存在]を当然の前提とする
 impolite	無作法な,無礼な
 impolitic	不得策な,賢明でない
 imponderable	計れない,評価できない / (熱・光などの)不可量物
@@ -506,7 +506,7 @@ imprisonment	投獄;監禁
 improbability	ありそうもないこと
 improbable	ありそうもない,ほんとうらしくない(unlikely)
 impromptu	準備なしに,即席に(offhand) / 準備なしの,即席の / 即席演説(演奏),即興詩,即興曲
-improper	『ふさわしくない』,不適当な,誤った / 無作法な(indecent);下品な,なだらな
+improper	『ふさわしくない』,不適当な,誤った / 無作法な(indecent);下品な,みだらな
 improper fraction	仮分数(分子が分母より大きいもの)
 improperly	不適当に;無作法に
 impropriety	〈U〉不適当,誤り / 〈C〉無作法な行為,下品な言葉
@@ -514,7 +514,7 @@ improve	…を『もっとよくする』,改良する,改善する / 〈時間�
 improvement	〈U〉(…の,…における)『改良』,改善,進歩,上達《+『of』(『in』)+『名』(do『ing』)》 / 〈C〉改良(改善)点
 improvident	(経済的に)将来への備えを怠る
 improvisation	〈U〉即席にすること / 即興詩,即興曲,即興演奏
-improvise	〈詩〉を即席で作る;〈音楽など〉をで演奏する(歌う);〈劇など〉を即興で演じる / …をありあわせで作る
+improvise	〈詩〉を即席で作る;〈音楽など〉を即興で演奏する(歌う);〈劇など〉を即興で演じる / …をありあわせで作る
 imprudence	〈U〉無思慮,軽率,無謀;(…する)無分別さ《+『to』 do》 / 〈C〉無分別な行為(言葉)
 imprudent	無分別な,軽率な,無謀な(rash)
 impudence	〈U〉厚かましさ,無遠慮;(…する)厚かましさ《+『to』 do》 / 〈C〉無遠慮な言葉(行為)
@@ -548,7 +548,7 @@ in,in.	《具体的な場所,位置》 / …『の中に』(『で』) / …『�
 in-between	中間の,中間的な / 中間の[立場の]人(もの)
 in-depth	(調査など)深奥をきわめた,徹底的な
 in-flight	飛行中行われる,飛行中の
-in-group	内集団,我々集団(内部の利割だけで団結した集団)
+in-group	内集団,我々集団(内部の利害だけで団結した集団)
 in-house	集団組織内の
 in-law	姻戚(いんせき)(結婚によってできる親戚)
 in-service	勤務中の,現職中の
@@ -564,13 +564,13 @@ inadequate	(物事が)不十分な,不適当な;(人が)能力不足の
 inadmissible	許せない,承認できない
 inadvertence	不注意,うかつさ / (不注意による)まちがい,手落ち
 inadvertent	不注意の,うっかりした
-inadvisable	勧められない;賢明できない,当を得ない
+inadvisable	勧められない;賢明でない,当を得ない
 inalienable	(権利が)譲渡できない
 inamorata	(女の)愛人,恋人
 inane	ばかばかしくて無意味な・空虚な; 愚かな; (言葉が)全く無意味な・( the ～) 虚空(こくう), 空間
 inanimate	生命のない(lifeless) / 生気のない,退屈な(dull)
 inanity	〈U〉ばかばかしさ,無意味 / 〈C〉ばからしい(無意味な)言動
-inapplicable	適用(応用)できない,当てはまらない;(…に)当てはまらい《+『to』(『in』)+『名』》
+inapplicable	適用(応用)できない,当てはまらない;(…に)当てはまらない《+『to』(『in』)+『名』》
 inappreciable	小さすぎて注意を引かない;取るに足りない
 inappropriate	不適当な,ふさわしくない
 inapt	不適当な,適切でない;(…に)適さない《+『for』+『名』》 / 《補語にのみ用いて》(…が)へたな,不手際な《+『at』(『in』)+『名』》
@@ -642,7 +642,7 @@ incl.	inclosure / including / inclusive
 inclemency	気候(天候)の厳しさ
 inclement	気候(天候)が厳しい,荒れ狂う / 〈人が〉非情な,冷酷な
 inclination	〈C〉《単数形で》『傾くこと』,傾けること;《an inclination》『傾き』,傾斜,斜面(slope) / 〈C〉〈U〉《文》(物事の)『傾向』 / 〈C〉〈U〉《しばしば複数形で》(人の)『好み』,意向
-incline	(…に)『心が傾く』,気が向く / 〈人・物が〉『傾向がある』(rend) / (…に)傾く,傾斜する;身をかがめる《+『to』(『toward』)+『名』》 / 〈物事が〉(…に)の心を向けさせる / (…に)…を傾ける,傾斜させる,かがめる《+『名』+『to』(『toward』)+『名』》 / 傾斜,こう配;斜面
+incline	(…に)『心が傾く』,気が向く / 〈人・物が〉『傾向がある』(tend) / (…に)傾く,傾斜する;身をかがめる《+『to』(『toward』)+『名』》 / 〈物事が〉(…に)の心を向けさせる / (…に)…を傾ける,傾斜させる,かがめる《+『名』+『to』(『toward』)+『名』》 / 傾斜,こう配;斜面
 inclined	《補語にのみ用いて》傾向がある,心が向く / 傾いた,斜めの
 inclose	=enclose
 inclosure	=enclosure
@@ -654,7 +654,7 @@ inclusive	『全部を含んだ』,包括的な / 《数詞などの後に用い
 incog.	incognito
 incognito	変名の,匿名の,お忍びの / {副} / 変名で,匿名で,お忍びで / 匿名者,変名者
 incoherence	〈U〉矛盾,支離滅裂 / 〈C〉矛盾した考え(言葉)
-incoherent	(人・人の考え・社話・文章などが)支離滅裂な,つじつまの合わない,取り乱した
+incoherent	(人・人の考え・談話・文章などが)支離滅裂な,つじつまの合わない,取り乱した
 incombustible	不燃性の / 不燃性物質
 income	(一定の)『収入』,所得
 income tax	所得税
@@ -670,7 +670,7 @@ incomparable	比類のない,無比の
 incompatibility	両立しないこと;〈C〉性格の不一致
 incompatible	両立しがたい,不調和な,矛盾した
 incompatibly	両立しがたく,矛盾して
-incompetence	無能,無力;不適当,無答格
+incompetence	無能,無力;不適当,無資格
 incompetent	(人が)無能な,無力な;(物・仕事などが)役に立たない / 無能力者 / (法律上)無資格者
 incomplete	不完全な;未完成の
 incomprehensible	理解できない,不可解な
@@ -701,7 +701,7 @@ incontrovertibly	議論の余地がなく,明らかに
 inconvenience	〈U〉(…に)不便,不都合,不自由《+『to』+『名』》 / 〈C〉不便(不自由)な事(物) / 〈人〉に不便を感じさせる,迷惑をかける(disturb)
 inconvenient	『不便な』,不自由な,迷惑な,都合の悪い
 incorporate	〈事業など〉を法人[組織]にする / (…に)…を合併する,編入する,組み入れる,加入させる《+『名』+『in』(『into』)+『名』》,(…と)…を合併する《+『名』+『with』+『名』》 / 〈団体などが〉(…と)合併する,一体となる《+『with』+『名』》 / 法人[組織]の / 合併した,一体となった
-incorporated	合体(合併,合同)した;(米国の)法人組織の,有限責任の(《英》limited)(『Inc.』と略して会社各の後につける)
+incorporated	合体(合併,合同)した;(米国の)法人組織の,有限責任の(《英》limited)(『Inc.』と略して会社名の後につける)
 incorporation	法人設立 / 編入,合併
 incorporeal	実体のない,無形の;霊的な・形態のない
 incorrect	『不正確な』,誤った / 適切でない
@@ -709,7 +709,7 @@ incorrectly	不正確に
 incorrectness	不正確さ
 incorrigibility	(人・行いなどが)矯正できないこと
 incorrigible	(人・性質などが)直すことができない;がんこな / 矯正できない人,手に負えない人
-incorrigibly	矯正できないぼど,根深く
+incorrigibly	矯正できないほど,根深く
 incorruptibility	買収されないこと,清廉潔白 / 腐敗しないこと
 incorruptible	買収されない / 腐らない;不朽の,不滅の
 incorruptibly	腐らずに
@@ -738,7 +738,7 @@ inculcation	繰り返し教え込むこと,心にたたき込むこと
 inculpable	非難の余地がない,罪のない,潔白な
 inculpate	=incriminate
 incumbency	義務があること / 義務 / 聖職禄所有者(incumbent)の役目(任期)
-incumbent	義務として掛かる,責務がある / 《名詞の前にのみ用いて》《おもに米》現職の,在職の / 《おもに米》現職者,在職者 / 受祿聖職者,受給聖者(英国国教会の教会を持ち聖職祿を持っている牧師)
+incumbent	義務として掛かる,責務がある / 《名詞の前にのみ用いて》《おもに米》現職の,在職の / 《おもに米》現職者,在職者 / 受禄聖職者,受給聖者(英国国教会の教会を持ち聖職祿を持っている牧師)
 incumber	=encumber
 incumbrance	=encumbrance
 incur	〈損害・非難・危険など〉を招く,こうむる
@@ -764,7 +764,7 @@ indeed	《文全体または前の語を強調して》『実に』,全く / 《
 indef.	indefinite
 indefatigable	疲れない;飽きない
 indefensible	(攻撃などを)防げない / 弁護の余地のない
-indefinable	定義できない,設明できない
+indefinable	定義できない,説明できない
 indefinite	『不明確な』,不確定の,はっきりしない / (数・量・大きさなどが)不定の,限られていない
 indefinite article	不定冠詞(a, an)
 indefinite pronoun	不定代名詞(any,each,neitherなど)
@@ -773,11 +773,11 @@ indefiniteness	不確定,不定
 indelible	(汚れなどを)消すことのできない;(印象などが)忘れられない / 消えない跡を残す
 indelibly	消えないように,永久に
 indelicacy	〈U〉下品,野卑,無作法 / 〈C〉下品な言動
-indelicate	下品な,野卑な,無作法な;なだらな
+indelicate	下品な,野卑な,無作法な;みだらな
 indemnification	〈U〉補償 / 損害賠償 / 〈C〉補償金 / 賠償金
 indemnify	(損害・出費・けがなどに対して)〈人〉に保障を与える,(…から)〈人〉を保護する《+『名』〈人〉+『from』(『against』)+『名』》 / (損害に対して)〈人〉に賠償する,補償する《+『名』〈人〉+『for』+『名』》
 indemnity	〈U〉損害保障,賠償 / 〈C〉賠償(補償)金
-indent	…にぎざぎざをつける / …を字下がりにする(行をかえるとき1字下がりにする) / 《英》…を[公式の]注文書で注文する / ぎざぎざ,刻み目 / (行の)字下がり / 《英》公式の注文所 / …をへこませる;…に印などを打ち込む押す / へこみ,くぼ地
+indent	…にぎざぎざをつける / …を字下がりにする(行をかえるとき1字下がりにする) / 《英》…を[公式の]注文書で注文する / ぎざぎざ,刻み目 / (行の)字下がり / 《英》公式の注文書 / …をへこませる;…に印などを打ち込む押す / へこみ,くぼ地
 indentation	〈U〉ぎざぎざをつけること(がついてくること) / 〈C〉ぎざぎざ,刻み目 / 〈C〉(行の)字下がり
 indented	ぎざぎざのある / 字下がりにした
 indention	〈U〉節の第1行目の字下げ / 〈C〉字下げ分の空白 / 〈C〉《古》ぎざぎざ,刻み目
@@ -793,7 +793,7 @@ indeterminable	解決できない,決定できない
 indeterminacy	不確定[性]
 indeterminate	際限のない;不確定の,漠然とした
 indetermination	不確定 / 不決断
-index	(本・雑誌などの)『索引』;図書目録 / 指し示すもの,印 / (計器などの)指針 / 指数・虜 / 《the I-》(カトック教会の)禁所目録 / 〈本など〉に索引をつける / 〈語など〉を索引に載せる
+index	(本・雑誌などの)『索引』;図書目録 / 指し示すもの,印 / (計器などの)指針 / 指数・率 / 《the I-》(カトリック教会の)禁書目録 / 〈本など〉に索引をつける / 〈語など〉を索引に載せる
 index finger	=forefinger
 index number	統計指数
 index of refraction	(光の)屈折率
@@ -804,7 +804,7 @@ indicative	《補語にのみ用いて》(…を)表す,表示する《+『of』
 indicator	指示する人(物),指示器,表示器;指針 / (リトマスなどの)指示薬
 indices	indexの複数形
 indicia	(料金別納郵便物などの)証印
-indict	(…の罪で)…を起訴する,共発する《+『名』+『for(on)』+『名』》
+indict	(…の罪で)…を起訴する,告発する《+『名』+『for(on)』+『名』》
 indictable	起訴(告発)されるべき
 indictment	〈U〉起訴,告発 / 〈C〉起訴状
 indifference	(…に対する)『無関心』,むとんじゃく,冷淡《+『to』(『toward』)+『名』》 / (…にとって)重要でないこと,ささいなこと《+『to』+『名』》
@@ -853,7 +853,7 @@ individualize,individualise	…に個性を与える / …を個々に考える 
 individually	個々に,個別的に / 個人として,個人的に / 個性的に,独自のやり方で
 individuate	…を個別化する / …に個性を与える
 indivisibility	分割できないこと,不可分性
-indivisible	分慨できない,不可分の;(数が)割り切れない
+indivisible	分解できない,不可分の;(数が)割り切れない
 indivisibly	分割できないように,不可分で
 indocile	不従順な
 indoctrinate	(学説・原理・イデオロギーなどを)〈人〉に教え込む,吹き込む《+『名』〈人〉+『with』+『名』》
@@ -892,7 +892,7 @@ industrialization,industrialisation	産業化,工業化
 industrialize,industrialise	…を産業化する,工業化する
 industrially	産業上,工業上
 industrious	『勤勉な』,骨身を惜しまない
-industry	〈U〉(一般に)『産業』 / 〈C〉(特定分野の)事業,実業,生事業 / 〈U〉勤勉
+industry	〈U〉(一般に)『産業』 / 〈C〉(特定分野の)事業,実業,製事業 / 〈U〉勤勉
 indwell	〈神・霊,力などが〉…に内在する,宿る / (…に)内在する,宿る《+『in』+『名』》
 inebriate	酒癖のある;酔った / 大酒飲み;酔った人 / …を酔わせる
 inebriation	酩酊(めいてい),泥酔(でいすい)
@@ -1026,7 +1026,7 @@ infliction	〈U〉(苦痛・打撃・罰などを)与えること / 〈C〉苦�
 inflorescence	開花 / 花序 / 花房 / 《集合的に》花
 inflow	〈U〉流入 / 〈C〉流入物
 influence	〈U〉〈C〉(…に対する)『影響』,感化,効力《+『on』(『upon』)+『名』》 / 〈C〉〈U〉(…に対する)『影響力』,勢力《+『over』(『with』)+『名』》 / 〈C〉(…に対して)影響力を持つ人(物),勢力家,有力者《+『on』+『名』》 / …に『影響を与える』,を左右する
-influential	『有力な』,影響を及ばす;勢力のある
+influential	『有力な』,影響を及ぼす;勢力のある
 influenza	インフルエンザ,流行性感冒
 influx	〈U〉〈C〉=inflow / 〈C〉(人・物の)殺到,到来
 info	=information
@@ -1152,7 +1152,7 @@ innervate	…の神経を刺激する,〈神経・器官〉を刺激する / …
 inning	(野球・クリケットの)回,イニング
 innkeeper	宿屋の主人
 innocence	『無罪』,潔白 / (心身の)純潔 / 『無邪気』,あどけなさ / 無知 / 無害
-innocent	(人が)『無罪の』,潔白な / (心の)純潔な,無邪気な,天真らんまんな / (物事が)悪意のない,額のない / 単純な,おめでたい / 《補語にのみ用いて》《話》(…を)欠いている,(…が)全然ない《+『of』+『名』》 / 無邪気な人,(特に)あどけない子供 / お人よし,単純な人
+innocent	(人が)『無罪の』,潔白な / (心の)純潔な,無邪気な,天真らんまんな / (物事が)悪意のない,害のない / 単純な,おめでたい / 《補語にのみ用いて》《話》(…を)欠いている,(…が)全然ない《+『of』+『名』》 / 無邪気な人,(特に)あどけない子供 / お人よし,単純な人
 innocently	無邪気に;罪なく
 innocuous	無害の
 innominate	名の無い,無名の
@@ -1185,12 +1185,12 @@ inquiry	(…についての)『質問』,問い合わせ《+『about』+『名�
 inquisition	〈U〉〈C〉きびしい尋問,取り調べ / 《the I-》(昔の)宗教裁判[所],異端審問[所]
 inquisitive	むやみに知りたがる,せんさく好きの
 inquisitor	取り調べ官,尋問者 / 《I-》(昔の)宗教裁判官,異端審問官
-inquisitorial	取り調官のような,せんさく好きの
+inquisitorial	取り調べ官のような,せんさく好きの
 inroad	(…への)突然の攻撃,侵略,侵害,食い込み《+『on』(『upon, into』)+『名』》
 inrush	突入, 侵入,来襲・流入,殺到 〔of〕
 ins and outs	複雑な事情,詳細 / 特質,特性
 ins.	inches / insurance
-insalubrious	(気候・風土が)建築によくない,不健康な
+insalubrious	(気候・風土が)健康によくない,不健康な
 insane	狂気の,正気でない / 精神異常者のための / 気違いじみた,非常識な,とっぴな
 insanitary	非衛生的な,健康によくない(unhealthy)
 insanity	〈U〉狂気,精神錯乱
@@ -1315,7 +1315,7 @@ insubordinate	従順でない,反抗的,反抗的な;(…に)従わない《+『
 insubordination	不服従,不従順,反抗
 insubstantial	実体のない,非現実的な,架空の / 薄弱な,かすかな,もろい
 insufferable	我慢のできない(unbearable)
-insufferably	たまらなく,我慢できなてほどに
+insufferably	たまらなく,我慢できないほどに
 insufficiency	不十分な[点],不足;不適当,不向き
 insufficient	不十分な,不適当な
 insular	島の,島に住む,島にある,島から成る / (島のように)孤立した
@@ -1332,7 +1332,7 @@ insupportable	耐えられない
 insurable	保険がつけられる
 insurance	〈U〉保険, 保険契約 / 〈U〉保険金, 保険料 / 〈U〉保険業
 insure	…を『保証する』,請け合う / 〈人・財産など〉に『保険をかける』,を損害保証する
-insured	保険をかけている / 被険者,保険契約者
+insured	保険をかけている / 被保険者,保険契約者
 insurer	保険業者,保険会社;保証人
 insurgent	暴動(反乱)を起こした / 暴徒,謀反(むほん)人,反乱者 / 《米》党議に従わない人,反党分子
 insurmountable	越すことのできない,打ち勝ちがたい
@@ -1356,7 +1356,7 @@ integrity	完全,無欠 / 高潔,清廉,誠実
 integument	(動物の)外皮;(植物)珠皮(しゅひ)
 intellect	〈U〉〈C〉『知性』,知力 / 《複数形・単数形で;集合的に》《文》知識人
 intellectual	『知的な』,知力のいる / 知性的な,そう明な,理性的な / 知識人,インテリ
-intellectualism	知性を働かすこと / 知笛追求への専念;知性主義
+intellectualism	知性を働かすこと / 知的追求への専念;知性主義
 intellectualize,intellectualise	…を知的に考える / 知的に考える
 intellectually	知的に,理知的に
 intelligence	『知能』,知力,理解力;知恵,そう明 / (国家的に重要な)『情報』,知識 / 情報部,謀報機関
@@ -1410,7 +1410,7 @@ intercommunion	異宗派間の共同聖餐(せいさん)式
 intercontinental	二つ以上の大陸に関係する(を含む) / 大陸間を飛ぶ,大陸間を飛べる
 intercontinental ballistic missile	大陸間弾道弾(《略》ICBM)
 intercostal	(胸部の)肋間(ろっかん)の
-intercourse	(個人や帽団の間の)『交際』,交流,連絡,取引;(思想・気持ちなどの)(…との)相互交換,やりとり《+『between』(『with』)+『名』》 / =sexual intercourse
+intercourse	(個人や集団の間の)『交際』,交流,連絡,取引;(思想・気持ちなどの)(…との)相互交換,やりとり《+『between』(『with』)+『名』》 / =sexual intercourse
 intercultural	異文化間の
 interdenominational	諸宗派間の,諸宗派共通の
 interdepartmental	各部(局・省)間の / (大学などの)学部間の
@@ -1418,7 +1418,7 @@ interdependence	互いに頼り合うこと,相互依存
 interdependent	互いに頼り合う,相互依存の
 interdict	…を妨げる,阻む,禁止する;(…しないように)…を妨げる《+『名』+『from』+『名』(do『ing』)》 / (爆撃などで)〈道路・輸送路〉を絶つ,はばむ / (法律上の)禁止命令 / (ローマカトリックの)聖務禁止令
 interdisciplinary	(学問の研究などが)2分野以上にまたがった,学際的な
-interest	(人・物事に対する)『興味』,『関心』《+『in』+『名』(do『ing』)》 / 〈C〉『関心事』,興味のまと / 〈U〉興味をそそる(関心を引く)力 / 〈C〉《しばしば複数形で》『利益』,ため / (利益などにあずかる)権利;所有権,利権 / 〈U〉(借金などの)『利子』 / 《しばしば複数形で》《集合的に》同業者たち,関係者たち / (…に)〈人〉に『興味を持たせる』,関心を起こさらる《+『名』+『in』+『名』(do『ing』)》 / (…に)〈人〉を関係させる,に関心を持たせる《+『名』〈人〉+『in』+『名』(do『ing』)》
+interest	(人・物事に対する)『興味』,『関心』《+『in』+『名』(do『ing』)》 / 〈C〉『関心事』,興味のまと / 〈U〉興味をそそる(関心を引く)力 / 〈C〉《しばしば複数形で》『利益』,ため / (利益などにあずかる)権利;所有権,利権 / 〈U〉(借金などの)『利子』 / 《しばしば複数形で》《集合的に》同業者たち,関係者たち / (…に)〈人〉に『興味を持たせる』,関心を起こさせる《+『名』+『in』+『名』(do『ing』)》 / (…に)〈人〉を関係させる,に関心を持たせる《+『名』〈人〉+『in』+『名』(do『ing』)》
 interest group	(特に,同業の利益を守るための)利益団体
 interested	『興味』(『関心』)『のある』,関心(興味)を示す
 interesting	(物事が)『興味を起こさせる』,おもしろい
@@ -1432,7 +1432,7 @@ interferometer	干渉計(光の干渉現象を利用して波長や天文学上�
 interferon	インターフェロン(ウイルス増殖抑制物質)
 intergalactic	銀河系(宇宙)間の
 interim	(二つのでき事・時期などの)中間,合い間 / 中間の,間の
-interior	〈U〉(物の)『内部』,内側 / 〈C〉(海岸や国境から遠い)『浅地』,内陸部 / 〈U〉《the~》 / 『内部の』 / 『奥地の』,内陸部の
+interior	〈U〉(物の)『内部』,内側 / 〈C〉(海岸や国境から遠い)『奥地』,内陸部 / 〈U〉《the~》 / 『内部の』 / 『奥地の』,内陸部の
 interior decoration	室内装飾
 interior decorator	室内装飾家
 interj.	interjection
@@ -1501,7 +1501,7 @@ interpretation	(…の)意味を明らかにすること,解明,説明《+『of�
 interpretative	意味を明らかにするのに役立つ,説明的な
 interpreter	通訳[者]
 interpretive	=interpretative
-interracial	異人種間の / 人種の違った人人の[ための]
+interracial	異人種間の / 人種の違った人々の[ための]
 interregnal	(国王などの)空位期間の;(政治の)空白期間の
 interregnum	(国王の死などによる)空位期間 / (政治の)空白期間
 interrelate	(…と)相互関係にある《+『with』+『名』》
@@ -1755,7 +1755,7 @@ irreverent	(行い・言葉などが)不敬な,非礼な
 irreversible	逆にできない,裏返しできない / (決定などが)取り消しできない,変更できない
 irrevocable	(過去などが)呼び戻せない;(言葉・決定などが)取り消し(変更)できない
 irrevocably	取り消し(変更)できないように,取り返しのつかぬほどに
-irrigate	〈土地〉に水を引く,を潅漑(かんがい)する / 〈傷口など〉を洗浄する
+irrigate	〈土地〉に水を引く,を灌漑(かんがい)する / 〈傷口など〉を洗浄する
 irrigation	潅漑(かんがい) / (傷口などの)洗浄
 irritability	怒りやすいこと,短気 / (刺激に対する)感応性
 irritable	(人・気質などが)怒りっぽい,短気な,(気分などが)いらいらした / 敏感な / (身体・器官などが)刺激を感じる,炎症性の

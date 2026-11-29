@@ -2518,6 +2518,7 @@ attune	(…に)…を一致させる,調和させる,《+『名』+『to』+『�
 atty.	attorney
 atwitter	興奮した,そわそわした
 atypical	型にはまらない,異常な
+au courant	時勢に明るい
 au fait	(…に)精通した,熟知した《+『with』+『名』》
 au fond	根底は,実際は,実は
 au gratin	グラタン料理の
@@ -2527,7 +2528,6 @@ au revoir	さようなら(till we meet again)
 aubergine	《英》=eggplant
 aubrietia	オーブリーシア(花が紫の地中海沿岸産の十字花科植物)
 auburn	(特に毛髪が)赤褐(かつ)色の,金褐色の / 赤(金)褐色
-aucourant	時勢に明るい
 auction	〈C〉〈U〉『競売』,せり売り / 〈U〉=auction bridge / 〈物〉を競売にかける,せり売りする
 auction bridge	オークションブリッジ(カードゲームの一種)
 auctioneer	競売人,せり売り人

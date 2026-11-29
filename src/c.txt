@@ -31,7 +31,7 @@ CD	certificate of deposit / (また『C.D.』)Civil Defense民間防衛
 CEO	chief executive officer (最高経営責任者),企業のトップに位置する人,最高執行官,会長,代表執行役
 CI	Channel Islands 英仏海峡諸島
 CIA	the Central Intelligence Agency of the United States 米国中央情報局
-CID	Criminal investigation Department [of Scotland Yard] ロンドン警視庁捜査課
+CID	Criminal Investigation Department [of Scotland Yard] ロンドン警視庁捜査課
 CIF.	cost, insurance and freight 運賃保険料込み値段
 CIO	{略}Chief Information Officer (企業や組織の情報戦略・IT部門の最高責任者)
 CIP	Cataloging in publication (図書館)出版前目録作成
@@ -123,7 +123,7 @@ Catholic	[『ローマ』]『カトリック教会の』,旧教の / (東西教�
 Catholic Church	[ローマ]カトリック教会
 Catholicism	[ローマ]カトリック教,カトリック教会の教義(信仰)
 Caucasia	コーカシア,コーカサス,カフカス(黒海Black Seaとカスピ海Caspian Seaとの間にまたがるロシアの一地方)
-Caucasian	コーカサス地方の / =Cauxasoid / =Caucasoid
+Caucasian	コーカサス地方の / =Caucasoid
 Caucasoid	白人種(ヨーロッパ・北アフリカ・中近東・インドなどの白色人種) / 白人の
 Caucasus	(またCaucasus Mountains)《the~》コーカサス山脈 / コーカサス地方
 Cb	columbiumの化学記号
@@ -166,7 +166,7 @@ Cherokee	〈C〉チェロキー族(アメリカインディアンの一部族) /
 Cheshire cat	チェシアキャット 《Lewis Carrollの著作「Alice's Adventures in Wonderland」 に出るにやにや笑う猫》
 Cheyenne	〈U〉〈C〉シャイアン族[の人](アメリカインディアンの一部族) / シャイアン(米国Wyoming州の州都)
 Chianti	キャンティ(イタリア産の辛口赤ぶどう酒)
-Chicago	『シカゴ』(『I』Illinois州にある米国の大都市)
+Chicago	『シカゴ』(『Ill.』Illinois州にある米国の大都市)
 Chicano	メキシコ系米国人
 Chief Executive	〈C〉最高経営責任者(CEO) / 行政長官
 Chihuahua	チワワ犬(小型の愛がん犬)
@@ -217,7 +217,7 @@ Church of Christ,Scientist	Christian Science Churchの正式名
 Church of England	英国国教会(国王を長とする英国の国教)
 Church of Jesus Christ of Latterday Saints	Mormon Churchの正式名
 Church of Scotland	スコットランド国教会(長老制からなる)
-Churchill	チャーチル(Sir Winston churchill;1874‐1965;英国の政治家・著作家)
+Churchill	チャーチル(Sir Winston Churchill;1874‐1965;英国の政治家・著作家)
 Cicero	キケロ(Marcus Tullius Cicero;106‐43B.C.;ローマの政治家・雄弁家)
 Cincinnati	シンシナティ(米国Ohio州南西部の都市)
 Cinderella	シンデレラ(おとぎ話の主人公) / 〈C〉埋ずもれた才能(美貌)を持った女
@@ -1184,7 +1184,7 @@ central heating	集中暖房装置
 central nervous system	中枢神経系統
 centralism	中央集権制,中央集権主義
 centrality	中心の位置(状態)
-centralization,cantralisation	(…を)集中すること,(…の)集中化,中央集権《+『of』+『名』》
+centralization,centralisation	(…を)集中すること,(…の)集中化,中央集権《+『of』+『名』》
 centralize,centralise	…を中心に集める,一点に集中する;…を中央集権化する
 centrally	中心に,中央に
 centrifuge	遠心分離機
@@ -1349,7 +1349,7 @@ chaplaincy	chaplainの居場所 / chaplainの職(地位,任期)
 chaplet	頭飾りの花輪 / 小さなじゅず / (一般に)ビーズ飾り,玉飾り
 chapman	(昔の)行商人,呼び売り人
 chaps	カウボーイがズボンの上からはく皮ズボン
-chapter	(各種の文章の)『章』(《略》chao.,Chap.,ch.,Ch.,c.) / 〈C〉(人生・歴史・事がらの)重要な一時期 / 《集合的に》聖堂参事会,修道院義士会 / (協会・組合・クラブなどの)地方支部,分会
+chapter	(各種の文章の)『章』(《略》chao.,Chap.,ch.,Ch.,c.) / 〈C〉(人生・歴史・事がらの)重要な一時期 / 《集合的に》聖堂参事会,修道院会議 / (協会・組合・クラブなどの)地方支部,分会
 chapter house	〈C〉評議室 / 集会所(修道院や大聖堂の)
 char	…を焦がす / (焼いて)…を炭にする / こげる / (時間ぎめや日雇いで)〈婦人が〉雑役をする / =chatwoman / =tea
 charabanc	シャラバン,大型遊覧バス
@@ -1785,7 +1785,7 @@ cine-projector	映写機
 cinema	〈C〉『映画館』(《米》movie theater) / 《the ~》映画産業;《集合的に》『映画』(《米》movie[s])
 cinematheque	実験映画を見せる映画館
 cinematographer	映画撮影技師;映写技師
-cinematography	映画撮影技師(《英話》cine)
+cinematography	映画撮影法(《英話》cine)
 cinemaverite	ドキュメンタリー式映画技法
 cinerarium	納骨堂(火葬した遺骨を安置する所)
 cinnabar	辰砂(しんしゃ)(水銀の主要鉱石,赤色または赤褐色)
@@ -3208,7 +3208,7 @@ consultation	〈U〉〈C〉(…との)相談,協議《+『with』+『名』》;�
 consultative	相談の;諮問の
 consulting	相談に応ずる,顧問役の
 consumable	消費できる,消耗しうる
-consume	〈物・時間・金など〉を『消費する』,消耗する,使い果たす《+『away』+『名,』+『away』》 / …を食べ尽くす / 〈特に火が〉…を焼き尽くす / 《おもに受動態で》〈怒り・しっとなどが〉〈人〉を心(関心)をすっかり奪う
+consume	〈物・時間・金など〉を『消費する』,消耗する,使い果たす《+『away』+『名,』+『away』》 / …を食べ尽くす / 〈特に火が〉…を焼き尽くす / 《おもに受動態で》〈怒り・しっとなどが〉〈人〉の心(関心)をすっかり奪う
 consumer	(…の)消費者,(…を)消費(浪費)する物(事)《+『of』+『名』》
 consumerism	消費者運動
 consuming	焼き尽くす,破壊的な / 圧倒的な,抵抗しがたい
@@ -4440,7 +4440,7 @@ customhouse	税関(《英》customs house)
 customize,customise	…を注文どおりに作る
 customs duty	関税
 customs house	=customhouse
-cut	(刃物などで)…を『切る』,傷つける / (刃物などで)…を『切断する』,切り分ける;〈草・作物・髪など〉を刈り取る / 〈像・文様など〉を『刻む』,彫る;〈石・宝石など〉を刻む;みがく;〈衣服など〉を裁断する / 《比喩(ひゆ)的に》〈人,人の心〉を切る,傷つける;〈寒さなどが〉…の身を切る / (…から)…を『削除する』《+『名』+『from』(『out of』)+『名』》 / …を減らす,削減する;(…で)…を薄める《+『名』+『with』+『名』》 / …を横切る,と交差する / …を掘る,切り開く / …を止める / 〈歯〉をはやす / 《話》(わざと)…を知らないふりをする,のけものにする / 《話》〈授業など〉をさぼる,欠席する / (カードゲームで)〈一組の札〉を切る / (テニス・卓球などで)〈ボール〉をカットする / 《しばしば状態を表す副詞[句]を伴って》〈刃物が〉『切れる』;〈物が〉切られる / 〈物事が〉身を切るように痛い;感情をひどく傷つける / (…へ)急に方向を変える《+『to』+『名』》 / (…への)切り傷,刻み目《+『on』(『in』)+『名』》 / (刃物の)一切り,(むちなどの)一打ち / (…の)断片(特に,切り取った肉など),切り身《+『of』+『名』》 / (…の)削減,(値段の)割引き,(賃金の)引下げ《+『in』+『名』》 / (…の)切り方,裁ち方,刈り方《+『of』+『名』》 / (テニス・卓球などで)ボールを切ること / 横断路,通り抜け路 / 切り通し;掘り割り / 木版[画];(印刷用の)金属板;さし絵,カット / (…に対する)感情を傷つける言葉(行為);しんらつな言葉,冷酷な仕打ち《+『at』+『名』》 / 《話》分け前,配前(share)
+cut	(刃物などで)…を『切る』,傷つける / (刃物などで)…を『切断する』,切り分ける;〈草・作物・髪など〉を刈り取る / 〈像・文様など〉を『刻む』,彫る;〈石・宝石など〉を刻む;みがく;〈衣服など〉を裁断する / 《比喩(ひゆ)的に》〈人,人の心〉を切る,傷つける;〈寒さなどが〉…の身を切る / (…から)…を『削除する』《+『名』+『from』(『out of』)+『名』》 / …を減らす,削減する;(…で)…を薄める《+『名』+『with』+『名』》 / …を横切る,と交差する / …を掘る,切り開く / …を止める / 〈歯〉をはやす / 《話》(わざと)…を知らないふりをする,のけものにする / 《話》〈授業など〉をさぼる,欠席する / (カードゲームで)〈一組の札〉を切る / (テニス・卓球などで)〈ボール〉をカットする / 《しばしば状態を表す副詞[句]を伴って》〈刃物が〉『切れる』;〈物が〉切られる / 〈物事が〉身を切るように痛い;感情をひどく傷つける / (…へ)急に方向を変える《+『to』+『名』》 / (…への)切り傷,刻み目《+『on』(『in』)+『名』》 / (刃物の)一切り,(むちなどの)一打ち / (…の)断片(特に,切り取った肉など),切り身《+『of』+『名』》 / (…の)削減,(値段の)割引き,(賃金の)引下げ《+『in』+『名』》 / (…の)切り方,裁ち方,刈り方《+『of』+『名』》 / (テニス・卓球などで)ボールを切ること / 横断路,通り抜け路 / 切り通し;掘り割り / 木版[画];(印刷用の)金属板;さし絵,カット / (…に対する)感情を傷つける言葉(行為);しんらつな言葉,冷酷な仕打ち《+『at』+『名』》 / 《話》分け前,取り分(share)
 cut glass	カットグラス[製品]
 cut-and-dried	あらかじめ決められた,前もって用意された / 新鮮味のない
 cut-price	(品物などが)安値の / (商店などが)安売りをしている

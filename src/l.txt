@@ -100,7 +100,7 @@ Lisbon	リスボン(ポルトガル共和国の首都)
 Liszt	リスト(『Franz~』;1811‐86;ハンガリーの作曲家・ピアニスト)
 Lithuania	リトアニア(旧ソ連邦内の共和国)
 Lithuanian	〈C〉リトアニア人 / 〈U〉リトアニア語 / リトアニア[人,語]の
-Litt.D.	Litter arum Doctor(ラテン語)文学博士(=Doctor of Letters; Doctor of Literature)
+Litt.D.	Litterarum Doctor(ラテン語)文学博士(=Doctor of Letters; Doctor of Literature)
 Little Bear	=Ursa Minor
 Little Dipper	小熊座,小北斗七星
 Little League	リトルリーグ(12歳以下の少年のチームで構成した米国の野球リーグ)

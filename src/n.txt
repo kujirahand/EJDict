@@ -830,7 +830,7 @@ northeastern	北東の;北東へ向かう / 北東からの / 北東部特有の
 northeastward	北東へ(に) / 北東の;北東へ向かう / 北東;北東部
 norther	強い北風
 northerly	北の;北へ向かう / (風が)北からの / 北へ(に) / (風が)北から
-northern	『北の』,河[部]にある;北に向かう / 北からの / 《しばしばN-》北部特有の,北部ふうの;(特に)米国北部の
+northern	『北の』,北部にある;北に向かう / 北からの / 《しばしばN-》北部特有の,北部ふうの;(特に)米国北部の
 northern lights	=aurora borealis
 northerner	北国の人,北部の人 / 《N-》《米》米国北部人
 northernmost	最北の,最北端の

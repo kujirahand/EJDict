@@ -11,7 +11,7 @@ S.L.	salvage loss
 S.O.B.,s.o.b.	son of a bitch
 S.P.C.A.	Society for the Prevention of Cruelty to Animals 動物虐待防止協会
 S.P.C.C.	Society for the Prevention of Cruelty to Children 児童虐待防止協会
-S.T.D.	Sacra Theologize Doctor(ラテン語)神学博士(=Doctor of Sacred Theology)
+S.T.D.	Sacrae Theologiae Doctor(ラテン語)神学博士(=Doctor of Sacred Theology)
 S.T.P.	standard temperature and pressure
 SALT	Strategic Arms Limitation Talks戦略兵器制限交渉
 SAM	surface-to-air missile地対空ミサイル
@@ -1945,7 +1945,7 @@ shortening	ショートニング(パイやパンなどをさくさくさせる�
 shortfall	不足額(量)
 shorthand	速記,速記術 / 速記の
 shorthand typist	=stenographer
-shorthanded	人手(人手)不足の
+shorthanded	人手不足の
 shorthorn	ショートホーン(短い角を持った英国原産の肉牛)
 shortie	=shorty 背の低い人,ちび,短い服(ナイトガウンなど) (衣服などの)丈の短い
 shortlist	最終選抜候補者名簿 / 〈人〉を最終的選抜候補者名簿に載せる
@@ -4855,7 +4855,7 @@ surge	波のように押し寄せる,殺到する / 〈感情が〉こみあげ�
 surgeon	『外科医』 / 軍医
 surgery	〈U〉外科医術 / 〈U〉手術 / 〈C〉診察室 / 〈U〉診察時間
 surgical	外科の;手術用の / 《名詞の前にのみ用いて》(衣服などが)整形用の
-surgical spirt	(傷口などをふく)消毒用アルコール
+surgical spirit	(傷口などをふく)消毒用アルコール
 surlily	不きげんに,無愛想に
 surly	(人・行為などが)不きげんな,無愛想な
 surmise	…を『推測する』,推量する / 推測する,推量する / 『推測』,推量

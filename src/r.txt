@@ -236,7 +236,7 @@ radiology	X線学,放射線学,(特に)放射線医学
 radioman	無線技師
 radiometer	ラジオメーター,放射計
 radiometric	{形} / 放射線測定器の(による)
-radiophone	=radiotelepone
+radiophone	=radiotelephone
 radioscopic	放射線(X線)透視検査の(による)
 radioscopy	放射線(X線)透視による検査
 radiosonde	ラジオゾンデ(気球からの電波で上空の気象を知らせる装置)
@@ -1519,7 +1519,7 @@ revive	〈人〉を『生き返らせる』,〈意識・元気〉を回復させ
 revivify	…をよみがえらせる,再び元気づける
 revocation	(…を)取り消すこと,(…の)廃止《+『of』+『名』》
 revoke	〈命令・約束など〉を取り消す,廃止する,無効にする
-revolt	(…に)『反乱を起こす』,反抗する,そむく《+『against』+『名』(do『ing』)》 / (…に)不快感を抱く,反感を持つ《+『against』(『at, from』)+『名』(do『ing』)》 / …を『不快にさせる…』…に反感を抱かせる / (…に対する)反抗,反乱,不快感《+『against』(『at from』)+『名』(do『ing』)》
+revolt	(…に)『反乱を起こす』,反抗する,そむく《+『against』+『名』(do『ing』)》 / (…に)不快感を抱く,反感を持つ《+『against』(『at, from』)+『名』(do『ing』)》 / …を『不快にさせる』…に反感を抱かせる / (…に対する)反抗,反乱,不快感《+『against』(『at from』)+『名』(do『ing』)》
 revolting	(物事が)不快な,いやな;(…に)不快な《+『to』+『名』》
 revolution	〈U〉〈C〉(…に対する)(政治的な)『革命』《+『against』(『in』)+『名』》 / 〈C〉(一般に)(…の)大変革《+『in』+『名』》 / 〈U〉回転運動;〈C〉一回転 / 〈U〉〈C〉(天体の)運行,公転《+『of』+『名』》 / 〈U〉〈C〉(季節などの)循環,周期《+『of』+『名』》
 revolutionary	《名詞の前にのみ用いて》革命の;革命的な / 全く新しい / 《『R-』》アメリカ独立戦争の / 革命家

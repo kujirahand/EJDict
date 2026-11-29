@@ -3,7 +3,7 @@ U-boat	ドイツの潜水艦(第一次および第二次世界大戦中に活躍
 U-turn	自動車の U ターン / 《俗》(方針などの)180度転換;(急激な)方向転換,逆行
 U.	union / unit / university / upper
 U.S.,US	United States 合衆国 / unserviceable
-U.S.S.	United States Senates(Senator) / United States Ship 米国船
+U.S.S.	United States Senate(Senator) / United States Ship 米国船
 U.S.S.R.,USSR	the Union of Soviet Socialist Republics(ソビエト社会主義共和国連邦,ロシア語ではСССРと略す)
 U/W,u/w	underwriter
 UAR,U.A.R.	United Arab Republic
@@ -136,7 +136,7 @@ unannounced	来訪を告げずに,ふいに現われた
 unanswerable	答えられない / 反論できない
 unapproachable	(人が)話しかけにくい,親しみを持てない
 unarmed	武器のない,武装しない;無防備の
-unasked	頼まれてもいないで[で]
+unasked	頼まれてもいないで
 unassailable	攻撃できない,難攻不落の / 否定できない,反論できない
 unassuming	控え目な,謙虚な
 unattached	接続(連結)されていない / 婚約(結婚)していない
@@ -438,7 +438,7 @@ unfailing	尽きることのない,絶えない / 信頼できる / 不変の,�
 unfair	不公平な,不当な,かたよった / (商取引などが)公正でない,不正の
 unfaithful	不誠実な,誠意のない / 不貞の;(…に)不貞な《+to+名》 / 不正確な
 unfaltering	とまらない,とどまることを知らない / ちゅうちょしない
-unfamiliar	『よく知らない』,未知の見慣ない,聞き慣ない / 《補語にのみ用いて》(物事を)よく知らない,未知の《+with+名》
+unfamiliar	『よく知らない』,未知の見慣れない,聞き慣れない / 《補語にのみ用いて》(物事を)よく知らない,未知の《+with+名》
 unfasten	〈結んだもの・締めたもの〉を解く,緩める;開ける / 〈自〉 / 〈結んだものなどが〉解ける,緩む
 unfathomable	深さが測れない,底なしの / 不可解な,はかりしれない
 unfathomed	測り知れない,深遠な
@@ -640,7 +640,7 @@ unpopular	人気(人望)のない,不評の;はやらない
 unpopularity	不人気,不評判
 unpopulated	居住者のいない,人の住んでいない
 unpracticed,unpractised	経験の乏しい,技量の足りない,未熟な / 実用にならない,実地に試みていない
-unprecedented	先例のない,みぞうの
+unprecedented	先例のない,未曽有の
 unpredictable	予言できない,予知不可能な
 unprejudiced	偏見のない,公平な
 unpremeditated	前もって考えてない,故意でない
@@ -721,9 +721,9 @@ unsettled	『落ち着かない』,不安定な / 『未決定の』;未解決�
 unsex	…を性的能力を奪う,〈特に女性〉を女らしくなくする
 unsexed	(ひなが)雌雄に選別されていない
 unshackle	…をかせをはずす;…を解放する
+unshaded	陰のない;(絵画が)陰影をつけない / 日よけ(おおい)のついていない;(電気スタンドなどが)シェードのついていない
 unshakable	揺り動かすことのできない,揺るぎない,確固とした(firm)
 unshaken	揺れない,びくともしない
-unshaved	陰のない;(絵画が)陰影をつけない / 日よけ(おおい)のついていない;(電気スタンドなどが)シェードのついていない
 unsheathe	〈刀など〉をさやから抜く
 unshod	《文》(人が)靴をはいてない,はだしの / (馬が)蹄鉄を打ってない
 unshorn	(羊などが)毛を刈取られていない

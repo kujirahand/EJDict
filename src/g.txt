@@ -97,7 +97,7 @@ Gothic	ゴート族の;ゴート語の;ゴート文化の / (建築が)ゴシッ
 Gouda	ゴーダチーズ(赤色の表を被せたオランダ産のチーズ)
 Gr.	Greek / Grecian / Greece
 Gr.Br.,Gr Brit	Great Britain
-Grail	聖杯(キリストが最後の晩さんに用い,のちキリストが十字架にかかったときその血を受けたといわれる)
+Grail	聖杯(キリストが最後の晩餐に用い,のちキリストが十字架にかかったときその血を受けたといわれる)
 Grand Canyon	グランドキャニオン(米国Arizona州のColorado川に沿う大峡谷で国立公園)
 Grand Lama	ダライラマ(Dalai Lama)(チベットのラマ教の教主)
 Grand National	大障害物競馬(Aintreeで毎年3月開催)
@@ -110,7 +110,7 @@ Great Divide	=continental divide
 Great Lakes	五大湖(カナダとアメリカ合衆国間にある大きな湖)
 Great Plains	(米国の)大平原(Rocky 山脈とMississippi 川の間に広がる大草地帯;prairieはその普通名詞)
 Great Power	(世界の)大国,強国
-Great Salt Lake	大塩潮(米国Utah州北西部の塩水潮)
+Great Salt Lake	大塩湖(米国Utah州北西部の塩水湖)
 Great Seal	国璽(こくじ)(国家の印章,米国では紙幣に押される)
 Greater	(都市が)郊外を含んでいる
 Grecian	ギリシア人[人]の(Greek);古代ギリシア[人]の

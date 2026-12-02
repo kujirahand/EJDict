@@ -1374,6 +1374,7 @@ microminiaturization	(電子装置などの)超小型化
 micron	ミクロン(100万分の1メートル;記号はμ)
 microorganism	微生物
 microphone	『マイクロフォン』,拡声器
+microplastic	マイクロプラスチック(5ミリ未満のプラスチックの破片)
 microscope	『顕微鏡』
 microscopic	顕微鏡の,顕微鏡による / 《しばしば《話》》非常に小さい,微細な / 非常に綿密な
 microscopically	顕微鏡で;顕微鏡で見るように
@@ -1561,6 +1562,7 @@ mind-blowing	気持ちが吹っ飛んでいくような / (麻薬などが)幻�
 mind-boggling	肝っ玉がつぶれるような,仰天させる
 mind-expanding	(薬品が)幻覚作用のある
 mind-fuck	(人)を(自由自在に)操る:= mind fuck = mindfuck
+mind-wandering	マインドワンダリング(今していることから注意がそれて考えがさまようこと)
 minded	《補語にのみ用いて》気がある(inclined) / 《形容詞・副詞を伴って複合語を作って》「心が…の」「…の気質の」の意を表す / 《名詞を伴って複合語を作って》「…に関心をもった」「…に熱心な」の意を表す
 mindful	心にとめて忘れない,注意する
 mindless	《補語にのみ用いて》(…に)気をつけない,注意を払わない / 思慮のない,頭を使わない
@@ -1991,6 +1993,7 @@ monomaniac	偏執狂[者]
 monomer	単量体(異種の分子と反応し重合体を構成する)
 monomial	(数式で)一項から成る / 単項式
 mononucleosis	単核症(急性伝染病;突然に熱が上がりリンパ腺肥大を起こす)
+monophasic	単相性の(睡眠が1日1回にまとまる型などにいう)
 monophonic	単旋律の;単旋律曲の / 1チャンネル録音再生の(monaural)
 monophthong	単母音
 monoplane	単葉飛行機

@@ -521,6 +521,7 @@ telephotograph	望遠写真 / 電送写真
 telephotographic	望遠写真の,電送写真の
 telephotography	望遠写真術 / 電送写真術
 teleplay	テレビドラマ
+teleport	瞬間移動する,テレポートする / 〈人・物〉を瞬間移動させる
 teleprinter	=teletypewriter
 telescope	『望遠鏡』 / (望遠鏡の筒のように順次に)…をはめ込む,たたみ込む / (…に)…を短縮する,圧縮する(compress)《+名+into+名》 / 順次にはまり込む,(衝突で)折り重なる
 telescopic	望遠鏡の;望遠鏡で見た / (目など望遠鏡のように)遠くが見える,遠目の利く / (望遠鏡のように)伸縮自在の,たたみ込み式の
@@ -1236,6 +1237,7 @@ toenail	足指のつめ / 斜めに打ち込んだくぎ
 toff	上流階級のしゃれ者
 toffee,toffy	=taffy
 toffee-nosed	気どった
+tofu	豆腐
 tog	着物,衣服 / (…を)〈自分〉に着せる《+oneself up(out) in+名》
 toga	トーガ(古代ローマ市民の着たゆるやかな外衣)
 together	『いっしょに』,共に,連れ立って / 『一団(一体)となるように』 / 『互いに』(…し合う) / 『協力して』,一致して,調和して / ひっくるめて,総合して / 同時に,一度に

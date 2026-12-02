@@ -55,6 +55,7 @@ AF,A.F.	air force 空軍
 AFB	Air Force Base 空軍基地
 AFC	automatic frequency control 自動周波数制御(調整)
 AFL-CIO	American Federation of Labor and Congress of Industrial Organizations 米国労働総同盟産別会議
+AI	人工知能(artificial intelligence)
 AID	artificial insemination by donor 非配偶者間人工受精
 AIH	artificial insemination by husband 配偶者間人工受精
 AK	Alaska
@@ -1916,6 +1917,7 @@ apothecary	=pharmacist
 apothegm	警句,寸言
 apothem	辺心距離(正多角形の中心点から一辺までの垂線距離)
 apotheosis	人を神としてあがめること(行為),神格化 / 《文》理想的なもの(人)
+app	(スマートフォンなどの)アプリ(application)
 app.	apparatus / appendix / apprentice
 appal,appall	=appall / 《しばしば受動態で》…をぞっとさせる,の肝をつぶす
 appalling	ぞっとするような,恐ろしい / 《話》ひどい

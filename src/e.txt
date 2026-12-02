@@ -132,6 +132,7 @@ Ezekiel	エゼキエル(紀元前6世紀のヘブライの預言者) / エゼキ
 Ezra	エズラ(紀元前5世紀のヘブライの預言者) / エズラ書(旧約聖書中のエズラが書いたと信じられている一書)
 e'en	=even
 e'er	=ever
+e-book,ebook	電子書籍
 e.g.	for example「たとえば」
 e.o.m.	end of the month
 e.q.	equal / equation / equivalent

@@ -18,6 +18,7 @@ UNO	United Nations Organization 国際連合[機構]
 UNRWA	United Nations Relief and Works Agency 国連難民救済事業機関
 UPC	universal product code
 UPI	United Press International UPI 通信社
+URL	URL(インターネット上の情報の場所を示すアドレス;uniform resource locator)
 USA,U.S.A.	《通例 the~》United States of America アメリカ合衆国 / United States Army 米国[常備]陸軍
 USAF,U.S.A.F.	United States Air Force 米国空軍
 USCG	United States Coast Guard米国沿岸警備隊
@@ -517,6 +518,7 @@ uniformed	制服を着た,制服姿の
 uniformity	〈U〉一定,不変;〈C〉一定の物 / 〈U〉同一性,画一性;〈C〉画一的な物
 uniformly	変わらずに,一様に,一律に,むらなく
 unify	…を一つにする,統一する,結束させる(unite) / …を同一(一様)にする
+unihemispheric	(脳の)片方の半球だけの(片方の脳を休ませる睡眠などにいう)
 unilateral	一方の,片側だけの
 unilateral disarmament	一方的軍備廃棄,一方的軍縮
 unimaginable	想像できない,思いもつかない

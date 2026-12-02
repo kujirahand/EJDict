@@ -1312,6 +1312,7 @@ biochemistry	生化学
 biocide	(特に)植物の生命を破壊する化学物質
 bioclean	有害な細菌が[ほとんど]ない
 biodegradable	(紙や台所くずのように)腐敗還元できる
+biodiversity	生物多様性
 biog	biographical / biography / biographer
 biogeography	生物地理学(生物分布の研究)
 biographer	伝記作者
@@ -1339,6 +1340,7 @@ biparental	ふた親の,ふた親の特徴を合わせ持った
 bipartisan	2党を代表する,両党の
 bipartite	2部[2通]から成る; 2者の;(葉が)二深裂の
 biped	2足ある / 二足動物
+biphasic	二相性の(睡眠が1日2回に分かれる型などにいう)
 biplane	複葉機
 bipolar	(地球の北極と南極のように)二極がある / 両極の(にある)
 biracial	(特に白人と黒人の)二人種の,二民族から成る
@@ -2649,6 +2651,7 @@ business end	(刃物・武器などの)先の部分,危険な部分
 business hours	勤務(営業)時間
 businesslike	実務的な,能率的な,てきぱきした
 businessman	『実業家』;『実務家』
+businessperson	実業家,ビジネスパーソン
 businesswoman	女実業家
 busing	(白人と黒人の児童の差別の廃止を目的とした)強制バス通学制度
 busk	大道芸をする

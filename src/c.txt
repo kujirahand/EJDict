@@ -1556,6 +1556,7 @@ child prodigy	=infant prodigy
 child's play	子供の遊びのようにたやすいこと,非常に容易なこと,児戯
 childbearing	〈U〉出産 / 妊娠・出産すること
 childbirth	出産,分べん
+childcare	育児,保育
 childhood	『幼時』,子供時代
 childish	『子供の』;子供らしい / 『幼稚な』
 childless	子供のない

@@ -474,6 +474,7 @@ neuralgic	神経痛の
 neurasthenia	神経衰弱
 neurasthenic	神経衰弱の / 神経衰弱症患者
 neuritis	神経炎
+neuroimaging	脳画像法,神経画像法,ニューロイメージング(脳の構造や働きを画像で調べること)
 neurologist	神経学者,神経科医
 neurology	神経学(神経・神経系の病気に関する学問)
 neuron	神経単位,神経細胞,ニューロン,ノイロン

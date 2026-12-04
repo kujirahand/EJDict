@@ -82,7 +82,7 @@ yell	(…を求めて)『大声で叫ぶ』《+for+名》;(…に)大声をあ�
 yellow	『黄色の』 / 皮膚の黄色い / 《俗》おく病な(cowardly) / (新聞が)センセーショナルな,扇情的な / 〈U〉『黄色』 / 〈C〉黄色いもの;卵黄 / 〈U〉〈C〉黄色の絵の具(顔料,染料),黄色の服 / …を黄色にする / 黄色になる
 yellow fever	黄熱病(マラリア性熱病の一種)
 yellow flag	=yellow jack 2
-yellow jack	=yellow fever / (また yellow flag) / 黄色旗,検疫旗(検疫中の船や病院が掲げる黄色い旗)
+yellow jack	=yellow fever / (また yellow flag) 黄色旗,検疫旗(検疫中の船や病院が掲げる黄色い旗)
 yellow jacket	スズメバチ
 yellow pages	(電話帳の)職業別欄
 yellowbellied	おく病な,ひきょうな

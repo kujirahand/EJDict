@@ -7,7 +7,8 @@ fixes.txt の形式:
     - <修正前の行>
     + <修正後の行>
   行は src/ と同じ「見出し語<TAB>訳語」。1 つの見出し語は 1 回だけ現れる。
-「-」の行が src/ の行と一致しないものは適用せずに報告する。
+「+」の行が src/ にすでにあるものは適用済みとして扱う (再実行しても失敗にしない)。
+「-」の行とも「+」の行とも一致しないものは適用せずに報告する。
 適用した後、各行を見出し語の頭文字のファイルに置き、ファイルの中を見出し語の UTF-8 のバイト順に並べる
 (tools/check_quality.py の検査に合わせる。見出し語の綴りを直した行の位置が変わる)。
 fixes.txt は check.py decide が書き出す (このファイルの write_fixes を使う)。
@@ -129,7 +130,9 @@ def apply(args):
             old[name] = [line for line in f.read().split("\n") if line]
     # 適用し、見出し語の頭文字のファイルに振り分ける
     new = {name: [] for name in names}
-    applied = 0
+    # 適用済みの判定用 (修正後の行 -> todo のキー。見出し語の綴りを直した行も引けるように行全体で引く)
+    done = {e["after"]: word for word, e in todo.items()}
+    applied = already = 0
     for name in names:
         for line in old[name]:
             e = todo.get(head(line))
@@ -137,6 +140,9 @@ def apply(args):
                 del todo[head(line)]
                 line = e["after"]
                 applied += 1
+            elif line in done and done[line] in todo:
+                del todo[done[line]]
+                already += 1
             new.setdefault(src_file(head(line)), []).append(line)
     # 並べ替える (同じ見出し語の順は変えない)
     resorted = []
@@ -150,11 +156,11 @@ def apply(args):
         for name in files:
             with open(os.path.join(args.src, name), "w", encoding="utf-8") as f:
                 f.write("".join(line + "\n" for line in new[name]))
-    print(f"{'適用' if args.write else '適用できる'} {applied} 行"
+    print(f"{'適用' if args.write else '適用できる'} {applied} 行、適用済み {already} 行"
           f" ({'書き換えた' if args.write else '書き換える'}ファイル {len(files)}、うち並べ替え {', '.join(resorted) or 'なし'})",
           file=sys.stderr)
     for word in todo:
-        print(f"  適用できない (src/ の行が修正前と違う、または見出し語がない): {word}", file=sys.stderr)
+        print(f"  適用できない (src/ の行が修正前とも修正後とも違う、または見出し語がない): {word}", file=sys.stderr)
     sys.exit(0 if not todo else 1)
 
 

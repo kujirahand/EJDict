@@ -9,8 +9,8 @@
 思考 (thinking) は think を指定しない限り切る。
 
 使い方 (接続の確認):
-  python3 text-fixes/scripts/llm.py --provider ollama "Hello"
-  echo "Hello" | python3 text-fixes/scripts/llm.py
+  python3 tools/text-fixes/scripts/llm.py --provider ollama "Hello"
+  echo "Hello" | python3 tools/text-fixes/scripts/llm.py
 """
 
 import argparse

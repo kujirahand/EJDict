@@ -1,6 +1,6 @@
 """ejdict-hand の訳語の誤りを見付け、修正の記録 fixes.txt を作る (標準ライブラリのみ)。
 
-サブコマンド (リポジトリの最上位で python3 text-fixes/scripts/check.py <サブコマンド> ...):
+サブコマンド (リポジトリの最上位で python3 tools/text-fixes/scripts/check.py <サブコマンド> ...):
   scan     誤りの候補を機械的に検出する。結果は 見出し語<TAB>区分<TAB>種類<TAB>出所<TAB>内容 の TSV
            (区分 0 は行全体に関わるもの)
   detect   ローカル LLM に誤りを探させ、work/<モデル>/detect.jsonl に保存する
@@ -28,11 +28,11 @@ decide の入力は 見出し語<TAB>採用<TAB>理由[<TAB>説明] の TSV (1 �
   既存の修正は fixes.txt から読み直すので、人が直した修正はそのまま残る (同じ見出し語を判定し直したときを除く)。
 
 使い方:
-  python3 text-fixes/scripts/check.py scan -o 候補.tsv
-  OLLAMA_HOST=host python3 text-fixes/scripts/check.py detect --provider ollama --words 語.txt
-  STRATA_HOST=host python3 text-fixes/scripts/check.py propose --provider strata -r 1
-  python3 text-fixes/scripts/check.py compare -r 1
-  python3 text-fixes/scripts/check.py decide -r 1 判定.tsv
+  python3 tools/text-fixes/scripts/check.py scan -o 候補.tsv
+  OLLAMA_HOST=host python3 tools/text-fixes/scripts/check.py detect --provider ollama --words 語.txt
+  STRATA_HOST=host python3 tools/text-fixes/scripts/check.py propose --provider strata -r 1
+  python3 tools/text-fixes/scripts/check.py compare -r 1
+  python3 tools/text-fixes/scripts/check.py decide -r 1 判定.tsv
 """
 
 import argparse
@@ -48,9 +48,9 @@ import time
 from apply import FIXES, SECTIONS, head, parse_fixes, src_file, write_fixes
 from llm import PROVIDERS, chat, content_of
 
-# このスクリプトは text-fixes/scripts/ にあり、データは text-fixes/ に置く
+# このスクリプトは tools/text-fixes/scripts/ にあり、データは tools/text-fixes/ に置く
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ROOT = os.path.dirname(HERE)
+ROOT = os.path.dirname(os.path.dirname(HERE))
 ISSUES = os.path.join(HERE, "issues.tsv")
 DECISIONS = os.path.join(HERE, "decisions.tsv")
 WORK = os.path.join(HERE, "work")

@@ -13,8 +13,8 @@ fixes.txt の形式:
 fixes.txt は check.py decide が書き出す (このファイルの write_fixes を使う)。
 
 使い方 (リポジトリの最上位で):
-  python3 text-fixes/scripts/apply.py           # 適用できるかの確認だけ
-  python3 text-fixes/scripts/apply.py --write   # src/ を書き換える
+  python3 tools/text-fixes/scripts/apply.py           # 適用できるかの確認だけ
+  python3 tools/text-fixes/scripts/apply.py --write   # src/ を書き換える
 """
 
 import argparse
@@ -22,10 +22,10 @@ import os
 import re
 import sys
 
-# このスクリプトは text-fixes/scripts/ にあり、データは text-fixes/ に置く
+# このスクリプトは tools/text-fixes/scripts/ にあり、データは tools/text-fixes/ に置く
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIXES = os.path.join(HERE, "fixes.txt")
-SRC = os.path.join(os.path.dirname(HERE), "src")
+SRC = os.path.join(os.path.dirname(os.path.dirname(HERE)), "src")
 
 FIXES_HEADER = "# 本文の誤り。check.py decide が書き出し、人が確認して直す。形式は README.md を参照"
 # fixes.txt の節の順。関係する種類を並べる (どの節に入れるかは check.KINDS の順で決める)
@@ -160,7 +160,7 @@ def apply(args):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--fixes", default=FIXES, help="修正の記録 (既定: text-fixes/fixes.txt)")
+    ap.add_argument("--fixes", default=FIXES, help="修正の記録 (既定: tools/text-fixes/fixes.txt)")
     ap.add_argument("--src", default=SRC, help="適用先の src/ (既定: リポジトリの src/)")
     ap.add_argument("--write", action="store_true", help="src/ を書き換える (指定しなければ確認だけ)")
     apply(ap.parse_args())

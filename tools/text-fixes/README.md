@@ -68,21 +68,21 @@ Claude Opus 5.5 が書いたのは、誤りの判定、案の採否、`fixes.txt
 1. 誤りの候補を検出し、確認して誤りを `issues.tsv` (見出し語<TAB>区分<TAB>種類、1 行目は見出し) に加える。候補は、機械的な検査と、2 つのモデルの検出の両方から集める。括弧の対応は機械的に検出できるので、モデルには探させない。
 
    ```
-   python3 text-fixes/scripts/check.py scan -o 候補.tsv
-   python3 text-fixes/scripts/check.py detect --provider strata --words 語.txt
-   python3 text-fixes/scripts/check.py detect --provider ollama --words 語.txt
-   python3 text-fixes/scripts/check.py compare --detect --words 語.txt   # work/detect.txt
+   python3 tools/text-fixes/scripts/check.py scan -o 候補.tsv
+   python3 tools/text-fixes/scripts/check.py detect --provider strata --words 語.txt
+   python3 tools/text-fixes/scripts/check.py detect --provider ollama --words 語.txt
+   python3 tools/text-fixes/scripts/check.py compare --detect --words 語.txt   # work/detect.txt
    ```
 
 2. 2 つのモデルで修正案を出させる。1 周目は、`issues.tsv` にあって `fixes.txt` にまだない見出し語が対象。
 
    ```
-   python3 text-fixes/scripts/check.py propose --provider strata -r 1
-   python3 text-fixes/scripts/check.py propose --provider ollama -r 1
+   python3 tools/text-fixes/scripts/check.py propose --provider strata -r 1
+   python3 tools/text-fixes/scripts/check.py propose --provider ollama -r 1
    ```
 
-3. `python3 text-fixes/scripts/check.py compare -r 1` で `work/fixes-round1.txt` を作り、案を比べる。
-4. 判定を「見出し語<TAB>採用<TAB>理由<TAB>説明」の TSV に書き、`python3 text-fixes/scripts/check.py decide -r 1 判定.tsv` で記録する。採用した修正が `fixes.txt` に入る。採用は `一致`、`qwen`、`gemma`、`却下`。
+3. `python3 tools/text-fixes/scripts/check.py compare -r 1` で `work/fixes-round1.txt` を作り、案を比べる。
+4. 判定を「見出し語<TAB>採用<TAB>理由<TAB>説明」の TSV に書き、`python3 tools/text-fixes/scripts/check.py decide -r 1 判定.tsv` で記録する。採用した修正が `fixes.txt` に入る。採用は `一致`、`qwen`、`gemma`、`却下`。
 5. 却下したものは、2 周目 (`-r 2`) として 2 から繰り返す。
 6. `fixes.txt` を確認し、必要なら直接直す。人が直した修正は、その見出し語を判定し直さない限り、`decide` で書き出し直しても残る。
 
@@ -91,6 +91,6 @@ Claude Opus 5.5 が書いたのは、誤りの判定、案の採否、`fixes.txt
 リポジトリの最上位で実行する。`-` の行が `src/` の行と一致しないものは適用せずに報告する。適用した後、各行を見出し語の頭文字のファイルに置き、見出し語の UTF-8 のバイト順に並べ直す (`tools/check_quality.py` の検査に合わせるため。見出し語の綴りを直した行は位置が変わる)。
 
 ```
-python3 text-fixes/scripts/apply.py           # 確認だけ
-python3 text-fixes/scripts/apply.py --write   # src/ を書き換える
+python3 tools/text-fixes/scripts/apply.py           # 確認だけ
+python3 tools/text-fixes/scripts/apply.py --write   # src/ を書き換える
 ```

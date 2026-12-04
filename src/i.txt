@@ -1432,7 +1432,7 @@ interferometer	干渉計(光の干渉現象を利用して波長や天文学上�
 interferon	インターフェロン(ウイルス増殖抑制物質)
 intergalactic	銀河系(宇宙)間の
 interim	(二つのでき事・時期などの)中間,合い間 / 中間の,間の
-interior	〈U〉(物の)『内部』,内側 / 〈C〉(海岸や国境から遠い)『奥地』,内陸部 / 〈U〉《the~》内面 / 『内部の』 / 『奥地の』,内陸部の
+interior	〈U〉(物の)『内部』,内側 / 〈C〉(海岸や国境から遠い)『奥地』,内陸部 / 〈U〉《the~》国内,内地;内政 / 『内部の』 / 『奥地の』,内陸部の
 interior decoration	室内装飾
 interior decorator	室内装飾家
 interj.	interjection

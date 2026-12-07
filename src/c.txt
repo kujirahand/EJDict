@@ -3184,7 +3184,7 @@ constitutional	体質の,生まれつきの;構成上の / 憲法の,立憲の /
 constitutionalism	立憲主義
 constitutionality	合憲性,立憲性
 constitutive	(哲学) 論理的構成要素 / =constituent
-constrain	《『constrain』+『名』+『to』 do》(…に～することを)強いる / 〈人〉を押さえつけて動けないようにする,〈怒りなど〉を抑えつける
+constrain	《『constrain』+『名』+『to』 do》(…に~することを)強いる / 〈人〉を押さえつけて動けないようにする,〈怒りなど〉を抑えつける
 constrained	強制された / (態度・表情・声などが)不自然な,無理な
 constraint	《U》《C》(…の)強制,無理じい;(自由などの)制限,束縛《+『on』+『名』》 / 《U》窮屈,気がね,圧迫感
 constrict	〈物など〉を締めつける,圧縮する

@@ -11,7 +11,7 @@ OAS	Organization of American States 米州機構
 OAU	Organization of African Unity アフリカ統一機構
 OCAS	Organization of Central American States 米中央州機構
 OCD	Obsessive-Compulsive Disorder(強迫性障害;強迫神経症)
-OCR	～をOCR処理する、～をスキャナで読み込んでデジタル化する / =optical character reader 光学式文字読取装置 / =optical character recognition 光学式文字認識
+OCR	~をOCR処理する、~をスキャナで読み込んでデジタル化する / =optical character reader 光学式文字読取装置 / =optical character recognition 光学式文字認識
 OCS	officer candidate school(軍の)幹部候補生学校
 OD	[致死量まで]麻薬を飲み過ぎる / 麻薬[など]の飲み過ぎ
 OE,OE.,O.E.	Old English

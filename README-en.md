@@ -53,22 +53,30 @@ $ php tools/tosqlite.php
 
 ## Meaning of Dictionary Symbols
 
+The main symbols are listed below. For all symbols and details, see the following documents (in Japanese):
+
+- [Dictionary tags](docs/dictionary-tags.md): part of speech, countability, region, register, etc. ([tags.tsv](tags.tsv) is the machine-readable list)
+- [Dictionary notations](docs/dictionary-notations.md): separators, brackets, cross-references, etc.
+
+### Main Symbols
+
 - `A / B / C` indicates that the word has meanings A, B, and C.
 - `A, B, C` indicates that B and C are synonyms or alternative expressions for A.
-- `A; B` indicates that the word has different meanings A and B.
+- `A; B` marks a larger break within one sense, or separates parts of an explanation.
 - `A(B)` provides additional information B about A.
 - `=A / B` indicates that it has the same meaning as A and also has another meaning B.
-- `〈C〉` stands for "countable noun," meaning a noun that can be counted, e.g., "an apple."
-- `〈U〉` stands for "uncountable noun," meaning a noun that cannot be counted, e.g., "water."
-- `{形}` means "adjective."
-- `{副}` means "adverb."
-- `{動}` means "verb."
+- `《C》` stands for "countable noun," meaning a noun that can be counted, e.g., "an apple."
+- `《U》` stands for "uncountable noun," meaning a noun that cannot be counted, e.g., "water."
+- `《名》` means "noun."
+- `《形》` means "adjective."
+- `《副》` means "adverb."
+- `《動》` means "verb."
 - `《米》` indicates American English.
 - `《英》` indicates British English.
 - `《俗》` indicates slang.
 - `《話》` indicates colloquial (spoken) expressions.
 - `《文》` indicates literary (written) expressions.
-- `《差別的表現》` indicates discriminatory expressions. Please avoid using them.
+- `《差別表現》` indicates discriminatory expressions. Please avoid using them.
 - `《まれ》` indicates rarely used expressions.
 - `《法》` indicates legal terms.
 

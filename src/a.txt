@@ -294,7 +294,7 @@ Attica	《固》アッチカ(古代ギリシアの一地方;その中心はAthen
 Atty.Gen.	《略》Attorney General
 Au	《U》goldの化学記号
 Aug.	《略》August
-August	《名》『8月』(《略》『Aug.』) / 《形》《形容詞的に》『August heat wave』《名》《C》8月の熱波『August vacation』《名》《C》8月の休暇
+August	《名》『8月』(《略》『Aug.』) / 《形》『August heat wave』《C》8月の熱波『August vacation』《C》8月の休暇
 Augusta	《固》オーガスタ(米国Maine州の州都)
 Augustan	《形》(ローマの)アウグストゥス帝時代の,オーガスタン時代の / 《形》文芸全盛期の,古典主義の
 Augustine	《固》聖オーガスチン(アウグスティヌス) / 《固》初期キリスト教会の指導者・哲学者(354‐430) / 《固》英国に布教したローマの宣教師,最初のカンタベリー大主教(?‐604)
@@ -1386,7 +1386,7 @@ alumina	《U》アルミナ,礬土(ばんど),酸化アルミニウム
 aluminium	《英》=aluminum
 aluminize,aluminise	《他》…をアルミニウムで処理する
 aluminum	《U》《米》アルミニウム(金属元素の一つ;化学記号は『Al』;《英》 aluminium)
-alumna	《C》《米》女子卒業生《形容詞的に》『alumnae association』《名》《C》(女子大学などの)同窓会
+alumna	《C》《米》女子卒業生《形容詞的に》『alumnae association』《C》(女子大学などの)同窓会
 alumnae	《名》alumnaの複数形
 alumni	《名》alumnusの複数形
 alumnus	《C》《米》(特に男子の)卒業生,同窓生
@@ -2458,7 +2458,7 @@ atomic energy	《U》原子エネルギー
 atomic mass unit	《C》原子質量単位(質量数12の炭素原子の質量を12.0000として他の原子の質量を表す)
 atomic number	《C》原子番号(《略》『at.no.』)
 atomic pile	=nuclear reactor
-atomic power	《名》原子力《形容詞的に》 / 《名》『atomic power plant』(『station』)《名》《C》原子力発電所
+atomic power	《名》原子力《形容詞的に》 / 《名》『atomic power plant』(『station』)《C》原子力発電所
 atomic weight	《名》原子量(《略》『at.wt.』)
 atomism	《U》原子論(すべての物質の窮極的な構成要素はそれ以上不可分な微粒子であるという哲学上の説)
 atomize,atomise	《他》〈固体〉をみじんに砕く;〈液体〉を霧に吹く / 《他》〈場所〉を原爆攻撃する

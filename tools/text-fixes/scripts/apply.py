@@ -71,7 +71,11 @@ U,C は《U》《C》)。- と ? には入れない。何度当てても結果�
      略語らしくない見出し語 (arith・cert など) の区分と、規則に当たらない略語の意味の区分は tag.tsv に載せる。
      《略》は品詞のタグより前の、区分の先頭に置く (すでに品詞の後にあるものも移す。人の判断 2026-12-09)
   6. tag.tsv: 載っているタグのうち、区分の先頭にないものを先頭に入れる
-  7. タグの後の空白: 区分の先頭のタグの間と直後の空白を除く (「《話》 にせの」→「《話》にせの」。人の判断 2026-12-09)
+  7. 途中の《名》の重なり: 区分の途中の「《名》《C》」「《名》《U》」(「『August heat wave』《名》《C》8月の熱波」) から
+     《名》を除く (区分の先頭のものは --pos で除く。PR #86 の作者の判断)。《名》だけのものは残す
+  8. 品詞と同じ用法: 区分の先頭の「《形》《形容詞的に》」「《副》《副詞的に》」から、品詞のタグと同じことを示す
+     用法の注記を除く (PR #86 の作者の指摘)。区分の途中のものは残す
+  9. タグの後の空白: 区分の先頭のタグの間と直後の空白を除く (「《話》 にせの」→「《話》にせの」。人の判断 2026-12-09)
 """
 
 import argparse
@@ -354,7 +358,10 @@ def apply_pos(args):
 
 
 # --tags: 品詞以外のタグ
-TAG_RULES = ("組み合わせのラベル", "別の書き方", "法", "後ろのタグ", "略", "tag.tsv", "略の位置", "タグの後の空白")
+TAG_RULES = ("組み合わせのラベル", "別の書き方", "法", "後ろのタグ", "略", "tag.tsv", "略の位置", "途中の《名》の重なり",
+             "品詞と同じ用法", "タグの後の空白")
+# 区分の先頭の品詞のタグと同じことを示す用法の注記 (「《形》《形容詞的に》」。PR #86 の作者の指摘)
+SAME_USAGE = {"形": "形容詞的に", "副": "副詞的に"}
 
 # 別の書き方のラベル → 登録されたタグ (書いてある位置のまま直す)
 VARIANTS = {
@@ -447,11 +454,24 @@ def fix_sense(word, sense, recorded, combined, stats):
                 stats["略の位置"] += 1
                 sense = sense[:end].replace("《略》", "", 1) + sense[end:]
             sense = "《略》" + sense.lstrip()
+    # 区分の途中の「《名》《C》」(「『August heat wave』《名》《C》8月の熱波」) も《名》を除く (PR #86 の作者の判断)
+    new = re.sub(r"《名》((?:《[^》]*》)*?《[UC]》)", r"\1", sense)
+    if new != sense:
+        stats["途中の《名》の重なり"] += 1
+        sense = new
     tags, end = lead_span(sense)
-    if tags and re.search(r"\s", sense[:end] + sense[end:end + 1]):
-        # 区分の先頭のタグの間と直後の空白を除く (「〔話〕 にせの」から来た「《話》 にせの」。人の判断 2026-12-09)
+    same = [SAME_USAGE[t] for t in tags if t in SAME_USAGE and SAME_USAGE[t] in tags]
+    if same:
+        # 先頭の品詞のタグと同じことを示す用法の注記を除く (PR #86 の作者の指摘)
+        stats["品詞と同じ用法"] += 1
+        sense = tag_text(t for t in tags if t not in same) + sense[end:]
+    tags, end = lead_span(sense)
+    new = tag_text(tags) + sense[end:].lstrip()
+    if tags and new != sense:
+        # 区分の先頭のタグの間と直後の空白を除く (「〔話〕 にせの」から来た「《話》 にせの」。人の判断 2026-12-09)。
+        # 《a ~》のようにタグの中にある空白は残す
         stats["タグの後の空白"] += 1
-        sense = tag_text(tags) + sense[end:].lstrip()
+        sense = new
     return sense
 
 

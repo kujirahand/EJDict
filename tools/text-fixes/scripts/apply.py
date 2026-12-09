@@ -472,7 +472,7 @@ def apply_tags(args):
             senses = split_senses(meaning)
             if SEP.join(senses) != meaning:
                 sys.exit(f"区分に分けて戻すと元に戻らない: {word}")
-            values = pos[word]
+            values = pos.pop(word)
             recorded = tag.pop(word, None) or [[] for _ in senses]
             if not len(values) == len(recorded) == len(senses):
                 sys.exit(f"pos.tsv・tag.tsv と区分の数が合わない: {word}")
@@ -485,6 +485,8 @@ def apply_tags(args):
                 changed[path] = lines
                 stats.update(line_stats)
                 lines_by_rule[next(r for r in TAG_RULES if line_stats[r])] += 1
+    if pos:
+        sys.exit(f"src/ にない見出し (pos.tsv): {', '.join(list(pos)[:10])}")
     if tag:
         sys.exit(f"src/ にない見出し (tag.tsv): {', '.join(list(tag)[:10])}")
     print("変わる区分 (規則ごと):", {r: stats[r] for r in TAG_RULES if stats[r]} or "なし")

@@ -2022,7 +2022,7 @@ clerestory	《C》採光窓、高窓層(教会堂などで採光用の高窓が�
 clergy	《名》『聖職』,牧師
 clergyman	《C》(一人の)『聖職者』,牧師(minister,priest,rabbiなど)
 clergywoman	《C》(婦人の)牧師
-cleric	《名》《C》=clergyman
+cleric	《C》=clergyman
 clerical	《形》事務的な / 《形》聖職者の, 牧師の / 《C》牧師
 clericalism	《U》聖職者に関連するもの;聖職者に関連する制度や慣習
 clerihew	《C》人物四行詩(有名人についてユーモラスに描く詩)

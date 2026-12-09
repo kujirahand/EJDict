@@ -386,7 +386,7 @@ rapier	《C》(フェンシングなどに用いる)細身の両刃の剣
 rapiered	《形》細身の剣(rapier)で突き刺された
 rapine	《U》略奪,強奪
 rapist	《C》強姦犯人
-rapper	《C》(とびらの)ノッカー / 《C》コツコツとたたく人(物) / 《名》《形》おしゃべり[な人] / 《C》毒舌家,厳しい批評家
+rapper	《C》(とびらの)ノッカー / 《C》コツコツとたたく人(物) / 《名》おしゃべり[な人] / 《C》毒舌家,厳しい批評家
 rapport	《U》(人との)親密な関係,相互の信頼関係《+『with』(『between』)+『名』》
 rapprochement	《C》《U》(国家間の)親善回復,和睦
 rapscallion	《C》ごろつき,無頼漢(rascal)

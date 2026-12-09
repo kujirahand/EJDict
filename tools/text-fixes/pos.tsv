@@ -593,7 +593,7 @@ accuse	他	他
 accused	形	C
 accuser	C	C
 accustom	他
-accustomed	形,自
+accustomed	形
 ace,Ace	C	C	C	形
 acerb	形	形
 acerbate	他	他
@@ -2447,7 +2447,7 @@ atmospheric pressure	-
 atmospheric,atmospherical	形
 atmospherics	名
 atoll	C
-atom	C	名,形
+atom	C	名
 atom bomb	-
 atom smasher	-
 atomic	形	形	形
@@ -3433,7 +3433,7 @@ bastinado	名	他
 basting	U	C
 bastion	C	C
 bat	C	C	C	C	他	他	自	他
-batch	C	名,形	C
+batch	C	名	C
 bate	他
 bateau	C
 bath	名	C	C	C	C	他	自
@@ -11073,7 +11073,7 @@ devilishly	副	副
 devilishness	U
 devilment	名	名
 devilry	-
-deviltry	名,形	C,U
+deviltry	名	C,U
 devious	形	形	形
 devise	他	他
 devitalize,devitalise	他	他
@@ -17517,7 +17517,7 @@ greenery	U
 greenfly	C
 greengage	C
 greengrocer	C
-greenhorn	名,形	C
+greenhorn	名	C
 greenhouse	C
 greening	C
 greenish	形
@@ -18121,7 +18121,7 @@ halfcocked	形	形
 halfhearted	形
 halfpence	C	名
 halfpenny	C
-halfpennyworth	名,形
+halfpennyworth	名
 halftime	名
 halftone	U	C	C
 halftrack	C
@@ -18515,7 +18515,7 @@ healthful	形
 healthily	副
 healthiness	U
 healthy	形	形
-heap	C	名,形	副	他	他	他
+heap	C	名	副	他	他	他
 hear	他	他	他	自	自	他
 heard	他
 hearer	C
@@ -22267,7 +22267,7 @@ kobold	C
 kohlrabi	U,C
 kola	-
 kola nut	C
-kolinsky	名,形
+kolinsky	名
 kook	C
 kookaburra	C
 kopeck,kopek	C
@@ -32807,7 +32807,7 @@ rapier	C
 rapiered	形
 rapine	U
 rapist	C
-rapper	C	C	名,形	C
+rapper	C	C	名	C
 rapport	U
 rapprochement	C,U
 rapscallion	C
@@ -36355,7 +36355,7 @@ shenanigan	C
 shepherd	C	C	固	他	他
 shepherd dog	C
 shepherd's pie	名
-shepherd's plaid	名,形
+shepherd's plaid	名
 shepherdess	C
 sherbet	名	名
 sherd	-
@@ -37444,7 +37444,7 @@ soapsuds	-
 soapy	形	形	形
 soar	自	自	自	自
 sob	自	自	他	他	C
-sob story	名,形
+sob story	名
 sobbingly	副
 sober	形	形	形	形	他	他	自	自
 soberly	副

@@ -1086,7 +1086,7 @@ devilishly	《副》極悪に / 《副》《話》ひどく,はなはだしく
 devilishness	《U》悪魔のようであること,極悪非道;はなはだしさ
 devilment	《名》(気まぐれな)わるさ,いたずら / 《名》悪魔のような所業
 devilry	=deviltry
-deviltry	《名》《形》極悪[な行為] / 《C》《U》ひどいいたずら
+deviltry	《名》極悪[な行為] / 《C》《U》ひどいいたずら
 devious	《形》遠回りの / 《形》ずる賢い / 《形》回りくどい,曲がりくねった,率直でない
 devise	《他》…を『工夫する』,考案する / 《他》(遺言で)〈財産〉を残す
 devitalize,devitalise	《他》活力を奪う / 《他》弱らせる

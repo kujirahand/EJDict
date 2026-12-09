@@ -1163,7 +1163,7 @@ greenery	《U》青葉;緑樹
 greenfly	《C》(野菜などにつく)アブラムシ
 greengage	《C》(淡緑色の)西洋スモモ
 greengrocer	《C》青物商人,やお屋
-greenhorn	《名》《形》経験のない,初心者 / 《C》だまされやすい人
+greenhorn	《名》経験のない,初心者 / 《C》だまされやすい人
 greenhouse	《C》温室
 greening	《C》青りんご
 greenish	《形》緑がかった

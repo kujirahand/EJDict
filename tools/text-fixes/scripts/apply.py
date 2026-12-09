@@ -462,7 +462,7 @@ def apply_tags(args):
     combined = read_combined()
     stats, lines_by_rule, changed = collections.Counter(), collections.Counter(), {}
     for letter in LETTERS:
-        path = os.path.join(SRC, f"{letter}.txt")
+        path = os.path.join(args.src, f"{letter}.txt")
         with open(path, encoding="utf-8") as f:
             lines = f.read().split("\n")
         for k, line in enumerate(lines):
@@ -472,10 +472,10 @@ def apply_tags(args):
             senses = split_senses(meaning)
             if SEP.join(senses) != meaning:
                 sys.exit(f"区分に分けて戻すと元に戻らない: {word}")
-            values = pos.pop(word)
+            values = pos.pop(word, None)
             recorded = tag.pop(word, None) or [[] for _ in senses]
-            if not len(values) == len(recorded) == len(senses):
-                sys.exit(f"pos.tsv・tag.tsv と区分の数が合わない: {word}")
+            if values is None or not len(values) == len(recorded) == len(senses):
+                sys.exit(f"pos.tsv・tag.tsv と区分の数が合わない (または見出しがない): {word}")
             line_stats = collections.Counter()
             new = [fix_sense(word, s, r, combined, line_stats) for s, r in zip(senses, recorded)]
             if new != senses:

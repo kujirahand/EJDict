@@ -1,14 +1,14 @@
 Q,q	(チェスの)queen / 《C》英語のアルファベットの第17字 / 《C》Q型[のもの]
-Q.	Queen / question / quarto / quire
-Q.C.	Queen's Counsel
-Q.E.D.	《間》(ラテン語)quod erat demonstrandum「以上が証明されるべきことであった(証明終り)」
-QM	《C》Quartermaster(米陸軍)補給係将校
-QMC	《名》Quartermaster Corps(米陸軍)補給部,主計部隊
-QMG	《名》Quartermaster General (米陸軍)補給部,主計部隊
+Q.	《略》Queen / 《略》question / 《略》quarto / 《略》quire
+Q.C.	《略》Queen's Counsel
+Q.E.D.	《略》《間》(ラテン語)quod erat demonstrandum「以上が証明されるべきことであった(証明終り)」
+QM	《略》《C》Quartermaster(米陸軍)補給係将校
+QMC	《略》《名》Quartermaster Corps(米陸軍)補給部,主計部隊
+QMG	《略》《名》Quartermaster General (米陸軍)補給部,主計部隊
 Quadragesima	《名》四旬節の第1日曜日
 Quaker	《C》クエーカー教徒(17世紀の中ごろ英国に起こり米国に渡って盛んになったキリスト教の一派;フレンド会信徒の俗称)
 Quaternary	《名》(地質時代の)第四紀 / 《形》第四紀の
-Que.	Quebec
+Que.	《略》Quebec
 Quebec	《固》ケベック(カナダ東部の州;その州都;《略》『Que.』)
 Queen Anne's lace	《名》野生ニンジン(小さい白い花が集まりレース状の花房をつける)
 Queen's Bench	《固》the ... (英法)女王治世下の王座部
@@ -17,16 +17,16 @@ Queen's English	《U》the... (女王治世中の)純正(標準)英語
 Quinquagesima	《名》四旬節直前の日曜日
 Quito	《固》キト(南米エクアドルの首都)
 Quonset hut	《C》かまぼこ[形]小屋(宿舎)の商標名 / 《C》(米軍)かまぼこ形兵舎,かまぼこ形の住宅
-q.	quart
-q.i.d.	《副》(ラテン語)quater in die(処方せんで)1日に4回
-q.t.	《名》quiet: on the q.t.こっそりと,内密に
-q.v.	《他》which see(ラテン語のquod videの略)…を見よ
+q.	《略》quart
+q.i.d.	《略》《副》(ラテン語)quater in die(処方せんで)1日に4回
+q.t.	《略》《名》quiet: on the q.t.こっそりと,内密に
+q.v.	《略》《他》which see(ラテン語のquod videの略)…を見よ
 qq	questions
-qr.	quarter / quire
-qt.	《名》quart[s](複qts.) / quantity
-qto.	quarto
-qty.	quantity
-qu.	question
+qr.	《略》quarter / 《略》quire
+qt.	《略》《名》quart[s](複qts.) / 《略》quantity
+qto.	《略》quarto
+qty.	《略》quantity
+qu.	《略》question
 qua	《前》…として,の資格で
 quack	《間》ガアガア(アヒルの鳴き声) / 《自》〈アヒルが〉ガアガア鳴く / 《C》にせ医者,いかがわしい医者 / 《C》くわせ者,はったり屋 / 《形》いかがわしい,いかさまの
 quackery	《名》いかさま療法,いんちき治療 / 《U》いかさま,いんちき
@@ -45,7 +45,7 @@ quadrille	《C》《U》カドリール(4人が組みになって踊るスクエ
 quadrillion	《C》《米》千兆,(one thousand trillion) / 《C》《英》100万の4乗,(one trillion trillion)
 quadripartite	《形》4部から成る / 《形》四者間の
 quadrivium	《名》(中世の大学の)四学科(算術・幾何・天文学・音楽)
-quadroon	《C》(差別的表現で四分の一黒人を指す表現,使用を避けるべき)
+quadroon	《C》《差別表現》(差別的表現で四分の一黒人を指す表現,使用を避けるべき)
 quadruped	《C》四足(よつあし)獣(通例哺乳(ほにゅう)類) / 《形》四つ足の
 quadruple	《形》4倍の;4重の;4部(4人)から成る / 《名》4倍,4倍の数(量) / 《自》4倍になる / 《他》…を4倍にする
 quadruple time	《名》4拍子
@@ -104,7 +104,7 @@ quasi	《形》《副》「(実質的には違うが)見たところでは」「
 quasi-stellar object	《C》準星 = qso = quasar 恒星状天体
 quatrain	《C》(詩を構成する)四行連[句];四行詩
 quatrefoil	《C》(特に紋章で)四つ葉
-quaver	《自》(声が)震える / 《他》震わす; 震え声で歌う[言う] (out, forth) / 《自》(楽器で)震音を出す / 《名》震え声 / 《名》震音 / 《名》〔英〕八分音符
+quaver	《自》(声が)震える / 《他》震わす; 震え声で歌う[言う] (out, forth) / 《自》(楽器で)震音を出す / 《名》震え声 / 《名》震音 / 《名》《英》八分音符
 quavery	《形》震える,震え声の
 quay	《C》はとば,埠頭(ふとう)
 quean	《C》売春婦,あばずれ
@@ -120,7 +120,7 @@ quench	《他》〈火など〉を消す(put out) / 《他》(…で)〈欲望�
 quenchless	《形》消しがたい,抑えがたい;いやせない
 querulous	《形》不平(不満)の多い;(…に)不平を言う《+『about』+『名』》
 query	《名》質問,疑問・疑問符(?) / 《他》(不審・疑問を感じて)〈人〉に質問する,〈人の気持ちなど〉を問いただす・〈物事〉に疑問をいだく,を不審に思う / 《C》(コンピュータ)質問, 問い合わせ (特定の情報の検索をデータベースに要求すること)
-ques.	question
+ques.	《略》question
 quest	《名》(…の)探求,探索(search)《+『of』(『for』)+『名』》 / 《C》(中世騎士の)冒険の旅;(…を捜し求めての)遠征《+『of』+『名』》 / 《自》(…を)探索する《+『for』+『名』》
 question	《C》『質問』,『問い』;疑問文 / 《C》(討論・考慮すべき)『問題』,(研究・調査すべき)事柄 / 《U》『疑問』,疑い / 《他》(…について)〈人〉に『質問する』,〈人〉を尋問する《+『名』〈人〉+『about』+『名』(do『ing』)》 / 《他》〈事〉に『疑いをかける』
 question mark	《C》疑問符(?)
@@ -143,7 +143,7 @@ quick-change	《自》(俳優などが)早変りする
 quick-freeze	《他》〈食料品〉を急速に冷凍する
 quick-tempered	《形》短気な,怒りっぽい
 quick-witted	《形》機転のきく,機敏な;理解の早い,頭の回転の早い
-quicken	《他》…を『速める』,急がせる(hasten)《+『up』+『名,』+『名』+『up』》 / 《他》…を『刺激する』 / 《他》《古・文》…をよみがえらせる,生き返らせる,活気づかせる / 《自》『速度が速くなる』《+『up』》 / 《自》《古・文》活気づく,生き返る,生き生きする
+quicken	《他》…を『速める』,急がせる(hasten)《+『up』+『名,』+『名』+『up』》 / 《他》…を『刺激する』 / 《他》《古》《文》…をよみがえらせる,生き返らせる,活気づかせる / 《自》『速度が速くなる』《+『up』》 / 《自》《古》《文》活気づく,生き返る,生き生きする
 quickie	《C》てっとり早く作ったもの,やっつけ仕事,速成品
 quicklime	《U》生石灰
 quickly	《副》『速く』,すみやかに,機敏に,ただちに
@@ -197,12 +197,12 @@ quixotic,quixotical	《形》ドンキホーテ流の,空想的な,非現実的�
 quiz	《C》『小テスト』 / 《名》『クイズ』 / 《他》(…について)《人》に質問する,試験する《+『名』《人》+『about』(『no』)+『名』》
 quizmaster	《C》《おもに米》クイズ番組の司会者(《英》question master)
 quizzical	《形》(表情や態度)いぶかしげな / 《形》不思議そうな / 《形》からかうような / 《形》茶化すような
-quod	《U》《英》《俗》《古風》刑務所,拘置所
+quod	《U》《英》《俗》《古》刑務所,拘置所
 quoin	《C》(建物の外壁の)かど;(そのかどを造る)すみ石 / 《C》くさび石 / 《C》くさび;くさび型の物
 quoit	《U》《複数形で》《単数扱い》鉄輪投げ / 《C》(鉄輪投げの)鉄輪
 quondam	《形》元の,以前の
 quorum	《名》(会議の成立に必要な)定数,定足数
-quot.	quotation
+quot.	《略》quotation
 quota	《C》(生産・分配などの個個への)割当・分け前; 割当て(額)・移民割当人数
 quotable	《形》引用価値のある;引用に適する;引用しうる
 quotation	《U》(…から)『引用すること』《+『from』+『名』》 / 《C》(また《話》『quote』)(…からの)『引用語』(『句』),『引用文』《+『from』+『名』》 / 《C》(株式などの)相場《+『on』+『名』》;相場をつけること
@@ -211,4 +211,4 @@ quote	《他》(…から)〈言葉・文章など〉を『引用する』(cite)
 quoth	《他》…と言った
 quotidian	《形》毎日の,毎日起こる;ありふれた
 quotient	《C》割り算の答え,商
-qy.	Query
+qy.	《略》Query

@@ -1,35 +1,35 @@
-M,m	Mach number / mark[s] / Monsieur / 《C》英語アルファベットの第13字 / 《C》M字形のもの / 《U》(ローマ数字の)1,000
-M.	Medieval / Monday / Monsieur
-M.A.	Master of Arts
-M.B.A.	《名》Master of Business Administration経営学修士
-M.C.	《名》Member of Congress(米国の)国会議員 / master of ceremonies
-M.D.	《名》Doctor of Medicine医学博士
-M.E.	Mechanical Engineer / Middle English / Mining Engineer
-M.Ed.	Master of Education
-M.F.A.	《C》Master of Fine Arts 美術修士
-M.H.	《C》Medal of Honor(米軍の)名誉勲章
-M.O.	mail order / Medical Officer / modus operandi / money order
-M.P.,MP	《C》《英》Member of Parliament国会議員,特に下院議員・Military Police
-M.S.,M.Sc.	《C》Master of Science理学修士
-M.Sgt	Master Sergeant
-M.T.	《名》metric tonメートルトン(1,000キログラム) / Mountain Time
-MA	Massachusetts / mental age
-MASH	《C》mobile army surgical hospital陸軍野戦病院・(陸軍)移動外科病院
-MC	《固》Marine Corps海兵隊 / 《固》Medical Corps医療隊 / 《C》Member of Congress(米国の)国会議員
-ME,Me.	Maine / Middle English / Middle East
-MF	《U》medium frequency 中波
+M,m	《略》Mach number / 《略》mark[s] / 《略》Monsieur / 《C》英語アルファベットの第13字 / 《C》M字形のもの / 《U》(ローマ数字の)1,000
+M.	《略》Medieval / 《略》Monday / 《略》Monsieur
+M.A.	《略》Master of Arts
+M.B.A.	《略》《名》Master of Business Administration経営学修士
+M.C.	《略》《名》Member of Congress(米国の)国会議員 / 《略》master of ceremonies
+M.D.	《略》《名》Doctor of Medicine医学博士
+M.E.	《略》Mechanical Engineer / 《略》Middle English / 《略》Mining Engineer
+M.Ed.	《略》Master of Education
+M.F.A.	《略》《C》Master of Fine Arts 美術修士
+M.H.	《略》《C》Medal of Honor(米軍の)名誉勲章
+M.O.	《略》mail order / 《略》Medical Officer / 《略》modus operandi / 《略》money order
+M.P.,MP	《略》《C》《英》Member of Parliament国会議員,特に下院議員・Military Police
+M.S.,M.Sc.	《略》《C》Master of Science理学修士
+M.Sgt	《略》Master Sergeant
+M.T.	《略》《名》metric tonメートルトン(1,000キログラム) / 《略》Mountain Time
+MA	《略》Massachusetts / 《略》mental age
+MASH	《略》《C》mobile army surgical hospital陸軍野戦病院・(陸軍)移動外科病院
+MC	《略》《固》Marine Corps海兵隊 / 《略》《固》Medical Corps医療隊 / 《略》《C》Member of Congress(米国の)国会議員
+ME,Me.	《略》Maine / 《略》Middle English / 《略》Middle East
+MF	《略》《U》medium frequency 中波
 MHz	megahertz
-MI	Michigan / 《固》Military Intelligence 陸軍情報部
-MIA	= M.I.A. / 《C》missing in action 戦闘中行方不明兵士 / 《U》戦闘中行方不明
-MIRV	《C》Multiple Independently targeted Reentry Vehicle多数弾頭独立目標再突入ミサイル
-ML	Medieval Latin
-MM.	Messieurs
-MN	Minnesota
-MRA	《固》Moral Re-Armament道徳再武装
-MS,MS.,ms.,ms	Mississippi / manuscript
-MST	Mountain Standard Time
-MT	Montana
-MVP	《C》most valuable player(野球で)最優秀選手
+MI	《略》Michigan / 《略》《固》Military Intelligence 陸軍情報部
+MIA	= M.I.A. / 《略》《C》missing in action 戦闘中行方不明兵士 / 《略》《U》戦闘中行方不明
+MIRV	《略》《C》Multiple Independently targeted Reentry Vehicle多数弾頭独立目標再突入ミサイル
+ML	《略》Medieval Latin
+MM.	《略》Messieurs
+MN	《略》Minnesota
+MRA	《略》《固》Moral Re-Armament道徳再武装
+MS,MS.,ms.,ms	《略》Mississippi / 《略》manuscript
+MST	《略》Mountain Standard Time
+MT	《略》Montana
+MVP	《略》《C》most valuable player(野球で)最優秀選手
 Mac	《間》おい,君,名前の分からない相手(男)に対して呼びかけるときに使う / 《C》Apple社のMacintoshコンピューター
 Macao	《固》マカオ(中国の南東岸のポルトガルの海外州;その首都)
 Macbeth	《固》マクベス(Shakespeare作の悲劇の主人公の名)
@@ -39,7 +39,7 @@ Macedonian	《形》マケドニアの;マケドニア人の / 《C》マケド�
 Mach number,mach number	《C》マッハ数(物体の速度の音速に対する比率;《略》『M』)
 Mach,mach	=Mach number
 Machiavelli	《固》マキャベリ(1469‐1527;イタリアFlorenceの政治家,著作家)
-Machiavellian	《形》 マキャベリ主義の / 《形》権謀術数にたけた / 《形》狡猾な
+Machiavellian	《形》マキャベリ主義の / 《形》権謀術数にたけた / 《形》狡猾な
 Machiavellism	《U》マキャベリ主義,権謀術数, = Machiavellianism
 Macintosh	《名》アップル社のパソコン(Macの正式名称,商標)
 Madagascar	《固》マダガスカル(アフリカ南東岸沖にある共和国)
@@ -61,7 +61,7 @@ Magyar	《形》マジャール族(人,語)の / 《C》《U》マジャール�
 Mahican	《名》モヒカン族(アメリカインディアンの一族), = Mohican
 Mahomet	=Muhammad
 Maine	《固》メーン州(米国北東部大西洋岸の州で,州都はAugusta,《略》『Me.,ME』)
-MajGen	Major General
+MajGen	《略》Major General
 Majorca	《固》マジョルカ島(地中海西部,スペイン領の島)
 Malacca	《固》マラッカ(マライ半島南西部にあるマレーシア連邦の州およびその州都) / 《固》マラッカ海峡(『the Strait of~』;スマトラとマライ半島の間の海峡)
 Malacca cane	《C》マラッカ杖(マライのシュロの木で作ったステッキ)
@@ -93,7 +93,7 @@ Mao Tse-tung,Mao Zedong	《固》毛沢東(1893‐1976;中華人民共和国の�
 Maoism	《U》毛沢東主義
 Maoist	《C》毛沢東主義[支持]者 / 《形》毛沢東主義の
 Maori	《C》マオリ人(ニュージーランドに住むPolynesia人) / 《U》マオリ語 / 《形》マオリ人の;マオリ語の
-Mar.	March
+Mar.	《略》March
 March	《固》『3月』(《略》『Mar.』)
 Marco Polo	《固》マルコポーロ(1254?‐1324?; Veniceの旅行家;元のKublai Khanに仕え,中国を旅行する・「東方見聞録」の口述者)
 Marconi	《固》マルコーニ(『Guglielmo』 Marconi;1874‐1937;無線電信を発明したイタリアの電気学者)
@@ -120,14 +120,14 @@ Mary Magdalene	《固》(また『Mary of Magdala』)マグダラのマリア(�
 Maryland	《固》メリーランド州(米国東部の州;州都はAnnapolis;《略》『Md.,MD』)
 Mason Dixon line	《固》メイソンディクソン線(ペンシルバニア州の南部の州境;昔のアメリカ合衆国を北部と南部に分ける線)
 Masonic	《形》フリーメーソン(Freemason)主義の
-Mass.	Massachusetts
+Mass.	《略》Massachusetts
 Massachusetts	《固》マサチューセッツ州(米国北東部の州;州都はBoston;《略》『Mass.,MA』)
 Master Chief Petty Officer	《C》(米国海軍の)特務曹長
 Master Gunnery Sergeant	《C》(米国海兵隊の)特務曹長
 Master of Arts	《C》文学修士号(《略》『M.A.』また『A.M.』)
 Master of Hounds	《C》キツネ狩りの総指揮者
 Master of Science	《C》理学修士号(《略》『M.S.』)
-Matt.	Matthew
+Matt.	《略》Matthew
 Matterhorn	《固》マッターホーン(アルプス山脈の高峰)
 Matthew	《固》聖マタイ(『St.~』;4人の福音書の記者の一人) / 《固》新約聖書の「マタイによる福音書」;《略》『Matt.』
 Maundy Thursday	《固》洗足木曜日,聖木曜日(復活祭の前の聖週間中の木曜日;キリストの晩餐(ばんさん)を記念する日)
@@ -144,7 +144,7 @@ McCarthyism	《U》マッカーシズム(米国で共産主義者を追放しよ
 McCoy	《C》[the real ~ で] 《話》 (高品質の)本物,逸品; (亜流でない)本物の人,正真正銘の人
 McKinley	《固》マッキンレー山(『Mount』(『Mt.』)~;アラスカ州中南部にある北米の最高峰(6192m))
 Md	《名》mendeleviumの化学記号
-Md.,MD	Maryland
+Md.,MD	《略》Maryland
 Mecca	《固》メッカ(Saudi Arabiaの商業都市;Muhammadの誕生地でイスラム教の霊地) / 《C》《しばしばm-》行ってみたい(あこがれの)所;(…の)発祥地《+『of』(『for』)+『名』》
 Medicaid	《U》医療扶助(一定限度の収入しかない人に対する,州または連邦の医療保険制度)
 Medicare	《U》老人医療保障制度(米国・カナダでは65歳以上)
@@ -176,27 +176,27 @@ Mesozoic	《名》(地質時代の)中生代 / 《形》中生代の
 Messeigneurs	Monseigneurの複数形
 Messiah	《固》(ユダヤ教で)メシア(神に約束されたユダヤ人の救い主) / 《固》(キリスト教で)救世主たるキリスト / 《C》《m-》救世主(平和と繁栄の時代の到来を約束する指導者)
 Messianic	《形》救世主の[ような]
-Messrs.	《C》Mr(Mr.)の複数形 / messieurs
+Messrs.	《略》《C》Mr(Mr.)の複数形 / 《略》messieurs
 Met Office	《固》気象庁
 Methodism	《U》メソジスト派の信仰(教義,礼拝方式)(メソジスト派は18世紀英国において John Wesley がおこしたキリスト新教の一派)
 Methodist	《C》メソジスト教会員 / 《形》メソジスト派の;メソジスト教会[員]の
 Methuselah	《C》メトセラ(旧約聖書の登場人物で,969歳まで生きたとされる)
-Mex.	Mexico / Mexican
+Mex.	《略》Mexico / 《略》Mexican
 Mexican	《形》メキシコの;メキシコ人の;メキシコ語の;メキシコ文化の / 《C》メキシコ人
 Mexican Spanish	《U》メキシコで話されるスペイン語
 Mexican War	《固》メキシコ戦争(1846年から1848年にかけて戦われた,アメリカ合衆国とメキシコとの間の戦争)
 Mexico	《固》メキシコ合衆国
 Mexico City	《固》メキシコシティ(メキシコ合衆国の首都)
 Mg	《名》magnesiumの化学記号
-Mgr.	Manager / Monseigneur / Monsignor
+Mgr.	《略》Manager / 《略》Monseigneur / 《略》Monsignor
 Miami	《固》マイアミ(米国Florida州南東部大西洋岸の都市で臨海避寒地)
-Mich.	Michigan
+Mich.	《略》Michigan
 Michael	《固》天使長ミカエル(旧約聖書「ダニエル書」)
 Michaelmas	《固》ミカエル祭(天使長ミカエルを祝って9月29日に行う祭日)
 Michaelmas daisy	《C》《英》アスター(秋の初めに青味をおびた赤や桃色の花をつける)
 Michelangelo	《固》ミケランジェロ(1475‐1564;イタリアの彫刻家・画家・建築家)
 Michigan	《固》ミシガン州(米国中北部の州;州都はLansing;《略》『Mich,MI』) / 《固》ミシガン湖(『Lake~』;米国の五大湖の1つ)
-Mickey Mouse	《形》《米俗》平凡な,単調な / 《固》ミッキーマウス (Disneyのアニメ・キャラクター) / 《名》《形》〔俗〕(またm- m-) くだらない[安っぽい](もの) / 《C》〔俗〕楽勝科目
+Mickey Mouse	《形》《米》《俗》平凡な,単調な / 《固》ミッキーマウス (Disneyのアニメ・キャラクター) / 《名》《形》《俗》(またm- m-) くだらない[安っぽい](もの) / 《C》《俗》楽勝科目
 Micronesia	《固》ミクロネシア(Mariana,Caroline,Marshall諸島などを含む,大洋州の3大区分の一つ;1979年アメリカ合衆国信託統治領より独立;公式名はthe Federated States of Micronesia(ミクロネシア連合州);首都Saipan)
 Micronesian	《形》ミクロネシアの,ミクロネシア人(語)の / 《C》ミクロネシア人 / 《U》ミクロネシア語
 Midas	《固》ミダス(手に触れるものを金に変える力を持っていたギリシア神話の王)
@@ -221,7 +221,7 @@ Milton	《固》ミルトン(john~;1608‐74;英国の詩人,Paradise Lostの作
 Milwaukee	《固》ミルウォーキー(米国Wisconsin州の都市)
 Minerva	《固》ミネルバ(ローマ神話で知恵・芸術・工芸の女神;ギリシア神話ではアテネと呼ばれる)
 Ming	《固》(中国の)明,明朝(1368‐1644)
-Minn.	Minnesota
+Minn.	《略》Minnesota
 Minneapolis	《固》ミネアポリス(ミネソタ州の東南部にある州最大の都市)
 Minnesota	《固》ミネソタ州(米国北中部の州;州都はSt.Paul;《略》『Minn.,MN』)
 Minoan	《形》ミノス文明の(紀元前2500‐1100年にクレタ島で栄えた文明) / 《C》ミノス人
@@ -229,17 +229,17 @@ Minos	《固》ミノス(ギリシア神話でクレタ島の王、迷宮(labyri
 Minotaur	《固》ミノタウロス(ギリシア神話で人身牛頭の怪獣;ミノスによって迷宮に閉じこめられ,テセウスに殺された)
 Minuteman	《C》《時にm-》緊急召集に備えて待機していた民兵
 Miocene	《名》(地質時代の)中新世(草食哺乳(ほにゅう)類の存在を特徴とする第三紀の一つの世に相当する時代) / 《形》中新世の
-Miss.	Mississippi
+Miss.	《略》Mississippi
 Mississippi	《固》ミシシッピ州(米国南中部の州;州都はJackson《略》『Miss.,MS』) / 《固》《the ~》ミシシッピ川(米国中部にある世界的な大河の一つ)
 Mississippian	《形》ミシシッピ川の,ミシシッピ州の / 《C》ミシシッピ州の住民 / 《U》(地質年代で)ミシシッピ紀
 Missouri	《固》ミズーリ州(米国中部の州;州都はJefferson City;《略》『Mo.,MO』) / 《固》《the ~》ミズーリ川(Mississippi川の支流)
-Mlle.	Mademoiselle
-Mme.	Madame
+Mlle.	《略》Mademoiselle
+Mme.	《略》Madame
 Mn	《名》manganeseの化学記号
 Mo	《名》molybdenumの化学記号
-Mo.,MO	Missouri
+Mo.,MO	《略》Missouri
 Mocha,mocha	《U》《C》モカコーヒー(もとYemenのMocha港から送り出された上等品)(mocha coffee);モカ香味料 / 《U》(手袋用などの)上質のヤギ革
-Mod.E.,ModE	Modern English
+Mod.E.,ModE	《略》Modern English
 Modern English	《U》近代英語(1500年ごろから現代まで;《略》『Mod.E.,mod E』)
 Mohammed	=Muhammad
 Mohammedan	=Muslim
@@ -249,7 +249,7 @@ Mohican	=Mahican
 Mohs scale	《名》モース硬度(鉱物の硬度測定基準), = Mohs hardness
 Molière	《固》モリエール(1622‐73;フランスの劇作家)
 Molotov cocktail	《C》モロトフカクテル(火炎びんの一種)
-Mon.	Monday
+Mon.	《略》Monday
 Monaco	《固》モナコ(地中海沿岸にある小さな公国;その首都)
 Monday	《C》『月曜日』(《略》『Mon.』)
 Mongol	《C》モンゴル(蒙古)人 / 《U》モンゴル語
@@ -261,7 +261,7 @@ Monroe	《固》モンロー(『James ~』;1758‐1831;米国第5代の大統領
 Monroe Doctrine	《固》モンロー主義(南北米大陸に対する干渉と植民を排除するというモンロー大統領の唱えた主義)
 Monseigneur	《C》殿下,閣下(フランスの王族・大司教の尊称)
 Monsignor	《C》モンシニョール(ローマカトリック教会で高位聖職者に与えられる尊称)
-Mont.	Montana
+Mont.	《略》Montana
 Montana	《固》モンタナ州(米国北西部の州;州都はHelena;《略》『Mont.,MT』)
 Monte Carlo	《固》モンテカルロ(モナコ公国の避寒地;国営大とばく場で有名)
 Montevideo	《固》モンテビデオ(ウルグアイの首都)
@@ -299,10 +299,10 @@ Mozart	《固》モーツアルト(『Wolfgang Amadeus』~;1756‐91;オース�
 Mr.,Mr	Mister / 《名》《成人男子の姓・姓名の前に付けて》…『氏』,様,殿,君,さん,先生 / 《名》《官職名・役職名の前に付けて》…殿 / 《名》《電話で自分を名乗って》 / 《C》《まれ》《自分の夫のことを他人に話すとき,また改まって》夫,主人 / 《名》《一国・一団の代表的な男性に用いて》
 Mrs.,Mrs	Mistress / 《名》《既婚女性の姓・姓名の前に付けて》…『夫人』,様,殿,さん,先生 / 《名》《電話で自分を名乗って》
 Ms.,Ms	《名》《未婚・既婚にかかわらず女性の姓・姓名の前につけて》…さん,様,女史
-Msgr.	Monseigneur / Monsignor
+Msgr.	《略》Monseigneur / 《略》Monsignor
 Mt.,Mt,mt.	mount
-Mt.Rev.	《名》Most Reverend大主教(大司教)の称号
-Mts.,mts.	mountains
+Mt.Rev.	《略》《名》Most Reverend大主教(大司教)の称号
+Mts.,mts.	《略》mountains
 Muhammad	《固》マホメット(570?‐632;イスラム教の開祖)
 Muhammedanism	《U》イスラム教,回教
 Munich	《固》ミュンヘン(西ドイツ南西部の都市)
@@ -311,8 +311,8 @@ Muse	《名》ミューズの神(詩・音楽など芸術・科学をつかさ�
 Muslim	《C》イスラム教徒,回教徒 / 《形》イスラム教の,回教の
 Mussolini	《固》ムッソリーニ(『Benito』~;1883‐1945;イタリアの国粋党首領,首相となり独裁政治を強行した)
 Mussulman	《C》イスラム教徒
-m.	male / married / masculine / medium / meter[s] / midnight / mile[s] / minute[s] / month / mach
-m.o.m.	middle of month
+m.	《略》male / 《略》married / 《略》masculine / 《略》medium / 《略》meter[s] / 《略》midnight / 《略》mile[s] / 《略》minute[s] / 《略》month / 《略》mach
+m.o.m.	《略》middle of month
 ma	《C》《M-》《話》おかあちゃん(mamma)
 ma'am	《C》《話》『奥様』,先生 / 《C》《英》女王様,王女様,奥方様
 macabre	《形》気味の悪い,死を思わせる
@@ -341,7 +341,7 @@ macho	《C》強く男らしい男 / 《形》強くて男らしい
 macintosh	《C》防水コート / 《C》レインコート / 《固》Macintosh(アップル社のパソコン)
 mackerel	《C》《U》サバ;サバ類の魚
 mackerel sky	《名》うろこ雲(いわし雲)の出ている空
-mackintosh	《C》防水コート / 《C》レインコート(特にゴム引きのもの) / 《U》ゴム引き防水布(まれ)
+mackintosh	《C》防水コート / 《C》レインコート(特にゴム引きのもの) / 《U》《まれ》ゴム引き防水布
 macramé,macrame	《名》マクラメ(糸やひもを幾何学模様に結んだ装飾品)
 macrobiotic	《形》長寿にきく殻類や野菜からなる,菜食による / 《形》長寿食の
 macrobiotics	《U》(特に)菜食による長寿法
@@ -372,7 +372,7 @@ madwoman	《C》気違い女,狂女
 maelstrom	《C》《文》大うず巻 / 《U》《C》《単数形で》動乱,激動 / 《固》《the M-》ノルウェー西海岸の大うず巻き
 maenad	《C》(ギリシア・ローマ神話で)酒神バッカス(Bacchus)の侍女
 maestro	《C》大音楽家,大指揮者
-mag.	magazine / magnetism / magneto / magnitude
+mag.	《略》magazine / 《略》magnetism / 《略》magneto / 《略》magnitude
 magazine	《C》『雑誌』 / 《C》武器弾薬庫,火薬庫 / 《C》(連発銃の)弾倉 / 《C》(カメラの)フイルム巻き取り枠
 magenta	《U》マゼンタ(深紅色のアニリン染料) / 《U》深紅色
 maggot	《C》ウジ(ハエなどの幼虫)
@@ -461,7 +461,7 @@ main deck	《C》(船の)上甲板,主甲板
 main drag	《C》本通り(main street)
 mainframe	《C》主枠 / 《C》メインフレーム(コンピューターの中心となる制御装置などを含む装置)
 mainland	《名》《通例 the~》本土,大陸(付近の島と区別した)
-mainline	《C》(鉄道の)幹線 / 《C》《米俗》(麻薬などを注射する)静脈
+mainline	《C》(鉄道の)幹線 / 《C》《米》《俗》(麻薬などを注射する)静脈
 mainly	《副》『おもに』,もっぱら(chiefly);大部分は
 mainmast	《C》(帆船の)大檣(しょう),メーンマスト
 mains	《形》(水道・ガスなどが)本管から送られた,主電線からの
@@ -567,20 +567,20 @@ mammography	《U》(ガン早期発見用の)乳房レントゲン検査
 mammon	《U》(悪の根源としての)富,財宝 / 《固》《M-》(富・強欲の擬人的偶像としての)マモン神
 mammoth	《C》マンモス(洪積世に生息した長毛の巨象) / 《形》巨大な
 mammy	《C》『おかあちゃん』(mother)
-man	《C》(成人の)『男』,男子;(男の)おとな / 《U》《冠詞をつけないで》(動物と区別して)『人類』,『人』,人間(mankind) / 《C》《性別に関係なく用いて》人;《否定文で》だれも / 《C》《複数形で》従業員,雇い人;兵士,下士官 / 《C》夫,亭主(husband);《話》(内縁の夫,愛人など同棲している)男 / 《C》男らしい男,一人前の男 / 《C》《the~,one's~》うってつけの人,意にかなう人,適任者 / 《U》《男性に親しく呼び掛けて》君,おい / 《間》《俗》《驚き・喜び・軽べつなどを表す間投詞として》おや,まあ,これは / 《C》(将棋・チェッカーなどの)こま / 《C》《the~》《米俗》権力者;警官 / 《他》〈要さい・砲・船など〉に人を配置する;〈地位・勤務など〉に人をつける
+man	《C》(成人の)『男』,男子;(男の)おとな / 《U》《冠詞をつけないで》(動物と区別して)『人類』,『人』,人間(mankind) / 《C》《性別に関係なく用いて》人;《否定文で》だれも / 《C》《複数形で》従業員,雇い人;兵士,下士官 / 《C》夫,亭主(husband);《話》(内縁の夫,愛人など同棲している)男 / 《C》男らしい男,一人前の男 / 《C》《the~,one's~》うってつけの人,意にかなう人,適任者 / 《U》《男性に親しく呼び掛けて》君,おい / 《間》《俗》《驚き・喜び・軽べつなどを表す間投詞として》おや,まあ,これは / 《C》(将棋・チェッカーなどの)こま / 《C》《the~》《米》《俗》権力者;警官 / 《他》〈要さい・砲・船など〉に人を配置する;〈地位・勤務など〉に人をつける
 man Friday	《C》忠実な召使い,従僕
 man in the street	《C》《通例the~》(専門家・くろうとに対して)普通の人,しろうと,一般の意見の代表
 man jack	《C》《単数形で》(個々の)人, 個人, 一人, every man Jack 「誰も彼も皆」
 man of the world	《C》世慣れた人;上流階級の人
 man-about-town	《C》社交的な人,遊びなれた人
 man-at-arms	《C》兵士;(特に中世の)重騎兵
-man-eater	《C》人食い人種(cannibal) / 《C》人を食う動物 / 《C》〔俗〕 男出入りの多い女; 強い女
+man-eater	《C》人食い人種(cannibal) / 《C》人を食う動物 / 《C》《俗》男出入りの多い女; 強い女
 man-eating	《形》人を食べる
 man-hour	《名》(労働者などの)延べ時数,人時(にんじ)(1名1時間の仕事の量)
 man-of-war	《C》軍艦(warship)
 man-sized	《形》(特に広告で)男性用のサイズの;大きな;おとな向きの
 man-to-man	《形》堅苦しくない,率直に打ちあけた,あからさまの
-man.	Manual
+man.	《略》Manual
 manacle	《C》《複数形で》手錠 / 《U》束縛,拘束 / 《他》〈人〉に手錠を掛ける / 《他》…を束縛する
 manage	《他》《しばしばcan, be able toと共に》…を『管理する』,運営する;…を処理する / 《他》〈道具・機械など〉を『じょうずに扱う』,操る;〈人・動物〉をうまく使う / 《自》《『manage to』do》『なんとか』(…)『する』,うまく(…)する;《時に皮肉に》愚かにも(…)する / 《自》管理する,運営する,事を処理する;世話をする / 《自》なんとかやっていく;(…で,…なしで)間に合わせる《+『with』(『without』)+『名』》
 manageability	《U》扱いやすいこと,処理しやすいこと
@@ -684,7 +684,7 @@ mantrap	《C》人わな(かつて私有地不法侵入者を捕らえるのに�
 manual	《形》手でする,手細工の / 《C》便覧,手引き,案内書 / 《C》(オルガンの)けん盤
 manual alphabet	《名》(耳の不自由な人のための)指文字のアルファベット
 manual training	《U》(木細工などの)手工芸教育
-manuf.	manufacture / manufacturer / manufacturing
+manuf.	《略》manufacture / 《略》manufacturer / 《略》manufacturing
 manufactory	《C》工場,製作所
 manufacture	《U》(工場における大規模の)『製造』,製作;製造工業;(一般に)作ること,製造 / 《C》《しばしば複数形で》『製品』 / 《他》(工場で大規模に)(…から)…を製造する,製作する《+『名』+『from』+『名』》 / 《他》…を加工する,製品化する / 《他》〈話・口実など〉をでっち上げる
 manufacturer	《C》(大規模な)『製造業者』,工場主;製作者
@@ -703,7 +703,7 @@ maple syrup	《U》カエデ糖シロップ(カエデの樹液を煮つめて作
 mapping	《名》(数学で)関数 / 《名》地図製作 / 《名》(時間の)割当て
 maquis	《名》マキ(フランスなど地中海岸地域の常緑の雑木林) / 《固》《the ~》《複数扱い》《しばしばM-》マキ団(第二次大戦でドイツ軍と戦ったフランスの武装秘密グループの一団)
 mar	《他》…を汚す,傷つける / 《他》《文》…を損なう(spoil)
-mar.	maritime / married
+mar.	《略》maritime / 《略》married
 marabou	《C》ハゲコウ(アフリカ産のコウノトリの一種) / 《U》マラブー(ハゲコウの翼や尾の下の羽毛;婦人帽などの装飾用)
 maraca	《C》マラカス(リズム楽器)
 maraschino	《U》マラスキノ酒(ヨーロッパ産の野生サクランボから作るリキュール酒)
@@ -720,7 +720,7 @@ marcasite	《U》白鉄鉱(宝石類似の装飾品を作るのに用いられ�
 march	《自》《方向・状態を表す副詞[句]を伴って》(歩調をそろえて)『行進する』,行軍する / 《自》〈人が〉堂々と(ゆうゆうと)歩く / 《自》〈事件などが〉進展する,進む / 《他》《方向・状態を表す副詞[句]を伴って》…を行進(行軍)させる / 《他》〈人〉を急いで連れて行く,追い立てる / 《U》『行進』,進軍;《C》行進距離;行軍行程 / 《U》《the march》(事件などの)『進展』,進行 / 《U》(兵隊の)行進歩調 / 《C》『マーチ』,『行進曲』 / 《名》国境[地方],境界[地域] / 《固》《the marches》《しばしばM-》(イングランドの)境界地方 / 《自》(…と)境を接する《+『on(upon, with)』+『名』》
 march-past	《C》パレード,行列;(特に軍隊の)分列行進
 marcher	《C》行進をする人
-marching orders	《C》(軍隊の)行軍命令 / 《英話》=walking papers
+marching orders	《C》(軍隊の)行軍命令 / 《英》《話》=walking papers
 marchioness	《C》侯爵(こうしゃく)夫人(未亡人);女侯爵
 mare	《C》雌ウマ / 《C》月面・火星面の大きな暗い平原(Galileoが望遠鏡で見て海だと信じた)
 mare's-nest	《C》(思い違いによる)ありもしない発見 / 《U》混乱状態
@@ -812,7 +812,7 @@ marvelous,marvellous	《形》『驚嘆すべき』,信じがたい / 《形》�
 marvelously,marvellously	《副》不思議に;すばらしく,奇妙に
 marvelousness,marvellousness	《U》不思議;すばらしさ,奇妙
 marzipan	《U》マーチパン(すりつぶしたアーモンドに砂糖・卵を加えて煮つめて作った菓子)
-masc.	masculine
+masc.	《略》masculine
 mascara	《U》マスカラ(まつげ・まゆげを染める化粧品)
 mascon	《C》マスコン(月の表面下の重力集中地帯;mass concentrationの短縮形)
 mascot	《C》マスコット(幸運をもたらすと考えられる人・物・動物)
@@ -857,7 +857,7 @@ master	《C》『主人』,支配者(人),雇主;(動物の)飼い主 / 《C》(
 master card	《C》(カードゲームで)他のカードに負けないカード / 《C》もっともらしい理由
 master key	《C》マスターキー(1個で多種の錠をあけられる親かぎ;合いかぎはa duplicate key)
 master mariner	《C》商船の船長
-master of ceremonies	《C》(宮中の宴会などをつかさどる)式部官 / 《C》(また《米話》『emcee』)(会合・放送などの)司会者,進行係(《略》『M.C.』)
+master of ceremonies	《C》(宮中の宴会などをつかさどる)式部官 / 《C》(また《米》《話》『emcee』)(会合・放送などの)司会者,進行係(《略》『M.C.』)
 master sergeant	《C》(米国陸軍・海兵隊の)一等曹長
 master-at-arms	《C》(海軍の)先任衛兵伍長, 警備主任
 master-hand	《C》熟練者,大家 / 《U》熟練した技術
@@ -905,11 +905,11 @@ materiel,matériel	《U》設備,施設,(特に)軍需品
 maternal	《形》母らしい;母の / 《形》母方の
 maternity	《U》母であること;母性;母らしさ / 《形》産婦の[ための],出産の
 matey	《形》親しみやすい,友好的な(friendly)
-math	《米話》=mathematics1(《英話》maths)
-math.	mathematical / mathematics
+math	《米》《話》=mathematics1(《英》《話》maths)
+math.	《略》mathematical / 《略》mathematics
 mathematical	《形》数学の,数学的 / 《形》(非常に)正確な
 mathematician	《C》数学者
-mathematics	《U》(また《米話》math,《英話》maths)《単数扱い》『数学』 / 《名》《複数扱い》数学的処理,計算
+mathematics	《U》(また《米》《話》math,《英》《話》maths)《単数扱い》『数学』 / 《名》《複数扱い》数学的処理,計算
 matinee coat	《C》(純毛で作った)赤ん坊用の長上着
 matinee,matinée	《C》マチネー,昼興行
 matins	《名》(また『mattins』)《しばしばM-》(英国国教会の)朝の祈祷(きとう);(カトリック教会の)夜半(夜明け)の祈り / 《U》《しばしば単数形で》《詩》朝の鳥の歌
@@ -948,7 +948,7 @@ maul	《C》(くいなどを打ち込む)大づち,かけや / 《他》…を�
 maunder	《自》(…について)だらだら話す《+『on about』+『名』》 / 《自》ぼんやり歩き回る(さまよう)《+『along』(『about』)》
 mausoleum	《C》霊廟(れいびょう)
 mauve	《U》薄紫色,ふじ色 / 《形》ふじ色の
-maven,mavin,mayvin	《C》《米話》くろうと,目きき
+maven,mavin,mayvin	《C》《米》《話》くろうと,目きき
 maverick	《C》《米》所有者の焼き印のない子牛 / 《C》《話》(集団内の)孤立論者,一匹おおかみ
 maw	《名》(動物の)口,のど;食道 / 《C》(特に反すう動物の)胃 / 《C》(鳥の)え袋
 mawkish	《形》ひどく涙もろい,いやに感傷的な
@@ -981,7 +981,7 @@ mazy	《形》迷路のような
 maître d'	《話》=maître d'hôtel
 maître d'hôtel	《C》給仕長 / 《C》(ホテルのレストランの)支配人
 mc	《名》megacycle[s]メガサイクル
-mdnt.	midnight
+mdnt.	《略》midnight
 me	《代》『私を』(『に』) / 《代》《話》『私』(=『I』)
 mead	=meadow / 《U》はちみつ酒
 meadow	《C》『牧草地』,草原
@@ -993,7 +993,7 @@ mealtime	《名》食事時間
 mealy	《形》あら粉のような / 《形》あら粉の / 《形》あら粉でまぶした / 《形》(顔色が)血色の悪い,青白い
 mealy bug	《C》コナカイガラムシ(ろう質の分泌物で覆われた昆虫;植物の害虫)
 mealy-mouthed	《形》ものをはっきり言わない,率直でない
-mean	《他》〈人が〉…を『意図する』,のつもりである;…を言おうとする;示そうとする / 《他》〈単語・句・文章などが〉…を『意味を持つ』,を『意味する』 / 《他》(人に対して)…を当てる,向ける《+『名』+『for』+『名』》 / 《他》《受動態で》〈人・物〉を(…)向きにする / 《他》〈物事が〉…を示す,表す / 《他》(結果として)〈物事が〉…をもたらす,生じさせる / 《自》《『mean』+『for』+『名』+『to』 do》《米話》(…が…するような)つもりでいる / 《形》《名詞の前にのみ用いて》(品質・価値・才能などが)『劣った』,つまらない / 《形》(人・行為などが)『卑劣な』,さもしい / 《形》《古》(身分・地位などが)卑しい / 《形》《まれ》(身なり・建物などが)みすぼらしい,見るもあわれな / 《形》《米話》(動物が)御しにくい;(一般に)扱いにくい / 《U》《C》中庸,中道 / 《名》(数学で)平均[値];(特に)算術平均,相加平均 / 《C》(比例式の)中項,内項 / 《形》(両極端の)中間の,中央に位置する / 《形》(大きさ・品質・程度などが)平均的な,平均の
+mean	《他》〈人が〉…を『意図する』,のつもりである;…を言おうとする;示そうとする / 《他》〈単語・句・文章などが〉…を『意味を持つ』,を『意味する』 / 《他》(人に対して)…を当てる,向ける《+『名』+『for』+『名』》 / 《他》《受動態で》〈人・物〉を(…)向きにする / 《他》〈物事が〉…を示す,表す / 《他》(結果として)〈物事が〉…をもたらす,生じさせる / 《自》《『mean』+『for』+『名』+『to』 do》《米》《話》(…が…するような)つもりでいる / 《形》《名詞の前にのみ用いて》(品質・価値・才能などが)『劣った』,つまらない / 《形》(人・行為などが)『卑劣な』,さもしい / 《形》《古》(身分・地位などが)卑しい / 《形》《まれ》(身なり・建物などが)みすぼらしい,見るもあわれな / 《形》《米》《話》(動物が)御しにくい;(一般に)扱いにくい / 《U》《C》中庸,中道 / 《名》(数学で)平均[値];(特に)算術平均,相加平均 / 《C》(比例式の)中項,内項 / 《形》(両極端の)中間の,中央に位置する / 《形》(大きさ・品質・程度などが)平均的な,平均の
 meander	《自》〈川が〉(…を)曲がりくねって進む《+『through』+『名』》 / 《自》〈人が〉(…を)当てもなくさまよう《+『along』(『through, across』)+『名』》 / 《C》《しばしば複数形で》(川・道の)曲がりくねり
 meandering	《形》曲がりくねった,曲がりくねって流れる
 meanderings	《名》遊歩;遊歩道
@@ -1008,7 +1008,7 @@ meant	《他》meanの過去・過去分詞
 meantime	《副》『その間に』 / 《副》その同じ時に;一方では / 《U》『合間』 / =Greenwich Mean Time
 meanwhile	=meantime
 meany	《C》心の狭い人,卑しい人
-meas.	measurable / measure
+meas.	《略》measurable / 《略》measure
 measles	《U》はしか,麻疹(しん) / 《U》風疹(German measlesなど,はしかに似ているが軽症)
 measly	《形》はしかの;はしかにかかった;はしかに似た / 《形》ごくわずかの,ちょっぴりの
 measurable	《形》測ることのできる
@@ -1019,13 +1019,13 @@ measureless	《形》限界のない,測りしれない,測れないほど大き
 measurement	《U》『測定』,測量 / 《C》《複数形で》『寸法』 / 《U》測定法,測量法
 measurer	《C》測る人,量る人;計量器
 measuring worm	《C》シャクトリムシ
-meat	《名》(食用の)『動物の肉』 / 《U》《英古》《米文》(一般的に)『食物』(food) / 《U》《C》(果実などの)食用部分,果肉 / 《名》(議論・書物などの)最も重要な部分,主眼点,骨子《+『of』+『名』》
+meat	《名》(食用の)『動物の肉』 / 《U》《英》《古》《米》《文》(一般的に)『食物』(food) / 《U》《C》(果実などの)食用部分,果肉 / 《名》(議論・書物などの)最も重要な部分,主眼点,骨子《+『of』+『名』》
 meatball	《C》ミートボール(特に牛のひき肉に野菜などを混ぜて丸めた肉だんご)
 meathead	《C》《俗》まぬけ,ばか
 meatiness	《U》肉の多いこと,肉付きのよいこと / 《U》内容の充実
 meatpacking	《U》精肉業(家畜を屠殺(とさつ)し市場へ肉を卸す;肉の販売店はa meat(butcher) shop,《英》 butcher's)
 meaty	《形》肉の,肉のような / 《形》肉の多い,肉付きのよい / 《形》内容の充実した
-mech.	mechanical / mechanics / mechanism
+mech.	《略》mechanical / 《略》mechanics / 《略》mechanism
 mechanic	《C》『機械工』,職工
 mechanical	《形》『機械の』,道具の;機械(道具)を必要とする / 《形》機械仕掛けの,機械操作の,機械製の / 《形》機械に適した,機械向きの;(人・行動などが)機械的な,自動的な
 mechanical advantage	《名》機械的倍率(機械に加わる入力に対する出力の割合)
@@ -1038,7 +1038,7 @@ mechanistic	《形》力学の,機械学の / 《形》機械論的な
 mechanistically	《副》力学的に,機械学的に
 mechanization,mechanisation	《U》機械化
 mechanize,mechanise	《他》〈生産方法など〉に機械を導入する,を機械化する / 《他》〈陸軍・部隊など〉を機甲化する(戦車・装甲車類を装備すること)
-med.	medical / medicine / medieval / medium
+med.	《略》medical / 《略》medicine / 《略》medieval / 《略》medium
 medal	《C》『メダル』,記念章;勲章
 medalist,medallist	《C》メダル製作(意匠)者 / 《C》メダルを受領した人
 medallion	《C》大型メダル / 《C》大型メダルに似たもの;円形飾り模様(本・じゅうたん・レース・とびらなどの装飾に用いる)
@@ -1087,7 +1087,7 @@ meerschaum	《U》(パイプの火皿に用いる)海泡(かいほう)石 / 《C
 meet	《他》…に『会う』,出会う / 《他》(紹介されて)…と『知り合いになる』,近付きになる / 《他》(約束して)〈人〉と『会う』,落ち合う / 《他》〈人〉を『出迎える』;〈乗り物が〉〈他の乗り物〉と連絡する / 《他》〈必要・要求・希望〉にかなう,を満足させる / 《他》〈物〉に接触する,と接続する;…に交わる,合する / 《他》〈勘定など〉を支払う / 《他》…に対抗する,と対戦する / 《他》〈反対・困難など〉にうまく対処する,打ち勝つ;…に反ばくする / 《自》『会う』,出会う / 《自》知り合いになる / 《自》〈人が〉『会合する』,集まる;〈会合が〉開かれる / 《自》〈物が〉『接触する』,合する,交わる / 《自》〈性質などが〉結合する,共存する / 《C》《おもに米》『競技会』(《おもに英》meeting) / 《形》適当な,ふさわしい
 meeting	《C》『集会』,『会合』(assembly) / 《C》《単数形で》出会い;(人物が)いっしょになること《+『of』+『名』》 / 《U》《the ~》《集合的に》参加者,参会者,会衆 / 《C》物がいっしょになる場所(地点);(川の)合流点,(道路の)交差点(junction) / 《C》(特にクエーカー教徒の)礼拝集会,宗教会
 meetinghouse,meeting house	《C》(特にプロテスタントの)礼拝堂,教会,集会所;公会堂
-meg	《名》megohm[s] メグオーム / 《名》〔俗〕(コンピュータ)megabyte(メガバイト)
+meg	《名》megohm[s] メグオーム / 《名》《俗》(コンピュータ)megabyte(メガバイト)
 mega death	《名》百万人の死(核戦争における被害の仮想単位)
 megacycle	《名》メガサイクル(ラジオなどの周波数の単位;今日ではmegahertzという)
 megahertz	《名》メガヘルツ(ラジオなどの周波数の単位;1秒時につき100万ヘルツ;《略》『MHz』)
@@ -1130,7 +1130,7 @@ melt	《自》(熱・水などによって)『溶ける』,溶解する / 《自
 melt water	《U》雪解け水
 melting point	《C》(固体の)融解点
 melting pot	《C》(金属などを溶かす)るつぼ / 《C》(人種・文化の)るつぼ(いろいろな人種・考えの人が同居して一つの文化を作っている所)
-mem.	member / memoir / memorial
+mem.	《略》member / 《略》memoir / 《略》memorial
 member	《C》(集団の)『一員』,会員,メンバー《+『of』+『名』》 / 《C》《またM-》国会議員 / 《C》(数式の)項,辺 / 《C》《文》身体の一部;(特に)手,足 / 《C》《遠回しに》男根
 membership	《U》(団体の)一員(成員,メンバー)であること / 《C》《単数形で》(団体・組織の)全会員 / 《名》《単数形で》(団体・組織の)構成員の数,会員数
 membrane	《名》(生物の)膜,皮膜
@@ -1149,7 +1149,7 @@ memorization,memorisation	《U》記憶,暗記
 memorize,memorise	《他》…を『記憶する』,暗記する
 memory	《C》《U》『記憶』[『力』] / 《C》『思い出』,思い出の人(物,事) / 《U》《the~》記憶している期間 / 《C》死後の名声
 men	《C》manの複数形
-men's room	《C》男子用手洗所(《英話》Gents)
+men's room	《C》男子用手洗所(《英》《話》Gents)
 men-at-arms	《C》man-at-armsの複数形
 menace	《U》(…に対する)『脅迫』,威嚇(いかく);《C》(…を)おびやかす人(物)《+『to』+『名』》 / 《C》《話》やっかいな人(物) / 《他》…をおびやかす,危険にさらす(threaten)
 menacing	《形》脅迫的な,威嚇(いかく)的な
@@ -1178,7 +1178,7 @@ menstruation	《U》月経
 mensurable	《形》測定できる,測れる
 mensuration	《U》《文》測定 / 《名》(長さ・面積・体積の)測定法,求積法
 menswear	《U》紳士服
-mental	《形》『精神の』,心の / 《形》頭脳の,知能の / 《形》《名詞の前にのみ用いて》精神病の / 《形》《名詞の前にのみ用いて》頭の中で行う / 《形》《英話》《補語にのみ用いて》頭のおかしい,気がふれた
+mental	《形》『精神の』,心の / 《形》頭脳の,知能の / 《形》《名詞の前にのみ用いて》精神病の / 《形》《名詞の前にのみ用いて》頭の中で行う / 《形》《英》《話》《補語にのみ用いて》頭のおかしい,気がふれた
 mental age	《C》(知能検査によって測定する)精神(知能)年齢
 mental defective	《C》精神薄弱者
 mental deficiency	《名》精神薄弱
@@ -1186,7 +1186,7 @@ mental hospital	《C》精神病院
 mental illness	《名》精神病
 mental patient	《C》精神病患者
 mental reservation	《C》心中留保(口に出したりせずに心の中にしまっておくこと)
-mental retardation	《U》(差別的で使用が推奨されない知的障害を指す表現)
+mental retardation	《U》《差別表現》(差別的で使用が推奨されない知的障害を指す表現)
 mentalist	=mind reader
 mentality	《U》精神力,知力 / 《U》思考,考え方;性格
 mentally	《副》精神的に,知能に関して / 《副》頭の中で,頭を使って
@@ -1196,7 +1196,7 @@ mention	《他》…を『簡潔に述べる』 / 《他》…の名を挙げる
 mentor	《C》指導者,師・(良き)助言者,顧問
 menu	《C》(レストランの)『メニュー』,献立表 / 《名》料理
 meow	《間》ニャー(猫の鳴き声) / 《自》〈猫が〉ニャーと鳴く[擬声語]
-mer.	meridian
+mer.	《略》meridian
 mercantile	《形》商業の,貿易の / 《形》商人の
 mercantilism	《U》重商主義
 mercenary	《形》金銭(報酬)目あての / 《形》(兵士が)外国の軍隊に雇われた / 《C》外国人雇い兵
@@ -1269,7 +1269,7 @@ messuage	《C》(法律用語で,付属の建物や庭園・土地を含む)家�
 messy	《形》(場所・部屋などが)乱雑な,取り散らかした;(物が)汚れた,きたない / 《形》やっかいな,面倒な
 mestizo	《C》混血人(特にスペイン人とインディアンとの混血)
 met	《動》meetの過去・過去分詞
-met.	meteorology / metropolitan
+met.	《略》meteorology / 《略》metropolitan
 metabolic	《形》新陳代謝の
 metabolism	《名》新陳代謝,物質交代
 metabolite	《C》代謝物質(新陳代謝によって生じる物質)
@@ -1306,7 +1306,7 @@ meteoric	《形》流星の,流星を含む / 《形》(速さ・はかなさ・
 meteorically	《副》流星のように;ぱっとはなばなしく
 meteorite	《C》(地球に落ちてきた)隕石(いんせき)
 meteoroid	《C》流星体(大気圏にはいる前に,宇宙にある間の流星)
-meteorol	meteorological / meteorology
+meteorol	《略》meteorological / 《略》meteorology
 meteorological	《形》気象学の;気象学上の
 meteorologist	《C》気象学者
 meteorology	《U》気象学
@@ -1338,21 +1338,21 @@ metropolitan	《形》首都の,首都に似た,首都に属する / 《形》�
 metropolitan bishop	《C》(ロシア正教会の)主教
 mettle	《U》気性,気質 / 《U》元気,勇気;根性,気力
 mettlesome	《形》元気のある,威勢のよい
-mew	《C》(猫やカモメなどの鳴き声)ミャー / =meow / 《自》(猫やカモメが)鳴く / 《C》《古》馬小屋の並ぶ路地,うまや / 《C》うまやを改築したアパート / 《他》《文》(古語)…を閉じこめる
+mew	《C》(猫やカモメなどの鳴き声)ミャー / =meow / 《自》(猫やカモメが)鳴く / 《C》《古》馬小屋の並ぶ路地,うまや / 《C》うまやを改築したアパート / 《他》《文》《古》…を閉じこめる
 mewl	《自》(赤ん坊が泣くように)弱弱しく泣く / 《C》弱々しい泣き声
 mezzanine	《C》(階と階の間の)中二階 / 《C》(劇場の)二階さじき[前列]
-mezzo	《形》 中間の / 《形》中くらいの / 《C》(音楽で)中音域の女声 / =mezzo-soprano
+mezzo	《形》中間の / 《形》中くらいの / 《C》(音楽で)中音域の女声 / =mezzo-soprano
 mezzo-soprano	《U》メゾソプラノ,次高音(sopranoより低く,altoより高い女性の声) / 《C》メゾソプラノ歌手
 mezzotint	《U》メゾチント彫刻(あらくした銅版面の所々をならして明暗をつける法) / 《C》メゾチント版
-mg	milligram[s]
-mgt.	management
+mg	《略》milligram[s]
+mgt.	《略》management
 mi	《名》ミ(全音階の第3音)
 miaow	=meow
 miasma	《名》(沼や腐った物から発して病気のもととなると考えられていた)毒気 / 《名》悪影響,悪い雰囲気
 miasmal	《形》毒気の,沼気の / 《形》有毒な
 mica	《U》雲母(うんも),きらら
 mice	《名》mouseの複数形
-mick	《C》《俗》《軽べつして》アイルランド人
+mick	《C》《差別表現》《俗》《軽べつして》アイルランド人
 micra	《名》micronの複数形
 micro miniature	《形》(特に電子装置が)超小型の
 microbe	《C》微生物,(特に)細菌
@@ -1455,7 +1455,7 @@ migratory	《形》(定期的に)移動する,移住する / 《形》転々と�
 mikado	《名》帝(みかど),日本の天皇
 mike	=microphone
 mil	《C》ミル(1000分の1インチ)
-mil.	military
+mil.	《略》military
 milady	《C》奥様,夫人
 milch	《形》乳を出す
 mild	《形》(人,人の気性・態度などが)『柔和な』,ものやわらかな,温和な / 《形》(程度・力・効果などが)『適度な』,ほどよい / 《形》(病気などが)そんなにひどくない,軽い / 《形》(気温が)おだやかな / 《形》(味・においが)強くない,ぴりぴりしない / 《名》マイルド(苦みの少ないビールの一種)
@@ -1546,7 +1546,7 @@ mimetic	《形》模倣の,まねをする / 《形》見せかけの,模擬の
 mimic	《他》〈人,人の話し方・しぐさなど〉をまねてからかう / 《他》(欺くために)…に似せる / 《C》ものまねをする人,ものまね役者 / 《C》人まねをする動物;人の声をまねる鳥 / 《形》《名詞の前にのみ用いて》ものまねをする / 《形》偽りの,模擬の / 《形》擬態の
 mimicry	《名》ものまね,模倣 / 《U》擬態(ある動物が他の動物,あるいは周囲の物に似せて身の安全を守ること)
 mimosa	《C》ミモザ,オジギソウ(まめ科の植物;シダのような葉を持つ)
-min.	minimum / mining / minister / minor / (また『m』.)minute[s]
+min.	《略》minimum / 《略》mining / 《略》minister / 《略》minor / 《略》(また『m』.)minute[s]
 minaret	《C》(イスラム教寺院の)光塔(周囲にある露台から祈りの時間を告げる)
 minatory	《形》《文》おどしの,威嚇的な(menacing)
 mince	《他》(ナイフで)〈特に肉〉を細かく切る,刻む / 《他》(気どって)…を控え目に言う,遠回しに言う / 《自》《副詞[句]を伴って》〈特に男が〉上品ぶって小またに歩く / 《自》気どって話をする
@@ -1673,7 +1673,7 @@ misbegotten	《形》私生児の,庶出の / 《形》(人,計画などにつ�
 misbehave	《自》無作法にふるまう
 misbehaved	《形》無作法な
 misbehavior,misbehaviour	《U》無作法
-misc.	miscellaneous / miscellany
+misc.	《略》miscellaneous / 《略》miscellany
 miscalculate	《他》…を計算違いをする,見込み違いをする / 《自》計算違い(見込み違い)をする
 miscalculation	《名》計算違い,見込み違い
 miscall	《他》…を間違った名で呼ぶ
@@ -1712,7 +1712,7 @@ miserably	《副》みじめに,哀れに,見る影もなく;貧弱に,粗末に
 miserliness	《U》しみったれ,けちなこと
 miserly	《形》守銭奴のような,しみったれな,けちん坊の(stingy)
 misery	《U》《しばしば複数形》『みじめさ』,(精神的・肉体的な)非常な不運(苦難,苦痛) / 《C》(…にとっての)不運(苦痛)のたね《+『to』+『名』》 / 《U》貧困,困窮
-misfeasance	《U》(法律用語で)不法行為
+misfeasance	《U》《法》不法行為
 misfile	《他》〈書類など〉を誤ってとじる
 misfire	《自》〈銃砲などが〉発火しない;〈内燃機関などが〉点火しない,点火が悪い / 《自》〈計画などが〉望んだ効果をあげられない / 《C》《U》不発;不点火・失敗
 misfit	《C》周囲に適応できない人,不適格者 / 《C》(服飾用語で)ぴったり合わない服(靴,帽子など)
@@ -1752,7 +1752,7 @@ misogyny	《U》女ぎらい
 misplace	《他》…を置き間違える;…を置き忘れる / 《他》(受ける価値のない人・物に)〈愛情・信頼など〉を間違って与える《+『名』+『in』+『名』》
 misplay	《名》(スポーツ・ゲームなどで)失策,エラー / 《他》…を演技し損なう,を失策をする
 misprint	《C》ミスプリント,誤植 / 《他》(印刷で)〈文字〉を誤植する
-misprision	《名》見逃し / 《名》過失による不正の放置(特に重大犯罪に関する隠匿) / 《U》《文》(古語)軽視 / 《U》見下し / 《U》誤認識
+misprision	《名》見逃し / 《名》過失による不正の放置(特に重大犯罪に関する隠匿) / 《U》《文》《古》軽視 / 《U》見下し / 《U》誤認識
 mispronounce	《他》…の発音を誤る
 mispronunciation	《C》《U》発音の誤り,誤った発音
 misquotation	《名》(…を)間違った引用《+『of』+『名』》
@@ -1794,7 +1794,7 @@ mistral	《固》《the~》ミストラル(南フランスに吹く乾燥した�
 mistranslate	《他》…を誤訳する / 《自》誤訳する
 mistreat	《他》…を虐待する
 mistreatment	《U》虐待
-mistress	《C》(…の)『女主人』,主婦《+『of』+『名』》 / 《C》(犬・馬など動物の)女性の所有者,女の飼い主《+『of』+『名』》 / 《C》《古・文》《おもに英》女の先生 / 《名》《しばしばthe M-》(…の)女王《+『of』+『名』》 / 《名》《M-》《古》《呼び掛けのとき婦人の姓名につけて》…さん,…様,…夫人,…嬢 / 《C》情婦,二号(paramour)
+mistress	《C》(…の)『女主人』,主婦《+『of』+『名』》 / 《C》(犬・馬など動物の)女性の所有者,女の飼い主《+『of』+『名』》 / 《C》《古》《文》《おもに英》女の先生 / 《名》《しばしばthe M-》(…の)女王《+『of』+『名』》 / 《名》《M-》《古》《呼び掛けのとき婦人の姓名につけて》…さん,…様,…夫人,…嬢 / 《C》情婦,二号(paramour)
 mistrial	《C》(手続き上の誤りによる)無効審理 / 《C》(陪審員の意見不一致による)無評決審理,審決不能
 mistrust	《U》(…を)信用しないこと,(…への)不信,疑惑《+『of』(『in』)+『名』》 / 《他》…を信用しない,疑う
 mistrustful	《形》疑い深い
@@ -1824,11 +1824,11 @@ mixture	《U》(…を)『混ぜ合わせること』,(…の)混合《+『of』
 mizzen	《C》(3本マスト船の)後帆 / =mizzenmast
 mizzenmast	《C》(3本マスト船の)第3マスト,後檣(こうしょう)
 mizzle	《自》《話》《方言》《itを主語にして》こぬか雨が降る
-mk.,MK.	《名》mark マルク
+mk.,MK.	《略》《名》mark マルク
 mks	meter-kilogram-second
-mkt.	market
-ml.	milliliter[s]
-mm.	millimeter[s]
+mkt.	《略》market
+ml.	《略》milliliter[s]
+mm.	《略》millimeter[s]
 mnemonic	《形》記憶の;記憶を助ける
 mnemonically	《副》記憶を助けるために
 mnemonics	《U》《単数扱い》記憶術
@@ -1837,7 +1837,7 @@ moan	《C》(悲しみ・苦痛などの)『うめき[声]』《+『of』+『名
 moat	《C》(城壁・とりで・都市の回りの)堀(ほり) / 《他》…に堀を巡らす
 moated	《形》《名詞の前にのみ用いて》堀で囲まれた(守られた)
 mob	《C》(無秩序な)『群衆』,暴徒,やじ馬 / 《C》(一般に,人・動物・物の)群れ,集まり《+『of』+『名』》 / 《U》《the ~》大衆,民衆(the masses) / 《C》《話》(盗賊・ギャングなどの)一団,一味 / 《他》…の回りに熱狂して集まる;…に大勢で押し寄せる
-mobile	《形》動く(動かす)ことができる,移動できる;機動力のある / 《形》(心・表情が)次々と移り変わる;表情(感情)の豊かな / 《形》(社会・階層が上下に)流動できる / 《C》モビール(金属板などを空中につって動きを見せる抽象的な装飾) / 《C》《米俗》自動車
+mobile	《形》動く(動かす)ことができる,移動できる;機動力のある / 《形》(心・表情が)次々と移り変わる;表情(感情)の豊かな / 《形》(社会・階層が上下に)流動できる / 《C》モビール(金属板などを空中につって動きを見せる抽象的な装飾) / 《C》《米》《俗》自動車
 mobile home	《C》(車で引く)移動住宅
 mobility	《U》可動性,流動性,変わりやすさ;(軍隊の)機動力
 mobilization,mobilisation	《名》軍隊(艦隊)の動員 / 《U》《C》(人の)動員;(物の)運用,流通
@@ -1852,7 +1852,7 @@ mockingbird	《C》マネシツグミ(北米南部及び西インド諸島産で
 mockingly	《副》あざけって,ばかにして
 mockup,mock-up	《C》実物大の模型
 mod	《形》モッズふうな(服装・音楽などについて伝統にとらわれない考え方の一つ)[modernの短縮形]
-mod.	moderate
+mod.	《略》moderate
 modal	《形》様式の,形態上の / 《形》《名詞の前にのみ用いて》(動詞の)法(mood)の,叙法の / =modal auxiliary
 modal auxiliary	《C》法助動詞(can,could,may,might,shall,should,will,would,need,dareなど)
 modcon	《名》(売家の新聞広告で)最新設備完備
@@ -1886,15 +1886,15 @@ modus vivendi	《C》《単数形で》 / 《C》調停,協定 / 《C》生き�
 moggy	《C》猫
 mogul	《C》重要人物,大立者
 mohair	《U》モヘア(アンゴラヤギの毛) / 《U》モヘア織物
-moiety	《C》(法律用語で)(…の)半分《+『of』+『名』》
+moiety	《C》《法》(…の)半分《+『of』+『名』》
 moil	《自》あくせく働く
 moire	《名》波紋織の絹 / 《名》波紋模様
 moist	《形》『湿っぽい』,湿気を含んだ;《比喩(ひゆ)的に》涙でぬれた
 moisten	《他》…を湿らす,ぬらす / 《自》(…で)湿る,ぬれる《+『with』+『名』》
 moisture	《U》『湿りけ』,湿気 / 《U》(空気中,または物の表面の)蒸気,水分
 moisturize,moisturise	《他》…に湿気を含ませる,湿らせる
-moke	《C》(英俗)ろば(donkey)
-mol.	molecular / molecule
+moke	《C》《英》《俗》ろば(donkey)
+mol.	《略》molecular / 《略》molecule
 molar	《C》臼歯(きゅうし)
 molasses	《U》糖みつ(砂糖精製中に粗糖から出る液); 糖液・糖蜜・(サトウキビの)糖液・モラス(スコットランドの糖蜜から作る蒸留酒)ラテン語「はち蜜」の意
 mold,mould	《U》沃土(よくど),肥土,耕土 / 《C》(かびを生やす)糸状菌 / 《名》かび / 《自》かびが生える / 《C》(材料を流し込んで特定の形を作る)『型』;鋳型(いがた);(プディング・ゼリー用の)流し型 / 《C》型に入れて作った物 / 《U》《C》(一般に)(…の)形,姿(shape)《+『of』+『名』》 / 《U》《文》(人の)特性,性格,性質 / 《他》(…の材料で)…を『型に入れて作る』,型どる《+『名』+『in』(『out of, from』)+『名』》 / 《他》〈材料〉を型に入れて(…の形に)する《+『名』+『into』+『名』》 / 《他》(…を手本にして)〈人格など〉を形成する《+『on』(『upon』)+『名』》
@@ -1956,13 +1956,13 @@ moneymaker	《C》金もうけのうまい人 / 《C》金もうけになるも�
 moneymaking	《形》金がもうかる,金もうけのできる / 《U》金もうけ
 monger	《C》《英》(特に小規模の)商人 / 《名》《複合語を作って》「…商」「…屋」の意を表す
 mongoose	《C》マングース(イタチに似たネコ科の動物)
-mongrel	《C》雑種の動物;(特に)雑種犬 / 《C》《軽べつして》混血児;雑種 / 《形》《名詞の前にのみ用いて》雑種の,混血の
+mongrel	《C》雑種の動物;(特に)雑種犬 / 《C》《差別表現》《軽べつして》混血児;雑種 / 《形》《名詞の前にのみ用いて》雑種の,混血の
 monism	《U》(哲学理論での)一元論
 monition	《名》《文》訓戒,警告 / 《C》(裁判所の)出頭命令,召喚
 monitor	《C》(人の行為についての)訓戒者,勧告者;監視役 / 《C》『学級委員』,級長,(学校の)風紀委員 / 《C》(無電など機械の)監視装置:外国放送受信係 / 《C》『モニター』(新聞・ラジオに感想・批評を提供する人) / 《C》(アフリカ・南アジア・オーストラリア産の)大トカゲ / 《他》〈人の行動〉を監視する,監督する / 《他》〈機械〉を監視する,の正誤を確かめる
 monitory	《形》警告する,注意を与える
 monk	《C》(一般に)修道僧,僧侶(そうりょ);(キリスト教の)修道士,道士 / 《C》サル(猿)
-monkey	《C》『さる』(猿)(普通小さくて尾のあるサル) / 《C》《話》猿に似た顔つきの人(動作をする人);(特に)いたずら小僧 / 《名》《英俗》500ポンド,500ドル / 《自》(…を)いじる《+『around with』+『名』》
+monkey	《C》『さる』(猿)(普通小さくて尾のあるサル) / 《C》《話》猿に似た顔つきの人(動作をする人);(特に)いたずら小僧 / 《名》《英》《俗》500ポンド,500ドル / 《自》(…を)いじる《+『around with』+『名』》
 monkey business	《U》詐欺,いんちき / 《U》いたずら
 monkey nut	=peanut
 monkey puzzle	《C》チリスギ(常緑針葉樹で,葉は密生し堅く鋭い)
@@ -2034,7 +2034,7 @@ moody	《形》《軽べつして》気分が変わりやすい,むら気の / �
 moon	《固》《the~》(天体の)『月』 / 《U》《しばしばa~》(さまざまに形を変える)『月』 / 《C》(惑星の)『衛星』(satellite) / 《C》《複数形で》(特に太陰暦の)ひと月 / 《U》月光(moonlight) / 《自》《話》(あてもなく)ふらふらさまよう《+『about』(『around』)》;ぼんやり過ごす(眺める)《+『away』》
 moonbeam	《名》月光
 mooncalf	《C》怪物(monster) / 《C》精神薄弱者,白痴
-moonlight	《U》『月光』,月明かり / 《形》月光に照らされた,月明かりによる(moonlit) / 《自》《米話》(定職のほかに)(…として)夜間のアルバイトをする《+『as』+『名』》
+moonlight	《U》『月光』,月明かり / 《形》月光に照らされた,月明かりによる(moonlit) / 《自》《米》《話》(定職のほかに)(…として)夜間のアルバイトをする《+『as』+『名』》
 moonlighter	《C》夜中までかけもちの仕事をする人
 moonlit	《形》《名詞の前にのみ用いて》月に照らされた,月明かりの
 moonscape	《C》月面の眺め;月面写真
@@ -2085,7 +2085,7 @@ morning	《C》《U》『朝』,午前(午前0時または夜明けから正午�
 morning call	《C》(ホテルで客を起こすための電話・ベルによる)モーニングコール / 《C》朝の訪問(実際は午後3時ごろまでに行う社交的訪問をいう)
 morning coat	《C》モーニングコート(男子の昼間の礼服)
 morning dress	《名》モーニング服(昼間の公的・社交的な会合で着用する男子用礼服)
-morning glory	《C》アサガオ(朝顔) / 《U》《比喩・俗》(まれ)一時的な美しさや成功 / 《名》《俗》《婉曲表現》(男性の生理現象)朝勃ち
+morning glory	《C》アサガオ(朝顔) / 《U》《比喩・俗》《まれ》一時的な美しさや成功 / 《名》《俗》《婉曲表現》(男性の生理現象)朝勃ち
 morning paper	《C》朝刊[新聞]
 morning room	《C》(大邸宅の)午前中使用する居間
 morning sickness	《U》(妊娠初期の)つわり
@@ -2117,16 +2117,16 @@ mortification	《U》くやしさ,屈辱;《C》くやしさの種 / 《U》(宗
 mortify	《他》〈感情・欲情など〉を抑制する,克服する / 《他》《しばしば受動態で》…をくやしがらせる
 mortise lock	《C》彫込み錠(ドアなどの端を彫り込んで取り付ける錠)
 mortuary	《C》(病院内の)死体仮置場;葬儀場,葬式会場(funeral home) / 《形》死の;埋葬の
-mos.	months
+mos.	《略》months
 mosaic	《U》モザイク(ガラス・木材・石などを組み合わせて図案化したもの) / 《C》《単数形で》モザイク画;モザイク模様
-mosey	《自》《米話》ぶらつく,うろつく
+mosey	《自》《米》《話》ぶらつく,うろつく
 mosque	《C》イスラム教寺院(外部に数個の尖塔(せんとう)がある独特の建築物)
 mosquito	《C》『カ』(蚊)
 moss	《名》『コケ』(苔)
 moss-grown	《形》苔の生えた,苔むした
 mossback	《C》頭の古い人,こちこちの保守派
 mossy	《形》苔(こけ)の生えた / 《形》苔のような;苔が生えたような
-most	《形》《the ~》(数・量・程度などが)『最も多い』,最高の,最大の / 《形》《theをつけないで》『たいていの』,大概の / 《U》《the ~》《単数扱い》『最大数』(量),最高額,最大限度 / 《U》《C》《theをつけないで》(…の)『大部分』,大多数《+『of』+『名』》 / 《副》『最も多く』,いちばん / 《副》《形容詞・副詞の最上級を作って》『最も』 / 《副》《theをつけないで》はなはだ,非常に / 《副》《米話》ほとんど(almost, nearly)
+most	《形》《the ~》(数・量・程度などが)『最も多い』,最高の,最大の / 《形》《theをつけないで》『たいていの』,大概の / 《U》《the ~》《単数扱い》『最大数』(量),最高額,最大限度 / 《U》《C》《theをつけないで》(…の)『大部分』,大多数《+『of』+『名』》 / 《副》『最も多く』,いちばん / 《副》《形容詞・副詞の最上級を作って》『最も』 / 《副》《theをつけないで》はなはだ,非常に / 《副》《米》《話》ほとんど(almost, nearly)
 mostly	《副》『たいてい』,ほとんど;主として
 mot	《C》気のきいた言葉
 mote	《C》ちり,(特に,ほこりの)小片
@@ -2249,8 +2249,8 @@ mown	《他》mowの過去分詞
 mpg	《U》miles per gallon 1ガロンあたりの走行マイル数
 mph,m.p.h.	《U》miles per hour 時速…マイル
 msec	《C》millisecond; millisecondsミリセカンド(1秒の1000分の1)
-msg.	message
-mtn.,Mtn.	mountain
+msg.	《略》message
+mtn.,Mtn.	《略》mountain
 mu	《名》ミュー(ギリシア語アルファベットの第12字М,μ;英語のM,mに相当)
 much	《形》(量・程度などが)『多くの』,多量の / 《U》『たくさん』,多量 / 《名》《通例否定文の補語として》大した物(事),重要な物(事) / 《副》《動詞・過去分詞を強めて》『大いに』,非常に / 《副》《形容詞・副詞の比較級・最上級を強めて》『ずっと』,はるかに / 《副》《「同じ」の意味の語句を修飾して》たいてい,ほとんど
 mucilage	《U》(動植物の)粘液 / 《U》ゴムのり(gum, glue)
@@ -2367,7 +2367,7 @@ murkiness	《U》暗さ;陰気;曇っていること
 murky	《形》暗い;陰気な;曇った,霧(もや)がかかった
 murmur	《C》《U》(流れる水・そよぐ葉などの)『ざわめき』,かすかな音;(人の声の)『ささやき』,ぼそぼそいう声《+『of』+『名』》 / 《C》《U》不平の声,ぶつぶつ言うこと / 《自》〈川・風・木の葉などが〉『ざわめく』 / 《自》〈人が〉『ささやく』,つぶやく / 《自》《まれ》(…について)ぶつぶつ不平を言う《+『at』(『against, about』)+『名』》 / 《他》…を『ささやく』,ぼそぼそと言う,小声で言う
 murrain	《U》家畜の伝染病の総称
-mus	museum / music
+mus	《略》museum / 《略》music
 muscat	《名》マスカット(ぶどう酒用の香気のある甘いぶどうの品種)
 muscatel	《U》《C》マスカットから作った甘口のぶどう酒
 muscle	《U》(動物体の組織としての)『筋肉』,筋(きん);《C》(体の各部を動かす)筋肉 / 《U》力,(特に)筋力,腕力 / 《自》《俗に》(…に)強引に割り込む《+『in on』(『into, through』)+『名』》
@@ -2410,9 +2410,9 @@ muskiness	《U》麝香(じゃこう)のにおい
 muskmelon	《C》マスクメロン(表面に網の目模様があり甘い果物)
 muskrat	《C》ジャコウネズミ(北米産でじゃ香性のにおいを持つネズミ) / 《U》その毛皮
 musky	《形》じゃ香のような;じゃ香の香りのする
-muslin	《U》綿モスリン,新モス(婦人服・カーテン用生地)・〔米〕 平織り綿布
+muslin	《U》綿モスリン,新モス(婦人服・カーテン用生地)・《米》 平織り綿布
 musquash	《U》《C》ジャコウネズミの毛皮,マスクラット皮
-muss	《他》《米話》…をめちゃくちゃにする…をしわくちゃにする《+『up』+『名,』+『名』+『up』》 / 《名》《米話》混乱;騒動
+muss	《他》《米》《話》…をめちゃくちゃにする…をしわくちゃにする《+『up』+『名,』+『名』+『up』》 / 《名》《米》《話》混乱;騒動
 mussel	《C》ムラサキガイ(食用・ボタン用の二枚貝)
 must	《助》《義務・必要》…『ねばならない』,すべきである / 《助》《命令・強制》…『ねばならない』,…せよ;《否定文では禁止》…『してはいけない』 / 《助》…『にちがいない』,きっと…のはずだ;《「must have+過去分詞」の形で》…であったに違いない,きっと…であったはずだ / 《助》『必ず…する』,…は避けられない / 《助》どうしても…しないと承知しない / 《助》《話》《過去のあいにくのでき事》あいにく…した / 《C》《話》絶対必要なもの,欠かせないもの,必ず見る(聞く,読む)べきもの / 《形》《名詞の前にのみ用いて》絶対必要な,不可欠の
 mustachio	《C》《複数形で》大きな口ひげ

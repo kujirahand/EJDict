@@ -1,28 +1,28 @@
 E pluribus unum	《間》多から一を(諸州の合一を目ざす米国の標語;米国の数種類の硬貨に刻まれている)
 E,E.,e,e.	east / eastern / 《C》英語アルファベットの第5字 / 《U》《E》(音階の)ホ音;ホ調 / 《C》《E》《米》(学校の成績の)E(5段階評価の第5位) / 《C》靴の幅広さを表す単位
-E.C.M.	《固》European Common Market欧州経済共同体(公式名はEEC)
-E.E.	《名》Electrical Engineer 電気技師
-E.T.	《名》〈略〉地球外生命体(extraterrestrial) / 《固》映画『E.T.』(1982年) / 《名》Eastern Time 米国の東部標準時
-EC	《固》European Community欧州共同体
-ECG	electrocardiogram
-EDP	electronic data processing
-EDT,E.D.T.	《名》Eastern daylight time 東部夏時間
-EEC	European Economic Community
-EHF	《U》extremely high frequency・極高周波・極々々超短波・極超短波・ミリ波・ミリメートル波
-EM	《C》enlisted man下士官兵
-EMU	《名》electromagnetic unit電磁単位
-ENE	east-northeast
-EPA	《固》Environmental Protection Agency《米》環境保護庁
-ERA	《固》Equal Rights Amendment《米》合衆国憲法の男女同権修正条項
-ESE	east-southeast
-ESP	extrasensory perception
-EST,E.S.T.	《名》Eastern Standard Time《米》東部標準時
-ETA	《名》estimated time of arrival到着予定時刻
-ETD	《名》estimated time of departure出発予定時刻
-ETV	《U》educational television教育テレビ
+E.C.M.	《略》《固》European Common Market欧州経済共同体(公式名はEEC)
+E.E.	《略》《名》Electrical Engineer 電気技師
+E.T.	《略》《名》地球外生命体(extraterrestrial) / 《略》《固》映画『E.T.』(1982年) / 《略》《名》Eastern Time 米国の東部標準時
+EC	《略》《固》European Community欧州共同体
+ECG	《略》electrocardiogram
+EDP	《略》electronic data processing
+EDT,E.D.T.	《略》《名》Eastern daylight time 東部夏時間
+EEC	《略》European Economic Community
+EHF	《略》《U》extremely high frequency・極高周波・極々々超短波・極超短波・ミリ波・ミリメートル波
+EM	《略》《C》enlisted man下士官兵
+EMU	《略》《名》electromagnetic unit電磁単位
+ENE	《略》east-northeast
+EPA	《略》《固》Environmental Protection Agency《米》環境保護庁
+ERA	《略》《固》Equal Rights Amendment《米》合衆国憲法の男女同権修正条項
+ESE	《略》east-southeast
+ESP	《略》extrasensory perception
+EST,E.S.T.	《略》《名》Eastern Standard Time《米》東部標準時
+ETA	《略》《名》estimated time of arrival到着予定時刻
+ETD	《略》《名》estimated time of departure出発予定時刻
+ETV	《略》《U》educational television教育テレビ
 EV,ev	《名》electron volt電子ボルト
-EVA	《U》《C》extravehicular activity宇宙船外活動
-EW	enlisted woman
+EVA	《略》《U》《C》extravehicular activity宇宙船外活動
+EW	《略》enlisted woman
 East Asia	《固》東アジア(日本・中国・朝鮮など)
 East Berlin	《固》東ベルリン
 East China Sea	《固》東シナ海
@@ -43,7 +43,7 @@ Edam	《名》(オランダ製)赤玉チーズ
 Eden	《固》エデンの園(聖書で,神がはじめアダムとイブを住まわせた楽園)
 Edinburgh	《固》エジンバラ(スコットランドの首都)
 Edison	《固》エジソン(『Thomas Alva Edison』;1847‐1931;米国の発明家)
-Eg.	Egypt / Egyptian
+Eg.	《略》Egypt / 《略》Egyptian
 Egypt	《固》『エジプト』(エジプトアラブ共和国(the Arab Republic of Egypt);首都はCairo)
 Egyptian	《形》エジプトの;エジプト人(語)の / 《C》エジプト人 / 《U》(古代の)エジプト語
 Eiffel Tower	《固》エッフェル塔
@@ -66,10 +66,10 @@ Elysian	《形》極楽の
 Elysium	《U》(古代ギリシア人が想像した,死者のための)極楽 / 《C》《文》至福の地,桃源郷
 Emerson	《固》エマソン(『Ralph Waldo ~』;1803‐1882;米国の思想家・詩人)
 Emmentaler,Emmenthaler	《U》《C》スイスチーズ(ナッツの風味があり穴が多い)
-Emp.	Emperor / Empire / Empress
+Emp.	《略》Emperor / 《略》Empire / 《略》Empress
 Empire State	《固》ニューヨーク州の別名
 Empire State Building	《固》エンパイア・ステートビル(ニューヨーク市にある102階の高層ビル)
-Eng.	England / English
+Eng.	《略》England / 《略》English
 England	《固》『イングランド』(Great Britain島からScotlandとWalesを除いた部分;首都London) / 《固》『英国』,イギリス本国
 English	《U》《通例冠詞をつけないで》『英語』 / 《名》《the~》《集合的に》《複数扱い》『イギリス人』,イングランド人,英国民[全体] / 《C》英語の先生 / 《形》『イギリスの』,英国の,イングランドの;『イギリス人の』,英国人の / 《形》『英語の』
 English Channel	《固》イギリス海峡(英仏の間にある海峡)
@@ -80,11 +80,11 @@ English setter	《C》イングリッシュセッター(白い毛のまじった
 English-speaking	《形》英語を話す
 Englishman	《C》『イギリス人』,英国人,イングランド人
 Englishwoman	《C》『イギリス婦人』,英国婦人,イングランド婦人
-Ens.	ensign
+Ens.	《略》ensign
 Eocene	《名》始新世 / 《形》始新世の(に関する,特有の)
 Ephesians	《固》エペソ人への手紙(新約聖書の一書)
 Epiphany	《名》主顕(しゅけん)祭(キリスト生誕の際,東方の博士が訪れたこととキリストがユダヤ教徒以外の人の前に初めて姿を現したのを祝う1月6日の祭り)
-Episc.	Episcopal / Episcopalian
+Episc.	《略》Episcopal / 《略》Episcopalian
 Episcopalian	=Episcopal / 《C》監督教会員,聖公会会員
 Equatorial Guinea	《固》赤道ギニア共和国(中央アフリカの共和国;首都は Malabo)
 Er	《名》erbiumの化学記号
@@ -92,13 +92,13 @@ Erasmus	《固》エラスムス(『Desiderius ~』; 1466?‐1536;オランダ�
 Erie	《固》エリー湖(北米五大湖の一つ)
 Erin	《固》アイルランド(Ireland)
 Eros	《固》エロス(古代ギリシアの愛の神;ローマ神話のCupidに当たる)
-Erse	《U》アイルランド語 / 《U》スコットランド・ゲール語《古風》
+Erse	《U》アイルランド語 / 《U》《古》スコットランド・ゲール語
 Es	《名》einsteiniumの化学記号
-Esk.	Eskimo
+Esk.	《略》Eskimo
 Eskimo	《名》エスキモー人 / 《U》エスキモー語 / 《形》エスキモー人(語)の
 Eskimo dog	《C》エスキモー犬
 Esperanto	《U》エスペラント語(ポーランドの医師・言語学者L.L.Zamenhof(1859‐1917)が創案した国際補助語)
-Esq.,Esqr.	Esquire
+Esq.,Esqr.	《略》Esquire
 Esther	《固》エステル記(旧約聖書の歴史書の一つ)
 Estonia	《固》エストニア(バルト海に臨むソビエト連邦内の共和国)
 Ethiopia	《固》エチオピア(アフリカ東部の国;首都はAddis Ababa;旧称はAbyssinia)
@@ -113,7 +113,7 @@ Eucharistic	《形》聖餐式の
 Euclid	《固》ユークリッド(紀元前300年ごろの古代ギリシアの数学者) / 《U》ユークリッド幾何学
 Euclidean,Euclidian	《形》ユークリッドの,ユークリッド幾何学の
 Euphrates	《固》ユーフラテス川(トルコ東部からTigris川に合流し,ペルシア湾に注ぐ;下流域は古代文明の発祥地)
-Eur.	Europe / European
+Eur.	《略》Europe / 《略》European
 Eurasia	《固》ユーラシア,欧亜大陸
 Eurasian	《形》欧亜大陸の / 《形》欧亜混血の / 《C》欧亜混血児
 Euripides	《固》エウリピデス(ギリシア三大悲劇詩人の一人;480‐406?B.C.)
@@ -126,16 +126,16 @@ Eustachian tube	《C》耳管(中耳から咽頭に通じる管)
 Eve	《固》イブ,エバ(神が創造した人類最初の女性;Adamの妻)
 Everest	《固》エベレスト山(『Mount』(『Mt.』)『~』;ヒマラヤ山脈にある世界最高峰;8,848m)
 Excellency	《C》閣下
-Exod.	Exodus
+Exod.	《略》Exodus
 Expo	《C》大博覧会
 Ezekiel	《固》エゼキエル(紀元前6世紀のヘブライの預言者) / 《固》エゼキエル書(旧約聖書中のエゼキエルの文章・預言を収めた書)
 Ezra	《固》エズラ(紀元前5世紀のヘブライの預言者) / 《固》エズラ書(旧約聖書中のエズラが書いたと信じられている一書)
 e'en	《副》=even
 e'er	《副》=ever
 e-book,ebook	《C》電子書籍
-e.g.	《副》for example「たとえば」
-e.o.m.	end of the month
-e.q.	equal / equation / equivalent
+e.g.	《略》《副》for example「たとえば」
+e.o.m.	《略》end of the month
+e.q.	《略》equal / 《略》equation / 《略》equivalent
 each	《形》『おのおのの』,『めいめいの』,各… / 《代》『各自』,おのおの,めいめい / 《副》めいめい[に],それぞれ
 eager	《形》《補語にのみ用いて》『熱望している』,強く望んで / 《形》『熱心な』
 eagerly	《副》しきりに;熱心に
@@ -234,11 +234,11 @@ eclecticism	《U》折衷主義;折衷派
 eclipse	《C》(太陽・月の)食(しょく) / 《U》《C》(権力・名声などの)失墜,衰退 / 《他》〈天体が〉〈他の天体〉を食する / 《他》…の色をあせさせる
 ecliptic	《名》黄道(こうどう)(地球から見た太陽のみかけの軌道) / 《形》黄道の
 eclogue	《C》田園詩,牧歌(対話形式の短詩)
-ecol.	ecological / ecology
+ecol.	《略》ecological / 《略》ecology
 ecological	《形》生態学の
 ecologist	《C》生態学者
 ecology	《U》生態学(生物と生活環境との関連を研究する学問)
-econ.	economic / economics / economy
+econ.	《略》economic / 《略》economics / 《略》economy
 economic	《形》『経済の』 / 《形》『経済学の』
 economic sanction	《名》経済制裁(貿易で相手国に圧力をかける)
 economical	《形》(人が)『節約する』,倹約家の / 《形》(物事が)経済的な,徳用の
@@ -271,13 +271,13 @@ edification	《U》(道徳的・宗教的な)教化,啓発,感化
 edifice	《C》(特に堂々とした)大建築物
 edify	《他》…を教化する,啓発する
 edit	《他》…を編集する / 《他》〈原稿など〉を校訂する,〈本など〉を監修する / 《他》(…から)〈文章など〉を削除する《+『名』+『out of』+『名』》
-edit.	edited / edition / editor
+edit.	《略》edited / 《略》edition / 《略》editor
 edition	《C》(刊行物の)『版』;(同じ版で同時に刷った)全発行部数;(同じ版の)1冊(部) / 《名》《修飾語[句]を伴って》(装丁などから見た)…版,体裁
 editor	《C》(出版物・映画などの)『編集者』;(新聞などの)主筆,主幹;(雑誌などの)編集長 / 《C》(新聞・雑誌などの各部門の)部長
 editorial	《C》『社説』,論説(《英》leading article, leader) / 《形》『編集者の』;編集上の / 《形》社説の,論説の
 editorialize,editorialise	《他》《米》社説(論説)で論じる / 《自》報道に私見をさしはさむ
 editorship	《名》編集者の地位(職)
-educ.	education / educational
+educ.	《略》education / 《略》educational
 educate	《他》…を『教育する』,教え込む
 educated	《形》『教育』(『教養』)『のある』 / 《形》知識(経験)に基づいた
 educated guess	《C》ある程度の情報と自分の専門知識による推測
@@ -305,7 +305,7 @@ efferent	《形》(血管・導管が)輸出性の,導出性の;(神経が)遠�
 effervesce	《自》(…で)〈ソーダ水・ビールなどが〉泡立つ《+『with』+『名』》 / 《自》(…で)〈人が〉はしゃぐ,活気づく《+『with』+『名』》
 effervescence	《名》泡立ち / 《U》興奮,活気
 effervescent	《形》泡立つ / 《形》はしゃいだ,興奮した,活気づいた
-effete	《形》 活力を失った / 《形》衰弱した / 《形》時代遅れの / 《形》(けなして)女々しい
+effete	《形》活力を失った / 《形》衰弱した / 《形》時代遅れの / 《形》(けなして)女々しい
 efficacious	《形》(特に薬・治療法などが)効きめのある,効果的な
 efficacy	《U》(…に対する,における)効きめ,効力《+『against』(『in』)+『名』》
 efficiency	《名》『能率』,(仕事をする)『能力』 / 《名》(機械の)『効率』
@@ -327,7 +327,7 @@ effusive	《形》むやみに心情を吐露した
 egad	《間》やあ,いやはや!
 egalitarian	《形》平等主義の / 《C》平等主義者
 egalitarianism	《U》平等主義
-egg	《名》『卵』,卵細胞 / 《名》鳥の卵;(特に)鶏卵 / 《C》《英話》《形容詞を伴って》(…な)やつ / 《C》《俗》爆弾,手投げ弾 / 《他》〈人〉を扇動(激励)する;〈人〉をそそのかして…させる《+『名』+『on to』 do》
+egg	《名》『卵』,卵細胞 / 《名》鳥の卵;(特に)鶏卵 / 《C》《英》《話》《形容詞を伴って》(…な)やつ / 《C》《俗》爆弾,手投げ弾 / 《他》〈人〉を扇動(激励)する;〈人〉をそそのかして…させる《+『名』+『on to』 do》
 egg custard	《名》エッグカスタード(卵とミルクと砂糖を混ぜあわせた菓子)
 egg roll	《C》(中国料理の)春巻き
 egg timer	《C》(卵をゆでるときに使う)エッグタイマー,ゆで卵用時計
@@ -354,7 +354,7 @@ egotism	《U》自己中心癖・自己中心・自己本位・うぬぼれ
 egotist	《C》自己中心主義者 / 《C》うぬぼれ屋
 egotistic	《形》自己中心の,自分本位の / 《形》うぬぼれの強い
 egotistical	=egotistic
-egregious	《形》 とんでもない / 《形》ひどく悪い / 《形》目に余る
+egregious	《形》とんでもない / 《形》ひどく悪い / 《形》目に余る
 egress	《U》《文》(…から)外へ出ること;外へ出る権利《+『from』+『名』》 / 《C》《文》(…からの)出口《+『from』+『名』》
 egret	《名》シラサギ,シラサギの羽毛 / 《C》(婦人帽などにつける)羽毛飾り
 eh	《間》えっ(問い・疑い・驚き・ちゅうちょなど;また相手の同意を求めるときにも用いる)
@@ -384,7 +384,7 @@ ejection seat	《C》(パイロットの緊急脱出の)射出座席(《英》ej
 ejector	《C》射出装置,放出(排出)器
 eke	《他》(…で)…の不足を補う《+『out』+『名』+『by』(『with』)+『名』(do『ing』)》 / 《副》また(also)
 ekistics	《U》生活都市計画学
-el	=ell / 《C》《米話》高架鉄道(elevated railroad)
+el	=ell / 《C》《米》《話》高架鉄道(elevated railroad)
 elaborate	《形》『入念な』,手の込んだ / 《他》…を念入りに仕上げる,練り上げる / 《自》(…について)詳細に述べる《+『on』(『upon, about』)+『名』(do『ing』)》
 elaboration	《U》(…を)念入りに作り上げる(仕上げる)こと《+『of』+『名』》 / 《C》念入りに作り上げたもの,労作
 elan	《U》熱意;気力
@@ -394,7 +394,7 @@ elastic	《形》『弾力のある』,伸縮自在の / 《形》融通性の�
 elastic band	=rubber band
 elasticity	《U》弾力,弾性;伸縮自在;融通性
 elastomer	《名》エラストマー(ゴムのような弾性物質)
-elate	《他》(人を)意気揚々とさせる / 《他》大得意にさせる《文》
+elate	《他》(人を)意気揚々とさせる / 《他》《文》大得意にさせる
 elated	《形》得意の,意気揚々とした
 elation	《U》得意,意気揚々
 elbow	《C》『ひじ』 / 《C》ひじ形(L字形)のもの;ひじ形の屈曲;(管の)ひじ形継ぎ手;(いすの)ひじ掛け / 《他》…を『ひじで押す』(『突く』);(…から)…をひじで押し出す《+『名』+『out of』+『名』》
@@ -406,7 +406,7 @@ elderberry	《C》《U》アメリカニワトコの実 / =elder
 elderflower	《C》《U》西洋ニワトコの花
 elderly	《形》かなり年配の,初老の
 eldest	《形》『最も年上の』
-elec.	electric / electrical / electricity
+elec.	《略》electric / 《略》electrical / 《略》electricity
 elect	《他》(投票で)〈議長・議員など〉を『選ぶ』,『選挙する』 / 《他》《文》…を選択する;(…すること)に決定する(decide)《+『to』 do》 / 《形》《通例‐electの形で名詞に付けて》(まだ就任していないが)選挙された,当選した / 《形》選ばれた / 《名》《the~》選ばれるに値する人たち,エリート / 《名》《時にthe~》選ばれた者,選民
 election	《C》『選挙』 / 《名》当選
 electioneer	《自》選挙運動をする
@@ -455,7 +455,7 @@ electrolyte	《名》電解液;電解質
 electrolytic	《形》電気分解の / 《形》電解質の
 electrolyze,electrolyse	《他》…を電気分解する
 electromagnet	《C》電磁石
-electromagnetic	《形》 電磁の / 《形》電磁気学の
+electromagnetic	《形》電磁の / 《形》電磁気学の
 electromagnetic wave	《C》電磁波
 electromagnetism	《U》電磁気;電磁気学
 electrometer	《C》電位計
@@ -480,7 +480,7 @@ elegance	《U》優美,上品,気品
 elegant	《形》(人・服装・デザインなどが)『優雅な』,上品な;(趣味・習慣などが)『風雅な』,高雅な / 《形》みごとな,すばらしい;要を得た,的確な
 elegiac,elegiacal	《形》(人が)挽歌(ばんか)形式の詩を書く(書いた);(詩が)挽歌形式で書かれた / 《形》哀愁を帯びた
 elegy	《C》エレジー,哀歌,挽歌(ばんか);哀歌調の詩
-elem.	element / elementary
+elem.	《略》element / 《略》elementary
 element	《C》(物質を構成する)元素 / 《C》《修飾語[句]を伴って》(…の)(基本的な)『要素』,『成分』;《しばしば複数形で》構成分子 / 《C》(生物に固有の)生息場所,環境;(人の)適所,本領 / 《C》《古》四大(しだい)[元素](自然界の基本的構成要素と考えられていた地(earth)・水(water)・風(air)・火(fire)の4大要素の一つ) / 《U》《the elements》(雨・風・雪などの)自然力・風雨,(特に)悪天候 / 《名》《the elements》(学問の)原理,初歩,概論
 elemental	《形》『自然の力による』,自然の / 《形》(感情などが)自然の,抑制されない / 《形》『基本的成分の』,要素の / 《形》《古》四大(element)の
 elementary	《形》『初歩の』,基礎の
@@ -489,7 +489,7 @@ elementary school	《C》小学校
 elephant	《C》『ゾウ』 / 《C》(共和党の象徴としての)象
 elephantiasis	《U》象皮病(皮膚や肉が厚くなる熱帯病)
 elephantine	《形》象の / 《形》象のように巨大な;のっそりした
-elev.	elevation
+elev.	《略》elevation
 elevate	《他》(ある高さに)…を『上げる』,の程度を高める《『名』+『to』+『名』》 / 《他》(知的・精神的に)…を向上させる,高める / 《他》(…から…に)〈人〉を昇進させる《+『from』+『名』+『to』+『名』》
 elevated	《形》『高く上げられた』,高い / 《形》(思想などが)高尚な,気品のある / 《C》高架鉄道
 elevated railway	《C》高架鉄道
@@ -624,7 +624,7 @@ emirate	《名》アラビアの首長の権限(身分)
 emissary	《C》密使,密偵
 emission	《U》《C》(光・熱・液体などの)放射,放出 / 《C》放射物,放出物
 emission control	《名》(車・工場からの)排気ガス規制
-emissive	《形》 放射に関する・放射性の
+emissive	《形》放射に関する・放射性の
 emit	《他》〈水・熱・光・音・声など〉を『出す』,『発する』
 emitter	《C》放射体 / 《C》エミッタ(トランジスターの電極)
 emollient	《形》(医薬品などが皮膚を)軟化する,荒れ止めの / 《C》《U》(荒れ止めクリームなどの)軟化剤
@@ -688,7 +688,7 @@ enamel	《U》《C》エナメル,ほうろう / 《C》ほうろう細工,ほ�
 enamelware	《U》エナメル容器,ほうろう鉄器
 enamelwork	《名》エナメル細工,ほうろう細工
 enamored,enamoured	《形》(…に)夢中の,心を奪われた《+『of』(『with』)+『名』》
-enc.	enclosed / enclosure
+enc.	《略》enclosed / 《略》enclosure
 encamp	《他》〈兵士・部隊など〉を野営させる / 《自》(テントで)〈部隊などが〉野営する
 encampment	《U》野営[すること] / 《C》野営地
 encapsulate	《他》…をカプセルに入れる / 《他》〈事実など〉を矮(わい)小化する
@@ -706,7 +706,7 @@ enchilada	《C》エンチラーダ(とうもろこしパンに肉をはさん�
 encipher	《他》〈通信文など〉を暗号文にかえる
 encircle	《他》…を『取り巻く』,取り囲む(surround) / 《他》…の『周りを回る』,を1周する
 encirclement	《U》包囲;(外交的・戦略的)包囲政策 / 《C》1周
-encl.	enclosed / enclosure
+encl.	《略》enclosed / 《略》enclosure
 enclave	《C》飛び領土,飛び地(ある国の領土・種族・文化に囲まれた他の国の領土・種族・文化)
 enclose	《他》(さく・壁などで)…を『囲む』(surround)《+『名』+『with』(『by』)+『名』》 / 《他》(手紙などに)…を『同封する』《+『名』+『with』(『in』)+『名』》
 enclosure	《U》《C》包囲,囲うこと / 《C》囲われた所,囲い地,構内 / 《名》囲うもの,へい,垣,さく / 《C》(手紙に)同封した物
@@ -725,7 +725,7 @@ encrust	《他》〈堅い外皮・表面が〉…を覆う / 《他》《受動
 encrustation	《U》《C》(堅い外皮や表面で)覆うこと;覆われている状態 / 《名》(宝石・貴金属を)ちりばめること
 encumber	《他》《しばしば受動態で》(…で)〈人〉の動きを妨げる,を身動きできなくする《+『名』+『with』+『名』》 / 《他》(じゃまな物で)〈場所〉をふさぐ《+『名』+『with』+『名』》
 encumbrance	《U》《C》妨害,障害 / 《C》厄介もの,重荷 / 《名》不動産の負債(抵当権など)
-ency.,encyc.	encyclopedia
+ency.,encyc.	《略》encyclopedia
 encyclical	《C》(ローマ教皇が世界の全司教に与える)回勅
 encyclopedia,encyclopaedia	《C》百科事典
 encyclopedic	《形》百科事典的な;博学の
@@ -790,7 +790,7 @@ enforceable	《形》実施できる / 《形》強制できる
 enforcement	《名》(法律などの)実施,施行 / 《U》強制,強要
 enfranchise	《他》…に参政権(選挙権,自治権)を与える / 《他》〈奴隷(どれい)など〉を解放する,自由にする
 enfranchisement	《名》選挙権(公民権,自治権)の賦与 / 《名》解放,釈放
-eng.	engine / engineer / engineering / engraved
+eng.	《略》engine / 《略》engineer / 《略》engineering / 《略》engraved
 engage	《他》…を『雇う』;(…として)…を雇う《+『名』+『as』+『名』》;〈技術・労力など〉を買う / 《他》…を予約する / 《他》〈注意,関心〉を引きつける / 《他》〈事が〉〈時間・労力〉を『占める』,使う(occupy) / 《他》(…に)〈自分〉を専念(没頭)させる,従事させる《+one『self in』+『名』(do『ing』)》 / 《他》〈自分〉に請け合う,約束する;〈物事〉を請け合う / 《他》…と交戦状態にはいる / 《他》〈歯車など〉をかみ合わせる / 《自》(…に)『従事する』,たずさわる,参加する《+『in』+『名』》 / 《自》交戦する / 《自》〈歯車などが〉かみ合う,(…と)かみ合う《+『with』+『名』》 / 《自》(特に左翼の政治問題に対して)積極的な関心を持つ
 engaged	《形》《補語にのみ用いて》(…に)忙しい《+『in』(『on』)+『名』(do『ing』)》 / 《形》《補語にのみ用いて》《英》(電話などが)話し中の,ふさがっている(《米》busy) / 《形》《補語にのみ用いて》約束済みの / 《形》婚約中の / 《形》交戦中の / 《形》(歯車が)かみ合った
 engagement	《C》『約束』,契約,取り決め;(会合などの)約束,予約《+『for』+『名』》;(人との)約束《+『with』+『名』》 / 《C》『婚約』;婚約期間 / 《C》雇用;雇用期間 / 《C》会戦,交戦 / 《C》《複数形で》債務,負債 / 《U》《C》(歯車などの)かみ合わせ
@@ -800,7 +800,7 @@ engine	《C》『エンジン』,発動機,機関 / 《C》『機関車』(locom
 engine driver	=engineer
 engineer	《C》『技師』,技術家 / 《C》《米》(特に鉄道の)『機関士』 / 《C》巧みに事を処理する人,手腕家 / 《C》(陸軍の)工兵;(海軍の)機関士官 / 《他》(技師として)…を設計する,建設する / 《他》…を巧みに処理する,工作する
 engineering	《U》『工学』 / 《名》土木工事
-engr.	engineer / engraved / engraving
+engr.	《略》engineer / 《略》engraved / 《略》engraving
 engraft	《他》(他の木に)…を接ぎ木する《+『名』+『on』(『upon』)+『名』》 / 《他》(人の心などに)〈主義・考えなど〉をしっかりと植え付ける《+『名』+『in』+『名』》
 engram	《C》エングラム(経験によって生ずる神経系細胞内の構造別化) / 《C》(記憶の)痕跡,印象
 engrave	《他》〈石・木・金属板など〉に文字(絵など)を刻む,彫る;(文字・絵などを)…に刻む《+『名』+『with』+『名』》 / 《他》(物の表面に)〈文字・絵など〉を刻る《+『名』+『on』+『名』》 / 《他》…を文字(絵など)を彫った金属板(版木など)で印刷する / 《他》(人,人の心に)…を深く印象づける《+『名』+『in』(『on』)+『名』》
@@ -821,7 +821,7 @@ enjoyable	《形》おもしろい,愉快な,楽しめる
 enjoyably	《副》楽しく
 enjoyment	《U》『楽しむこと』,喜ぶこと / 《U》享有,享受
 enkindle	《他》…に火をつける / 《他》〈情熱・欲望など〉を燃え立たせる
-enl.	enlarge / enlarged / enlisted
+enl.	《略》enlarge / 《略》enlarged / 《略》enlisted
 enlarge	《他》…を『大きくする』,拡大する / 《自》大きくなる,広がる,ふえる
 enlargement	《U》《C》拡大,増大,拡張;増補;増築 / 《C》拡大(増大,拡張)された部分 / 《C》(写真)の引き伸ばし;引き伸ばした写真
 enlarger	《C》(写真の)引き伸ばし機
@@ -927,7 +927,7 @@ enumeration	《U》数え上げること;列挙 / 《C》目録,表(list)
 enunciate	《他》〈語・音節〉を(明瞭に)発音する / 《他》〈理論・計画など〉をはっきり述べる / 《自》(明瞭に)発音する
 enunciation	《U》発音の仕方,口調 / 《C》公表,宣言,言明
 enuresis	《U》遺尿(いにょう)症,尿失禁,寝小便
-env.	envelope
+env.	《略》envelope
 envelop	《他》(…に)…を包む《+『名』+『in』+『名』》
 envelope	《C》『封筒』 / 《名》包むもの
 envelopment	《U》包むこと,包囲
@@ -1022,7 +1022,7 @@ equipoise	《U》釣り合い,均衡 / 《C》平衡おもり;対抗勢力
 equitable	《形》公平な,公正な,正当な(just)
 equitably	《副》公平に,公正に,正当に
 equity	《U》公平,公正,無私;《C》公明正大なもの / 《U》衡平法(公平と正義の点において慣習法(common law)の不備を補う英国の法律);(米国の法律で)抵当差額 / 《U》普通株主権;《英》《複数形で》固定配分のない株式
-equiv.	equivalent
+equiv.	《略》equivalent
 equivalence	《U》(価値・重要性などの)等しいこと,等価,同量 / 《名》(原子の)等価;(数学で)等価,同値;(図形の)等積
 equivalent	《形》同等の,同量の,同価の / 《C》同等(同価,同量)の物;(文法で)(…の)相当語句《+『for(of)』+『名』》
 equivocal	《形》二つの意味(いろいろな意味)に取れる(ambiguous) / 《形》疑わしい(doubtful) / 《形》〈人・行動が〉いかがわしい
@@ -1106,7 +1106,7 @@ escudo	《名》エスクード(ポルトガルの貨幣単位)
 escutcheon	《C》紋章の描かれた盾(たて),盾形の紋地
 esophagus	《C》食道(《英》oesophagus)
 esoteric	《形》(興味・知識などが)少数の人だけの / 《形》難解な / 《形》秘密の
-esp.,espec.	especially
+esp.,espec.	《略》especially
 espadrille	《C》エスパドリーユ(キャンバス地で底の平らなサンダル)
 espalier	《C》果樹だな(格子)(果樹などをからませる)
 especial	《形》『特別な』,格別の;特殊な
@@ -1125,7 +1125,7 @@ essayist	《C》随筆家
 essence	《U》(…の)『本質』,真髄《+『of』+『名』》 / 《U》《C》(植物・薬物などから抽出された)精,エキス《+『of』+『名』》 / 《U》香水(perfume) / 《U》本質,実在;《C》(特に)霊的実在
 essential	《形》『絶対必要な』,欠くことのできない / 《形》『本質の』,本質的な / 《形》(植物・薬剤などの)エキスの,精の / 《C》(…に)不可欠の要素;(…の)主眼点,要点《+『of』+『名』》
 essentially	《副》本質的に;本来は / 《副》《否定構文で》必然的には(necessarily)
-est.	established / estimate / estate
+est.	《略》established / 《略》estimate / 《略》estate
 establish	《他》…を『設立する』,創設する / 《他》(ある場所・職業などに,…として)〈人・自分〉を落ち着かせる,安定させる《+『名』+『in』(『as』)+『名』》 / 《他》〈法律など〉を制定する / 《他》〈ある慣習・事実など〉を『確立する』,世に認めさせる / 《他》〈事実など〉を証明する,立証する
 established	《形》確立した,定まった;定着した;常設の
 establishment	《U》(…の)『設立』,設置;確立,樹立;制定;立証《+『of』+『名』》 / 《U》(確立された)『制度』,秩序 / 《名》《the E-》『体制』,権力機構;英国国教会 / 《C》(土地・家財道具・使用人などを含む)住居,家,世帯 / 《C》(公共または私設の)施設,機構(営業所・事業所・店・ホテル・食堂・学校・病院・図書館など);《集合的に》施設(機構)を構成する人々
@@ -1149,10 +1149,10 @@ estrangement	《U》(…との,…間の)仲たがい《+『with』(『between�
 estrogen	《U》エストロゲン(動物の雌を発情させる卵胞ホルモン)(《英》oestrogen)
 estrous cycle	《C》(雌の)発情期(《英》oestrus cycle)
 estuary	《C》(潮のさす大きな川の)河口
-et al	《名》《代》〈略〉他(およびその他) / 《名》その他の人々 (ラテン語et aliiの略)
+et al	《略》《名》《代》他(およびその他) / 《名》その他の人々 (ラテン語et aliiの略)
 et seq.	《副》and the following…以下参照
 eta	《名》エータ(ギリシア語アルファベットの第7字Η,η;英語のE,eに相当)
-etc.	《名》…『など』,その他…(ラテン語et cetera=and other thingsの略)
+etc.	《略》《名》…『など』,その他…(ラテン語et cetera=and other thingsの略)
 etcetera	《名》…など,その他…
 etch	《他》〈絵など〉をエッチングで描く(彫る) / 《自》エッチングで描く
 etcher	《C》エッチングする人,食刻銅版工
@@ -1174,7 +1174,7 @@ ethnocentric	《形》自民族中心主義の
 ethnocentrism	《U》自民族中心主義
 ethnographer	《C》民族誌学者
 ethnography	《名》民族誌[学]
-ethnol.	ethnological / ethnology
+ethnol.	《略》ethnological / 《略》ethnology
 ethnological	《形》民族学[上]の
 ethnologist	《C》民族学者
 ethnology	《U》民族学
@@ -1188,12 +1188,12 @@ etiological	《形》病因学的(原因を調べる学問)
 etiology	《U》病原学 / 《C》《U》病気の原因,病因
 etiquette	《名》『礼儀』,『作法』,エチケット / 《名》(同業者仲間の)礼儀,仁義
 etude	《C》(音楽の)練習曲,エチュード;(絵の)習作
-etym.	etymological / etymology
+etym.	《略》etymological / 《略》etymology
 etymological	《形》語源の,語源学上の
 etymologist	《C》語源研究者,語源学者
 etymology	《U》語源,語の由来 / 《U》語源研究,語源学
 eucalyptus	《C》《U》ユーカリ樹(オーストラリア産の芳香ある常緑の巨木)
-euchre	《名》ユーカー(高位32枚のカードでするカードゲーム) / 《他》(ユーカーで)〈人〉に勝つ / 《他》《米話》〈人〉を出し抜く
+euchre	《名》ユーカー(高位32枚のカードでするカードゲーム) / 《他》(ユーカーで)〈人〉に勝つ / 《他》《米》《話》〈人〉を出し抜く
 eugenic	《形》優生学上の / 《形》優秀な子孫を残す
 eugenically	《副》優生学上,優生学的に
 eugenicist	《C》優生学者
@@ -1263,7 +1263,7 @@ ever	《副》《疑問文・否定文,また比較級・最上級の文で》�
 everblooming	《形》(花が)一年じゅう咲いている
 everglade	《名》(米南部の)沼沢地,低湿地
 evergreen	《形》(樹木が)常緑の / 《C》常緑樹
-everlasting	《形》《文》『永久に続く』,永遠の / 《形》『長い間続く』;(時に,うんざりするほど)長々しい,度重なる / 《U》永久,永遠 / 《固》《the E-》 神(God)
+everlasting	《形》《文》『永久に続く』,永遠の / 《形》『長い間続く』;(時に,うんざりするほど)長々しい,度重なる / 《U》永久,永遠 / 《固》《the E-》神(God)
 evermore	《副》常に;永久に
 every	《形》《数えられる単数名詞と共に》『すべての』,どの…も / 《形》『毎』…,…ごと[に] / 《形》《数えられる単数名詞と共に》『可能な限りの』,あらゆる
 every which way	《副》四方八方に;乱雑に
@@ -1273,7 +1273,7 @@ everyone	《代》『すべての人』,万人,だれでもみな
 everyplace	=everywhere
 everything	《代》《単数扱い》 / 《代》『なんでも』,何もかも,万事 / 《名》《補語にのみ用いて》何よりも大切なもの
 everywhere	《副》『至る所に(で)』 / 《接》《接続詞的に》どこへ(で)…しても
-evg.	evening
+evg.	《略》evening
 evict	《他》(法律の力で)(家・土地などから)〈人〉を立ち退かせる《+『名』+『from』+『名』》
 eviction	《U》《C》立ち退き;追い立て
 eviction order	《C》(法廷による)立ち退き命令
@@ -1304,7 +1304,7 @@ ex post facto	《形》事後の,過去にさかのぼる / 《副》事後に,�
 ex-directory	《形》(電話番号が)電話帳にのっていない
 ex-service	《形》(物が)元軍隊所有の;(軍人が)退役の
 ex-serviceman	《C》退役軍人,元軍人
-ex.	example
+ex.	《略》example
 exacerbate	《他》〈病気・事態など〉を悪化させる
 exacerbation	《U》《C》(病気・事態などの)悪化
 exact	《形》《名詞の前にのみ用いて》(数量など)『正確な』,きっかりの;(物事が)そのままの,そっくりの / 《形》(人が)『厳密な』;(機械など)精密な / 《他》〈事柄が〉…を要求する / 《他》(人に)〈支払・服従など〉を強要する,強いる《+『名』+『from』+『名』〈人〉》
@@ -1329,7 +1329,7 @@ example	《C》(…の)『例』,実例(instance);(…の)『見本』,標本《
 exasperate	《他》〈人〉を怒らせる,いらだたせる
 exasperating	《形》(言動など)腹の立つ,しゃくにさわる
 exasperation	《名》憤激;いら立ち
-exc.	excellent / except / exception / exclusion
+exc.	《略》excellent / 《略》except / 《略》exception / 《略》exclusion
 excavate	《他》〈穴・トンネルなど〉を掘る;…に穴をあける / 《他》〈埋もれたもの〉を発掘する
 excavation	《U》穴掘り;発掘 / 《C》(発掘された)遺跡 / 《C》ほら穴,切り通し,掘割り
 excavator	《C》掘る人;発掘者 / 《C》掘削機
@@ -1352,7 +1352,7 @@ excerpt	《C》抜粋,引用句;(学会誌などの)抜き刷り / 《他》…�
 excess	《U》《時にan~》(…の…に対する)超過《+『of』+『名』+『over』+『名』》 / 《U》(…の)『不節制』《+『at』+『名,』+『in』 do『ing』》;《複数形で》度を超えた行為,不行跡;暴飲,暴食 / 《形》超過の,余分の
 excessive	《形》『度を越した』,過度の,極端な
 excessively	《副》過度に,極端に;非常に
-exch.	exchange / exchanger
+exch.	《略》exchange / 《略》exchanger
 exchange	《他》…を『取り替える』;(…と)…を取り替える《+『名』+『for』+『名』》 / 《他》…を『取り交わす』;(人と)…を取り交わす《+『名』+『with』+『名』〈人〉》 / 《自》(貨幣が)両替される / 《U》《C》(物の物との)『取り替え』《+『of』+『名』+『for』+『名』》;(相手と物を)『交換すること』《+『of』+『名』(複数)+『with』+『名』〈人〉》 / 《C》交換物,取り替え品 / 《C》取引所;(電話の)交換局 / 《U》両替;為替(かわせ),為替相場 / 《C》=employment exchange
 exchange rate	《名》為替相場
 exchangeable	《形》交換可能な;(…と)交換できる《+『for』+『名』》
@@ -1365,7 +1365,7 @@ excite	《他》〈人〉を『興奮させる』 / 《他》〈物事が〉〈�
 excited	《形》興奮した
 excitement	《U》『興奮』,動揺 / 《C》興奮させるもの(事),刺激物
 exciting	《形》(物事が)『興奮させる』
-excl.	exclamation / excluding / exclusive
+excl.	《略》exclamation / 《略》excluding / 《略》exclusive
 exclaim	《他》(感情が高ぶって)…を『叫ぶ』,大声で言う / 《自》(喜び・驚きなどで)『叫ぶ』
 exclamation	《U》《C》(怒り・驚きなどの)『叫び』,絶叫《+『of』+『名』》 / 《C》感嘆文;感嘆詞(O,ah;Thank Heaven!など)
 exclamation mark	=exclamation point
@@ -1399,7 +1399,7 @@ excursus	《C》(本の巻末につけた)詳説,補説
 excusable	《形》許される,言い訳の立つ,無理もない
 excusably	《副》無理もないことだが
 excuse	《他》〈人,人のした事〉を『許す』,認める / 《他》…の『言い訳をする』,を弁解する / 《自》〈事情などが〉…の言い訳となる,弁明となる / 《他》〈人〉を免除する / 《C》《U》(…に対する)『言い訳』,口実《+『for』+『名』(do『ing』)》 / 《C》(欠席・早引・遅刻などの)届出;許可証
-exec.	executive / executor
+exec.	《略》executive / 《略》executor
 execrable	《形》憎むべき,いまいましい / 《形》ひどく悪い
 execrably	《副》憎々しく;ひどく悪く
 execrate	《他》…をひどくきらう;…を激しく非難する
@@ -1462,7 +1462,7 @@ exodus	《名》《時にan exodus》(多数の人々が)国を出て行くこ�
 exogenous	《形》(植物の生長が)外生の(木部年輪が外方へ追加されて生長すること) / 《形》外因性の
 exonerate	《他》〈人〉の無罪を証明する,に無罪を言い渡す / 《他》(非難・嫌疑などから)〈人〉を解放する《+『名』+『from』+『名』》
 exoneration	《名》免罪,罪を晴らすこと
-exor.	executor
+exor.	《略》executor
 exorbitance	《U》(金額・要求などが)法外なこと,途方もないこと
 exorbitant	《形》(値段・要求・欲望などが)法外な,途方もない
 exorcise,exorcize	《他》(祈祷・魔術などで)〈悪霊〉を追い出す《+『名』+『by』+『名』》 / 《他》〈人・場所〉から悪霊を追い出す,を払い清める
@@ -1474,7 +1474,7 @@ exothermic	《形》(化学変化で)放熱の,発熱の
 exotic	《形》外来の,外国産の / 《形》異国ふうの;風変わりな
 exotically	《副》異国ふうに
 exoticism	《U》異国情緒,異国ふう / 《U》外来語法
-exp.	expenses / expired / export / express
+exp.	《略》expenses / 《略》expired / 《略》export / 《略》express
 expand	《自》(…にまで)『拡大する』,膨張する,広がる《+『into』+『名』》 / 《自》(…について)さらに詳しく述べる《+『on』(『upon』)+『名』》 / 《自》〈人が〉打ち解ける,心を開く / 《他》…を『拡大する』,拡張する,広げる;…を拡大して(…に)する《+『名』+『into』+『名』》
 expandable	《形》伸び得る,拡張できる,発展性の
 expanse	《名》(空・陸・水などの)『広がり』《+『of』+『名』》
@@ -1566,16 +1566,16 @@ expressman	《C》運送会社員,(特に荷物の集配に従事する)運送�
 expressway	《C》(通例中央分離帯のある)高速道路(《英》motorway;《略》『expwy』)
 expropriate	《他》(特に,公共の用にあてるため,個人・企業から)〈私有財産〉を没収する / 《他》〈人〉から(財産を)没収する《+『名』〈人〉+『from』+『名』》
 expropriation	《U》《C》(土地の)収用,没収,買上げ
-expt.	experiment
-exptl.	experimental
+expt.	《略》experiment
+exptl.	《略》experimental
 expulsion	《U》《C》(…の…からの)排除;追放;除名《+『of』+『名』+『from』+『名』》
 expulsion order	《C》(外国人に対する)強制送還命令,強制出国命令
 expunge	《他》(本などから)〈言葉など〉を削除する《+『名』+『from』+『名』》
 expurgate	《他》〈書物など〉の不穏当な箇所を削除する
 expurgation	《U》《C》不穏当な部分の削除
-expwy	expressway
+expwy	《略》expressway
 exquisite	《形》『絶妙な』,精巧な / 《形》(苦痛・快感などが)強烈な / 《形》(感受性が)鋭敏で洗練された
-ext.	extension / exterior / external / extinct / extra / extract
+ext.	《略》extension / 《略》exterior / 《略》external / 《略》extinct / 《略》extra / 《略》extract
 extant	《形》(文書・建物・習慣などが)現存している
 extemporaneous	《形》(演説・演技などが)即席の
 extempore	《形》準備なしの,即席の / 《副》準備なしで,即興に
@@ -1594,7 +1594,7 @@ extermination	《U》《C》絶滅,根絶;駆除
 external	《形》『外側の』,外部の / 《形》(作用・動作などが)『外側からの』,外部からの / 《形》表面上の,見せかけの / 《形》体外の;体外用の / 《形》外国の(foreign) / 《名》(…の)外観,外形《+『of』+『名』》
 external ear	《名》外耳
 external evidence	《名》外的証拠
-externalize,externalise	《他》(感情・考えなどを)外に表す / 《他》(費用・責任などを)外部に転嫁する / 《他》 外在化する
+externalize,externalise	《他》(感情・考えなどを)外に表す / 《他》(費用・責任などを)外部に転嫁する / 《他》外在化する
 extinct	《形》(生物・民族などが)絶滅した;(慣習などが)滅びてしまった / 《形》(火山などが)活動をやめた / 《形》(火が)消えた,燃えていない
 extinction	《U》《C》消滅(絶滅)すること,(火などが)消えること;(…を)消滅(絶滅)させること,(火などが)消すこと《+『of』+『名』》
 extinguish	《他》〈火・光など〉を『消す』,〈燃えているもの〉の炎(火)を消す / 《他》〈希望・熱意など〉を失わせる

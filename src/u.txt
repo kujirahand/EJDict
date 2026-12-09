@@ -1,35 +1,35 @@
 U,u	《名》uraniumの化学記号 / 《形》上流の,上流階級にふさわしい / 《形》(映画が)児童観覧用の / 《C》英語アルファベットの第21字 / 《名》U字形[のもの];a U-tube U字管
 U-boat	《C》ドイツの潜水艦(第一次および第二次世界大戦中に活躍した)
 U-turn	《C》自動車の U ターン / 《名》《俗》(方針などの)180度転換;(急激な)方向転換,逆行
-U.	union / unit / university / upper
-U.S.,US	《固》United States 合衆国 / unserviceable
-U.S.S.	United States Senate(Senator) / 《名》United States Ship 米国船
-U.S.S.R.,USSR	《固》the Union of Soviet Socialist Republics(ソビエト社会主義共和国連邦,ロシア語ではСССРと略す)
-U/W,u/w	underwriter
-UAR,U.A.R.	United Arab Republic
-UFO,U.F.O.	《C》Unidentified Flying Object 未確認飛行物体,空飛ぶ円盤
-UK,U.K.	United Kingdom
-UMT	《U》universal military training 一般人軍事教練
-UN,U.N.	United Nations
-UNCTAD	《固》United Nations Conference of Trade and Development 国連貿易開発会議
-UNESCO	《固》ユネスコ,国際連合教育・科学・文化機構
-UNICEF	《固》ユニセフ,国際連合国際児童緊急基金(United Nations International Children's Emergency Fund)
-UNO	《固》United Nations Organization 国際連合[機構]
-UNRWA	《固》United Nations Relief and Works Agency 国連難民救済事業機関
-UPC	universal product code
-UPI	《固》United Press International UPI 通信社
-URL	《C》URL(インターネット上の情報の場所を示すアドレス;uniform resource locator)
-USA,U.S.A.	《固》《通例 the~》United States of America アメリカ合衆国 / 《固》United States Army 米国[常備]陸軍
-USAF,U.S.A.F.	《固》United States Air Force 米国空軍
-USCG	《固》United States Coast Guard 米国沿岸警備隊
-USDA	《固》United States Department of Agriculture 米国農務省
-USES	《固》United States Employment Service 全米雇用局
-USIA	《固》United States Information Agency 米国情報局
-USM	《固》United States Mail 米国郵便[制度]
-USMC	《固》United States Marine Corps 米国海兵隊
-USN	《固》United States Navy 米国海軍
-UT,Ut.	Utah
-UV	ultraviolet
+U.	《略》union / 《略》unit / 《略》university / 《略》upper
+U.S.,US	《略》《固》United States 合衆国 / 《略》unserviceable
+U.S.S.	《略》United States Senate(Senator) / 《略》《名》United States Ship 米国船
+U.S.S.R.,USSR	《略》《固》the Union of Soviet Socialist Republics(ソビエト社会主義共和国連邦,ロシア語ではСССРと略す)
+U/W,u/w	《略》underwriter
+UAR,U.A.R.	《略》United Arab Republic
+UFO,U.F.O.	《略》《C》Unidentified Flying Object 未確認飛行物体,空飛ぶ円盤
+UK,U.K.	《略》United Kingdom
+UMT	《略》《U》universal military training 一般人軍事教練
+UN,U.N.	《略》United Nations
+UNCTAD	《略》《固》United Nations Conference of Trade and Development 国連貿易開発会議
+UNESCO	《略》《固》ユネスコ,国際連合教育・科学・文化機構
+UNICEF	《略》《固》ユニセフ,国際連合国際児童緊急基金(United Nations International Children's Emergency Fund)
+UNO	《略》《固》United Nations Organization 国際連合[機構]
+UNRWA	《略》《固》United Nations Relief and Works Agency 国連難民救済事業機関
+UPC	《略》universal product code
+UPI	《略》《固》United Press International UPI 通信社
+URL	《略》《C》URL(インターネット上の情報の場所を示すアドレス;uniform resource locator)
+USA,U.S.A.	《略》《固》《通例 the~》United States of America アメリカ合衆国 / 《略》《固》United States Army 米国[常備]陸軍
+USAF,U.S.A.F.	《略》《固》United States Air Force 米国空軍
+USCG	《略》《固》United States Coast Guard 米国沿岸警備隊
+USDA	《略》《固》United States Department of Agriculture 米国農務省
+USES	《略》《固》United States Employment Service 全米雇用局
+USIA	《略》《固》United States Information Agency 米国情報局
+USM	《略》《固》United States Mail 米国郵便[制度]
+USMC	《略》《固》United States Marine Corps 米国海兵隊
+USN	《略》《固》United States Navy 米国海軍
+UT,Ut.	《略》Utah
+UV	《略》ultraviolet
 Uganda	《固》ウガンダ(アフリカ東部の独立国;首都 Kampala)
 Ukraine	《固》ウクライナ(旧ソ連南西部の共和国;豊かな農産地で首都は Kiev)
 Ukrainian	《C》ウクライナ人 / 《U》ウクライナ語 / 《形》ウクライナの,ウクライナ人(語)の
@@ -44,7 +44,7 @@ United Arab Republic	《固》アラブ連合共和国(現在のエジプトア�
 United Kingdom	《固》『イギリス連合王国』(英本国のこと;大ブリテンと北アイルランドとの連合王国;公式名は the United Kingdom of Great Britain and Northern Ireland;《略》UK)
 United Nations	《固》『国際連合』(1945年 San Francisco において世界50か国の共同署名により発足した国際的連盟で,かつての国際連盟(the League of Nations)に代わる新たな機関;本部は New York 市にある;《略》UN,U.N.)
 United States,United States of America	《固》『アメリカ合衆国』,米国
-Univ.	University
+Univ.	《略》University
 Upper House	《名》上院(《英》the House of Lords,《米》the Senate の別名)
 Upper Volta	《固》オートボルタ (アフリカ西部の共和国Burkina Fasoの旧名)
 Ural Mountains	《固》ウラル山脈(ヨーロッパとアジアの自然境界をなす)
@@ -56,8 +56,8 @@ Uruguay	《固》ウルグアイ(南米南東部の共和国;首都は Montevide
 Utah	《固》ユタ州(米国西部の州;州都はSalt Lake City;《略》『UT』,『Ut.』:モルモン教徒が多いので有名)・北米インディアン,ユテ族の言葉「山の住民」の意
 Utopia	《固》ユートピア(Sir Thomas More の作 Utopia に説かれた理想郷) / 《C》《しばしば u-》理想郷
 Utopian	《形》理想郷(国)の;《u-》空想的な,夢物語のような / 《C》理想郷の住民,空想的社会改良家
-u.c.	《名》upper case(活字の)大文字
-u.s.	《副》上述の箇所に,前記の場所に / 《副》上記のように,上述のごとく
+u.c.	《略》《名》upper case(活字の)大文字
+u.s.	《略》《副》上述の箇所に,前記の場所に / 《略》《副》上記のように,上述のごとく
 ubiquitous	《形》《文》同時にいたる所に存在する,偏在する
 ubiquity	《U》同時にいたる所に存在すること,偏在
 udder	《C》(雌牛・ヤギなどの)乳房
@@ -79,7 +79,7 @@ ulcerous	《形》潰瘍性の / 《形》潰瘍になった(ulcerated)
 ullage	《名》(たる・びんなどで液体の蒸発・漏出などによる)不足量,目減り量
 ulna	《C》(人の腕,動物の前肢の)尺骨
 ulster	《C》アルスターコート(ベルト付きのゆったりした防寒用長コート)
-ult	ultimate / ultimately / (また ulto)ultimo
+ult	《略》ultimate / 《略》ultimately / (また ulto)ultimo
 ulterior	《形》《話》(動機・目的などが)表面に出ない,隠れた(hidden) / 《形》向こうの,かなたの
 ultimata	《名》ultimatumの複数形
 ultimate	《形》『最後の』,最後の,究極の / 《形》『最大限の』,極限の / 《形》根本的な / 《形》最も遠い / 《C》《U》最終(究極,最高)のもの
@@ -554,7 +554,7 @@ unite	《他》…を『結合させる』,一つにする / 《他》(結婚に
 united	《形》一致協力した,協調の / 《形》共同した,提携した,団結した / 《形》連合した,合併した
 unitize,unitise	《他》…を一つ[の単位]にまとめる,単一体(統一体)にする
 unity	《U》『単一性,統一性』;《C》単一体,統一体 / 《C》《U》(古典劇構成での)一致 / 《U》(…との)『協調』,調和《+with+名》
-univ.	universal / university
+univ.	《略》universal / 《略》university
 univalent	《形》(化学で)一価の
 univalve	《C》単殻軟体動物(カタツムリなど) / 《形》単殻の
 universal	《形》『すべての人々の』,万人共通の;全世界の / 《形》普遍的な,一般的な,全般的な
@@ -943,7 +943,7 @@ useless	《形》『無益な』,むだな / 《形》『役に立たない』,�
 user	《C》使用者,消費者 / 《U》財産権[の使用]
 usher	《C》(教会・劇場などの)『案内人』;《おもに英》(法廷などの)門衛 / 《C》《米》(結婚式の)先導役 / 《他》(…へ)…を案内する《+名+to(into, in)+名》
 usherette	《C》(教会・劇場などの)女子案内係(役)
-usu.	usual / usually
+usu.	《略》usual / 《略》usually
 usual	《形》『いつもの』,通例の,おきまりの
 usually	《副》『普通は』,通例,通常,いつもは
 usurer	《C》高利貸し
@@ -968,5 +968,5 @@ utterly	《副》『全く』,すっかり,完全に(completely)
 uttermost	《形》最も遠く離れた,最もはずれの / 《形》最大限の,極度の / 《U》最大限度,極限
 uvula	《C》口蓋(こうがい)垂,のどびこ
 uvular	《形》口蓋垂の(に関する),口蓋垂音の / 《C》口蓋垂音
-ux.	(法律で)wife [ラテン語 uxor より]
+ux.	《略》(法律で)wife [ラテン語 uxor より]
 uxorious	《形》奥さん孝行の,妻に甘すぎる

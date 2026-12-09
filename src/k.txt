@@ -1,22 +1,22 @@
 K,k	Kelvin / Kindergarten / (チェスの)King / 《名》kalium(ラテン語)(=potassium)の化学記号 / 《C》英語アルファベットの第11字 / 《C》《K》K字形のもの
 K-ration	《C》野戦食糧の一種
-K.	King[s] / Knight
-K.C.	Kansas City / King's Counsel / Knights of Columbus
-K.J.V.	《固》King James Version欽定訳聖書
-K.K.K.,KKK	Ku Klux Klan
-K.P.H.,KPH,k.p.h.,kph	kilometers per hour
-KD	《形》knockdown 底値の
-KGB	《固》Komitat Gosudarstvennoy Bezopasnosti旧ソ連国家保安委員会
-KIA	《形》killed in action戦死
-KO,KO.,k.o.	《他》…をノックアウトする / knockout
-KP,K.P.	kitchen police
-KS	Kansas
+K.	《略》King[s] / 《略》Knight
+K.C.	《略》Kansas City / 《略》King's Counsel / 《略》Knights of Columbus
+K.J.V.	《略》《固》King James Version欽定訳聖書
+K.K.K.,KKK	《略》Ku Klux Klan
+K.P.H.,KPH,k.p.h.,kph	《略》kilometers per hour
+KD	《略》《形》knockdown 底値の
+KGB	《略》《固》Komitat Gosudarstvennoy Bezopasnosti旧ソ連国家保安委員会
+KIA	《略》《形》killed in action戦死
+KO,KO.,k.o.	《略》《他》…をノックアウトする / 《略》knockout
+KP,K.P.	《略》kitchen police
+KS	《略》Kansas
 Kaaba	《固》《the ~》カーバ神殿(メッカにあるイスラム教徒の霊所)
 Kabul	《固》カブール(アフガニスタン共和国の首都)
 Kaddish	《U》《C》(ユダヤ教で日に3度の礼拝のたびごとに唱える)祈祷(きとう) / 《名》(会葬者の唱えるユダヤ教の)頌歌(しょうか)
 Kaiser	《C》旧ドイツ皇帝(1871‐1918) / 《C》旧オーストリア皇帝(1804‐1918) / 《C》神聖ローマ皇帝(962‐1806)
-Kan.	Kansas.
-Kans.	Kansas
+Kan.	《略》Kansas.
+Kans.	《略》Kansas
 Kansas	《固》カンザス州(米国中部の州;州都はTopeka;《略》『Kan.,Kans.,KS』)
 Kansas City	《固》カンザス市 / 《固》米国Missouri州西部の都市 / 《固》米国Kansas州北東部の都市
 Kant	《固》カント(『Immanuel~』;1724‐1804;ドイツの哲学者)
@@ -28,7 +28,7 @@ Keller	《固》ケラー(『Helen Adams~』;1880‐1968;目・耳・口の三�
 Kelt	=Celt
 Keltic	=Celtic
 Kelvin	《形》ケルビン(絶対)温度目盛りの(《略》K)
-Ken.	Kentucky
+Ken.	《略》Kentucky
 Kennedy	《固》ケネディー(『John Fitzgerald~』;1917‐63;米国第35代大統領(1961‐63);Dallasで暗殺される)
 Kentucky	《固》ケンタッキー州(米国中部の州で州都はFrankfort;《略》『Ken.,Ky.,Ky』)
 Kentucky bluegrass	《U》《C》ナガハグサ(ミシシッピー川流域に多い牧草)
@@ -44,12 +44,12 @@ King's Counsel	《C》(英国の)王室弁護士,勅選弁護士(《略》『K.C
 King's English	《U》(英国の)標準英語
 Kings	《固》列王紀(旧約聖書の一書)
 Kitty	《名》《話》(ある目的のための)共同積立金 / 《名》(カードゲームで)総賭け金,積み金
-Kl.,Kl	kiloliter[s]
+Kl.,Kl	《略》kiloliter[s]
 Klan	=Ku Klux Klan / 《C》その支部
 Kleenex	《U》《C》クリネックス(tissue paperの一種の商標名)
-Kn	knots
+Kn	《略》knots
 Knickerbockers	《C》オランダ系ニューヨーク人 / 《C》ニューヨークの住人
-Knt.	Knight
+Knt.	《略》Knight
 Knuckleduster	=brass knuckles
 Koran	《固》コーラン(イスラム教の経典)
 Korea	《固》『朝鮮』(現在はthe Republic of Korea大韓民国(南朝鮮)とthe Democratic People's Republic of Korea朝鮮民主主義人民共和国(北朝鮮)に分かれている)
@@ -62,9 +62,9 @@ Ku Klux Klan	《固》(the ~) (単複両扱い)クークラックスクラン(�
 Kuala Lumpur	《固》クアラルンプール(マレーシアの首都)
 Kuomintang	《固》[中国]国民党
 Kuwait	《固》クウェート(アラビア北東部のイスラム教国;その首都)
-Ky.,KY	Kentucky
+Ky.,KY	《略》Kentucky
 Kyiv	《固》キーウ,キエフ(ウクライナの首都)
-k.	karat / kilogram[s] / (チェスの)king / kitchen
+k.	《略》karat / 《略》kilogram[s] / 《略》(チェスの)king / 《略》kitchen
 kHz	kilohertz
 kabob	=kebab
 kaffeeklatsch	《C》コーヒーパーティー
@@ -77,7 +77,7 @@ kalends	=calends
 kalium	=potassium
 kamaaina	《C》ハワイ住民,ハワイに長期滞在する人
 kangaroo	《C》カンガルー
-kangaroo court	《名》私的制裁,つるし上げ / 《C》《正規の法的手続きをとらない》 不正規法廷, いんちき法廷[裁判], つるしあげ;《よそ者・新入りなどに対する》 でっちあげ裁判; 不正規法廷による審判[刑罰] / 《C》人民裁判、不正規な裁判、吊るし上げ、いかさま裁判、不正規法廷による審判
+kangaroo court	《名》私的制裁,つるし上げ / 《C》《正規の法的手続きをとらない》不正規法廷, いんちき法廷[裁判], つるしあげ;《よそ者・新入りなどに対する》 でっちあげ裁判; 不正規法廷による審判[刑罰] / 《C》人民裁判、不正規な裁判、吊るし上げ、いかさま裁判、不正規法廷による審判
 kaolin,kaoline	《U》カオリン,高陵土,白陶土(陶器や薬の原料)
 kapok	《U》カポック,パンヤ,絹綿(クッション・まくらの詰め物にする)
 kappa	《C》カッパ(ギリシア語アルファベットの第10字Κ,κ;英語の『K,k』に相当)
@@ -92,8 +92,8 @@ katydid	《C》キリギリス科の昆虫の一種(米国産)
 kayak	《C》カヤック(エスキモー人の用いる皮張りのカヌー;これに似たスポーツ用の小舟)
 kayo	《C》《U》ノックアウト(knockout) / 《他》(ボクシングで)…をノックアウトする
 kazoo	《C》カズー笛(薄い膜の振動で音が出るおもちゃの笛)
-kc	kilocycle[s]
-kc/s	kilocycles per second
+kc	《略》kilocycle[s]
+kc/s	《略》kilocycles per second
 kebab,kebob	《名》ケバブ(野菜と共に串ざしにした焼き肉)
 kedge	《他》〈船〉を錨(いかり)綱をたぐって動かす / 《自》〈船が〉錨綱のたぐりで動く / 《C》(船を移動させる)小錨
 keel	《C》(船などの)竜骨,キール
@@ -144,7 +144,7 @@ keypunch	《C》キーパンチ(コンピューターに入れるカードに穴
 keypuncher	《C》キーパンチャー
 keystone	《C》(アーチの頂上の)かなめ石,くさび石 / 《名》(…の)かなめ,根本原理《+『of』+『名』》
 keyword	《C》キーワード(意味の解釈,暗号文の解明などの際にかぎとなる主要な語)
-kg.,kg	kilogram[s]
+kg.,kg	《略》kilogram[s]
 khaki	《形》カーキ色の / 《U》カーキ色 / 《U》カーキ色の服地;《複数扱い》カーキ色の軍服
 khalif	=caliph
 khalifate	=califate
@@ -161,7 +161,7 @@ kicker	《C》ける人;(ボールの)けり手,キッカー;ける癖のある�
 kickoff	《C》《U》(フットボールで)キックオフ / 《名》《話》始め,開始
 kickshaw	《C》見かけ倒しのもの / 《C》《古》珍味,凝った(変わった)料理
 kickstand	《C》キックスタンド(自転車・オートバイなどを倒れないよう支える装置)
-kid	《C》『子ヤギ』 / 《U》子ヤギの皮,キッド / 《名》《おもに米話》《複数形で》子供(child),若者 / 《形》子ヤギの皮製の / 《形》《米俗》若い,年下の / 《他》《話》〈他〉〈人〉をからかう;〈人〉をだます / 《自》人をからかう
+kid	《C》『子ヤギ』 / 《U》子ヤギの皮,キッド / 《名》《おもに米話》《複数形で》子供(child),若者 / 《形》子ヤギの皮製の / 《形》《米》《俗》若い,年下の / 《他》《話》〈他〉〈人〉をからかう;〈人〉をだます / 《自》人をからかう
 kid gloves	《名》《複数形》キッドの手袋;やさしい(ていねいな)扱い
 kid-glove	《形》キッド革製の手袋をした / 《形》(やり方などが)いんぎんすぎる,なまぬるい / 《形》(みかんの皮が)むきやすい
 kidder	《C》だます人;からかう人
@@ -176,7 +176,7 @@ kidney-shaped	《形》腎臓の形をした
 kidskin	《U》子ヤギの皮(kid)
 kidvid	《名》子供向きテレビ番組, 子供向けビデオ
 kieselguhr	《U》珪藻(けいそう)土(diatomite)
-kike	《C》(極めて侮蔑的で差別的な表現でユダヤ人を指すが使用を避けるべき)
+kike	《C》《差別表現》(極めて侮蔑的で差別的な表現でユダヤ人を指すが使用を避けるべき)
 kill	《他》〈人・動物〉を『殺す』,死亡させる / 《他》〈植物〉を枯らす / 《他》…をだめにする,失わせる / 《他》《話》…をひどく痛ませる(疲れさせる,不快にさせる) / 《他》〈時間〉をつぶす / 《他》〈記事など〉を没にする,握りつぶす / 《自》人殺しをする / 《U》《C》殺すこと;(特に狩猟の)獲物をしとめること / 《名》(猟の)獲物
 killer	《C》殺人者;屠殺(とさつ)者;殺し屋
 killer whale	《C》サカマタ,シャチ(イルカの一種;鯨を襲って食べることもある)
@@ -195,7 +195,7 @@ kilowatt-hour	《名》キロワット時(1時間1キロワットの電力;《�
 kilt	《C》キルト(スコットランドの高地人や軍人のはく男子用スカート)
 kilted regiment	《C》(英軍隊の)スコットランド高地人連隊[kiltを制服の一部として着用するところから]
 kilter	《U》好調,健全
-kin	《名》《古・話》《複数扱い》親族,親類 / 《U》(…との)親類関係《+『to』+『名』》 / 《形》(…にとって)親類で,血族で;(…の)同類で《+『to』+『名』》
+kin	《名》《古》《話》《複数扱い》親族,親類 / 《U》(…との)親類関係《+『to』+『名』》 / 《形》(…にとって)親類で,血族で;(…の)同類で《+『to』+『名』》
 kind	《形》『親切な』,『優しい』,思いやりのある / 《C》(…の)『種類』,部類(sort)《+『of』+『名』》
 kindergarten	《C》幼稚園
 kindergartner,kindergartener	《C》幼稚園児 / 《C》《おもに英》幼稚園の保母
@@ -271,7 +271,7 @@ klaxon	《名》クラクション(自動車の警笛)[の音]
 kleptomania	《U》盗癖
 kleptomaniac	《C》盗癖のある人
 klieg light	《C》撮影用のアーク灯
-km.	(また『km』)kilometer[s]
+km.	《略》(また『km』)kilometer[s]
 knack	《名》(…の)こつ,腕前,手際《+『for』(『of, in』)+『名』(do『ing』)》
 knacker	《C》廃馬屠殺(とさつ)業者 / 《C》廃船(廃屋)解体業者
 knackered	《形》くたびれ果てた
@@ -293,7 +293,7 @@ knell	《C》《U》葬式の鐘;その音 / 《C》(死や物事の不成功の
 knelt	《自》kneelの過去・過去分詞
 knew	《他》knowの過去形
 knickerbockers	《C》ニッカーズボン(ひざの下でくる緩い半ズボン)
-knickers	《おもに米》=knickerbockers / 《C》《英話》ブルーマー型の女性用下着 / 《間》(立腹を表して)ちぇっ
+knickers	《おもに米》=knickerbockers / 《C》《英》《話》ブルーマー型の女性用下着 / 《間》(立腹を表して)ちぇっ
 knickknack	《C》小間物,室内装飾品,服飾品
 knife	《C》『ナイフ』,小刀;包丁;短刀 / 《C》(機械などの)刃 / 《他》…をナイフ(短刀)で切る(刺す) / 《自》(ナイフで)切るように進む
 knife-edge	《C》ナイフの刃 / 《C》やせ尾根 / 《形》(ドレス・ズボンのひだが)ぴんとついた
@@ -314,7 +314,7 @@ knob	《C》(幹などの)『節』,こぶ / 《C》(戸・引き出しなどの
 knobbly	=knobby
 knobby	《形》節くれだった,でこぼこの
 knobkerrie	《C》投げ棒(先端にこぶのついたこん棒;南アフリカ黒人の武器)
-knock	《他》(音がするくらい強く)…を『たたく』,『打つ』,なぐる / 《他》(…に)〈体・体の一部〉を『ぶつける』《+『名』+『against』(『on』)+『名』》 / 《他》《副詞[句]を伴って》…を打って(ある状態などに)する / 《他》〈穴など〉を打ってあける / 《他》《俗》…をけなす,こきおろす / 《他》《英俗》…をびっくりさせる,にショックを与える / 《自》(…を)コツコツとたたく《+『on』(『at』)+『名』》 / 《自》(…に)ぶつかる,衝突する《+『against』(『into』)+『名』》 / 《自》(故障などで)〈エンジンなどが〉ガタガタいう,ノッキングを起こす / 《C》《U》(…を)『打つこと』,(…に対する)一打(撃)《+『on』+『名』》 / 《C》《U》(…を)ノックすること(音)《+『on』(『at』)+『名』》 / 《U》《C》(エンジンの)ノック,ノッキング / 《名》《話》不運;悪評
+knock	《他》(音がするくらい強く)…を『たたく』,『打つ』,なぐる / 《他》(…に)〈体・体の一部〉を『ぶつける』《+『名』+『against』(『on』)+『名』》 / 《他》《副詞[句]を伴って》…を打って(ある状態などに)する / 《他》〈穴など〉を打ってあける / 《他》《俗》…をけなす,こきおろす / 《他》《英》《俗》…をびっくりさせる,にショックを与える / 《自》(…を)コツコツとたたく《+『on』(『at』)+『名』》 / 《自》(…に)ぶつかる,衝突する《+『against』(『into』)+『名』》 / 《自》(故障などで)〈エンジンなどが〉ガタガタいう,ノッキングを起こす / 《C》《U》(…を)『打つこと』,(…に対する)一打(撃)《+『on』+『名』》 / 《C》《U》(…を)ノックすること(音)《+『on』(『at』)+『名』》 / 《U》《C》(エンジンの)ノック,ノッキング / 《名》《話》不運;悪評
 knock up	《他》妊娠させる・はらませる / 《他》打ち上げる、突き上げる、払い上げる / 《動》ドアをたたいて(寝ている人を)起こす、戸別訪問をする / 《自》ボールを乱打する、練習の打ち合いをする / 《他》痛めつける、攻撃する、疲れさせる、ヘトヘトにする / 《自》くたくたに疲れる、ヘトヘトになる、病気になる / 《他》大急ぎで作る、雑に作る、間に合わせに組み立てる / 《他》得点する、点を稼ぐ、~の票を獲得しようとする / 《他》傷つける、損害を与える、痛める、ぶっ壊す / 《自》衝突する / 《他》薬を注射する
 knock-knee	《U》(足の)わん曲 / 《C》《複数形で》X脚,内わに足
 knock-kneed	《形》内またの
@@ -361,13 +361,13 @@ kosher	《形》(食物,特に肉がユダヤ人のおきてに従って)適法�
 kotow	=kowtow
 kowtow	《U》《C》叩頭(こうとう)(昔の中国の礼;ひれ伏して額を地面につける) / 《自》(…に)叩頭の礼をする《+『to』+『名』》 / 《自》(…に)ぺこぺこする《+『to』+『名』》
 kraal	《C》(垣を巡らした)南アフリカ原住民の村 / 《C》(南アフリカで,牛・羊などを飼うために)囲ってある場所
-kraut	=sauerkraut / 《C》(軽蔑して)ドイツ人
+kraut	=sauerkraut / 《C》《差別表現》(軽蔑して)ドイツ人
 kris	《C》クリース(刃身が波形の短剣でマレー人などが武器として用いる)
 krishna	《固》クリシュナ神(ヒンズー教の神;Vishnu神の化身)
 krona	《C》(複‐nor)クローナ(スウェーデンの貨幣単位) / 《C》(複‐nur)クローナ(アイスランドの貨幣単位)
 krone	《C》クローネ(デンマーク・ノルウェーの貨幣単位)
 krypton	《U》クリプトン(希ガス元素;高性能電球の製造用;化学記号『Kr』)
-kt.	karat
+kt.	《略》karat
 kuchen	《名》クーヘン(フルーツ入りのドイツ風のコーヒーケーキ)
 kudos	《U》栄光;名声
 kudzu	《U》《C》クズ(葛)(マメ科の多年草・牛馬の飼料)
@@ -377,8 +377,8 @@ kumquat	《C》キンカン[の実]
 kung-fu	《U》古代中国の護身術としての拳法(けんぽう)
 kurus	《C》クルシュ(トルコ貨幣;liraの1/100)
 kvass	《U》クワス(東欧・ロシア産のライ麦ビール)
-kw,KW	kilowatt
+kw,KW	《略》kilowatt
 kwacha	《C》クワーチャー(ザンビアの貨幣単位)
 kwela	《U》クェイラ(南アフリカ黒人の踊りの音楽)
-kwh,kwhr,KWh,K.W.H.	kilowatt-hour
+kwh,kwhr,KWh,K.W.H.	《略》kilowatt-hour
 kyrie eleison	《U》キリスト教の礼拝文句の一部(カトリックや正教会、聖公会などの典礼で使われる)キリエ・エレイソン(ギリシャ語で「主よ、憐れみたまえ」の意味)

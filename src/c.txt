@@ -1,56 +1,56 @@
 C of E	《固》Church of England英国国教会
 C,c	《U》carbonの化学記号 / 《C》英語アルファベットの第3字 / 《U》(音階の)ハ音,ハ調 / 《U》(ローマ数字の)100 / 《C》《米》(学校の成績の)C
-C.	《名》Cape (「岬」または「(地名)ケープ」) / 《U》《C》Catholic (カトリック) / 《名》Celsius (摂氏) / 《名》Centigrade (摂氏) / 《名》《形》Conservative (保守党,保守的な)
+C.	《略》《名》Cape (「岬」または「(地名)ケープ」) / 《略》《U》《C》Catholic (カトリック) / 《略》《名》Celsius (摂氏) / 《略》《名》Centigrade (摂氏) / 《略》《名》《形》Conservative (保守党,保守的な)
 C. and W.	《U》country and western ウエスタン音楽
 C. of C.	《C》Chamber of Commerce 商業会議所
 C. of S.	《C》Chief of Staff 参謀長
-C.A.	《C》chartered accountant 公認会計士 / 《C》chief accountant 会計主任 / 《名》chronological age 生活年齢
-C.B.W.	《U》chemical and biological warfare 生物化学戦
-C.E.	《C》Chemical Engineer 化学技師 / 《C》Civil Engineer 土木技師 / 《名》Corps of Engineers 工兵隊
-C.F.I.	《U》(またc.f.i.)cost, freight, and insurance 運賃・保険料込み値段
-C.G.	Coast Guard / Commanding General / Consul General
-C.O.D.,c.o.d.	《U》cash on delivery,《米》collect on delivery代金引き替え払い
-C.O.S.	《U》cash on shipment 船積み払い / Chief of Staff
-C.P.	Command Post / Common Prayer / Communist Party
-C.P.A.	《C》Certified Public Accountant 公認会計士
-C.S.	《C》Chief of Staff 参謀長 / Christian Science / Christian Scientist / 《U》《C》Civil Service 公務員
-C.S.A.	《固》Confederate States of America 南部連合国(1860年に米合衆国から脱退した南部11州が作った国)
-C.T.	《U》Central Time アメリカ中部の標準時刻
+C.A.	《略》《C》chartered accountant 公認会計士 / 《略》《C》chief accountant 会計主任 / 《略》《名》chronological age 生活年齢
+C.B.W.	《略》《U》chemical and biological warfare 生物化学戦
+C.E.	《略》《C》Chemical Engineer 化学技師 / 《略》《C》Civil Engineer 土木技師 / 《略》《名》Corps of Engineers 工兵隊
+C.F.I.	《略》《U》(またc.f.i.)cost, freight, and insurance 運賃・保険料込み値段
+C.G.	《略》Coast Guard / 《略》Commanding General / 《略》Consul General
+C.O.D.,c.o.d.	《略》《U》cash on delivery,《米》collect on delivery代金引き替え払い
+C.O.S.	《略》《U》cash on shipment 船積み払い / 《略》Chief of Staff
+C.P.	《略》Command Post / 《略》Common Prayer / 《略》Communist Party
+C.P.A.	《略》《C》Certified Public Accountant 公認会計士
+C.S.	《略》《C》Chief of Staff 参謀長 / 《略》Christian Science / 《略》Christian Scientist / 《略》《U》《C》Civil Service 公務員
+C.S.A.	《略》《固》Confederate States of America 南部連合国(1860年に米合衆国から脱退した南部11州が作った国)
+C.T.	《略》《U》Central Time アメリカ中部の標準時刻
 C.inC.,CinC	《C》Commander in Chief 最高司令官
-C/S	《U》cycles per second 毎秒回転数
-CA	《固》California カリフォルニア州
-CAB	《名》Civil Aeronautics Board民間航空委員会
-CAF	《U》cost and freight運賃込み値段
-CAP	《C》Civil Air Patrol民間航空巡視員
-CAT	《名》clear air turbulence晴天乱流
-CATV	《U》community antenna television 共同アンテナテレビ
-CB	citizens band / 《C》construction battalion 設営大隊
-CBC	《固》Canadian Broadcasting Corporation カナダ放送協会
-CCTV	《U》closed-circuit television クローズドサーキットテレビ
-CD	certificate of deposit / 《U》(また『C.D.』)Civil Defense民間防衛
-CEO	《C》chief executive officer (最高経営責任者),企業のトップに位置する人,最高執行官,会長,代表執行役
-CI	《固》Channel Islands 英仏海峡諸島
-CIA	《固》the Central Intelligence Agency of the United States 米国中央情報局
-CID	《固》Criminal Investigation Department [of Scotland Yard] ロンドン警視庁捜査課
-CIF.	《U》cost, insurance and freight 運賃保険料込み値段
+C/S	《略》《U》cycles per second 毎秒回転数
+CA	《略》《固》California カリフォルニア州
+CAB	《略》《名》Civil Aeronautics Board民間航空委員会
+CAF	《略》《U》cost and freight運賃込み値段
+CAP	《略》《C》Civil Air Patrol民間航空巡視員
+CAT	《略》《名》clear air turbulence晴天乱流
+CATV	《略》《U》community antenna television 共同アンテナテレビ
+CB	《略》citizens band / 《略》《C》construction battalion 設営大隊
+CBC	《略》《固》Canadian Broadcasting Corporation カナダ放送協会
+CCTV	《略》《U》closed-circuit television クローズドサーキットテレビ
+CD	《略》certificate of deposit / 《略》《U》(また『C.D.』)Civil Defense民間防衛
+CEO	《略》《C》chief executive officer (最高経営責任者),企業のトップに位置する人,最高執行官,会長,代表執行役
+CI	《略》《固》Channel Islands 英仏海峡諸島
+CIA	《略》《固》the Central Intelligence Agency of the United States 米国中央情報局
+CID	《略》《固》Criminal Investigation Department [of Scotland Yard] ロンドン警視庁捜査課
+CIF.	《略》《U》cost, insurance and freight 運賃保険料込み値段
 CIO	《略》《C》Chief Information Officer (企業や組織の情報戦略・IT部門の最高責任者)
-CIP	《U》Cataloging in publication (図書館)出版前目録作成
-CJ	《C》Chief Justice 裁判長
-CO,C.O.	《固》Colorado コロラド州 / 《C》commanding officer 部隊長 / 《C》Commanding Officer(陸軍の)部隊長 / 《C》conscientious objector (軍隊での)良心的兵役拒否者
-COBOL	《U》コボル(事務用データ処理のためのプログラミング言語)
-COL	《U》cost of living 消費者物価
-CORE	《固》Congress of Racial Equality《米》人種平等会議
+CIP	《略》《U》Cataloging in publication (図書館)出版前目録作成
+CJ	《略》《C》Chief Justice 裁判長
+CO,C.O.	《略》《固》Colorado コロラド州 / 《略》《C》commanding officer 部隊長 / 《略》《C》Commanding Officer(陸軍の)部隊長 / 《略》《C》conscientious objector (軍隊での)良心的兵役拒否者
+COBOL	《略》《U》コボル(事務用データ処理のためのプログラミング言語)
+COL	《略》《U》cost of living 消費者物価
+CORE	《略》《固》Congress of Racial Equality《米》人種平等会議
 COVID-19	《U》新型コロナウイルス感染症
 CP	=Communist Party
-CPI,c.p.i.	《名》consumer price index 消費者物価指数
-CPO	《C》chief petty officer (米海軍)一等兵曹
-CQ	《名》charge of quarters (軍隊の)夜間当番 / 《名》アマチュア無線で相手を呼び出す通信合図
-CRC	《固》Civil Rights Commission 市民権擁護委員会
-CST,C.S.T.	《名》Central Standard Time 中央標準時
+CPI,c.p.i.	《略》《名》consumer price index 消費者物価指数
+CPO	《略》《C》chief petty officer (米海軍)一等兵曹
+CQ	《略》《名》charge of quarters (軍隊の)夜間当番 / 《略》《名》アマチュア無線で相手を呼び出す通信合図
+CRC	《略》《固》Civil Rights Commission 市民権擁護委員会
+CST,C.S.T.	《略》《名》Central Standard Time 中央標準時
 CT,Ct	《固》Connecticut コネチカット州
-CWO	《C》chief warrant officer (米軍の)上級准尉
-CYO	《固》Catholic Youth Organization カトリック青年会
-CZ,C.Z.	《固》Canal Zone パナマ運河地帯
+CWO	《略》《C》chief warrant officer (米軍の)上級准尉
+CYO	《略》《固》Catholic Youth Organization カトリック青年会
+CZ,C.Z.	《略》《固》Canal Zone パナマ運河地帯
 Ca	《名》Calciumの化学記号
 Cadette	《C》(12歳から14歳までの)ガールスカウトの団員
 Caesar	《固》シーザー,カエサル(『Gaius Julius』~;100?‐44B.C.;ローマの将軍・政治家) / 《C》(一般に)皇帝;専制君主,独裁者
@@ -58,10 +58,10 @@ Caesarean section	《C》帝王切開術
 Caesarism	《U》専制君主政治,独裁君主政治
 Cain	《固》カイン(AdamとEveの長男で弟のAbelを殺した聖書の中の人物)
 Cairo	《固》カイロ(Egyptの首都)
-Cal.	《固》California (カリフォルニア州) / 《名》calendar (カレンダー) / 《U》《C》calorie (カロリー) / call / 《固》calvary (カルバリ)
+Cal.	《略》《固》California (カリフォルニア州) / 《略》《名》calendar (カレンダー) / 《略》《U》《C》calorie (カロリー) / 《略》call / 《略》《固》calvary (カルバリ)
 Calais	《固》カレー(Dover海峡に臨むフランスの港市)
 Calcutta	《固》カルカッタ(インド東部の港市)
-Calif.	《固》California (カリフォルニア州)
+Calif.	《略》《固》California (カリフォルニア州)
 California	《固》『カリフォルニア州』(米国太平洋岸の州;州都Sacramento;《略》『Calif.,Cal.,CA』)
 California poppy	《C》花菱草(ケシ科の多年草;米国California州の州草)
 Californian	《形》カリフォルニアの / 《C》カリフォルニア州の住民
@@ -76,7 +76,7 @@ Camelot	《固》カメロット(アーサー王(King Arthur)の宮廷があっ�
 Camembert	《U》《C》カマンベールチーズ(柔らかな味のフランス製チーズ)
 Cameroon,Cameroun	《固》カメルーン(中央アフリカの西海岸にある共和国)
 Campfire Girls	《固》キャンプファイアーガールズ(7‐18歳の少女を対象とした健全な心身を養うための米国の団体)
-Can	Canada; Canadian
+Can	《略》Canada; Canadian
 Canaan	《固》カナンの地(Palestineの聖書名) / 《C》聖約の地,理想の地
 Canada	《固》『カナダ』(北米大陸の北部,英連邦独立国;首都は Ottawa)
 Canadian	《形》『カナダの;カナダ人の』 / 《C》『カナダ人』
@@ -100,7 +100,7 @@ Capricorn	《固》摩羯(まかつ)宮(天宮の12区分の第10宮) / 《固�
 Capuchin	《C》カプチン修道会士(ローマカトリック教会のフランシスコ会の一分派に属する修道士)
 Caracas	《固》カラカス(Venezuelaの首都)
 Carboniferous	《形》(地質時代の)石炭紀の / 《形》《carboniferous》石炭を生じる / 《固》石炭紀(系)
-Card.	Cardinal
+Card.	《略》Cardinal
 Carib	《C》カリブ人 / 《U》カリブ語 / 《形》カリブ人(語)の
 Caribbean	《C》(1人の)カリブ人 / 《the C-》=Caribbean Sea / 《名》カリブ海地域(カリブ海とその諸島) / 《形》カリブ海の;カリブ海地域の / 《形》カリブ人の,カリブ語の
 Caribbean Sea	《固》カリブ海(中南米・西インド島間の海)
@@ -117,7 +117,7 @@ Caspian Sea	《固》カスピ海,裏海
 Cassandra	《固》カッサンドラ(ギリシア神話のTroyの女予言者)
 Cassiopeia	《固》(星座の)カシオペア座
 Catawba	《C》カトーバブドウ(米国東部産のブドウの赤い変種) / 《U》カトーバぶどう酒(辛口白ぶどう酒)
-Cath.	Catholic
+Cath.	《略》Catholic
 Catherine wheel	《C》輪転花火
 Catholic	《形》[『ローマ』]『カトリック教会の』,旧教の / 《形》(東西教会分裂以前の)全キリスト教会の / 《形》《c-》《文》全般的な,普遍的な;(趣味・関心などが)片寄っていない / 《C》『旧教徒』,(特に)[ローマ]カトリック教徒
 Catholic Church	《固》[ローマ]カトリック教会
@@ -128,7 +128,7 @@ Caucasoid	《名》白人種(ヨーロッパ・北アフリカ・中近東・イ
 Caucasus	《固》(またCaucasus Mountains)《the~》コーカサス山脈 / 《固》コーカサス地方
 Cb	《名》columbiumの化学記号
 Cd	《名》cadmiumの化学記号
-Cdr.	(また『CDR』)Commander
+Cdr.	《略》(また『CDR』)Commander
 Ce	《名》ceriumの化学記号
 Celebes	《固》セレベス島(Sulawesi島の旧名で,インドネシア共和国に属す)
 Cellular	《形》細胞の,細胞質の,細胞状の / 《形》小室(小区画)のある / 《形》(生地など)目の透いている
@@ -150,14 +150,14 @@ Cesarean section	=Caesarean section
 Ceylon	《固》セイロン(インド南端の島;スリランカ(Sri Lanka)共和国)
 Ceylonese	《形》セイロン[島]の / 《名》セイロン島[人]
 Cf	《名》californiumの化学記号
-Ch.,ch.	chapter / church
+Ch.,ch.	《略》chapter / 《略》church
 Chablis	《U》《C》シャブリワイン(フランス産の辛口白ぶどう酒)
 Chad	《固》チャド(アフリカ中西部の共和国)
 Chairlift	《C》[チェア]リフト(スキーヤーを運ぶためにいすをつるしたケーブル)
-Chanc.	Chancellor / Chancery
+Chanc.	《略》Chancellor / 《略》Chancery
 Channel Islands	《固》チャンネル諸島(イギリス海峡にある英領の諸島)
 Chanukah	=Hanukkah
-Chap.,chap.	《名》chapter (章)
+Chap.,chap.	《略》《名》chapter (章)
 Charleston	《名》チャールストン(1920年代にはやった活発な踊り)
 Charon	《固》カロン(ギリシア神話の冥土(めいど)の川(Styx)の渡し守)
 Charybdis	《固》カリブディス(Sicily島沖のうず巻きを擬人化したギリシア神話の怪物)
@@ -172,7 +172,7 @@ Chief Executive	《C》最高経営責任者(CEO) / 《C》行政長官
 Chihuahua	《C》チワワ犬(小型の愛がん犬)
 Chile	《固》チリ(南米太平洋岸の共和国;首都はSantiago)
 Chilean	《形》チリの;チリ人の / 《C》チリ人
-Chin.	China / Chinese
+Chin.	《略》China / 《略》Chinese
 China	《固》『中国』(正式名『the People's Republic of China』中華人民共和国)
 Chinatown	《名》(サンフランシスコ・ニューヨークなどの)中国人街
 Chinese	《形》『中国の』;中国ふうの / 《形》『中国人の』 / 《形》『中国語の』 / 《C》『中国人』 / 《U》『中国語』
@@ -182,11 +182,11 @@ Chinese ink	《U》墨[汁]
 Chinese lantern	《C》ちょうちん
 Chinese mushroom	《名》シイタケ
 Chinese puzzle	《C》中国の難しい判じ物 / 《C》(一般に)難しいパズル,難問
-Chink	《C》《軽蔑して》中国人(差別的表現として使われる)
+Chink	《C》《差別表現》《軽蔑して》中国人(差別的表現として使われる)
 Chinook	《C》チヌーク(アメリカ北西海岸に吹く暖かい湿った風;またはロッキー山脈の東側に吹く暖かいそよ風)
 Chippendale	《名》(優雅な)チッペンデール風家具[18世紀英国の家具師の名より] / 《形》(家具が)チッペンデール様式の;優雅な
 Chopin	《固》ショパン(『Frederic François~』;1810?‐49;ポーランドの作曲家・ピアニスト)
-Chr.	Christ / Christian
+Chr.	《略》Christ / 《略》Christian
 Christ	《固》『イエスキリスト』 / 《間》おや,何だって(驚き,怒りを表す下品な語) / 《間》《no, yesの前において強意的に用いて》
 Christendom	《U》《古》全キリスト教国,キリスト教世界 / 《U》《集合的に》キリスト教徒
 Christian	《C》『キリスト者』(教徒) / 《C》《話》りっぱな人 / 《形》『キリストの』;『キリスト教の』,キリスト教徒の / 《形》キリスト(キリスト教)を信じる / 《形》キリスト教徒にふさわしい / 《形》《話》りっぱな
@@ -212,7 +212,7 @@ Christmas stocking	《C》クリスマスプレゼントを入れる靴下
 Christmas tree	《C》『クリスマスツリー』
 Christmastide	《U》クリスマス季節(12月24日から1月1日(New Year's Day)または1月6日(Epiphany)までの期間;この間学校は休み)
 Christmastime	=Christmastide
-Chron.	Chronicles
+Chron.	《略》Chronicles
 Church of Christ,Scientist	《固》Christian Science Churchの正式名
 Church of England	《固》英国国教会(国王を長とする英国の国教)
 Church of Jesus Christ of Latterday Saints	《固》Mormon Churchの正式名
@@ -225,12 +225,12 @@ Cinderella boy	《C》シンデレラボーイ(一躍認められた幸運児)
 Cl	《名》chlorineの化学記号
 Cleopatra	《固》クレオパトラ(69?‐30B.C.;古代エジプト最後の女王)
 Cleveland	《固》クリーブランド(米国Ohio州北東部の工業都市・港市)
-Cmdr.	commander
+Cmdr.	《略》commander
 Co	《名》cobaltの化学記号
-Co.,co.	Company / County
+Co.,co.	《略》Company / 《略》County
 Coca-Cola	《固》コカコーラ(商標名;略称Coke)
-Col.	colonel / Colorado
-Colo.	Colorado
+Col.	《略》colonel / 《略》Colorado
+Colo.	《略》Colorado
 Cologne	《固》ケルン(ライン川に臨む西ドイツの都市)
 Colombia	《固》コロンビア(南米北西部の共和国;首都はBogota)
 Colombo	《固》コロンボ(スリランカの首都)
@@ -240,35 +240,35 @@ Colt	《C》コルト社(アメリカの銃器メーカー)
 Columbia	《固》コロンビア(米国South Carolina州の州都) / 《固》《the ~》コロンビア川(カナダ南西部から米国北西部を流れて太平洋に注ぐ) / 《固》《文》アメリカ合衆国
 Columbus	《固》コロンブス(『Christopher ~』;1446?‐1506;イタリアの航海者;1492年にアメリカ大陸を発見) / 《固》コロンバス(Ohio州の州都)
 Columbus Day	《固》コロンブスの米大陸発見記念日(10月の第2月曜日;州により法定祝日)
-Com.	Commander / Commission / Commissioner / Committee / Commonwealth
+Com.	《略》Commander / 《略》Commission / 《略》Commissioner / 《略》Committee / 《略》Commonwealth
 Comanche	《C》コマンチ族[の人](テキサス州西部にいるアメリカインディアン) / 《U》コマンチ語
-Comdr.,comdr.	Commander
-Comdt.,comdt.	Commandant
+Comdr.,comdr.	《略》Commander
+Comdt.,comdt.	《略》Commandant
 Cominform	《固》コミンフォルム(1947年‐1956年の旧ソ連を含むヨーロッパ9か国の共産党の国際機関;Communist Information Bureauの略)
 Comintern	《固》コミンテルン(1919年‐1943年の共産党国際同盟;the Third International; Communist Internationalの略)
 Common Market	《固》ヨーロッパ共同市場(公式名はEuropean Economic Community,《略》『EEC』)
 Communist Party	《名》共産党
-Comr.	Commissioner
-Con.	Consul
+Comr.	《略》Commissioner
+Con.	《略》Consul
 Concord	《名》コンコード / 《固》米国Massachusetts州東部の町で独立戦争の古戦場 / 《固》米国New Hampshire州の州都
 Conestoga wagon	《C》幅広い車輪の幌馬車;西部移住の際北米で用いられた
 Coney Island	《固》コニーアイランド(New York市南端の海水浴場・歓楽地)
-Confed.	Confederate
+Confed.	《略》Confederate
 Confederate States of America	《固》南部連盟(南北戦争当時,合衆国から脱退した南部11州の連盟)
 Confucian	《形》孔子の;儒教の / 《C》儒者
 Confucianism	《U》儒教
 Confucius	《固》孔子(中国の儒学の開祖;551?‐479?B.C.)
-Cong.	Congregational / Congress / Congressional
+Cong.	《略》Congregational / 《略》Congress / 《略》Congressional
 Congo	《固》コンゴ川(中部アフリカを流れ大西洋に注ぐ世界第2の大河) / 《固》コンゴ(アフリカ中部にある二つの共和国);コンゴ共和国(1960年フランスから独立;首都Brazzaville);コンゴ民主共和国(1960年ベルギーから独立,Zaire共和国の旧称,首都Kinshasa)
 Congregationalism	《U》組合教会主義(各教会が自治運営されるべきだという主義)
 Congregationalist	《C》組合教会主義者 / 《形》組合教会主義の
 Congressional district	《C》(小選挙区制の)下院議員選挙区
-Conn.	Connecticut
+Conn.	《略》Connecticut
 Connecticut	《固》コネチカット州(米国北東部の州;州都はHartford;《略》Conn.,CT,Ct.)
 Conrail	《固》コンレイル(1976年に設けられたアメリカの鉄道公社の鉄道網;the Consolidated Rail Corporationの短縮形)
-Cons.	Constable / Consul
+Cons.	《略》Constable / 《略》Consul
 Conservative and Unionist Party	《固》(英国の)保守党
-Const.	Constable / Constitution
+Const.	《略》Constable / 《略》Constitution
 Constantinople	《固》コンスタンティノープル(イスタンブールの旧名)
 Continental Congress	《固》大陸会議(1789年まで存続したアメリカ独立戦争中およびその直後のアメリカ議会)
 Continental drift	《U》大陸移動説(大陸が南球の表面をゆっくり移動するという説)
@@ -279,7 +279,7 @@ Copernicus	《固》コペルニクス(『Nikolaus』Copernicus;1473‐1543;地�
 Copt	《C》コプト人(古エジプト人の子孫) / 《C》コプト教徒(Coptic Churchの信者)
 Coptic	《形》コプト教会の,コプト語の
 Coptic Church	《固》コプト教会(エジプトおよびもとエチオピアのキリスト教派)
-Cor.	Coroner
+Cor.	《略》Coroner
 Corinth	《固》コリント(古代ギリシアの都市)
 Corinthian	《形》コリントの,コリント人のような / 《形》(建築様式で)コリント式の / 《C》コリント人 / 《固》《複数形で》《単数扱い》(新約聖書の)「コリント人への手紙」
 Cornish	《形》コーンウォール地方の;コーンウォール語の
@@ -314,18 +314,18 @@ Czech	《U》《C》チェコ人;《U》チェコ語 / 《形》チェコ人の,
 Czechoslovak	《C》チェコスロバキア人 / 《形》チェコスロバキア[人]の
 Czechoslovakia	《固》チェコスロバキア(ヨーロッパ中部の国;首都Prague)
 Czechoslovakian	《形》チェコスロバキアの / 《形》チェコスロバキア人の / 《C》チェコスロバキア人
-c.	cent,cents / circa / centimeter / cubic / century / copyright / chapter
+c.	《略》cent,cents / 《略》circa / 《略》centimeter / 《略》cubic / 《略》century / 《略》copyright / 《略》chapter
 c.c.,cc.,cc	《名》cubic centimeter[s]立方センチメートル
-c.d.	《名》cash discount現金割引
-c.g.	《名》center of gravity重心
-c.l.	carload / civil law / common law
-c.p.	candlepower / chemically pure
-c.s.	capital stock / civil service
-c.w.o.	《名》cash with order 現金払い注文
+c.d.	《略》《名》cash discount現金割引
+c.g.	《略》《名》center of gravity重心
+c.l.	《略》carload / 《略》civil law / 《略》common law
+c.p.	《略》candlepower / 《略》chemically pure
+c.s.	《略》capital stock / 《略》civil service
+c.w.o.	《略》《名》cash with order 現金払い注文
 c/f	《名》carried forward(簿記で)繰越し
 c/o,c.o.	《前》[in] care of …『気付』,…方
-ca	circa
-ca.	circa
+ca	《略》circa
+ca.	《略》circa
 cab	《C》《おもに米》タクシー(=taxicab) / 《C》昔のつじ馬車 / 《C》(トラック・機関車などの)運転台,運転室
 cab rank	《C》《おもに米》タクシー乗り場(《英》taxi rank)
 cabal	《名》《集合的に》陰謀団 / 《名》陰謀 / 《自》徒党を組む,陰謀を企てる
@@ -349,7 +349,7 @@ cable TV	《U》有線テレビ
 cable car	《C》ケーブルカー
 cable length,cable's length	《名》ケーブル,鏈(れん)(海上の距離を示す単位;100尋(ひろ)=1/10海里)
 cable railway	《C》ケーブル鉄道
-cablegram	《C》海底ケーブルを使って送信される電報のこと《古》
+cablegram	《C》《古》海底ケーブルを使って送信される電報のこと
 caboodle	《名》一群の人(物),ひとかたまり,一団
 caboose	《C》乗務員車(貨物列車の最後尾につき調理・宿泊設備がある;《英》guard's van)
 cabriolet	《C》1頭立て2人乗りほろ馬車
@@ -406,7 +406,7 @@ cajolery	《名》うまい言葉でだますこと,たぶらかし
 cake	《U》《C》『ケーキ』,洋菓子 / 《C》平たい焼きパン(パンケーキなど) / 《C》一定の形の塊にした食物 / 《C》(…の)ケーキ状の塊《+『of』+『名』》 / 《自》固まる,塊になる / 《他》(…で)…を固める《+『名』+『with』+『名』》,(…に)…をなすりつける《+『名』+『on』+『名』》
 cake server	《C》ケーキ取り分け具
 cakewalk	《名》ケーキ行進(米国の黒人の間で始まった歩きぶり競技;賞品としてケーキをもらう)
-cal.	calendar / caliber / calorie
+cal.	《略》calendar / 《略》caliber / 《略》calorie
 calabash	《名》ヒョウタン / 《C》ヒョウタン製品(つぼ,ひしゃく,パイプなど)
 calaboose	《C》刑務所
 caladium	《C》カラジウム,ハニシキ(熱帯アメリカ産の観賞植物)
@@ -414,7 +414,7 @@ calamine	《U》カラミン(異極鉱;化粧水などに使われる)
 calamine lotion	《名》皮膚の炎症治療に用いる化粧水
 calamitous	《形》災難を伴う,不幸をひき起こす,悲惨な
 calamity	《名》(地震・洪水・火災・病気などの)『災害』,災難 / 《名》難儀,苦難
-calc.	calculate
+calc.	《略》calculate
 calcareous	《形》石灰石の,石灰質の
 calcic	《形》カルシウム(石灰)の,カルシウムを含んだ
 calciferous	《形》石灰を含む,石灰質の
@@ -548,7 +548,7 @@ campstool	《C》携帯用折りたたみいす
 campus	《C》(大学などの)『構内』,キャンパス;学園 / 《C》《米》(大学の)分校
 campy	《形》風変わりな,気取った,芝居がかった
 camshaft	《C》カム軸(カムを支え回転させる軸)
-can	《助》《能力》『…することができる』 / 《助》《可能性・推量》《平叙文で》『…であり得る』 し得る,かもしれない / 《助》《否定文で》…のはずがない,ではあり得ない / 《助》《疑問文で》いったい…だろうか / 《助》《話》《許可・軽い命令》『…してもよい』 …してあげよう;《疑問文で》…してくれませんか / 《C》『かん』(取っ手・ふた・口のついた金属・プラスチック製容器・コップなど) / 《名》《米》(かん詰めの)『かん』,かん詰め(《英》 tin) / 《C》かん1杯(の…)《+『of』+『名』》 / 《他》…をかん詰めにする(また《英》 『tin』) / 《他》《米俗》…をくびにする / canceled / cancellation / canon / canto
+can	《助》《能力》『…することができる』 / 《助》《可能性・推量》《平叙文で》『…であり得る』 し得る,かもしれない / 《助》《否定文で》…のはずがない,ではあり得ない / 《助》《疑問文で》いったい…だろうか / 《助》《話》《許可・軽い命令》『…してもよい』 …してあげよう;《疑問文で》…してくれませんか / 《C》『かん』(取っ手・ふた・口のついた金属・プラスチック製容器・コップなど) / 《名》《米》(かん詰めの)『かん』,かん詰め(《英》 tin) / 《C》かん1杯(の…)《+『of』+『名』》 / 《他》…をかん詰めにする(また《英》 『tin』) / 《他》《米》《俗》…をくびにする / canceled / cancellation / canon / canto
 can't	《助》cannotの短縮形
 canaille	《名》下層民,烏合(うごう)の衆,愚民
 canal	《C》『運河』 / 《C》(食道・気管などの)導管 / 《C》(火星の表面に見える)運河状の地形
@@ -561,7 +561,7 @@ canary	《C》『カナリア』 / 《U》(また 『canary yellow』)カナリ�
 canary wine	=canary
 canary yellow	=canary
 canasta	《名》カナスタ(カードゲームの一つ)
-canc.	canceled / cancellation
+canc.	《略》canceled / 《略》cancellation
 cancan	《名》カンカン踊り(女性が脚を高く振り上げスカートを振る踊り)
 cancel	《他》〈約束や注文など〉を『取り消す』,無効にする / 《他》(線などを引いて)…を『消す』,消除する《+『名』+『out,』+『out』+『名』》〈切手など〉に消印を押す / 《他》〈事が〉〈相反する事〉を帳消しにする,相殺する,償う《+『名』+『out,』+『out』+『名』》 / 《自》〈方程式の左右の共通の項が〉約される,消去される
 cancellation	《U》(…の)まっ殺,取り消し,削除《+『of』+『名』》 / 《C》消印
@@ -611,7 +611,7 @@ canning	《U》かん詰め製造
 cannon	《C》(昔の砲台に取りつけた)大砲 / 《C》(戦闘機などの)機関砲 / 《自》砲撃する / 《自》激しく衝突する,ぶつかってはね返る
 cannon fodder	《U》砲弾の餌食(えじき)
 cannonade	《C》《U》連続砲撃
-cannonball	《C》(昔の)砲弾 / 《C》《米話》(蒸気機関車時代の)特急(弾丸)列車
+cannonball	《C》(昔の)砲弾 / 《C》《米》《話》(蒸気機関車時代の)特急(弾丸)列車
 cannoneer	《C》砲手,砲兵(gunner)
 cannot	《助》can notの結合した形
 cannula	《C》カニューレ管(体から液体を抽出する管)
@@ -654,7 +654,7 @@ cap	《C》(縁のない)『帽子』,制帽 / 《C》(形・用途が)帽子に
 cap and bells	《名》《古》道化師の服
 cap and gown	《名》大学の正装
 cap-a-pie	《副》頭のてっぺんから足の先まで
-cap.	(複caps.)capital letter / capacity / capital; capitalize / captain
+cap.	《略》(複caps.)capital letter / 《略》capacity / 《略》capital; capitalize / 《略》captain
 capability	《名》能力,才能,手腕;素質,可能性
 capable	《形》『手腕のある』,有能な,才能のある(able, competent)
 capably	《副》りっぱに,うまく
@@ -693,7 +693,7 @@ capriccio	《C》狂想曲
 caprice	《C》気まぐれ,移り気;《U》気まぐれなこと / 《C》=capriccio
 capricious	《形》気まぐれな,移り気の
 capriole	《C》カプリオール(前脚を引いて飛び上がり,後脚をけり上げる馬の跳躍)
-caps.	capitals / capsule
+caps.	《略》capitals / 《略》capsule
 capsicum	《名》トウガラシ;その実
 capsize	《自》〈特にボート・船が〉転覆する / 《他》〈特にボート・船〉を転覆させる
 capstan	《C》(いかりなどの)巻き上げ機 / 《C》(テープレコーダーの)キャプスタン
@@ -718,7 +718,7 @@ car bed	《C》(特に車にのせる)携帯用寝台
 car coat	《C》カーコート(腰までの短いオーバー)
 car park	=parking lot
 car top	《形》自動車の屋根の上に乗せて運べる
-car.	carat
+car.	《略》carat
 carabineer,carabinier	=carbineer
 caracole	《名》(馬術で)半回転 / 《C》らせん階段
 caracul	《名》カラクル毛皮(中央アジア産のカラクル羊の子羊の皮)
@@ -763,7 +763,7 @@ carburize,carburise	《他》…を炭素と結合させる
 carcass	《C》(けものの)死体;(殺したけものの)胴体 / 《C》《話》《軽べつして》(人の)死体;人体 / 《C》《話》《軽べつして》(焼け残った家屋・船などの)骨組み;(一般に)残骸
 carcinogen	《名》発がん物質,発がん因子
 carcinoma	《名》がん,がん腫
-card	《C》『カード』(長方形の厚紙);招待状,名刺,入場券 / =post card / 《C》(カードゲームの)札(playing card) / 《U》《複数形で》《単数扱い》カードゲーム / 《C》《話》おもしろい人;(…の特徴をもつ)人物,やつ / 《C》《米話》(スポーツ試合などの)好い組み合わせ;好番組 / 《C》すきばけ,すきぐし;けばを立てる機械 / 《他》〈羊毛・麻など〉をすく;〈布〉にけばを立てる / 《形》厚紙(ボール紙)でできた
+card	《C》『カード』(長方形の厚紙);招待状,名刺,入場券 / =post card / 《C》(カードゲームの)札(playing card) / 《U》《複数形で》《単数扱い》カードゲーム / 《C》《話》おもしろい人;(…の特徴をもつ)人物,やつ / 《C》《米》《話》(スポーツ試合などの)好い組み合わせ;好番組 / 《C》すきばけ,すきぐし;けばを立てる機械 / 《他》〈羊毛・麻など〉をすく;〈布〉にけばを立てる / 《形》厚紙(ボール紙)でできた
 card shark	《C》トランプのゲームで素人をカモにして金を巻き上げるプロまたは詐欺師
 card vote	《名》カード投票(労働組合の投票で各代表が所属会員数と同じ票数を持つ)
 card-carrying	《形》会員証を持っている,(団体に)正式に所属している
@@ -851,7 +851,7 @@ carport	《C》カーポート(差し掛け屋根の車庫)
 carpus	《C》手首,手首の骨
 carrel	《C》壁に設けられた小さな机(書庫や図書館で使用される)
 carriage	《C》(特に自家用)『四輪馬車』 / 《C》《米》うば車(=baby carriage) / 《C》(機械などの)可動部分,往復台;(車付き)砲架,台架 / 《U》(歩いたり立ったりしているときの)身のこなし,動作,態度 / 《C》《英》(列車の)車両,客車 / 《U》運搬,輸送,運送料,運賃
-carriage trade	《U》上得意客 / 《U》富裕層の顧客《米》
+carriage trade	《U》上得意客 / 《U》《米》富裕層の顧客
 carriageway	《C》車道
 carrier	《C》『運搬する人』;輸送業者(会社) / 《C》運搬する物,運客車;運客設備 / 《C》(…の)媒介体,保菌者《+『of』+『名』》 / 《C》(また『aircraft carrier』)航空母艦 / 《C》(自転車・車の)荷台
 carrier bag	《C》(店で品物を入れてくれる紙またはビニール製の)買物袋(《米》shopping bag)
@@ -965,7 +965,7 @@ cat's paw,cat's-paw	《C》手先 / 《C》利用される人 / 《名》(航海
 cat's-eye	《名》猫目石 / 《C》(車の安全のために道路に設置した)ヘッドライト反射装置
 cat-and-mouse	《形》追いつ追われつの,食うか食われるのか
 cat-o-nine-tails	《C》こぶ結びのついた9本のひもを柄に通した罪人を打つむち
-cat.	catalog; catalogue
+cat.	《略》catalog; catalogue
 catabolism	《U》(動植物の)異化作用
 cataclysm	《C》(地震など)地殻の激変 / 《C》(大洪水・地震など)大災害,(社会的・政治的)大変動,激変
 cataclysmic	《形》地殻が激変する(くらいの) / 《形》大変動の,激変の
@@ -993,7 +993,7 @@ catatonia	《U》緊張[型分裂]病(筋肉硬直や精神混迷を伴う)
 catbird	《C》ネコマネドリ(北米産のツグミの一種)
 catboat	《C》1本マストで1枚帆の帆船
 catcall	《名》(不満を表す)猫の声をまねたやじ,非難の口笛 / 《他》やじる
-catch	《他》…を『捕らえる』,捕まえる / 《他》〈動いている物〉を『つかみ取る』,受け止める / 《他》〈列車など〉に『間に合う』;追いつく / 《他》《おもに受動態で》〈あらしなどが〉…を襲う / 《他》…を偶然見つける,に思いがけなく出くわす / 《他》《副詞[句]を伴って》〈人・動物など〉を打つ / 《自》〈打撃・石・風などが〉…に当たる / 《他》(…に)〈人〉に〈打撃など〉を与える《+『名』〈間〉+『名』(直)+『on』+『名』》 / 《自》〈伝染性の病気〉に『かかる』,感染する;(火が)…に燃え移る / 《他》(くぎなどに)…を引っかける,(網などに)…をからませる,(ドアなどに)…をはさむ《+『名』+『in』+『名』》 / 《他》〈注意・関心など〉を引き付ける / 《他》…を聞きとる,理解する / 《他》…をぐっと抑える,がまんする / 《他》〈短い動作〉をす早くする,わずかの間する / 《他》《米話》〈劇・テレビ番組など〉を見る,聞く / 《自》《副詞[句]を伴って》『引っかかる』,からまる / 《自》〈かぎが〉かかる,締まる / 《自》(野球で)捕手をする / 《自》燃え始める;動き始める / 《名》捕まえること,捕獲 / 《名》がっちり捕らえて動かなくする物,(戸の)掛け金,(機械の)歯止め・捕らえた物;捕獲量,(特に)漁獲高 / 《C》手に入れる価値のある人(物),(特に)いい結婚相手・キャッチボール,捕球・(声・息の一時的な)途切れ,詰まり;途切れる部分,断片・《話》(人を引っ掛ける)わな,策略
+catch	《他》…を『捕らえる』,捕まえる / 《他》〈動いている物〉を『つかみ取る』,受け止める / 《他》〈列車など〉に『間に合う』;追いつく / 《他》《おもに受動態で》〈あらしなどが〉…を襲う / 《他》…を偶然見つける,に思いがけなく出くわす / 《他》《副詞[句]を伴って》〈人・動物など〉を打つ / 《自》〈打撃・石・風などが〉…に当たる / 《他》(…に)〈人〉に〈打撃など〉を与える《+『名』〈間〉+『名』(直)+『on』+『名』》 / 《自》〈伝染性の病気〉に『かかる』,感染する;(火が)…に燃え移る / 《他》(くぎなどに)…を引っかける,(網などに)…をからませる,(ドアなどに)…をはさむ《+『名』+『in』+『名』》 / 《他》〈注意・関心など〉を引き付ける / 《他》…を聞きとる,理解する / 《他》…をぐっと抑える,がまんする / 《他》〈短い動作〉をす早くする,わずかの間する / 《他》《米》《話》〈劇・テレビ番組など〉を見る,聞く / 《自》《副詞[句]を伴って》『引っかかる』,からまる / 《自》〈かぎが〉かかる,締まる / 《自》(野球で)捕手をする / 《自》燃え始める;動き始める / 《名》捕まえること,捕獲 / 《名》がっちり捕らえて動かなくする物,(戸の)掛け金,(機械の)歯止め・捕らえた物;捕獲量,(特に)漁獲高 / 《C》手に入れる価値のある人(物),(特に)いい結婚相手・キャッチボール,捕球・(声・息の一時的な)途切れ,詰まり;途切れる部分,断片・《話》(人を引っ掛ける)わな,策略
 catch crop	《名》間作(かんさく)[用作物]
 catch-22	《C》どうにもならない窮地, ジレンマ, 苦境・どうしようもない[にっちもさっちもいかない]状況、[状態]、板挾み、矛盾した状況、金縛り状態、絶体絶命、お手上げ、不条理な状況
 catch-as-catch-can	《形》どんな機会も利用する
@@ -1071,7 +1071,7 @@ cautionary	《形》警告の,いましめの
 cautious	《形》『用心深い』,慎重な
 cautiously	《副》用心深く
 cautiousness	《U》用心深さ
-cav.	cavalry
+cav.	《略》cavalry
 cavalcade	《C》(儀式などに出る)騎馬隊,騎馬行列;自動車行列
 cavalier	《C》騎士(knight) / 《C》だて男;婦人の護衛者 / 《名》《C-》騎士党員(Royalist)(17世紀の内乱で英国王Charles1世を支持した) / 《形》騎士気どりの,傲慢(ごうまん)な / 《形》屈託のない,むとんじゃくな / 《形》(女性に)なれなれしい
 cavalry	《名》『騎兵隊』
@@ -1097,7 +1097,7 @@ cayenne	《U》とうがらし
 cayman	=caiman
 cayuse	《C》(米西部で)インディアンの小馬
 ccw	《略》《副》反時計回り(counterclockwise),=anticlockwise 《英》
-cd.	cord; cords
+cd.	《略》cord; cords
 cease	《自》『やむ』,終わる / 《他》…を『やめる』,中止する / 《名》終止
 ceasefire	《C》《U》休戦,休戦命令
 ceaseless	《形》絶え間のない,間断ない
@@ -1142,7 +1142,7 @@ cement	《U》《C》『セメント』;接合剤,接着剤 / 《U》結合,(友
 cement mixer	《C》コンクリートミキサー
 cementum	《U》(歯の)セメント質
 cemetery	《C》(教会に付属しない)『共同墓地』,埋葬地
-cen.	central / century
+cen.	《略》central / 《略》century
 cenobite	《C》(修道院で共同生活する)修道士
 cenotaph	《C》記念碑 / 《固》《the C-》(ロンドンにある)第一次・第二次世界大戦の戦没者記念碑
 censer	《C》(特に教会の儀式のときに用いる鎖のついた)つり香炉
@@ -1154,7 +1154,7 @@ censurable	《形》非難すべき,とがめられるべき
 censure	《他》…を『非難する』,とがめる;(…のことで)〈人〉をとがめる《+『名』〈人〉+『for』(『about』)+『名』(do『ing』)》(blame) / 《U》《C》『非難』,とがめ,酷評
 census	《名》人口調査,国勢調査
 cent	《C》セント(1ドルの100分の1; 米国・カナダの貨幣単位;《略》￠) / 《C》(角度の)セント / 《C》(音程の)セント
-cent.	centigrade / centimeter / central / century
+cent.	《略》centigrade / 《略》centimeter / 《略》central / 《略》century
 centaur	《C》ケンタウロス(上半身は人間で下半身が馬のギリシア神話の怪物)
 centavo	《C》センタボ(スペイン語・ポルトガル語を話す国の硬貨;1/100ペソ)
 centenarian	《C》100歳[以上]の人
@@ -1191,7 +1191,7 @@ centrifuge	《C》遠心分離機
 centripetal	《形》中心に向かう,求心性の,求心力による
 centrist	《C》中道派議員 / 《形》中道派の
 centurion	《C》(古代ローマの軍隊の)百人隊の隊長
-century	《C》『1世紀』,100年間 / 《C》(古代ローマ軍隊の)百人隊;百人組(古代ローマの選挙単位);100の1組 / 《C》《米話》100ドル,100ドル紙幣 / 《C》(クリケットで)100点(100runs)
+century	《C》『1世紀』,100年間 / 《C》(古代ローマ軍隊の)百人隊;百人組(古代ローマの選挙単位);100の1組 / 《C》《米》《話》100ドル,100ドル紙幣 / 《C》(クリケットで)100点(100runs)
 century plant	《C》リュウゼツラン[100年に1度花を咲かせると想像されていたことから]
 cephalic	《形》頭蓋(ずがい)の
 cephalic index	《名》頭[部]示数(人類学で用いる頭部測定基準)
@@ -1215,7 +1215,7 @@ ceremony	《C》《しばしば複数形で》『儀式』 / 《U》『礼儀』
 cereus	《C》ハシラサボテン(熱帯アメリカ及び米国西部産) / 《形》サクランボ色の,淡紅色の
 cerise	《U》サクランボ色,淡紅色
 cerium	《U》セリウム(金属元素;化学記号はCe)
-cert	《C》確実[なこと] / certificate / certification / certified / certify
+cert	《C》確実[なこと] / 《略》certificate / 《略》certification / 《略》certified / 《略》certify
 certain	《形》《補語にのみ用いて》(主語となる人が)『確信している』,信じて疑わない / 《形》(事が)『確かな』,疑いのない(sure) / 《形》《名詞の前にのみ用いて》ある一定の / 《形》《名詞の前にのみ用いて》(ある程度わかっているがそれ以上ははっきりしない)『ある』…,例の… / 《形》《名詞の前にのみ用いて》いくぶんかの,多少の,ある程度の / 《代》(…のうちの)ある人々(もの),いくつか《+『of』+『名』》
 certainly	《副》『確かに』,確実;きっと,まちがいなく / 《間》《問いに応えて》『承知しました』,いいですとも,もちろん
 certainty	《U》確実性,必然性;確信 / 《C》確実なもの(こと),確かな見込み
@@ -1243,9 +1243,9 @@ cesspit	《C》汚物だめ / 《C》(一般に)汚い場所
 cesspool	=cesspit
 cetacean	《形》(クジラ・イルカなど)水棲(すいせい)哺乳類の
 cf.	《略》《他》参照せよ(compareを意味するラテン語conferの略)
-cg.	centigram[s]
-cgm.	centigram; centigrams
-cgs,c.g.s.,CGS	centimeter-gram-second
+cg.	《略》centigram[s]
+cgm.	《略》centigram; centigrams
+cgs,c.g.s.,CGS	《略》centimeter-gram-second
 cha-cha	《名》チャチャチャ(ラテンアメリカの早い動きのダンス)
 chaconne	《C》シャコンヌ(静かで穏やかな感じのスペインのダンス);その曲
 chafe	《他》…をこすって暖める / 《他》…をこすってすりむく / 《他》…をいらだたせる,じらす / 《自》(…で)すりむける,すり切れる;すりむいて痛む《+『from』+『名』》 / 《名》すり傷
@@ -1303,7 +1303,7 @@ chamomile	=camomile
 champ	《他》…をむしゃむしゃ(ボリボリ)食べる / 《他》〈馬が〉〈くつわのはみ〉をバリバリかむ / 《自》むしゃむしゃ食べる / 《自》くつわをかむ / 《名》championの短縮形
 champagne	《U》《C》(また《俗》『bubbly』)シャンペン(パーティーなどに使われる白ぶどう酒) / 《名》シャンペン色(あわい黄色または黄緑色)
 champaign	《名》平原,平野
-champion	《C》(競技の)『優勝者』;最優秀賞をとった人(動物) / 《C》(主義・主張のために戦う)『闘士』 / 《形》優勝した,最優秀賞をとった / 《形》《英話》とびきりの,この上ない / 《副》この上なく / 《他》…のために戦う
+champion	《C》(競技の)『優勝者』;最優秀賞をとった人(動物) / 《C》(主義・主張のために戦う)『闘士』 / 《形》優勝した,最優秀賞をとった / 《形》《英》《話》とびきりの,この上ない / 《副》この上なく / 《他》…のために戦う
 championship	《C》優勝者の地位(名誉) / 《名》《しばしば複数形で》《単数扱い》選手権試合 / 《U》(自由・権利などの)擁護
 chance	《C》《U》『偶然』,偶然のでき事;運,めぐり合わせ / 《U》《C》(何かが起こる)『公算』,見込み,可能性(probability) / 《C》『好機』,機会(opportunity) / 《C》危険,冒険;かけ / 《自》《『chance to』 do》〈人が〉偶然〜する / 《自》《『it chances』+『that』『節』》〈物事が〉偶然に起こる / 《他》…を運を天に任せてする / 《形》偶然の,はずみの
 chance-medley	《U》(法律用語で突発的な)暴力ざた
@@ -1336,7 +1336,7 @@ chanty	=chantey
 chaos	《U》(天地創造以前の)混とん / 《U》(一般に)『混乱状態』,無秩序;《C》混乱したもの
 chaotic	《形》混とんとした,無秩序の
 chaotically	《副》混とんとして,無秩序に
-chap	《C》『やつ』(=fellow)《英略式》 / 《名》(皮膚の)ひび,あかぎれ
+chap	《C》《英》《話》『やつ』(=fellow) / 《名》(皮膚の)ひび,あかぎれ
 chaparral	《名》低木の茂み
 chapbook	《C》呼び売り本(昔,行商人が売った通俗読み物の小冊子)
 chapeau	《C》帽子(hat)
@@ -1466,12 +1466,12 @@ cheeseburger	《C》チーズをのせたハンバーガー
 cheesecake	《名》チーズケーキ / 《名》《俗》女性の脚線美写真
 cheesecloth	《U》チーズを作るときに用いる目のあらい綿布
 cheeseparing	《形》しみったれた,けちけちした
-cheesy	《形》チーズの[ような] / 《形》《米俗》安っぽい,低級な
+cheesy	《形》チーズの[ような] / 《形》《米》《俗》安っぽい,低級な
 cheetah	《C》チータ(南西アジア・アフリカ産のヒョウ(leopard)に似た動物)
 chef	《C》コック長,料理長 / 《C》コック,料理人
 chef-d'oeuvre	《C》(芸術・文学などの)傑作
 chela	《C》(エビ・カニ類の)はさみ
-chem.	chemical / chemist / chemistry
+chem.	《略》chemical / 《略》chemist / 《略》chemistry
 chemical	《形》『化学の』,化学上の;化学的な,化学作用による / 《形》化学薬品の,化学薬品を用いる / 《C》《U》『化学薬品』(『製品』)
 chemical engineering	《U》化学工学(工業)
 chemical warfare	《名》化学戦争
@@ -1511,15 +1511,15 @@ chevy,chevvy	=chivy
 chew	《他》〈食物〉を『かむ』,かみくだく / 《他》…をかんで作る / 《自》かむ,かみこなす / 《名》かむこと;《C》かみ,一口
 chewing gum	《名》『チューインガム』
 chewy	《形》ねばっこくてかめない
-chg.	change / charge
+chg.	《略》change / 《略》charge
 chi	《C》キー(ギリシア語アルファベットの第22字Χ,χ;英語のchに相当)
 chiaroscuro	《U》(絵画における)明暗の配分;明暗法 / 《C》(単色の)濃淡画
 chic	《形》(特に服装が)上品な,いきな / 《U》上品,いき
 chicanery	《U》言い逃れ,ごまかし
 chichi	《形》いやにきらびやかな / 《形》ハイカラな,当世風の
-chick	《C》ひよこ,(一般に)ひな鳥 / 《C》(親愛の情をこめて)子供 / 《C》《米俗》小娘
+chick	《C》ひよこ,(一般に)ひな鳥 / 《C》(親愛の情をこめて)子供 / 《C》《米》《俗》小娘
 chickadee	《C》アメリカコガラ(北米産シジュウカラ属の小鳥)
-chicken	《C》『ひよこ』,(一般に)ひな鳥 / 《C》《米》(一般に)鶏(《英》fowl) / 《U》ひな鳥の肉,鶏肉 / 《C》《米話》青二才;小娘 / 《C》《俗》おくびょう者 / 《形》鶏肉の / 《形》小さい / 《形》《俗》おくびょうな
+chicken	《C》『ひよこ』,(一般に)ひな鳥 / 《C》《米》(一般に)鶏(《英》fowl) / 《U》ひな鳥の肉,鶏肉 / 《C》《米》《話》青二才;小娘 / 《C》《俗》おくびょう者 / 《形》鶏肉の / 《形》小さい / 《形》《俗》おくびょうな
 chicken wire	《U》亀甲(きっこう)金網(柵などに用いる網目が六角形の金網)
 chickenfeed	《U》はした金
 chickenhearted	《形》おくびょうな,気の弱い,小心の
@@ -1597,7 +1597,7 @@ chinch bug	《C》カメムシ(黒白まだらの小虫で穀類の汁を吸う)
 chinchilla	《C》チンチラ(リスに似た南米の小動物) / 《U》チンチラの毛皮 / 《U》外とう用の厚地の毛織物
 chine	《C》背骨 / 《C》(料理用の)肉付きの背骨
 chink	《C》チリン,カチン(ガラス・金属がぶつかる音) / 《他》〈金属やガラス〉をチリンと鳴らす / 《自》チリンと鳴る / 《C》細い裂け目,すきま,割れ目 / 《他》…のすきまを詰める
-chinless	《形》あごのない(小さい,引っ込んでいる) / 《形》《英話》弱い,おく病な
+chinless	《形》あごのない(小さい,引っ込んでいる) / 《形》《英》《話》弱い,おく病な
 chino	《U》あや織り綿布(制服用などのじょうぶな布) / 《名》《通例複数形で》あや織り綿布製のズボン
 chinstrap	《C》(帽子・ヘルメットなどの)あごひも
 chintz	《U》チンツ(模様を染めた厚地の綿布)
@@ -1609,7 +1609,7 @@ chipmunk	《C》シマリス(背に縦じまがある;北米産)
 chipped beef	《U》くん製牛肉の薄切り
 chipper	《形》元気のよい,快活な,活発な
 chipping	《C》《U》じゃり,砕石,石くず
-chippy	《C》《米話》売春婦 / 《C》《英俗》そうざい屋(煮魚・ポテトチップスなどを売る)
+chippy	《C》《米》《話》売春婦 / 《C》《英》《俗》そうざい屋(煮魚・ポテトチップスなどを売る)
 chirography	《U》書法,筆法
 chiromancy	《U》手相術
 chiropodist	《C》足治療の専門医
@@ -1643,7 +1643,7 @@ chlorite	《名》緑泥石
 chloroform	《U》クロロホルム(麻酔薬として用いる) / 《他》…にクロロホルムで麻酔する
 chloromycetin	《U》クロロマイセチン(抗生物質の一種;商標名)
 chlorophyll,chlorophyl	《U》葉緑素
-chm	chairman
+chm	《略》chairman
 choc-ice	《C》チョコアイス(チョコレートでくるんでアイスクリーム)
 chock	《C》(たる・車輪などの下にはさむ)止め木,くさび / 《C》(ボートを止める)止めくさび,;(甲板上にボートを載せる)敷き台,まくら木 / 《他》…をくさび(止め木)で止める
 chockablock	《形》(…で)ぎっしり詰まった《+『with』+『名』》
@@ -1660,7 +1660,7 @@ choke	《他》…を『息を止める』,を窒息させる / 《他》(…で
 choker	《C》息を詰まらせる人(物);ふさぐ物 / 《C》《話》チョーカー(首にぴったり巻きつける首飾り,牧師の服の立ちえり,礼装用の白ネクタイなど)
 chokey	=choky
 choking	《形》息詰まるような,窒息させる,息苦しい / 《形》(感動で)むせぶような
-choky	《C》刑務所《英俗》 / 《形》むせるような / 《形》息苦しい
+choky	《C》《英》《俗》刑務所 / 《形》むせるような / 《形》息苦しい
 choler	《U》《まれ》かんしゃく,怒気
 cholera	《U》コレラ
 choleric	《形》怒りっぽい
@@ -1696,7 +1696,7 @@ chow	《C》チャウチャウ(中国原産の中型犬)
 chowder	《名》チャウダー(魚貝類に野菜などを加えて作る濃いスープ)
 chowmein	《U》チャーメン(米国の中国風焼きそば)
 chrism	《U》聖香油(教会で洗礼などの儀式に用いる油)
-christen	《他》〈人〉に洗礼を施してキリスト教会へ受け入れる,洗礼を施す(baptize) / 《他》(洗礼して)〈人〉に命名する;(式典をあげて)〈船・鐘など〉に命名する / 《他》《英話》…を初めて使用する
+christen	《他》〈人〉に洗礼を施してキリスト教会へ受け入れる,洗礼を施す(baptize) / 《他》(洗礼して)〈人〉に命名する;(式典をあげて)〈船・鐘など〉に命名する / 《他》《英》《話》…を初めて使用する
 christening	《C》洗礼式,命名式
 chromate	《名》クロム酸塩
 chromatic	《形》色の,色彩を用いる / 《形》半音階の
@@ -1712,23 +1712,23 @@ chrome yellow	《U》クロム黄(クロム化合物から作られる黄色顔�
 chromic	《形》クロムの,クロム(特に3価のクロム)を含む
 chromic acid	《U》クロム酸
 chromium	《U》クロム,クロミウム(金属元素;化学記号は『Cr』)
-chromo	《C》カラー印刷物 / 《C》多色刷りの版画《略式・古》
+chromo	《C》カラー印刷物 / 《C》《話》《古》多色刷りの版画
 chromosome	《C》染色体
 chromosphere	《名》彩層(太陽の周辺を取り巻いている白熱ガスの層) / 《名》恒星を取り巻くガス層
-chron.	chronicle / chronological / chronology
+chron.	《略》chronicle / 《略》chronological / 《略》chronology
 chronic	《形》(病気が)長期にわたる,慢性の / 《形》《名詞の前にのみ用いて》常習の,癖になった
 chronically	《副》慢性的に / 《副》常習で絶えず
 chronicle	《C》年代記(過去のでき事の年代順の記録) / 《固》《the C-》歴代志(旧約聖書中の一書) / 《名》(一般に)物語,記録 / 《他》…を年代記に載せる;…を記録にとどめる
 chronicler	《C》年代記編者
 chronograph	《C》クロノグラフ(時間を図表として記録する装置)
-chronol.	chronological / chronology
+chronol.	《略》chronological / 《略》chronology
 chronological	《形》年代順の,年代順に配列した
 chronology	《U》年代学(でき事が発生した時や発生順を研究) / 《C》年表 / 《名》年代順配列
 chronometer	《C》クロノメーター(科学的実験・航海・天文観測などに用いる精密な時計)
 chrysalid	=chrysalis
 chrysalis	《C》(ガやチョウの)さなぎ / 《C》まゆ
 chrysanthemum	《C》菊 / 《C》菊の花
-chrysolite	《C》カンラン石 / 《名》ペリドット(宝石の一種,緑がかった黄色の宝)《古》
+chrysolite	《C》カンラン石 / 《名》《古》ペリドット(宝石の一種,緑がかった黄色の宝)
 chub	《C》チャブ(コイ科の淡水魚)
 chubbiness	《U》丸ぽちゃ,丸丸と太っていること
 chubby	《形》(人・顔などが)丸々と太った,丸ぽちゃの
@@ -1741,7 +1741,7 @@ chucklehead	《C》ばか,のろま
 chug	《自》シュッシュッと音をたてる(音をたてて動く)《+『along』(『away』)》 / 《名》(機関車・エンジンなどの)シュッシュッという音
 chukka boot	《C》チャッカブーツ(くるぶしまでの皮製の深靴)
 chukker	《C》ポロの試合の回(一試合は8回)
-chum	《C》《話》(特に男性の)親友,仲よし / 《C》《U》(魚を集める)まき餌(え) / 《自》《英古》(…と)部屋を分けあう《+『together with』+『名』》 / 《自》まき餌をまく
+chum	《C》《話》(特に男性の)親友,仲よし / 《C》《U》(魚を集める)まき餌(え) / 《自》《英》《古》(…と)部屋を分けあう《+『together with』+『名』》 / 《自》まき餌をまく
 chummy	《形》仲よしの,親しい,(…と)仲よしの,親しい《+『with』+『名』》
 chump	《C》《俗》ばか / 《C》短く厚い木切れ / 《名》(また『chump chop』)厚切りの骨付き肉
 chunk	《C》(…の)厚切り,厚いかたまり《+『of』+『名』》 / 《U》《C》かなりの量(額,部分)
@@ -1786,7 +1786,7 @@ cine-projector	《C》映写機
 cinema	《C》『映画館』(《米》movie theater) / 《名》《the ~》映画産業;《集合的に》『映画』(《米》movie[s])
 cinematheque	《C》実験映画を見せる映画館
 cinematographer	《C》映画撮影技師;映写技師
-cinematography	《U》映画撮影法(《英話》cine)
+cinematography	《U》映画撮影法(《英》《話》cine)
 cinemaverite	《U》ドキュメンタリー式映画技法
 cinerarium	《C》納骨堂(火葬した遺骨を安置する所)
 cinnabar	《U》辰砂(しんしゃ)(水銀の主要鉱石,赤色または赤褐色)
@@ -1794,8 +1794,8 @@ cinnamon	《U》シナモン(乾燥させたニッケイ樹の樹皮から作る
 cinquefoil	《C》《U》キジムシロ(バラ科の植物;ある種は五弁の葉を持つ)
 cion	=scion
 cipher,cypher	《C》ゼロ(zero) / 《C》ゼロを表す数字,0 / 《C》(個々の)アラビア数字 / 《C》取るに足りない人,無価値なもの / 《U》暗号,符牒(ふちょう) / 《他》〈通信など〉を暗号で書く / 《自》計算する,算出する / =cipher
-cir.	circa / circular
-circ.	circa / circular / circuit / circulation / circumference
+cir.	《略》circa / 《略》circular
+circ.	《略》circa / 《略》circular / 《略》circuit / 《略》circulation / 《略》circumference
 circa	《副》(とくに近似の年代を示すのに用いて)およそ(about)(《略》『c.,ca,ca.,cir.,circ.』)
 circadian	《形》(約24時間周期の)生物学的サイクルの
 circle	《名》『円』 / 《C》(劇場などの)半円形のさじき / 《C》(…の)円形のもの《+『of』+『名』》 / 《名》(活動・勢力などの)範囲 / 《名》《時に複数形で》(共通の利害・活動などで結ばれた)『仲間』,団体,…界 / 《C》一巡;循環 / 《自》『円を描く』,旋回する / 《他》…を『円で囲む』;…を取り囲む / 《自》…の回りを回る
@@ -1815,7 +1815,7 @@ circulation	《U》『血液の循環』,血行 / 《U》(貨幣の)流通;(情�
 circulator	《C》循環器 / 《C》流布(伝達)する人 / 《C》循環小数
 circulatory	《形》循環の / 《形》循環系の
 circulatory system	《C》循環系(血液やリンパ液を全体に運ぶ組織網)
-circum.	circumference
+circum.	《略》circumference
 circumambulate	《他》(特に気取って)…を歩き回る / 《自》歩き回る
 circumcise	《他》…に割礼を施す
 circumcision	《名》割礼(ユダヤ教などで宗教的儀式として男性の陰茎包皮を切り取ること) / 《C》(カトリックで)キリスト割礼の祝日,(聖公会で)受割礼日(1月1日)
@@ -1845,7 +1845,7 @@ cirrus	《名》絹雲(けんうん)
 cislunar	《形》地球と月(軌道)の間の
 cissy	=sissy
 cistern	《C》(雨水の)貯水槽(そう);(自然の)ため池;(一般に)貯水タンク,(水洗便所の)タンク
-cit.	citation / cited / citizen
+cit.	《略》citation / 《略》cited / 《略》citizen
 citadel	《C》防備の最後の拠点となる市街を見おろす強力な城 / 《C》(一般に)とりで,要塞(ようさい)
 citation	《U》(事実などの)引用,挙例《+『of』+『名』》;《C》引用文 / 《C》(…の)召喚状 / 《C》(軍人・部隊などに与えられる)感状;(一般に)表彰状
 cite	《他》(作家・作品から)〈文章・句〉を『引用する』(quote)《+『名』+『from』+『名』》 / 《他》…を召喚する,呼び出す(summon) / 《他》(証拠・確認などのために)…を引き合いに出す / 《他》…に感謝状を出す,を表彰する
@@ -1865,12 +1865,12 @@ citrus	《形》柑橘(かんきつ)類の,ミカン類の / 《C》《U》柑�
 city	《C》(特に行政権を持っている)『都市』,都会,規模の大きい町 / 《C》《米》市(州の公認を得た市議会を持つ行政区で一般にtown, villageよりも大きい) / 《名》《the city》《集合的に》都市の[全]市民,全市 / 《固》《the City》シティ(Londonの旧市街で商業・金融の中心地域)
 city born	《形》都会生まれの
 city council	《C》市議会,市会
-city editor	《C》地方版編集長《米》 / 《C》市内ニュース担当編集者
+city editor	《C》《米》地方版編集長 / 《C》市内ニュース担当編集者
 city father	《C》市会議員
 city hall	《名》市庁舎,市役所 / 《名》市当局
 city manager	《C》(公選によらず市会の任命する)市政管理者
 city-state	《C》(古代ギリシアのアテネなどの)都市国家(polis)
-civ.	civil / civilian
+civ.	《略》civil / 《略》civilian
 civet	《U》麝香(じゃこう)(ジャコウネコから採る香水の原料) / 《C》(またcivet cat)ジャコウネコ
 civic	《形》市民の,市民としての / 《形》都市の,市の
 civics	《U》公民学,公民科;市政学,市政論
@@ -1894,10 +1894,10 @@ civilize,civilise	《他》(国の教育政策などで)〈個人・社会など
 civilized,civilised	《形》『文明開化した』,文明の / 《形》教養のある,上品な
 civilly	《副》礼儀正しく,ていねいに / 《副》民法に従って
 civvies	《名》(軍服に対して)平服,背広
-civvy street	《U》《俗・まれ》(軍隊生活に対して)市民生活
-ck.	cash / check / cook
-cl	centiliter[s]
-cl.	centiliter[s] / class / classification / clause / clearance / clerk
+civvy street	《U》《俗》《まれ》(軍隊生活に対して)市民生活
+ck.	《略》cash / 《略》check / 《略》cook
+cl	《略》centiliter[s]
+cl.	《略》centiliter[s] / 《略》class / 《略》classification / 《略》clause / 《略》clearance / 《略》clerk
 clabber	《U》濃くてすっぱい牛乳・(凝固した)牛乳・酸敗凝固した牛乳 / 《自》〈牛乳が〉濃く固まる・凝固する、酸っぱくなる、酸敗して固まる / 《他》固まらせる
 clack	《C》《U》(堅いものを打ち合わせるような)カタッ(パチッ)という音 / 《自》カタッ(パチッ)と音がする / 《他》…にカタッ(パチッ)と音を立てさせる
 clad	《形》覆われた / 《形》着た / 《形》被覆された / 《他》(clothe の過去・過去分詞形)
@@ -1949,7 +1949,7 @@ class list	《C》成績別大学試験合格者クラス名簿
 class struggle	《U》階級対立 / 《名》(マルクス主義で)階級闘争
 class-conscious	《形》階級意識を持った
 class-consciousness	《U》階級意識
-class.	classic / classical
+class.	《略》classic / 《略》classical
 classic	《形》(一つの分野の中で)『規範となる』,典型的な;第1級の / 《形》伝統的な,由緒のある(traditional) / 《形》(型・様式などについて)単純で洗練された / 《形》古典の;古典的な(classical) / 《C》(一つの分野の中で)『規範』(『模範』)『となる作品』,代表作 / 《C》代表的芸術家,古典的作家 / 《名》《the classics》《しばしばC-》古典文学 / 《C》伝統的な(由緒ある)行事
 classical	《形》古典の;古典時代の;古典様式の / 《形》(文学・芸術において)古典主義の(簡潔で調和を保ち洗練されているのが特徴) / 《形》(ジャズ・フォークなどに対して主として20世紀初頭までの)古典派の / 《形》(新奇な・実験的なものではなく)伝統的な,正統的な / 《形》(専門科目に対して)教養科目の
 classicism	《名》《時にC-》古典主義(古代ギリシア・ローマ時代の芸術・文学の基盤であった簡潔・調和・均整・威厳などを尊ぶ立場) / 《U》古典主義への傾倒(信奉),擬古主義
@@ -1967,7 +1967,7 @@ clatter	《U》《C》(堅いものがぶつかり合うときの)『ガチャ�
 clause	《C》(文法で)『節』(文の一部で「主語+述語動詞」の構造を持っている語の集まり) / 《C》(条約・法律などの)『箇条』,条項
 claustrophobia	《U》密室恐怖症,閉鎖恐怖症
 claustrophobic	《形》密室(閉鎖)恐怖症の
-clave	《C》クラーベ(打楽器) / 《名》拍子リズムパターン / 《動》cleave の過去形《文》
+clave	《C》クラーベ(打楽器) / 《名》拍子リズムパターン / 《動》《文》cleave の過去形
 clavichord	《C》クラビコード(ピアノの前身であるけん盤楽器)
 clavicle	《C》鎖骨
 clavier	《C》(ピアノ・オルガンの)けん盤 / 《C》けん盤楽器
@@ -1977,7 +1977,7 @@ clay	《U》『粘土』;泥土 / 《U》(聖書で,人間の肉体が造られ�
 clay pigeon	《C》クレー(クレー射撃競技の的に用いる素焼きの小皿)
 clayey	《形》粘土の,粘土質の
 claymore	《C》16世紀スコットランド高地人が用いた両手で使う両刃の剣
-cld.	called / cleared
+cld.	《略》called / 《略》cleared
 clean	《形》『汚れのない』,『清潔な』 / 《形》使っていない / 《形》不純物がはいっていない,純粋な(pure) / 《形》清らかな,潔白な / 《形》ゆがみのない,すっきりした / 《形》公正な(fair),規則に従った / 《形》空白の;書き入れてない / 《形》完全な,全くの / 《形》鮮やかな,みごとな / 《形》放射能のない / 《副》完全に,全く,すっかり(completely, entirely) / 《副》きれいに / 《他》…を『きれいにする』 / 《他》…を取り片付ける / 《他》〈肉・魚・野菜など〉を下ごしらえをする / 《自》きれいになる / 《他》きれいにする / 《名》ふき取り掃除
 clean energy	《U》無公害エネルギー
 clean room	《C》無菌室,清浄室
@@ -2034,7 +2034,7 @@ clevis	《C》U字かぎ
 clew	《C》(また『clue』)(森や迷路から抜け出すためたぐる)糸玉 / 《名》(難問解決の)糸口 / 《C》(また『clue』)帆耳(帆の最下端)
 cliche,cliché	《C》陳腐なきまり文句;月並みな考え
 cliched,clichéd	《形》陳腐な,紋切型の
-click	《C》(掛け金をかけたり,錠を回したりする時の)『カチリという音』 / 《C》カチリと鳴る物;掛け金 / 《自》『カチリと音がする』 / 《自》《英俗》〈男女が〉意気投合する;(…と)カチッと気が合う《+『with』+『名』》 / 《自》《話》成功する,うまくいく / 《自》《話》(…に)分かる,のみこめる《+『with』+『名』》 / 《他》…をカチリと鳴らす
+click	《C》(掛け金をかけたり,錠を回したりする時の)『カチリという音』 / 《C》カチリと鳴る物;掛け金 / 《自》『カチリと音がする』 / 《自》《英》《俗》〈男女が〉意気投合する;(…と)カチッと気が合う《+『with』+『名』》 / 《自》《話》成功する,うまくいく / 《自》《話》(…に)分かる,のみこめる《+『with』+『名』》 / 《他》…をカチリと鳴らす
 clickety-click	《U》カタカタ(カタコト)という音
 client	《C》[『弁護』]『依頼人』,訴訟依頼人 / 《C》(商売上の)おとくい(customer)
 client state	《C》大国に依存している国
@@ -2070,7 +2070,7 @@ clinker	《U》《C》硬質れんが / 《U》《C》(溶鉱炉の中の)金く
 clinker-built	《形》(船が)よろい張りの
 clinkety-clank	=clickety-click
 clinometer	《C》測斜器,傾斜計
-clip	《C》『紙ばさみ』,クリップ;留める物 / 《C》(機関銃の)挿弾子(そうだんし)、弾倉(だんそう) / 《他》…を『はさむ』,はさんで留める / 《他》(はさんで)…を『切る』,切り取る / 《他》〈羊毛・頭髪・庭木・芝など〉を刈り込む;〈ヒツジ・ウサギなど〉の毛を刈る / 《他》…を短くする,切りつめる / 《他》《話》…をバチンとひっぱたく / 《自》切る;刈り込む / 《自》《話》す早く進む,すっ飛ばす / 《U》《C》(頭髪・羊毛などを)刈り込むこと,切り取ること;刈られた物,刈り取った羊毛 / 《C》《複数形で》刈り込みばさみ / 《C》《話》鋭い一撃 / 《U》《話》速度 / 《C》《米話》1回,1度
+clip	《C》『紙ばさみ』,クリップ;留める物 / 《C》(機関銃の)挿弾子(そうだんし)、弾倉(だんそう) / 《他》…を『はさむ』,はさんで留める / 《他》(はさんで)…を『切る』,切り取る / 《他》〈羊毛・頭髪・庭木・芝など〉を刈り込む;〈ヒツジ・ウサギなど〉の毛を刈る / 《他》…を短くする,切りつめる / 《他》《話》…をバチンとひっぱたく / 《自》切る;刈り込む / 《自》《話》す早く進む,すっ飛ばす / 《U》《C》(頭髪・羊毛などを)刈り込むこと,切り取ること;刈られた物,刈り取った羊毛 / 《C》《複数形で》刈り込みばさみ / 《C》《話》鋭い一撃 / 《U》《話》速度 / 《C》《米》《話》1回,1度
 clip-on	《形》クリップで留められる
 clipboard	《C》クリップボード(書類をはさむ長方形の堅い板)
 clipped word	《C》短縮語,省略語
@@ -2082,7 +2082,7 @@ clique	《C》徒党,閥
 cliquey	=cliquish
 cliquish	《形》排他的な,徒党を組む
 clitoris	《名》クリトリス(女性器の陰核)
-clk.	clerk / clock
+clk.	《略》clerk / 《略》clock
 cloaca	《C》(鳥類,爬(は)虫類,両生類などの) 排出腔(はいしゅつこう)、下水道(げすいどう)
 cloak	《C》『そでなし外とう』,マント / 《C》口実,仮面 / 《他》…に外とうを着せる / 《他》…をおおい隠す,装う
 cloak-and-dagger	《形》スパイの[ような]
@@ -2151,7 +2151,7 @@ clothes hanger	=hanger1
 clothes peg	=clothespin
 clothes tree	《C》コート(帽子)掛け
 clothesbasket	《C》洗濯物入れ
-clotheshorse	《C》干し物掛け,衣桁(いこう) / 《C》《米話》いつも流行の服を着ている人
+clotheshorse	《C》干し物掛け,衣桁(いこう) / 《C》《米》《話》いつも流行の服を着ている人
 clothesline	《C》物干し綱
 clothespin	《C》洗濯ばさみ(《英》clothes peg)
 clothespress	《C》洋服だんす
@@ -2170,7 +2170,7 @@ cloudiness	《名》曇り,曇天;(気象用語で)雲量 / 《U》もうろう;
 cloudless	《形》雲のない,晴れわたった
 cloudlet	《C》小さな雲
 cloudy	《形》(空などが)『曇った』 / 《形》(煙などが)雲のような;(川・水などが)濁った;(大理石などが)曇りのある / 《形》(言葉などが)はっきりしない;(心などが)曇った,陰うつな
-clout	《C》《話》手でなぐること / 《U》《米話》政治的影響力,実力 / 《他》…を手でなぐる
+clout	《C》《話》手でなぐること / 《U》《米》《話》政治的影響力,実力 / 《他》…を手でなぐる
 clove	《名》チョウジの木(熱帯産の常緑高木) / 《U》《C》チョウジの干したつぼみ(香料用) / 《C》小球根,小鱗茎(ユリ・ニンニクなどの親球根から派生した小さな球根) / 《他》cleaveの過去形
 clove hitch	《C》とっくり結び,巻き結び
 cloven	《他》cleaveの過去分詞
@@ -2200,12 +2200,12 @@ clung	《自》clingの過去・過去分詞
 clunk	《名》(物がぶつかり合ったときのにぶい)ガーン(ゴツン)という音
 cluster	《C》(花・果実などの)『ふさ』《+『of』+『名』》 / 《C》(密集した人・動物・物などの)『集団』,群れ(group)《+『of』+『名』》 / 《自》(…の回りに)『群がる』;群生する《+『together around』(『round』)+『名』》
 cluster bomb	《C》クラスター(集束)爆弾
-clutch	《他》…を『ぐいとつかむ』,しっかり握る / 《自》(…を)『つかもうとする』,握ろうとする《+『at』+『名』》 / 《名》(…を)『ぐいとつかむこと』,しっかり握ること《+『at』+『名』》 / 《名》《複数形で》(…の)『手中』,把握力,支配力《+『of』+『名』》 / 《C》(自動車などの)クラッチ / 《C》《米話》《単数形で》重大な局面,危機 / 《C》(卵の)一かえり,一腹のひな(卵)
+clutch	《他》…を『ぐいとつかむ』,しっかり握る / 《自》(…を)『つかもうとする』,握ろうとする《+『at』+『名』》 / 《名》(…を)『ぐいとつかむこと』,しっかり握ること《+『at』+『名』》 / 《名》《複数形で》(…の)『手中』,把握力,支配力《+『of』+『名』》 / 《C》(自動車などの)クラッチ / 《C》《米》《話》《単数形で》重大な局面,危機 / 《C》(卵の)一かえり,一腹のひな(卵)
 clutter	《他》(…で)〈場所など〉を取り散らかす《+『up』+『名』(+『名』+『up』)+『with』+『名』》 / 《U》《C》混乱,散乱 / 《C》散乱した物,がらくた
-cm,cm.	centimeter[s]
-cml.	commercial
+cm,cm.	《略》centimeter[s]
+cml.	《略》commercial
 co-opt	《他》(現在の会員が投票して)(…に)〈会員〉を選出する《+『名』+『into』(『onto』)+『名』》 / 《他》(…に)〈相手〉を引き入れる《+『名』+『into』+『名』(do『ing』)》
-coach	《C》(箱形・屋根付き)『大型四輪馬車』;(鉄道以前の)駅馬車 / 《C》(sleeping car, parlor carと区別して)普通客車 / 《C》《米》大型バス;《英》長距離バス / 《C》(また『coacher』)(競技車・チームなどの)『コーチ』,監督;(野球で)(1塁・3塁の)走塁コーチ;(歌手・俳優などの)指導者;(受験指導の)家庭教師 / 《名》〈米〉(飛行機・列車・バスなどの)普通席 / 《他》〈チーム・学生など〉を『指導する』;…に(…の)指導をする《+『名』+『for』+『名』,+『名』+『in』+『名』(do『ing』)》 / 《自》指導をする,コーチをする
+coach	《C》(箱形・屋根付き)『大型四輪馬車』;(鉄道以前の)駅馬車 / 《C》(sleeping car, parlor carと区別して)普通客車 / 《C》《米》大型バス;《英》長距離バス / 《C》(また『coacher』)(競技車・チームなどの)『コーチ』,監督;(野球で)(1塁・3塁の)走塁コーチ;(歌手・俳優などの)指導者;(受験指導の)家庭教師 / 《名》《米》(飛行機・列車・バスなどの)普通席 / 《他》〈チーム・学生など〉を『指導する』;…に(…の)指導をする《+『名』+『for』+『名』,+『名』+『in』+『名』(do『ing』)》 / 《自》指導をする,コーチをする
 coach park	《C》長距離バス駐車場
 coachbuilder	《C》バスやトレーラーのデザイン・製造を行う専門家
 coacher	=coach4
@@ -2262,10 +2262,10 @@ coccus	《C》球菌
 coccyx	《C》尾骨
 cochineal	《U》コチニール(サボテンに寄生するコチニールカイガラムシの雌から採る赤色色素;食物・インクの着色用)
 cochlea	《C》(耳の)蝸牛殻(かぎゅうかく)
-cock	《C》『おんどり』(《米》rooster) / 《C》(ガス・水道・たるなどの)『せん』,コック / 《名》《複合語を作って》「(にわとり以外の鳥の)雄,雄鳥」の意を表す / 《C》(おんどり形の)風見(かざみ)(weathercock) / 《C》(おんどりのように威張っている)親分,大将 / 《C》(銃の)撃鉄,打ち金(がね);撃銃を引いた状態 / 《名》(気どって帽子のへりなどを)上にそらすこと;上目使い / 《間》《英話》(男どうしの会話で)おい君 / 《C》《禁句》陰茎 / 《他》(気どって意味ありげに)〈人が〉〈帽子・頭・麦など〉を上に向ける;〈馬・犬などが〉〈耳〉をぴんと立てる《+『up』+『名』,+『名』+『up』》 / 《他》〈銃〉の撃鉄を引く,打ち起こす / 《C》(干し草などの)円すい形の山 / 《他》…を円すい形に積み上げる
+cock	《C》『おんどり』(《米》rooster) / 《C》(ガス・水道・たるなどの)『せん』,コック / 《名》《複合語を作って》「(にわとり以外の鳥の)雄,雄鳥」の意を表す / 《C》(おんどり形の)風見(かざみ)(weathercock) / 《C》(おんどりのように威張っている)親分,大将 / 《C》(銃の)撃鉄,打ち金(がね);撃銃を引いた状態 / 《名》(気どって帽子のへりなどを)上にそらすこと;上目使い / 《間》《英》《話》(男どうしの会話で)おい君 / 《C》《禁句》陰茎 / 《他》(気どって意味ありげに)〈人が〉〈帽子・頭・麦など〉を上に向ける;〈馬・犬などが〉〈耳〉をぴんと立てる《+『up』+『名』,+『名』+『up』》 / 《他》〈銃〉の撃鉄を引く,打ち起こす / 《C》(干し草などの)円すい形の山 / 《他》…を円すい形に積み上げる
 cock and bull story	《C》でたらめな話
 cock-a-doodle-doo	《間》コケコッコー(おんどりの鳴き声)
-cock-up	《C》《英俗》失敗,ミス / 《名》混乱,てんやわんや
+cock-up	《C》《英》《俗》失敗,ミス / 《名》混乱,てんやわんや
 cockade	《C》花形帽章(階級などを表してつけられたが,現在は装飾用)
 cockaleekie	《U》スコットランドの鶏肉とにらのスープ
 cockamamie	《形》ばかばかしい,くだらない
@@ -2352,7 +2352,7 @@ cofferdam	《C》防水せき
 coffin	《C》『棺』,ひつぎ
 cog	《C》歯車の歯 / =cogwheel
 cog railway	《C》歯形レール鉄道 (rack railway)
-cog.	cognate
+cog.	《略》cognate
 cogency	《U》(理由・議論などの)説得力,なるほどと思わせること
 cogent	《形》(理由・議論などが)説得力がある,力強い
 cogitate	《自》(…について)熟考する《+『on』(『about』,『over』)+『名』》
@@ -2395,7 +2395,7 @@ coital	《形》性交の,交接の
 coitus	《U》性交(sexual intercourse)
 coke	《U》(燃料の)コークス / 《他》〈石炭〉をコークスにする / 《U》《しばしばC-》Coca Colaの略称 / 《俗》=cocaine
 col	《C》(山脈の)鞍部(あんぶ),山あい
-col.	collect / college / collegiate / colony / color / colored / column
+col.	《略》collect / 《略》college / 《略》collegiate / 《略》colony / 《略》color / 《略》colored / 《略》column
 cola	《C》コーラの木(熱帯産の木) / 《U》コーラの木の実からつくった炭酸飲料(Coca-Cola, Pepsi Colaなど)
 colander	《C》(料理用の)水こし器,水切り
 cold	《形》『寒い』,冷たい;冷えた,冷やした / 《形》(性格・態度などが)『冷たい』,冷淡な,熱意のない;無情な,冷酷な / 《形》(物事が)人をがっかりさせる,つまらない / 《形》(色調が)冷たい,寒色の / 《形》(獲物の遺臭が)かすかな,弱い / 《形》《話》(打撃などで)意識を失った,失神した / 《副》完全に,全く / 《U》《しばしばthe~》『寒さ』,寒け,冷たさ / 《C》,時に《U》『かぜ』,感冒
@@ -2429,7 +2429,7 @@ colic	《U》腹痛,さしこみ
 colicky	《形》激しい腹痛の
 coliseum	《C》(また『colosseum』)(円形の)大演技場,大競技場,大体育館 / 《the C-》=the Colosseum
 colitis	《U》結腸炎
-coll.	collect / college / collegiate / colloquial
+coll.	《略》collect / 《略》college / 《略》collegiate / 《略》colloquial
 collaborate	《自》(…と…について)共同して働く,共同研究する《+『with』+『名』+『in(on)』+『名』(do『ing』)》 / 《自》(占領軍・敵などに)協力する,内通する《+『with』+『名』》
 collaboration	《名》(…との)共同,協力;共作,合作,共著《+『with』+『名』》
 collaborationist	《C》敵に協力する人 / 《形》敵に協力的な
@@ -2441,7 +2441,7 @@ collar	《C》(衣服の)『えり』,カラー / 《C》首飾り;(勲章とし
 collar stud	《C》カラーボタン
 collarbone	《名》鎖骨(首の下と肩を結ぶS字形の骨)
 collard	《名》コラード(米国南部のチリメンキャベツの一種)
-collat.	collateral
+collat.	《略》collateral
 collate	《他》〈テキスト・記事など〉を(…と)照合する突き合わせる《+『名』+『with』+『名』》 / 《他》(製本・データ処理で)…を正しい順にそろえる(配列する)
 collateral	《形》並び合った / 《形》二次的な,付随的な(secondary) / 《形》証券類を担保とした / 《形》傍系の,直系でない / 《U》《C》担保,抵当,見返り物資
 collation	《U》(本・原稿などの)照合 / 《C》《文》軽食
@@ -2532,12 +2532,12 @@ column	《C》(柱頭・台座のついた)『円柱』 / 《C》(…の)『円�
 columnar	《形》円柱[形]の
 columned	《形》円柱のある
 columnist	《C》(新聞・雑誌などの)コラムニスト,特約寄稿家
-com.	comma / command / commander / commerce / commercial / commission / commissioner / committee / common
+com.	《略》comma / 《略》command / 《略》commander / 《略》commerce / 《略》commercial / 《略》commission / 《略》commissioner / 《略》committee / 《略》common
 coma	《名》こん睡状態 / 《名》コマ(彗星(すいせい)の核の周囲の星雲状物質) / 《名》(レンズの)非対称収差 / 《名》(種子の)種綿(たねわた)
 comatose	《形》こん睡状の;こん睡性の
 comb	《C》『くし』;くし状の物 / 《名》くしでとかすこと,くし入れ / 《C》(綿・羊毛などをすく)すき機 / 《C》(鶏の)とさか / 《C》波がしら / 《C》ハチの巣(honeycomb) / 《他》〈髪〉を『くしですく』,とく;〈羊毛など〉をすく / 《他》(…を捜して)…をしらみつぶしに捜索する《+『名』+『for』+『名』》
 comb-out	《名》人員整理,物資節約 / 《C》徹底的な捜索
-comb.	combination[s] / combining
+comb.	《略》combination[s] / 《略》combining
 combat	《C》《U》『戦い』,戦闘;格闘 / 《他》〈敵・悪など〉と『戦う』,闘争する / 《自》(…のために…と)『戦う』《+『with』(『against』)+『名』+『for』+『名』》
 combat fatigue	《U》戦闘疲労症(戦闘中の兵士の間に起こる神経症)
 combatant	《形》戦う,闘争する(fighting);実戦に臨む / 《形》好戦的な,戦闘的な / 《C》戦闘する人,闘士(fighter);戦闘員
@@ -2555,7 +2555,7 @@ combustibility	《U》燃焼しやすさ,燃焼力,可燃性
 combustible	《形》(物が)燃えやすい,可燃性の / 《形》(人・性質・状況などが)激しやすい,興奮しやすい / 《名》可燃物
 combustion	《U》燃焼 / 《U》(化学的な)燃焼 / 《U》(熱と光を伴う)急激な酸化 / 《U》(高温や光を伴わない)ゆっくりした酸化
 combustion chamber	《C》(ボイラーや内燃機関の)燃焼室
-comdg.	commanding
+comdg.	《略》commanding
 come	《自》〈相手が〉(話し手の方へ)『来る』,やって来る;〈話し手が〉(相手の方へ)『行く』,伺う《+『to』(『into』)+『名』》 / 《自》(ある場所に)『着く』,到着する《+『to』+『名』》 / 《自》〈時が〉『到来する』;〈順序が〉くる / 《自》(…に)『届く』,達する《+『to』+『名』》 / 《自》〈事が〉(…に)『起こる』,生じる,降りかかる《+『to』+『名』》,(…から)起こる《+『from』(『of』)+『名』》 / 《自》〈物が〉現れる,できる;〈子が〉生まれる / 《自》〈考えなどが〉(人の)心に浮かぶ《+『to』+『名』》 / 《自》〈人が〉(…の)『出身である』,生まれである《+『from』(『of』)+『名』》 / 《自》〈商品などが〉利用できる,手に入る / 《自》(ある状態・結果に)『なる』,至る / 《間》《命令形で促したり警告などを表して》さあ,これこれ / 《自》《仮定法現在で,年月・時期などを表す語[句]の前で》…が来ると / 《自》《仮定法現在》〈障害・難関など〉が来ても / 《自》《『come the』+『名』の形で》(…の)ふるまいをする,(…)ぶる
 come-at-able	《形》近づきやすい,親しみやすい(accessible)
 come-hither	《形》挑発的な,誘惑的な
@@ -2588,8 +2588,8 @@ coming	《形》『来たるべき』,『次の』 / 《形》《話》前途有
 coming-out	《名》社交界への正式のデビュー・世に出ること・同性愛者(どうせいあいしゃ)であることを公表すること、性的傾向の公然化
 comity	《U》相互の礼節,礼譲 / 《C》礼譲で成り立っている社会
 comity of nations	《U》国際礼譲(互いの国の法律・習慣・行政を尊重すること) / 《名》《the comity of nations》《単数扱い》国際礼譲を示し合う国々
-coml.	commercial
-comm.	commission / committee / commonwealth
+coml.	《略》commercial
+comm.	《略》commission / 《略》committee / 《略》commonwealth
 comma	《C》(句読点の)『コンマ』(,)
 command	《他》…を『命令する』,命じる;…に命令する / 《他》…を『指揮する』,の支配権を握る / 《他》〈感情など〉を抑制する,支配する / 《他》《文》…を自由にする,意のままにする / 《他》〈人が〉〈同情・尊敬など〉を集める,に値する;〈物が〉…に値する / 《他》〈場所・建物が〉を見渡す,見晴らす,見おろす / 《自》命令する,指揮権を持つ / 《C》『命令』,号令 / 《U》(…の)『指揮』,指揮権,支配権;(…の)支配下《+『of』+『名』》 / 《U》(感情などの)『抑制』,(…を)抑制する力《+『of』+『名』》 / 《U》《時にa~》(言語などを)自由に駆使する力,(金銭を)自由に使えること《+『of』+『名』》 / 《U》(…の)見晴らし,展望《+『of』+『名』》 / 《C》管轄下の部隊,管轄区域,司令部
 command module	《C》(宇宙船の)司令船(操縦コントロールを行う宇宙船の一部)
@@ -2607,7 +2607,7 @@ commemorate	《他》(祝典・儀式などで)…を祝う,記念する / 《�
 commemoration	《U》(…を)記念すること《+『of』+『名』》 / 《C》記念式(祭),記念祝典
 commemorative	《形》記念の;(…を)記念した《+『of』+『名』》
 commence	《他》…を『始める』,に着手する / 《自》(…で)『始まる』《+『with』+『名』》;(…に)着手する《+『on』+『名』》
-commencement	《U》開始 / 《C》卒業式(学位授与式)《米》
+commencement	《U》開始 / 《C》《米》卒業式(学位授与式)
 commend	《他》《文》(…であることで)〈人〉をほめる,賞賛する《+『名』+『for』+『名』》 / 《他》(人に)…を推薦する《+『名』+『to』+『名』》 / 《他》(…に)…を任せる,ゆだねる《+『名』+『to』+『名』》
 commendable	《形》推薦できる;りっぱな,感心な
 commendably	《副》りっぱに,感心にも
@@ -2666,7 +2666,7 @@ common room	《C》(施設,特に学校の)社交室,談話室 / 《C》《英�
 common school	《C》公立小学校
 common year	《C》平年
 common-law	《形》(結婚が)内縁の / 《形》慣習法の
-common-or-garden variety	《形》並みの,普通の(《英話》common-or-garden)
+common-or-garden variety	《形》並みの,普通の(《英》《話》common-or-garden)
 commonage	《名》共同放牧権
 commonalty	《名》一般民衆,庶民,民衆団体
 commoner	《C》平民,庶民 / 《C》(オックスフォード大学の)自費生,一般学生 / 《C》(土地の)共有権所有者
@@ -2709,7 +2709,7 @@ commutative	《形》(数式で,数が)置換できる
 commutator	《C》電流転換器,整流子
 commute	《他》《文》(別のものに)…を振り替える,切り替える《+『名』+『to』(『for』)+『名』》 / 《他》〈刑罰・責務など〉を(軽いものに)代える《+『名』+『to』(『into』)+『名』》 / 《他》〈電流〉を整流する / 《自》(…間を)定期(回数)券で通勤する《+『between』+『名』》,(…から…まで)定期で通勤する《+『from』+『名』+『to』+『名』》 / 《名》(定期券による)通勤
 commuter	《C》定期券使用者,(郊外からの)通勤者
-comp.	comparative / compilation / compiled / compiler / compete / composition / compositor / compound
+comp.	《略》comparative / 《略》compilation / 《略》compiled / 《略》compiler / 《略》compete / 《略》composition / 《略》compositor / 《略》compound
 compact	《形》『ぎっしり詰まった』,目詰んだ,緊密な;(体格が)引き締まった / 《形》こぢんまりして経済的な,小さくまとまった / 《形》(文体などが)簡潔な / 《他》…をぎっしり詰める;…を圧縮する / 《C》コンパクト(鏡,おしろい,パフの携帯用ケース) / 《C》中型自動車(compact car) / 《名》契約,盟約 / 《自》(…と)契約する《+『with』+『名』》
 compacted	《形》ぎっしり詰まった,密集した
 companion	《C》『仲間』,友 / 《C》(偶然の)連れ,相手 / 《C》(…の)対の一方《+『to』+『名』》 / 《C》《おもに書名として》(…の)手引き,必携《+『to』+『名』》 / 《C》付添い(住み込みで雇われて主婦・子女・病人などの相手をつとめる婦人) / 《C》《英》《C-》最下位のナイト / 《自》(…と)親しくする《+『with』+『名』》
@@ -2720,7 +2720,7 @@ companionway	《C》(船の)甲板昇降口の階段
 company	《U》『来客』,客 / 《C》『会社』(《略》(単数)『co.』,(複数)『cos.』;会社名の時は『Co.』) / 《U》交際,付き合い / 《U》『仲間』,友だち / 《C》《集合的に》(…の)『団体』,一行,一座,劇団《+『of』+『名』》 / 《C》(陸軍の)歩兵中隊 / 《C》《集合的に》(船の)全乗組員
 company manners	《名》よそ行きの態度(行儀)
 company union	《C》企業別労働組合 / 《C》企業内組合
-compar	comparative
+compar	《略》comparative
 comparable	《形》比較できる,類似点がある;(…と)比較できる《+『with』(『to』)+『名』》 / 《形》匹敵する,肩を並べられる;(…に)匹敵する《+『with』(『to』)+『名』》
 comparably	《副》比較できるほどに,同等に
 comparative	《形》『比較の』,比較による / 《形》比較的,かなりの / 《形》比較級の / 《名》比較級
@@ -2848,8 +2848,8 @@ con artist	《C》ペテン師・詐欺師
 con brio	《副》(音楽の演奏の指示で)元気よく,はつらつと
 con game	《C》詐欺・=confidence game
 con man	《C》ペテン師
-con.	continued
-conc.	concentrated
+con.	《略》continued
+conc.	《略》concentrated
 concatenate	《他》…を連結する,鎖状につなぐ
 concatenation	《U》連結すること / 《U》連結された状態 / 《C》(…の)一連の物事(事件)《+『of』+『名』》
 concave	《形》凹(おう)面の,くぼんだ / 《名》凹面
@@ -2960,7 +2960,7 @@ conduit	《C》(液体などの)導管;水道 / 《C》コンジット(数本の
 condyle	《C》か,骨頭(骨端の丸い隆起で関節の形成に役立つ)
 cone	《名》円すい,円すい形 / 《C》円すい形のもの / 《C》球果(松かさなど) / 《C》暴風警報球
 coney,cony	《C》《米》ウサギ(rabbit) / 《U》《C》(特にアザラシに似せた)ウサギの毛皮
-conf.	conference
+conf.	《略》conference
 confab	=confabulate / =confabulation
 confabulate	《自》(…と)くつろいで話し合う《+『with』+『名』》
 confabulation	《U》《C》おしゃべり,談笑
@@ -3059,7 +3059,7 @@ conic	《形》円すい[形]の
 conical	=conic
 conifer	《C》(松・モミなど球果をつける)球果植物,針葉樹
 coniferous	《形》球果を結ぶ,松かさをつける
-conj.	conjugation / conjunction
+conj.	《略》conjugation / 《略》conjunction
 conjectural	《形》推測による,憶測の / 《形》推測好きな
 conjecture	《U》推測すること,憶測 / 《C》(…についての)推論,推量した意見《+『on』+『名』》;(…という)推論《+『that節』》 / 《自》(…について)推測する,推量する《+『about』+『名』(『wh-節』)》 / 《他》…を推測する,推量する
 conjoin	《他》…を結合(連合)させる / 《自》結合する
@@ -3096,7 +3096,7 @@ conquerable	《形》征服できる,克服できる
 conqueror	《C》征服者,勝利者 / 《固》《the Conqueror》征服王(1066年英国を征服したNormandy公William1世)
 conquest	《U》(敵国・山岳などの)『征服』;(病気などの)克服《+『of』+『名』》;(愛情などの)獲得 / 《C》征服されたもの(国,土地) / 《the Conquest》=Norman Conquest
 conquistador	《C》スペイン人征服者(16世紀にメキシコ・ペルーを征服した)
-cons.	consolidated / consonant
+cons.	《略》consolidated / 《略》consonant
 consanguineous	《形》血族の,血縁の,血を分けた
 consanguinity	《U》血族,血縁
 conscience	《U》《C》『良心』,道義心,善悪を判断する力
@@ -3165,7 +3165,7 @@ conspicuous consumption	《U》社会的地位を誇示するためのぜいた�
 conspiracy	《名》陰謀,たくらみ;陰謀団
 conspirator	《C》共謀者,陰謀者
 conspire	《自》陰謀をたくらむ,共謀する / 《自》《『conspire to』 do》〈物事が〉重なり合って(…)する / 《他》〈悪事〉をたくらむ,企てる
-const.	constable / constant / constitution / constitutional
+const.	《略》constable / 《略》constant / 《略》constitution / 《略》constitutional
 constable	《C》治安関係の公務員 / 《C》《英》巡査,警官
 constabulary	《名》(一管区の)警察隊,保安隊; (単複両扱い) 警官隊(の), 警察(の)
 constancy	《U》不変,安定 / 《U》忠実,貞節
@@ -3203,7 +3203,7 @@ consular	《形》領事[職]の;執政官[職]の
 consulate	《C》領事館 / 《U》領事の職(任期)
 consulship	《U》《C》領事の職(地位,任期)
 consult	《他》(…についての意見,情報などを)…に『頼る』,求める,相談する《+『名』+『about』(『on』,『for』)+『名』》 / 《他》〈人の感情・都合・利害など〉を考慮に入れる / 《自》(…について…と)『相談する』,協議する《+『with』+『名』+『about』(『for』)+『名』》 / 《自》(会社などの)顧問(コンサルタント)として働く《+『for』+『名』》
-consultancy	《C》コンサルタント業務 / 《U》助言業 / 《C》コンサルタント会社《英》
+consultancy	《C》コンサルタント業務 / 《U》助言業 / 《C》《英》コンサルタント会社
 consultant	《C》専門的助言をする人,顧問,コンサルタント
 consultation	《U》《C》(…との)相談,協議《+『with』+『名』》;専門家との相談 / 《C》協議会,(専門家の)会議
 consultative	《形》相談の;諮問の
@@ -3217,7 +3217,7 @@ consummate	《形》完全な,全くの / 《形》熟練した,みごとな / �
 consummation	《C》《通例単数形で》達成,完成,成就 / 《U》(床入りによる)結婚の完了
 consumption	《U》《C》『消費』《時に形容詞を伴ってa~》(…の)消費高(量) / 《U》(体力の)消耗 / 《U》《古》肺病,肺結核
 consumptive	《形》消費の;消耗させる,破壊的な;(…を)消費する《+『of』+『名』》 / 《形》《古》肺結核の / 《C》肺病患者
-cont.	containing / contents / continent / continued
+cont.	《略》containing / 《略》contents / 《略》continent / 《略》continued
 contact	《U》(体・物などの)(…との)『接触』,(…と)触れること《+『with』+『名』》 / 《U》(…との)『連絡』,接続《+『with』+『名』》 / 《U》《C》(…との)『つきあい』,関係,交際《+『with』+『名』》 / 《C》《話》縁故,つて / 《U》(電気の)接触,接続 / 《C》(患者と接触した)保菌容疑者 / 《他》…を接触させる,接続させる / 《他》《話》…と連絡する / 《形》接触による
 contact flying	《U》有視界飛行(水平線や陸標を目標にしながらの飛行)
 contact lens	《C》コンタクトレンズ
@@ -3233,8 +3233,8 @@ containment	《U》(敵・反対勢力に対する)封じ込め政策(戦術)
 contaminant	《C》汚染物質(放射能,毒ガスなど)
 contaminate	《他》(汚ないものなどとの接触・混合によって)…を汚す,汚染する;〈人など〉に悪影響を及ぼす
 contamination	《U》汚染(状態) / 《C》汚染(物)
-contd.	continued
-contemp.	contemporary
+contd.	《略》continued
+contemp.	《略》contemporary
 contemplate	《他》…を『よく考える』,熟考する / 《他》…をじっと見つめる / 《他》…を予想する,期待する / 《自》じっくり考える,熟考する
 contemplation	《U》(…を)じっと見つめること《+『of』+『名』》 / 《U》熟考,(特に)瞑想(めいそう) / 《U》期待,予期,意図
 contemplative	《形》黙想にふける,瞑想的な;(…を)じっと見つめている(考えている)《+『of』+『名』》
@@ -3256,7 +3256,7 @@ contest	《C》『争い』,闘争 / 《C》『競争』,競技,コンテスト 
 contestant	《C》争う人,競争相手,(競技会などの)出場者
 context	《C》(文章の)前後関係,文脈 / 《U》(事の)周囲の情況,背景
 contextual	《形》文脈上の,前後関係で決まる
-contg.	containing
+contg.	《略》containing
 contiguity	《U》接触,隣接
 contiguous	《形》接触している,隣接する;(…と)隣接している《+『to』(『with』)+『名』》 / 《形》(時間的に)前後している
 continence	《U》自制,禁欲,節制
@@ -3283,7 +3283,7 @@ contortionist	《C》(体を自由自在に曲げる)軽わざ師,曲芸師
 contour	《C》《しばしば複数形で》《単数扱い》(図形・体・物体などの)輪郭,外形;(言葉の)抑揚を表す線 / =contour line / 《自》(土地の流失を防ぐため)等高線に沿って耕作する / 《形》(体・物などの)輪郭にぴったりするように作られた / 《他》〈道路〉を等高線に沿って建設する / 《他》〈ある地域〉の等高線を地図に記入する
 contour line	《C》(地図の)等高線
 contour map	《C》等高線地図
-contr.	contract / contraction / contralto
+contr.	《略》contract / 《略》contraction / 《略》contralto
 contraband	《名》密輸品;(特に戦時の)禁制品 / 《U》密輸 / 《形》輸出入を禁じられている,禁制の
 contrabass	《C》コントラバス(最低音の弦楽器)
 contrabassoon	《C》コントラバスーン,コントラファゴット(普通のバスーン(ファゴット)より大きく音が低い木管楽器)
@@ -3305,7 +3305,7 @@ contrail	《C》飛行機雲
 contraindicate	《他》〈薬・療法〉に禁忌を指示する
 contraindication	《C》(薬・療法の)禁忌症状
 contralto	《U》コントラルト(tenorとsopranoとの間で女性最低音) / 《C》コントラルト歌手 / 《形》コントラルトの
-contraption	《C》複雑な装置; 奇想天外な機械 / 《C》仕掛け《略式》
+contraption	《C》複雑な装置; 奇想天外な機械 / 《C》《話》仕掛け
 contrapuntal	《形》(作曲法で)対位法の,対位法による
 contrarily	《副》これに反して,逆に / 《副》《話》意地悪く,へそ曲がりに
 contrariwise	《副》これに反して / 《副》(順序・方向などが)反対に,逆に / 《副》《話》ひねくれて,意地悪く
@@ -3314,7 +3314,7 @@ contrast	《他》(違いを示すために)(二つのもの)を『対照させ�
 contravene	《他》〈法律・習慣など〉を破る,違反する / 《他》〈声明書など〉に反ばくする
 contravention	《U》《C》(法律・習慣などに対する)違反行為
 contretemps	《C》不幸なでき事,思いがけない事故
-contrib.	contribution / contributor
+contrib.	《略》contribution / 《略》contributor
 contribute	《他》(…に)〈金銭など〉を『寄付する』,〈時間・努力など〉をささげる《+『名』+『to』(『toward, for』)+『名』(do『ing』)》 / 《他》(新聞・雑誌に)〈作品など〉を寄稿する《+『名』+『to』+『名』》 / 《自》(…に)『寄付する』,ささげる,寄与する《+『to』(『toward, for』)+『名』(do『ing』)》 / 《自》(…の)一因となる《+『to』+『名』(do『ing』)》 / 《自》(新聞・雑誌に)寄稿する《+『to』+『名』》
 contribution	《U》(…を…に)『寄付』(『寄与』)『すること』《+『to』+『名』+『to』+『名』》 / 《C》(…に)寄付した物;寄与(貢献)したこと;(…への)寄稿記事《+『to』+『名』》
 contributor	《C》(…への)寄付者《+『to』+『名』(do『ing』)》 / 《C》(…への)貢献者,寄与者;一助,一因《+『to』+『名』(do『ing』)》 / 《C》(雑誌・新聞などへの)寄稿家《+『to』+『名』》
@@ -3402,7 +3402,7 @@ cook	《C》『料理人,コック』 / 《他》(火を通して)〈食物〉�
 cookbook	《C》料理の本(《英》 cookery book)
 cooked-up	《形》ごまかしの
 cooker	《C》料理用電気(ガス)器具 / 《C》《英》(焼いたり煮たりする)料理用果物
-cookery	《U》料理法,調理技術《英》
+cookery	《U》《英》料理法,調理技術
 cookery book	=cookbook
 cookhouse	《C》炊事場,(特に)船の調理室,(キャンプ・工事現場などの)仮設炊事場
 cookie,cooky	《C》クッキー(《英》 biscuit)
@@ -3417,7 +3417,7 @@ coolie,cooly	《C》(中国の)苦力(クーリー),最下級労働者
 cooling-off period	《C》(労働争議などの)冷却期間
 coolly	《副》涼しく,冷たく / 《副》冷静に,冷淡に,よそよそしく
 coolness	《U》涼しさ,冷たさ / 《U》冷静,沈着 / 《U》冷淡,よそよそしさ
-coon	《C》《話》アライグマ(raccoon) / 《C》《俗》《軽蔑、侮蔑的》黒人
+coon	《C》《話》アライグマ(raccoon) / 《C》《差別表現》《俗》《軽蔑、侮蔑的》黒人
 coon's age	《U》長い間
 coonhound	《C》クーンハウンド(アライグマ猟用に改良された猟犬)
 coonskin	《U》アライグマの毛皮 / 《C》アライグマの毛皮製品
@@ -3435,7 +3435,7 @@ cootie	《C》シラミ
 cop	《C》警官,ポリ公 / 《他》…を捕らえる
 cop out	《自》責任を回避する、逃げる、逃避する、あきらめる、約束を破る、手を引く、ずらかる、やめる、降参する、くたばる / 《自》逮捕される、捕まる、しくじる、失敗する、脱落する、罪に服する、自白する / 《自》自発的に罪状を認めることにより(重罪を逃れて)罪を軽くしてもらおうとする、卑怯なまねをする
 cop-out	《名》手を引くこと、責任逃れ、言い訳
-cop.	copyright
+cop.	《略》copyright
 copartner	《C》(事業などの)協同者仲間
 cope	《自》対抗する;(難局に)対処する,打ち勝つ《+『with』+『名』》 / 《C》コープ(高位の聖職者が儀式の際に着用するマント)
 copeck	=kopeck
@@ -3446,7 +3446,7 @@ copingstone	《C》(れんがべいなどの上にかぶせる)笠石 / 《名�
 copious	《形》豊富な,多量の / 《形》(作家が)多作の
 copolymer	《C》共重合体(2種類以上の単量体の重合による高分子化合物)
 copout	《名》(決断すべき事の)放棄,断念;破約
-copper	《U》『銅』(化学記号は『Cu』) / 《C》《英話》銅貨 / 《C》銅製品,銅器;《英》(洗濯用)銅の大がま / 《U》赤銅色 / 《形》銅[製]の / 《形》赤銅色の / 《他》…にをかぶせる,銅板を張る / 《C》ポリ公
+copper	《U》『銅』(化学記号は『Cu』) / 《C》《英》《話》銅貨 / 《C》銅製品,銅器;《英》(洗濯用)銅の大がま / 《U》赤銅色 / 《形》銅[製]の / 《形》赤銅色の / 《他》…にをかぶせる,銅板を張る / 《C》ポリ公
 copper beech	《名》赤茶色の葉をもつブナの一種;ヨーロッパ産
 copper sulfate	《U》硫酸銅
 copper-bottomed	《形》《話》きわめて安全な,絶対間違いのない / 《形》(船が長期の航海に耐える)銅張り底の
@@ -3479,7 +3479,7 @@ coquette	《C》こびを売る女,男たらし
 coquettish	《形》(女が)男にこびを売る,なまめかしい,あだっぽい
 cor	《間》(驚いて)わあっ,えっ
 cor anglais	=English horn
-cor.	corner / cornet / coroner / corpus / correct / corrected / correction / correspondence / correspondent / corresponding
+cor.	《略》corner / 《略》cornet / 《略》coroner / 《略》corpus / 《略》correct / 《略》corrected / 《略》correction / 《略》correspondence / 《略》correspondent / 《略》corresponding
 coracle	《C》ヤナギの枝を編み獣皮を張った小船;アイルランドやウェールズの川・湖で用いる
 coral	《U》サンゴ / 《C》サンゴ細工 / 《U》サンゴ色,深紅色 / 《形》サンゴ[製]の / 《形》サンゴ色の,深紅色の
 coral reef	《C》サンゴ礁
@@ -3507,7 +3507,7 @@ corgi	《C》コーギー犬(短足・胴長の小型犬)
 coriander	《C》《U》コリアンダー(セリ科の植物) / 《U》コリアンダーシード(干して香辛料に用いる)
 cork	《U》『コルク』[質] / 《C》コルクの栓,コルク製品 / 《他》…にコルクで栓をする / 《形》コルク製の
 corkage	《U》(ホテル,レストランなどで持ち込みのワインに対する)持ち込み料
-corker	《C》《俗》驚くべき人(物,事) / 《C》《英話》(議論などで)とどめの一言,決め手
+corker	《C》《俗》驚くべき人(物,事) / 《C》《英》《話》(議論などで)とどめの一言,決め手
 corkscrew	《C》(らせん状の)コルク栓抜き / 《形》らせん状の / 《他》…をらせん状に進める(曲げる) / 《自》らせん状に進む(曲がる)
 corky	《形》コルクの[ような] / 《形》《俗》元気のよい,浮かれた
 corm	《C》球茎
@@ -3552,7 +3552,7 @@ coronation	《C》戴冠(たいかん)式,即位式
 coroner	《C》検死官
 coroners inquest	《C》検死,死因審問
 coronet	《C》(王族や貴族がかぶる)宝冠,小冠 / 《C》(貴金属・宝石・花などでできた)冠状頭飾り
-corp.,Corp.	corporation / corporal
+corp.,Corp.	《略》corporation / 《略》corporal
 corpora	《C》corpusの複数形
 corporal	《C》(軍隊の)伍(ご)長(最下位の下士官) / 《形》身体の,肉体の
 corporate	《形》法人[組織]の / 《形》共同の,団体の / 《形》《時に名詞の後に用いて》集団になった,統合した
@@ -3567,8 +3567,8 @@ corpulence,corpulency	《U》肥満
 corpulent	《形》でっぷりと太った,肥満した
 corpus	《C》(特定の事に関する,または特殊の性質の)文書資料の集成 / 《C》(研究用に収集した)資料
 corpuscle	《C》(血液,リンパ液中の)小球,血球 / 《C》微粒子
-corr.	corrected / correction / correspond / correspondence / correspondent / corresponding
-corral	《C》(家畜を入れる)さく,囲い,おり / 《C》車陣(露営地の防御のために円形に配置した荷馬車) / 《他》〈家畜〉をさくに入れる,囲いに閉じ込める / 《他》〈荷馬車〉を円陣に並べる / 《他》《米話》(囲って)…を捕まえる
+corr.	《略》corrected / 《略》correction / 《略》correspond / 《略》correspondence / 《略》correspondent / 《略》corresponding
+corral	《C》(家畜を入れる)さく,囲い,おり / 《C》車陣(露営地の防御のために円形に配置した荷馬車) / 《他》〈家畜〉をさくに入れる,囲いに閉じ込める / 《他》〈荷馬車〉を円陣に並べる / 《他》《米》《話》(囲って)…を捕まえる
 correct	《形》『事実に合った』,『正しい』,正確な / 《形》『標準(因習)に合った』,妥当な,適切な(proper) / 《他》〈誤りなど〉を『訂正する』,…の誤りを正す / 《他》…の誤りに印をつける / 《他》(…で)〈人〉を罰する,しかる《+『名』+『for』+『名』》 / 《他》…を基準に合わせる,調整する,修正する
 correction	《U》『訂正』,修正,調整 / 《C》訂正箇所,訂正の書き入れ / 《U》(よくするための)処罰,叱責(しっせき)
 correctitude	《U》品行方正
@@ -3619,7 +3619,7 @@ coruscation	《名》輝き,きらめき / 《名》(知性の)きらめき
 corvee	《名》(領主・政府への納税の代わりの)無報酬労働,徴用
 corvet,corvette	《C》コルベット艦(対空対潜装置をもつ輸送船護送艦) / 《C》(昔の)小型戦艦
 coryza	《U》鼻カタル,鼻かぜ
-cos	cosine / =because
+cos	《略》cosine / =because
 cosh	《C》(武器として用いる金属・石などを詰めた)こん棒
 cosignatory	《C》連判人,連署人(国)
 cosigner	《C》(手形などの)連帯保証人 / =cosignatory
@@ -3870,11 +3870,11 @@ coyote	《C》コヨーテ(北米の大草原に住むオオカミの一種)
 coypu	《C》コイプー(南アメリカ産の川ネズミ;その毛皮は高価)
 coz	=cousin
 cozen	《他》〈人〉をだます
-cp.	compare
-cpd.	compound
-cpl.	corporal
-cps	《名》cycles per second・= c.p.s.
-cr.	credit / creditor / crown
+cp.	《略》compare
+cpd.	《略》compound
+cpl.	《略》corporal
+cps	《略》《名》cycles per second・= c.p.s.
+cr.	《略》credit / 《略》creditor / 《略》crown
 crab	《C》カニ;《U》カニの肉 / 《C》《話》気むずかし屋 / 《自》ぶつぶつ不平を言う / 《他》…をふくれさせる / = crab louse(毛ジラミ)
 crab louse	《C》毛ジラミ(人間の性器やわきの下の毛につくシラミ)
 crabapple	《C》野生のりんご
@@ -3920,7 +3920,7 @@ crane	《C》ツル(鶴) / 《C》起重機,クレーン / 《C》自在かぎ /
 crane fly	《C》ガガンボ(脚が長く大きな蚊;血は吸わない;《英》daddy-longlegs)
 cranial	《形》頭蓋(ずがい)の
 cranium	《C》頭蓋
-crank	《C》クランク(往復直線運動を回転運動に変えるもの) / 《C》《話》変わり者,奇人 / 《C》《米話》気むずかしい人 / 《他》〈軸〉をクランクで回す / 《他》〈エンジン・映画のカメラなど〉をクランクを回して動かす
+crank	《C》クランク(往復直線運動を回転運動に変えるもの) / 《C》《話》変わり者,奇人 / 《C》《米》《話》気むずかしい人 / 《他》〈軸〉をクランクで回す / 《他》〈エンジン・映画のカメラなど〉をクランクを回して動かす
 crankcase	《C》(自動車などの内燃機関の)クランク室(《英》sump)
 crankshaft	《C》クランク軸(側方に突き出たクランクの回転軸)
 cranky	《形》風変りな,気違いめいた / 《形》(機械など)ぐらぐらする,不安定な / 《形》《米》気むずかしい
@@ -4031,7 +4031,7 @@ crepe suzette	《C》クレープシュゼット(薄く焼いたデザート用�
 crepe,crêpe	《U》クレープ,ちりめん(細かな縮みじわをつけた絹・綿などの薄く軽い生地) / 《C》《U》(また『crape』)クレープ(ちりめん)製の喪章
 crept	《自》creepの過去・過去分詞
 crepuscular	《形》《文》たそがれ時の,薄明の / 《形》(動物が)薄明活動性の(たそがれ時に動き回る習性)
-cres.	crescendo
+cres.	《略》crescendo
 crescendo	《自》(音楽演奏で)次第に強くなる / 《副》次第に強く / 《名》次第に強くすること / 《名》(勢い・音・声などが)次第に増すこと / 《名》《話》最高潮 / 《自》次第に強くなる
 crescent	《C》三日月,弦月 / 《C》三日月形の物;《おもに英》三日月形の広場(街路);《米》三日月形パン / 《固》《the C-》(トルコの)新月旗;トルコ国(軍) / 《形》三日月形の / 《形》次第に増大する
 cresol	《U》クレゾール(殺菌消毒剤)
@@ -4081,7 +4081,7 @@ crispily	=crisply1
 crispiness	=crispness
 crispy	=crisp1
 crisscross	《C》《U》十字形,十字模様 / 《形》十字形(十文字)の / 《副》十字形に,十文字に / 《他》…に十字を書く;…を交差する / 《自》縦横に動く,交差する
-crit.	critic / critical / criticism / criticized
+crit.	《略》critic / 《略》critical / 《略》criticism / 《略》criticized
 criteria	《C》criterionの複数形
 criterion	《C》(価値判断の)規準,尺度
 critic	《C》(特に文学・美術・音楽の)『評論家』,『批評家』 / 《C》あら捜しをする人,酷評する人
@@ -4111,7 +4111,7 @@ crop	《C》《しばしば複数形で》『作物』,『収穫物』 / 《C》
 crop spraying	=crop dusting
 crop-dusting	《U》農薬の空中散布
 cropland	《U》耕作に適した土地
-cropper	《C》刈り取る人;(特に)刈り込み機 / 《C》(ある)収穫を生む作物 / 《C》作物植付け人;物納小作人 (sharecropper) / 《C》作物 / 《C》《特に素嚢の大きい》 ハト
+cropper	《C》刈り取る人;(特に)刈り込み機 / 《C》(ある)収穫を生む作物 / 《C》作物植付け人;物納小作人 (sharecropper) / 《C》作物 / 《C》《特に素嚢の大きい》ハト
 croquet	《U》クローケー(木ヅチ(mallet)で木球を打って数本の鉄製の門柱を通過させて競う戸外の遊び)
 croquette	《C》コロッケ
 crore	《名》1000万(=100lakhs)
@@ -4246,7 +4246,7 @@ cryptogram	《C》暗号;《C》暗号文
 cryptograph	=cryptogram
 cryptographer	《C》暗号使用者
 cryptography	《U》暗号学,暗号作成法
-cryst.	crystalline
+cryst.	《略》crystalline
 crystal	《U》『水晶』 / 《C》『水晶製品』,水晶玉 / 《U》クリスタルグラス(透明度の高い鉛ガラス);《集合的に》クリスタルグラス製食器類(特にコップ類) / 《C》『結晶[体]』 / 《C》《米》(時計の)ガラスぶた / 《形》『水晶[製]の』;クリスタルグラス製の;透き通った
 crystal gazing	《U》水晶球占い
 crystal set	《C》鉱石受信機(真空管を使わず鉱石検波器を使った昔の受信機)
@@ -4256,14 +4256,14 @@ crystallization	《U》《C》結晶作用;《C》結晶体
 crystallize,crystallise	《他》…を結晶化させる / 《他》〈思想など〉を具体化させる / 《他》〈果物〉を溶かした砂糖でおおう / 《自》結晶する / 《自》〈思想などが〉(…に)具体化する《+『into』+『名』》
 crystallography	《U》結晶学
 crème	《名》濃厚なリキュール酒
-cs	case[s]
-ct.	carat / cent / country / court
-ctf.	certificate
-ctg.,ctge.	cartage
-ctn.	carton
-ctr.	center
-cts.	centimes / cents
-cu.	cubic
+cs	《略》case[s]
+ct.	《略》carat / 《略》cent / 《略》country / 《略》court
+ctf.	《略》certificate
+ctg.,ctge.	《略》cartage
+ctn.	《略》carton
+ctr.	《略》center
+cts.	《略》centimes / 《略》cents
+cu.	《略》cubic
 cub	《C》(キツネ・クマ・ライオンなど)野獣の子 / 《C》(しつけの悪い)子ども,小僧 / 《C》新米,見習い / =cub scout
 cub reporter	《C》駆け出しの新聞記者,新米記者
 cub scout	《C》ボーイスカウトの幼年団員
@@ -4324,7 +4324,7 @@ culture	《U》『教養』;修養;教化 / 《C》《U》『文化』(主とし
 culture shock	《U》《C》文化衝撃(他の文化を初めて経験した時の衝撃)
 cultured	《形》教養のある,洗練された,上品な / 《形》栽培(養殖)された
 culvert	《C》(道路・鉄道などの下を横切る)暗渠(あんきょ),地下水路
-cum.	cumulative
+cum.	《略》cumulative
 cumber	《他》(…で)〈人〉をじゃまする,に負担をかける《+『名』+『with』+『名』》
 cumbersome	《形》重くて持ちにくい,やっかいな
 cumbrous	=cumbersome
@@ -4334,7 +4334,7 @@ cumulative	《形》しだいに増加する,累加する,累積的な
 cumulonimbus	《名》積乱雲
 cumulus	《名》積雲 / 《U》堆積
 cuneiform	《形》くさび形の / 《名》くさび形文字(古代アッシリア・バビロニアなどで用いられた文字)
-cunning	《形》『ずるい』,悪賢い / 《形》《古》(人などが)器用な;(機械などが)精巧な / 《形》《米話》(子供・服などが)かわいらしい / 《U》ずるさ,抜け目なさ / 《U》《古》器用さ,巧妙さ
+cunning	《形》『ずるい』,悪賢い / 《形》《古》(人などが)器用な;(機械などが)精巧な / 《形》《米》《話》(子供・服などが)かわいらしい / 《U》ずるさ,抜け目なさ / 《U》《古》器用さ,巧妙さ
 cunt	《U》女性の性器 / 《C》《軽蔑的に》愚か者
 cup	《C》(紅茶・コーヒー用の)『茶わん』 / 《C》『茶わん1杯』(の…)《+『of』+『名』》 / 《C》カップ(容量の単位,約240ml) / 《C》賞杯 / 《名》《修飾語を伴って》(悲しみ・楽しみなど)人生の経験 / 《名》《複数形で》酒・飲酒 / 《他》〈手のひら〉を杯状にする / 《他》…を茶わん(杯状の物)の中へ入れる
 cup final	《C》(特にフットボールの)決勝戦
@@ -4424,8 +4424,8 @@ cushy	《形》(仕事などが)楽な,容易な,安易な
 cusp	《C》(歯などの)とがった先 / 《C》(新月の)先端
 cuspid	《C》(人の)犬歯
 cuspidor	《C》たんつぼ(=spittoon)
-cuss	《米話》=curse / 《C》《形容詞を伴って》(…な)やつ,野郎 / =curse
-cussed	《米話》=cursed / 《形》強情な,片意地な
+cuss	《米》《話》=curse / 《C》《形容詞を伴って》(…な)やつ,野郎 / =curse
+cussed	《米》《話》=cursed / 《形》強情な,片意地な
 custard	《名》カスタード(牛乳・卵・砂糖を混ぜ合わせて作った菓子)
 custard powder	《U》お菓子のカスタード用の粉末
 custodial	《形》管理の,保管の / 《形》拘留の
@@ -4465,9 +4465,9 @@ cutting room	《C》映画フイルムなどの編集室
 cuttlefish	《C》《U》コウイカ(甲いか);(一般に)イカ
 cutup	《C》目立ちたがる人,(人の注意を引くために)いたずらをする人
 cutworm	《C》ネキリムシ(根切り虫)(植物の根を食い切る害虫の総称)
-cw	clockwise
+cw	《略》clockwise
 cwm	《C》(ウェールズ語)圏谷(けんこく)(氷河の浸食によって山頂などにできた円形のくぼ地)
-cwt.	hundredweight
+cwt.	《略》hundredweight
 cyan	《名》青緑色,シアン
 cyanide	《名》シアン化物,(特に)青酸カリ
 cybernated	《形》電算機により自動制御化された
@@ -4489,7 +4489,7 @@ cyclopedia,cyclopaedia	=encyclopedia
 cyclotron	《C》サイクロトロン(原子核破壊装置)
 cyder	=cider
 cygnet	《C》白鳥のひな
-cyl.	cylinder
+cyl.	《略》cylinder
 cylinder	《C》円柱,円筒;円柱形の物 / 《C》シリンダー,気筒
 cylindrical	《形》円筒[形]の
 cymbal	《C》シンバル(金属製の打楽器の一種)

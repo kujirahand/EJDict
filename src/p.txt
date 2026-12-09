@@ -1,46 +1,46 @@
-P,p	parking / 《名》phosphorusの化学記号 / 《C》英語アルファベットの第16字 / 《C》《P》p字形[のもの]
-P.	President
-P.A.	《名》power of attorney(委任状による)代理権,《米》委任状 / press agent / 《C》purchasing agent《米》購買係,仲介人
-P.C.	Police Constable / Prince Consort / Privy Council[lor]
-P.D.	Police Department
-P.E.	physical education / professional engineer / Protestant Episcopal
-P.G.	postgraduate
-P.O.	《C》post office郵便局
-P.O.O.	《C》post-office order郵便為替(かわせ)
-P.Q.	《固》Province of Quebec ケベック州
-P.R.	《U》proportional representation 比例代表制 / public relations / Puerto Rico
-P.S.	(またp.s.)postscript / 《米》Public School
-P.T.	《U》Pacific Time米国の西経120°の標準時
-P.T.O.,p.t.o.	《自》Please turn over.裏面(次ページ)へ続く
-P/N,p.n.	《C》promissory note 約束手形
-PA,Pa.	《C》personal assistant個人秘書 / public address [system] / Pennsylvania
-PBX	《C》private branch exchange 私設電話交換局,私設電話組織
-PC	《固》Peace Corps 平和部隊
-PCB	《名》polychlorinated biphenyl ポリ塩化ビフェニール(強い毒性)
-PCP	《名》phencyclidine pill フェンサイクリジン(強い幻覚剤)
-PDT	Pacific Daylight Time
-PEN	《固》International Association of Poets,Playwrights,Editors,Essayists,and Novelists国際ペンクラブ(1922年創設)
-PG	《U》parental guidance(映画の観客指定で)親の認可[映画]
-PHP	《固》Hypertext Preprocessor PHP(オープンソースで開発されているプログラミング言語)
-PHS	《固》Public Health Service(米国の)公衆衛生局
-PLO	《固》Palestine Liberation Organizationパレスチナ解放機構
-PM,P.M.,p.m.	paymaster / Police Magistrate / Postmaster / postmortem / Prime Minister / Provost Marshal / 《副》『午後』(ラテン語post meridiem(after noon)の略;数字の後につけて「2:00p.m.」などと表記)
+P,p	《略》parking / 《名》phosphorusの化学記号 / 《C》英語アルファベットの第16字 / 《C》《P》p字形[のもの]
+P.	《略》President
+P.A.	《略》《名》power of attorney(委任状による)代理権,《米》委任状 / 《略》press agent / 《略》《C》purchasing agent《米》購買係,仲介人
+P.C.	《略》Police Constable / 《略》Prince Consort / 《略》Privy Council[lor]
+P.D.	《略》Police Department
+P.E.	《略》physical education / 《略》professional engineer / 《略》Protestant Episcopal
+P.G.	《略》postgraduate
+P.O.	《略》《C》post office郵便局
+P.O.O.	《略》《C》post-office order郵便為替(かわせ)
+P.Q.	《略》《固》Province of Quebec ケベック州
+P.R.	《略》《U》proportional representation 比例代表制 / 《略》public relations / 《略》Puerto Rico
+P.S.	《略》(またp.s.)postscript / 《略》《米》Public School
+P.T.	《略》《U》Pacific Time米国の西経120°の標準時
+P.T.O.,p.t.o.	《略》《自》Please turn over.裏面(次ページ)へ続く
+P/N,p.n.	《略》《C》promissory note 約束手形
+PA,Pa.	《略》《C》personal assistant個人秘書 / 《略》public address [system] / 《略》Pennsylvania
+PBX	《略》《C》private branch exchange 私設電話交換局,私設電話組織
+PC	《略》《固》Peace Corps 平和部隊
+PCB	《略》《名》polychlorinated biphenyl ポリ塩化ビフェニール(強い毒性)
+PCP	《略》《名》phencyclidine pill フェンサイクリジン(強い幻覚剤)
+PDT	《略》Pacific Daylight Time
+PEN	《略》《固》International Association of Poets,Playwrights,Editors,Essayists,and Novelists国際ペンクラブ(1922年創設)
+PG	《略》《U》parental guidance(映画の観客指定で)親の認可[映画]
+PHP	《略》《固》Hypertext Preprocessor PHP(オープンソースで開発されているプログラミング言語)
+PHS	《略》《固》Public Health Service(米国の)公衆衛生局
+PLO	《略》《固》Palestine Liberation Organizationパレスチナ解放機構
+PM,P.M.,p.m.	《略》paymaster / 《略》Police Magistrate / 《略》Postmaster / 《略》postmortem / 《略》Prime Minister / 《略》Provost Marshal / 《略》《副》『午後』(ラテン語post meridiem(after noon)の略;数字の後につけて「2:00p.m.」などと表記)
 POB,P.O.B.,PO Box	=post-office box / 《C》郵便私書箱
-POC	《C》port of call寄港地
-POD	《C》port of debarkation陸揚げ港 / 《U》pay on delivery代金引換払い
-POE	《C》port of embarkation船積港
-POW,P.O.W.	《C》prisoner of war・戦争捕虜
-PR	public relations
-PRO	《C》Public Relations Officer 広報活動員,宣伝担当者
-PST,P.S.T.	《U》Pacific Standard Time 太平洋沿岸標準時
+POC	《略》《C》port of call寄港地
+POD	《略》《C》port of debarkation陸揚げ港 / 《略》《U》pay on delivery代金引換払い
+POE	《略》《C》port of embarkation船積港
+POW,P.O.W.	《略》《C》prisoner of war・戦争捕虜
+PR	《略》public relations
+PRO	《略》《C》Public Relations Officer 広報活動員,宣伝担当者
+PST,P.S.T.	《略》《U》Pacific Standard Time 太平洋沿岸標準時
 PT boat	《C》快速哨戒(しょうかい)魚雷艇
-PTA,P.T.A.	《名》Parent-Teacher Association父母と教師の会,ピーティーエー
-PTV	public television
-PVC	《U》polyvinyl chloride ポリ塩化ビニル
-PW	《C》prisoner of war 戦争捕虜
-PX,P.X.	post exchange
+PTA,P.T.A.	《略》《名》Parent-Teacher Association父母と教師の会,ピーティーエー
+PTV	《略》public television
+PVC	《略》《U》polyvinyl chloride ポリ塩化ビニル
+PW	《略》《C》prisoner of war 戦争捕虜
+PX,P.X.	《略》post exchange
 Pa	《名》protactiniumの化学記号
-Pac.	Pacific
+Pac.	《略》Pacific
 Pacific	《固》『太平洋』(the Pacific Ocean) / 《形》『太平洋の』;太平洋[沿]岸の
 Pacific Daylight Time	《名》(米国の)太平洋沿岸諸州夏時間(日本との時差はマイナス16時間;《略》『PDT,P.D.T.』)
 Pacific Ocean	《固》『太平洋』
@@ -90,29 +90,29 @@ Peking	《固》ペキン(北京)(中華人民共和国の首都)
 Peking man	《固》北京原人
 Pekingese	《C》北京人 / 《U》北京官話 / 《C》ペキニーズ(中国原産の愛玩用小型犬でチンに似ている) / 《形》北京の
 Peloponnesus	《固》ペロポネソス半島(ギリシア南部の半島)
-Pen.,pen.	peninsula
+Pen.,pen.	《略》peninsula
 Penates	《固》(ローマ神話で)家の守り神,ペナテス
-Penn.,Penna.	Pennsylvania
+Penn.,Penna.	《略》Pennsylvania
 Pennsylvania	《固》ペンシルバニア州(米国東部の州で,州都はHarrisburg…《略》『Pa.,PA,Penn.,Penna.』)
 Pennsylvanian	《C》ペンシルバニア州の人(住民) / 《名》(地質時代の)ペンシルバニア紀[系] / 《形》ペンシルバニア州の / 《形》ペンシルバニア紀[系]の
 Pentateuch	《固》《the~》モーセの五書(旧約聖書の初めの5巻)
 Pentecost	《固》ペンテコステ,五旬節(過越しの祭りのあと50日目に行われるユダヤ人の祭り) / 《固》聖霊降臨祭(Whitsunday)(復活祭後の第7日曜日;使徒たちに聖霊がくだったのを祝うキリスト教の祭り)
-Per.	Persia / Persian
+Per.	《略》Persia / 《略》Persian
 Pericles	《固》ペリクレス(495?‐429 B.C.古代アテネの将軍・政治家:貴族会議の権限を奪い民主的改革を断行、デロス同盟への支配力を高めアテネの黄金時代を築いた)
 Perl	《固》テキスト処理のためのスクリプト言語。
 Permian	《形》(地質の年代で)二畳紀の / 《名》二畳紀
-Pers.	Persia / Persian
+Pers.	《略》Persia / 《略》Persian
 Persia	《固》ペルシア(1935年Iranと改称した)
 Persian	《形》ペルシアの;ペルシア人(語)の / 《C》ペルシア人 / 《U》ペルシア語
 Persian Gulf	《固》《the~》ペルシア湾(アラビアとイランの間の海)(Arabian Gulf)
 Persian cat	《C》ペルシア猫
 Peru	《固》ペルー(南米の共和国;首都はLima)
 Peruvian	《形》ペルーの;ペルー人の / 《C》ペルー人
-Pet.	Peter
+Pet.	《略》Peter
 Peter	《固》ペテロ(『Saint』(『St.』)~;?‐67?;聖ペテロ(キリストの12使徒のひとり)) / 《名》(新約聖書の)ペテロの手紙
 Petri dish	《C》ペトリ皿(細菌培養などに用いる,ゆるいふたの付いた浅いガラス製またはプラスチック製の透明な皿)
-Pfc.	private first class
-Ph.D.	《C》Doctor of Philosophy(哲学博士;アメリカの大学院によって与えられるあらゆる分野の最高学位)
+Pfc.	《略》private first class
+Ph.D.	《略》《C》Doctor of Philosophy(哲学博士;アメリカの大学院によって与えられるあらゆる分野の最高学位)
 Pharisee	《C》パリサイ[派の]人(律法と慣習を厳守した古代ユダヤ教の一派) / 《C》《P-》(独善的な)偽善者
 Pharos	《固》《the~》ファロス灯台(エジプトのアレクサンドリアのファロス島にあった大灯台で,世界七不思議の1つ) / 《C》《p-》灯台
 Phi Beta Kappa	《固》(全米的に組織をもつ)優等学生クラブ(1776年設立)
@@ -153,7 +153,7 @@ Plymouth Colony	《固》プリマス植民地(1620年の12月に米国Massachus
 Pm	《U》promethiumの化学記号
 Po	《名》poloniumの化学記号
 Poe	《固》ポー(『Edgar Allan ~』;1809‐49;米国の詩人・短編小説家・批評家)
-Pol.	Poland / Polish
+Pol.	《略》Poland / 《略》Polish
 Polack	《C》《軽べつして》《俗》ポーランド系の人
 Poland	《固》ポーランド(ヨーロッパ中部の共和国;首都はWarsaw)
 Polaris	《U》(またpolestar)北極星 / 《C》《米》ポラリス(米原子力潜水艦用の中距離弾道ミサイル)
@@ -169,7 +169,7 @@ Pompeii	《固》ポンペイ(噴火で埋没したイタリア南部の古都)
 Pope	《C》(カトリックの)ローマ教皇 / 《C》法王
 Populist	《C》(米国の)人民党員 / 《形》人民党の
 Port-of-Spain	《固》ポートオブスペイン(西インド諸島トリニダード・トバゴの港市で首都)
-Port.	Portugal / Portuguese
+Port.	《略》Portugal / 《略》Portuguese
 Portland	《固》ポートランド米国Oregon州北西部の都市 / 《固》米国Maine州南西部の都市
 Portland cement	《U》ポートランドセメント(産地である英国Portland島にちなむ)
 Portsmouth	《固》ポーツマス / 《固》英国南海岸にある軍港 / 《固》米国New Hampshire州の海港,1905年に日露講和条約が締結された地
@@ -180,7 +180,7 @@ Potomac	《固》ポトマック川(米国北東部の川でその下流はWashi
 Pr	Provencal / 《U》praseodymiumの化学記号
 Prague	《固》プラハ(チェコスロバキアの首都)
 Precambrian,Pre-Cambrian	《名》《形》先(前)カンブリア時代の the ... 先カンブリア時代(最古の、すなわち6億年以前の地質時代)
-Pres.	President / Presbyterian
+Pres.	《略》President / 《略》Presbyterian
 Presbyterian	《C》長老教会派の会員(司祭の監督制度によらず,信徒によって選ばれた長老が中心となって福音(ふくいん)を伝道しようとするキリスト教新教の一派の会員) / 《形》長老制の;長老教会の
 Presbyterianism	《U》長老制度;長老制主義
 Pretoria	《固》プレトリア(南アフリカ共和国の首都)
@@ -192,23 +192,23 @@ Privy Council	《固》枢密(すうみつ)院(国王に助言する諮問機関
 Privy Purse	《名》英国王手元金(国王個人用に支給される金)
 Privy Seal	《名》玉璽(ぎょくじ)(国の一般重要書類に押す印章)
 Proctor	《C》学生監・試験監督官・代理人・代訴人 / 《他》試験監督をする
-Prof.,prof.	professor
+Prof.,prof.	《略》professor
 Prometheus	《固》プロメテウス(ギリシア神話で天上の火を盗み人類に与えたため,ゼウスの怒りに触れ,岩に縛られ,毎日ハゲタカに肝臓を食われた)
 Promised Land	《固》(また『Land of Promise』)《the~》約束の地(神がイスラエルの民に約束したCanaanの地;旧約聖書「創世記」) / 《名》《the p- l-》天国,理想郷
 Prophets	《C》(聖書の)預言者
-Prot.	Protestant
+Prot.	《略》Protestant
 Protectorate	《C》保護領(他国の保護・支配下にあるが一定の自治を持つ国や地域) / 《U》保護制度 / 《U》保護領状態
 Proterozoic	《固》《the P-》(地質時代の)原生代(25億年から5億4千万年前の時代) / 《形》原生代の
 Protestant	《C》新教徒,プロテスタント / 《形》新教[徒]の,プロテスタントの
 Protestant Episcopal Church	《固》米国監督教会,米国聖公会(1789年英国国教会から独立した一派)
 Protestantism	《U》新教 / 《U》《集合的に》新教徒,新教教会
-Prov.	Provencal / Proverbs
+Prov.	《略》Provencal / 《略》Proverbs
 Provencal	《形》プロバンス(Provence)の,プロバンス人(語)の / 《U》《C》プロバンス人;《U》プロバンス語
 Provence	《固》プロバンス(フランス東南部の昔の州;中世の叙情詩人と騎士で有名)
 Prussia	《固》プロシア(1871年までドイツ北東部にあった王国;ドイツ語ではプロイセン)
 Prussian	《形》プロシアの;プロシア人(語)の / 《C》プロシア人;《U》プロシア語
 Prussian blue	《U》紺青(こんじょう)
-Ps.,Psa.	Psalm; Psalms
+Ps.,Psa.	《略》Psalm; Psalms
 Psalms	《固》詩篇(旧約聖書の一書;《略》『Ps.』;正式名はthe Book of Psalms)
 Psalter	《the ~》=the Book of Psalms / 《C》(またp-)(特に礼拝式用に作られた)聖詩篇
 Psyche	《固》プシュケー(ギリシア・ローマ神話でErosが愛した美少女;霊魂の権化) / 《名》《the p-》霊魂,魂;心
@@ -236,14 +236,14 @@ Pyrex	《U》パイレックス(耐熱・耐薬品性のガラス器の商標名
 Pyrrhic victory	《C》自損の勝利; ピュロスの勝利(大きな犠牲を伴い、勝っても割に合わない勝利)
 Pythagoras	《固》古代ギリシャの哲学者・数学者ピタゴラス(紀元前570頃–紀元前495頃)
 Pythagorean theorem	《名》ピタゴラスの定理
-p.	《C》(複『pp.』)pageページ / participle / pint / piano / population / pawn / past / per / pitcher / president / pressure / purl / 《英話》penny, pence
-p.a.	per annum
-p.c.	percent / post card / 《副》post cibum 食後服用(after meals)
-p.d.	per diem / potential difference
+p.	《略》《C》(複『pp.』)pageページ / 《略》participle / 《略》pint / 《略》piano / 《略》population / 《略》pawn / 《略》past / 《略》per / 《略》pitcher / 《略》president / 《略》pressure / 《略》purl / 《略》《英》《話》penny, pence
+p.a.	《略》per annum
+p.c.	《略》percent / 《略》post card / 《略》《副》post cibum 食後服用(after meals)
+p.d.	《略》per diem / 《略》potential difference
 p.j.s	=pajamas
-p.p.	past participle / (またP.P.)parcel post / postpaid
-p.q.	previous question / 《名》《議会》 先決問題 《本問題の採決のいかんを前もって決める問題; 略 p.q.》 / Parliamentary Question / personality quotient / Province of Quebec / Quebec Party
-p.t.	past tense / pro tempore
+p.p.	《略》past participle / 《略》(またP.P.)parcel post / 《略》postpaid
+p.q.	《略》previous question / 《略》《名》《議会》先決問題 《本問題の採決のいかんを前もって決める問題; 略 p.q.》 / 《略》Parliamentary Question / 《略》personality quotient / 《略》Province of Quebec / 《略》Quebec Party
+p.t.	《略》past tense / 《略》pro tempore
 pH	《U》ペーハー(水素イオン濃度指数)
 pa	《C》とうちゃん(papa)
 pabulum	《名》(珍しい)食物,栄養物 / 《U》心を豊かにする糧(かて)
@@ -262,7 +262,7 @@ pacifier	《C》調停者,仲裁者 / 《C》《米》(乳児用の)ゴム製乳
 pacifism	《U》平和主義,平和論,反戦主義(論)
 pacifist	《C》平和主義者,平和論者,戦争反対者
 pacify	《他》〈人,人の感情など〉をなだめる,〈苦痛など〉を和らげる / 《他》〈国など〉を静める,平和にする
-pack	《C》『包み』,『束』;荷物 / 《C》(…の一つの)『包み』,組,そろい《+『of』+『名』》 / 《名》(人・動物などの一つの)『隊』,群れ《+『of』+『名』》 / 《名》《a~》たくさん(の…)《+『of』+『名』》 / 《C》(傷口などに当てる)湿布 / 《C》(美容のための)パック / 《他》〈物など〉を『包む』,『束ねる』,荷作りする / 《他》(物)〈容器など〉に『詰める』,入れる《+『名』+『with』+『名』》 / 《他》(容器に)〈物など〉を『詰め込む』,いっぱいに入れる《+『名』+『into』(『in』)+『名』》 / 《他》《しばしば受動態で》(人・物が)〈場所・乗り物など〉を『いっぱいにする』 / 《他》《米話》…を身につけている / 《自》(運搬・保管などのために)『荷作りする』,『包装する』《+『up』》 / 《自》〈物が〉荷作りできる,包装し得る / 《自》(…に)〈物が〉ぎっしりはいる《+『into』+『名』》 / 《他》〈人材・カードなど〉をえり好みする(stack)
+pack	《C》『包み』,『束』;荷物 / 《C》(…の一つの)『包み』,組,そろい《+『of』+『名』》 / 《名》(人・動物などの一つの)『隊』,群れ《+『of』+『名』》 / 《名》《a~》たくさん(の…)《+『of』+『名』》 / 《C》(傷口などに当てる)湿布 / 《C》(美容のための)パック / 《他》〈物など〉を『包む』,『束ねる』,荷作りする / 《他》(物)〈容器など〉に『詰める』,入れる《+『名』+『with』+『名』》 / 《他》(容器に)〈物など〉を『詰め込む』,いっぱいに入れる《+『名』+『into』(『in』)+『名』》 / 《他》《しばしば受動態で》(人・物が)〈場所・乗り物など〉を『いっぱいにする』 / 《他》《米》《話》…を身につけている / 《自》(運搬・保管などのために)『荷作りする』,『包装する』《+『up』》 / 《自》〈物が〉荷作りできる,包装し得る / 《自》(…に)〈物が〉ぎっしりはいる《+『into』+『名』》 / 《他》〈人材・カードなど〉をえり好みする(stack)
 pack animal	《C》荷を運ぶ動物;荷馬
 pack ice	=ice pack
 package	《C》(あまり大きくない)『包み』,梱包(こんぽう);詰め合わせ品 / 《C》(箱・ケースなど,荷作り用の)容器 / 《他》…を荷作りする,包む;…を箱に入れる
@@ -272,7 +272,7 @@ package tour	《C》セット旅行(業者が仕立てた旅行;交通費・宿�
 packed	《形》満員の,すし詰めの
 packed-out	《形》(室内・建物などが)人々でぎっしり詰まった
 packer	《C》(特に食品を)荷造りする人(機械),梱包(こんぽう)業者,出荷業者
-packet	《C》(小さい)包み;小荷物 / 《C》(またpacket boat)(郵便・旅客・貨物などを運ぶ)定期船,郵便船 / 《名》《英俗》大金
+packet	《C》(小さい)包み;小荷物 / 《C》(またpacket boat)(郵便・旅客・貨物などを運ぶ)定期船,郵便船 / 《名》《英》《俗》大金
 packhorse	《C》(荷物を運搬する)駄馬(だば)
 packing	《U》荷造り,包装 / 《U》《C》(荷造りの)詰め物,パッキング
 packinghouse	《C》(特に精肉などの)食品包装加工場
@@ -349,7 +349,7 @@ paleface	《C》白人
 paleographer	《C》古文書学者
 paleographic	《形》古文書学の
 paleography	《U》古文書学
-paleon.	paleontology
+paleon.	《略》paleontology
 paleontologist	《C》古生物学者
 paleontology	《U》古生物学,化石学
 palette	《C》絵の具板,パレット
@@ -387,7 +387,7 @@ palsy	《U》《C》麻痺(まひ),中風 / 《他》…を麻痺させる(paral
 palsy-walsy	《形》親しい;(…と)仲が良い《+『with』+『名』》
 palter	《自》〈自〉《palter with+名》(…を)いいかげんに言う(扱う)
 paltry	《形》取るに足りない,わずかな;無価値の
-pam.	pamphlet
+pam.	《略》pamphlet
 pampas	《固》パンパス(南米,特にアルゼンチン付近の樹木のない大草原)
 pampas grass	《名》パンパスソウ(銀白色で羽毛状の花をつけるたけの高い植物)
 pamper	《他》…を甘やかす,大事にしすぎる
@@ -417,7 +417,7 @@ panelist	《C》パネルディスカッションの討論者 / 《C》クイズ
 pang	《C》(突然の)『激痛』,差しこみ / 《C》心痛,痛恨,激情
 panhandle	《C》平なべの取っ手 / 《名》《米》《しばしばP-》(平なべの取っ手のように)細長く突き出ている地域 / 《自》(通りで)物乞いする / 《他》(人に)…を乞う
 panhandler	《C》物乞い,こじき
-panic	《C》《U》『あわてふためき,恐慌』,ろうばい / 《C》経済恐慌,パニック / 《C》《単数形で》《米俗》とてもおかしなもの,珍無類なもの / 《自》あわてふためく,恐慌に陥る / 《他》…をあわてさせる / 《他》《米俗》〈観客〉を沸きたたせる
+panic	《C》《U》『あわてふためき,恐慌』,ろうばい / 《C》経済恐慌,パニック / 《C》《単数形で》《米》《俗》とてもおかしなもの,珍無類なもの / 《自》あわてふためく,恐慌に陥る / 《他》…をあわてさせる / 《他》《米》《俗》〈観客〉を沸きたたせる
 panic-stricken	《形》あわてふためいた
 panicky	《形》すぐあわてふためく,おたおたする
 panjandrum	《C》(偉ぶる高位高官などをからかって)大将,お偉がた
@@ -448,7 +448,7 @@ pantry	《C》(ホテル・大邸宅・船などの)食料品室,食器室
 pants	《C》《米》『ズボン』(trousers),ジーパン,スラックス / 《C》《おもに》パンツ(underpants);(婦人・小供用の)パンティー
 pantsuit	《C》婦人用のスラックスと上着を組み合わせたスーツ
 pantyhose	《名》パンティーストッキング(《英》tights)
-pantywaist	《C》パンツとシャツをボタンで止める幼児用下着 / 《C》《米話》めめしい男,にやけた男
+pantywaist	《C》パンツとシャツをボタンで止める幼児用下着 / 《C》《米》《話》めめしい男,にやけた男
 panzer	《C》(ドイツ軍の)装甲車,戦車
 pap	《U》(病人・幼児用の)消化しやすい食物,離乳食 / 《C》(女性の)乳首 / 《C》《米》通俗読物
 papa	《C》パパ,おとうちゃん
@@ -483,7 +483,7 @@ par	《U》同等,同価,同水準,同程度 / 《U》(また『par value』)平
 par avion	《副》航空便で(by air mail)
 par excellence	《副》一段と勝って,とりわけ / 《形》《名詞の後に用いて》一段と優れた
 par value	《名》額面価格 / 《名》法定平価
-par.	paragraph / parenthesis
+par.	《略》paragraph / 《略》parenthesis
 parable	《C》たとえ話,寓話
 parabola	《C》放物線
 parabolic	《形》放物線[状]の
@@ -580,7 +580,7 @@ parking orbit	《C》(ロケットの)待機軌道
 parkland	《名》《英》いなかの大邸宅を囲む草地;木立がある公園
 parkway	《C》公園道路(植え込みのある広い自動車道路)
 parky	《形》(空気などが)ひんやりとした,冷たい
-parl.	Parliament / Parliamentary
+parl.	《略》Parliament / 《略》Parliamentary
 parlance	《U》話しぶり,言い方
 parlay	《他》〈元金と儲けた金〉を引き続き次のレース(試合)に賭ける(《英》double up)
 parley	《名》(戦場で敵側との)和平交渉,停戦会議 / 《名》談義,討論 / 《自》(…と)和平交渉をする《+『with』+『名』》
@@ -622,7 +622,7 @@ part of speech	《C》(文法で)品詞,語類
 part song	《C》パートソング(通例無伴奏で三部合唱以上からなる)
 part-owner	《C》共有者
 part-time	《形》パートタイムの,非常勤の / 《副》パートタイムで
-part.	participle / particular
+part.	《略》participle / 《略》particular
 partake	《自》(…に)『いっしょに加わる』,(…を)共にする《+『of』+(『in』)+名》
 partaken	《自》partakeの過去分詞
 partaker	《C》(…を)共にする人;(…の)分担者,関係者《+『of』(『in』)+『名』》
@@ -672,7 +672,7 @@ pas	《C》(バレエのステップの)踏み足 / 《名》優先権
 paschal	《形》(ユダヤ人の)過越(すぎこし)の祭り(Passover)の / 《形》《古》復活祭の
 pasha	《C》パシャ(もとトルコの高官の尊称で名前の後に付けた)
 pass	《自》『通り過ぎる』,通る / 《自》〈時間が〉『過ぎる』,過ぎ去る / 《自》〈交通機関・道などが〉通っている / 《自》消え去る,なくなる:《遠回しに》死ぬ / 《自》(障害・試験などで)『通過する』,『合格する』 / 《自》〈法案などが〉通過する,可決される / 《自》〈事が〉起こる / 《自》移る,変わる / 《自》〈言葉などが〉交わされる,やりとりされる / 《自》(…として)通用する《+『as』(『for』)+『名』》 / 《自》(球技で)パスする / 《自》(カードゲームで)パスする,自分の番を見送る / 《他》…を『通り過ぎる』,のそばを通る / 《他》〈試験など〉に『合格する』;〈人〉を『合格させる』 / 《他》…を『手渡す』,回す;…を伝える / 《他》…を『通過させる』,動かす / 《他》〈ある点・程度など〉を『越える』;〈歩行者・車など〉を『追い抜く』 / 《他》〈時〉を『過ごす』;…を経験する / 《他》〈法案など〉を『通す』;〈法案などが〉〈議会など〉を通過する / 《他》(…に対して)〈判決・批評など〉を下す,述べる《+『名』+『on』(『upon』)+『名』》 / 《他》〈ボール・パック〉を味方の選手に送る,パスする / 《C》出入許可[証];無料入場券;(鉄道などの)[フリー]パス / 《名》(試験の)合格,及第 / 《C》山道,峠;細道,抜け道 / 《C》《話》《a~》困った状況,危機 / 《C》(奇術・ふき掃除などの)手の動き,手つき / 《C》(球技で)送球,パス;(野球で)四球による出塁 / 《C》(カードゲームで)パス
-pass.	passive / passenger
+pass.	《略》passive / 《略》passenger
 passable	《形》通れる,渡れる / 《形》一応の,まずまずの;かなりの
 passably	《副》まずまず;かなりよく
 passage	《C》(文章・演説の一つの)『節』,句 / 《C》楽節,楽句,パッセージ / 《C》通路;細道 / 《C》《おもに英》廊下;ロビー(《米》hall) / 《U》(…が)『通過すること』;通行の権利(許可,自由)《+『of』+『名』》 / 《C》(特に,海・空の)『旅』 / 《U》乗客となる権利 / 《U》(事の)経過,推移,(時の)経過《+『of』+『名』》 / 《U》(議案の)通過,可決,成立
@@ -682,7 +682,7 @@ passbook	《C》銀行通帳(bankbook)
 passe	《形》時代遅れの(out-of-date);(特に女性が)盛りを過ぎた
 passe-partout	《U》(写真などの)はさみ額縁;飾り台紙;ガラスと台紙を接合するテープ / 《C》親かぎ(passkey)
 passel	《C》(…の)多数,集団《+『of』+『名』》
-passenger	《C》『乗客』,旅客;船客 / 《C》《英話》足手まといな人
+passenger	《C》『乗客』,旅客;船客 / 《C》《英》《話》足手まといな人
 passenger pigeon	《C》リョコウ(旅行)バト(長距離飛行で知られたハト;今は絶滅)
 passer	《C》通過する人(物);通りがかりの人 / 《C》試験合格者
 passerby	《C》通りすがりの人,通行人
@@ -731,7 +731,7 @@ pasty	《形》のりのような / 《形》(顔色などが)青白くて不健
 pasty-faced	《形》青白い顔をした
 pat	《他》(愛情・賞賛などを表して手のひらで)…を『軽くたたく』,ポンとたたく / 《他》(へらなどで)(…の形に)…を軽くたたいて整える《+『名』+『into』+『名』》 / 《名》『軽くたたくこと』 / 《C》その音 / 《C》(バターなどの)小さいかたまり《+『of』+『名』》 / 《形》きっちりした,ぴったりの / 《副》きっちりに,ぴったりと / patent / patented
 pat-ball	《名》ボールたたき(へたなテニス・クリケットを言う)
-pat.pend.	《形》patent pending特許出願中
+pat.pend.	《略》《形》patent pending特許出願中
 patch	《C》(補修・補強のための)『つぎ当て』;当て布;当て板,当て金;(アップリケで縫いつけた)布切れ / 《C》(傷口などを覆う)『傷当て』 / 《名》(色などが周囲と区別できる)(…の)まだら,班点;断片,破片《+『of』+『名』》 / 《C》小さな地面(畑) / 《他》(補修・補強のために)…に『つぎ当てる』;(装飾のために)…に当て布をする / 《他》…をつぎ合わせて作る
 patch pocket	《C》パッチポケット(衣服の外側に縫いつけたポケット)
 patchwork	《U》《C》つぎはぎ細工 / 《U》《しばしば》寄せ集め,ごたまぜ
@@ -739,7 +739,7 @@ patchy	《形》つぎはぎだらけの / 《形》寄せ集めの;不調和な
 pate	《C》頭,脳天;頭脳
 patella	=kneecap
 paten	《C》パテナ(聖体祭儀のときパンをのせる金属製の皿)
-patent	《U》《C》『特許』,特許権,パテント / 《C》『専売特許品』,特許となっている製法 / 《C》専売特許証 / 《C》(一般に特権などを授ける)公式証書 / 《形》《名詞の前にのみ用いて》専売特許の / 《形》《名詞の前にのみ用いて》《英話》賢い,独特な,まねのできない / 《形》明白な / 《他》…の特許[権]を取る / 《他》…に特許[権]を与える
+patent	《U》《C》『特許』,特許権,パテント / 《C》『専売特許品』,特許となっている製法 / 《C》専売特許証 / 《C》(一般に特権などを授ける)公式証書 / 《形》《名詞の前にのみ用いて》専売特許の / 《形》《名詞の前にのみ用いて》《英》《話》賢い,独特な,まねのできない / 《形》明白な / 《他》…の特許[権]を取る / 《他》…に特許[権]を与える
 patent leather	《U》パテント皮,エナメル皮(靴・ハンドバッグなどに使う)
 patent medicine	《名》(製法の特許を得た)医薬品
 patent office	《C》特許局
@@ -753,7 +753,7 @@ paternalistic	《形》温情主義の,家族主義的な
 paternity	《U》父であること(fatherhood);父系
 paternoster	《C》主の祈り
 path	《C》(自然にできた)『小道』,細道;庭内の道 / 《名》(人・物の)『通り道』,通路,進路,軌道《+『of』+『名』》 / 《名》(行動の方針としての)(の)道《+『of』+『名』》への道程《+『to』+『名』》
-path.	pathological / pathology, pathologic
+path.	《略》pathological / 《略》pathology, pathologic
 pathetic fallacy	《U》《C》感情的虚偽,感傷的誤謬(特に文学で,無生物に感情を付与した表現など)
 pathetic,pathetical	《形》『哀れな』,悲しい,哀切な;『胸を打つ』 / 《形》《軽べつして》ひどくまずい・無価値な
 pathfinder	《C》(未開地の)道路発見者,先導者 / 《C》(物事の)草分け,開拓者 / 《C》(他の飛行機に爆弾投下地を明示する)照明弾投下飛行機;その操縦者
@@ -842,9 +842,9 @@ payoff	《名》(給料,借金,掛け金などの)支払い;支払日 / 《C》�
 payola	《U》(レコードなどを宣伝してもらうように)ディスクジョッキーに払う謝礼金,わいろ
 payphone	《C》公衆電話(特に硬貨を入れて作動する)
 payroll	《C》給料支払い簿 / 《U》《単数形》給料支払い総額
-payt.	payment
-pct.	percent
-pd.	paid
+payt.	《略》payment
+pct.	《略》percent
+pd.	《略》paid
 pea	《名》『エンドウ』;エンドウ豆
 pea green	《形》黄緑色の / 《U》黄緑色,浅緑色
 pea-souper	《C》《おもに話》濃霧
@@ -868,7 +868,7 @@ peak	《名》(とがった)『山頂』,峰;最も高い所 / 《C》(独立し
 peaked	《形》先のとがった;前びさしのある / 《形》やせた,やつれた
 peaky	《形》峰のようにとがった / 《形》衰えた,やつれた / 《形》《話》気分が悪い
 peal	《C》鐘の響き,チャイムの音 / 《C》チャイム / 《C》(雷・笑い声などの)響き,とどろき《+『of』+『名』》 / 《他》〈鐘など〉を鳴り響かせる / 《自》鳴り響く,とどろく
-peanut	《名》『落花生』,南京(なんきん)豆,ピーナッツ(《英》groundnut) / 《C》(1年草の)落花生;ピーナッツのさや / 《名》《複数形で》《米俗》つまらない代物;ごく少額の金
+peanut	《名》『落花生』,南京(なんきん)豆,ピーナッツ(《英》groundnut) / 《C》(1年草の)落花生;ピーナッツのさや / 《名》《複数形で》《米》《俗》つまらない代物;ごく少額の金
 peanut butter	《U》ピーナッツバター
 pear	《C》『西洋ナシ』;西洋ナシの木
 pearl	《C》『真珠』,パール / 《C》(形・光沢などが)真珠のようなもの / 《C》(真珠のように)価値のあるもの(人),傑出したもの(人) / =mother-of-pearl / 《U》(また『pearl gray』)真珠色 / 《形》真珠の[ような] / 《形》真珠色の / 《他》真珠を採取する
@@ -1072,12 +1072,12 @@ per contra	《副》これに反して(on the contrary);(取引きなどで)相�
 per diem	《副》1日につき(per day)
 per head	《副》一人当り,各人に,頭割りで
 per se	《副》それ自体は(で)(in itself),本質的に
-per.	period / person
+per.	《略》period / 《略》person
 peradventure	《副》たぶん,おそらく / 《副》《『if』または『lest』の後に用いて》偶然に,ひょっとして
 perambulate	《他》〈場所〉を歩き回る,巡回する / 《自》歩き回る
 perambulation	《U》《C》歩き回ること,巡回
 perambulator	(また『pram』)《英》=baby carriage / 《C》巡視者
-peran.	per annum
+peran.	《略》per annum
 percale	《U》パーケール織(平織りの綿織物)
 perceivable	《形》知覚(理解)できる
 perceive	《他》(五感,特に目で)…に『気がつく』 / 《他》…を『理解する』,『悟る』
@@ -1091,7 +1091,7 @@ perceptive	《形》知覚の;知覚力のある,認識の鋭い
 perceptivity	《U》知覚[力],直観
 perceptual	《形》知覚[力]の,知覚力のある
 perch	《C》(鳥の)『止まり木』,(枝など)止まり木になるもの / 《U》《C》高い場所;(一般に)高い地位 / 《名》《英》パーチ(長さの単位,約5メートル;面積の単位,25.3平方メートル) / 《他》(高い所に)…を置く,のせる《+『名』+『on』+『名』》 / 《自》〈鳥が〉止まり木に止まる / 《自》(高い所に)止まる,休む,腰をすえる《+『on』(『upon』)+『名』》 / 《C》《U》スズキの類(食用になる近海魚)
-perchance	《副》《詩・古》たぶん,おそらく(maybe, perhaps)
+perchance	《副》《詩》《古》たぶん,おそらく(maybe, perhaps)
 percipience	《U》知覚[力],洞察[力]
 percipient	《形》知覚力(洞察力)のある
 percolate	《他》(…を通して)〈液体〉をろ過する,こす《+『名』+『through』+『名』》 / 《自》(液体が)…にしみ込む / 《他》(また《話》『perk』)〈コーヒー〉をパーコレーターで入れる / 《自》(…を通って)にじみ出る,しみ出る《+『through』+『名』》 / 《自》《話》元気になる / 《自》(また)《話》『perk』〈コーヒーが〉パーコレーターでろ過される
@@ -1109,7 +1109,7 @@ peremptorily	《副》断固として,有無を言わせず・横柄に
 peremptory	《形》(判決・命令などが)決定的な,有無を言わせない,(拒否などが)断固とした / 《形》(人・態度などが)尊大な,おうへいな
 peremptory writ	《C》(裁判所への)強制出廷礼状
 perennial	《形》一年じゅう(数年)続く / 《形》永久の,永遠の / 《形》(植物が)多年生の / 《C》多年生植物
-perf.	perfect / perforated
+perf.	《略》perfect / 《略》perforated
 perfect	《形》『完全な』,欠点のない,申し分のない / 《形》(必要なものが)『完全にそろった』 / 《形》(写しなどが原物に)『正確な』 / 《形》《名詞の前にのみ用いて》全くの / 《形》(文法で)完了の / 《名》《the ~》完了時制 / 《C》完了形(完了時制の動詞形) / 《他》…を『完全にする』
 perfect number	《C》完全数(自然数でその数以外の約数(1を含む)の和が、もとの数になるような自然数)
 perfect participle	《C》完了分詞 =past participle(過去分詞)
@@ -1134,7 +1134,7 @@ perfunctorily	《副》おざなりに,そっけなく
 perfunctoriness	《U》おざなり,通り一遍
 perfunctory	《形》(行為が)形式的な,おざなりの,うわべだけの / 《形》(人が)気のない,無関心な,熱意のない
 pergola	《C》パーゴラ(つる草などをまといつかせたあずま屋・たな)
-perh.	perhaps
+perh.	《略》perhaps
 perhaps	《副》『おそらく』,ことによると,ひょっとしたら,たぶん
 perigee	《C》《通例単数形で》近地点(衛星や宇宙船などが地球に最も近づく位置)
 perihelion	《C》《通例単数形で》近日点(太陽系の天体が太陽に最も近づく位置)
@@ -1174,7 +1174,7 @@ perk	《他》〈頭・尾など〉をぴんと上げる《+『up』+『名,』+
 perkily	《副》活発に元気よく,意気揚々と
 perkiness	《U》活発さ,意気揚々,快活
 perky	《形》活発で元気のよい,意気揚々とした
-perm	《他》《英話》〈髪〉にパーマをかける / =permanent wave / 《名》(サッカーなどの賭けで)多額の配当金・賞金をねらって可能性のあるチーム名を組み合わせること / 《他》《英話》(多額の賞金をねらって)(…から)〈チーム名〉を選び組み合わせる《+『名』+『from』+『名』》
+perm	《他》《英》《話》〈髪〉にパーマをかける / =permanent wave / 《名》(サッカーなどの賭けで)多額の配当金・賞金をねらって可能性のあるチーム名を組み合わせること / 《他》《英》《話》(多額の賞金をねらって)(…から)〈チーム名〉を選び組み合わせる《+『名』+『from』+『名』》
 permafrost	《U》(北極・亜北極地方の)永久凍土層
 permanence	《U》(…の)永久不変性,永続性《+『of』+『名』》
 permanency	《U》=permanence / 《C》永続的なもの(人,地位)
@@ -1201,7 +1201,7 @@ pernickety	《形》細かいことに口やかましい
 peroration	《C》(演説などの)結び,締めくくりの部分
 peroxide	《U》《C》過酸化物 / =hydrogen peroxide / 《他》〈髪〉を過酸化水素で漂白する
 peroxide of hydrogen	=hydrogen peroxide
-perp.	perpendicular / perpetual
+perp.	《略》perpendicular / 《略》perpetual
 perpendicular	《形》直立した,垂直の(vertical) / 《C》垂線,垂直面 / 《U》垂直の位置(姿勢),垂直
 perpetrate	《他》〈罪・過失など〉を犯す,〈悪さなど〉をする
 perpetration	《U》《C》悪事を犯すこと;《C》犯行,悪事
@@ -1216,7 +1216,7 @@ perplex	《他》(…で)〈物事〉を『混乱させる』;〈人〉を混乱
 perplexed	《形》当惑した,まごついた / 《形》こみいった,めんどうな
 perplexity	《U》困惑,当惑;《C》困ったこと
 perquisite	《C》《話》臨時収入;(合法的な)役得
-pers.	person / personal
+pers.	《略》person / 《略》personal
 persecute	《他》(特に宗教上・政治上の理由で)〈人〉を『迫害する』《+『名』+『for』+『名』(do『ing』)》 / 《他》(…で)〈人〉をうるさく悩ます《+『名』+『with』+『名』》
 persecution	《U》《C》(特に,異教徒・異種族・政治的対抗者などに対する)迫害,虐待;迫害(虐待)されている状態
 persecutor	《C》迫害者
@@ -1264,7 +1264,7 @@ persuade	《他》〈人〉を『説得する』 / 《他》〈人〉に『信�
 persuasion	《U》『説得』;説得力 / 《U》《C》『確信』,信念 / 《U》《C》(宗教上の)信条,教派,宗派
 persuasive	《形》説得できる,説得力のある
 pert	《形》生意気な,こしゃくな / 《形》活発な,元気のよい / 《形》(服装などが)いきな
-pert.	pertaining
+pert.	《略》pertaining
 pertain	《自》(…に)関係がある,関連する《+『to』+『名』》 / 《自》(…に)付属する《+『to』+『名』》
 pertinacious	《形》(信念・目的・意見などを)固守する,頑固な,執ような
 pertinacity	《U》根気強さ,粘り強さ,執よう,頑固
@@ -1302,14 +1302,14 @@ pestilential	《形》悪疫(腺ペスト)の;悪疫をもたらす / 《形》�
 pestle	《C》乳棒(にゅうぼう) / 《他》…を乳棒(すりこぎ)でつぶす
 pet	《C》『愛がん動物』,ペット / 《C》《単数形で》お気に入りの人(物) / 《形》(動物などが)愛がん用の,ペットの / 《形》(名前などが)愛情を表す / 《形》お気に入りの;お得意の / 《他》…を愛撫(あいぶ)する,かわいがる / 《名》(ささいなことについての)不きげん,すねること
 pet name	《C》愛称
-pet.	petroleum
+pet.	《略》petroleum
 petal	《C》花弁,花びら
 petaled,petalled	《形》花弁(花びら)のある
 petard	《C》(ベル形の)小型爆破道具(城門・城壁などを破るのに用いた)・(城門破壊用)爆薬; 爆竹
 peter	《自》しだいに衰えてなくなる(消える)《+『out』》
 peterman	《C》金庫破り
 petiole	《C》(葉の)葉柄(ようへい)・(動物)柄部
-petit	《形》(法律用語で)小さい,ささいな
+petit	《形》《法》小さい,ささいな
 petit bourgeois	《名》小市民[階級]
 petit four	《C》プチフール(砂糖衣をかけた小型のケーキ)
 petit jury	=petty jury
@@ -1347,9 +1347,9 @@ petunia	《C》ツクバネアザガオ(いろいろな色の花をつける)
 pew	《C》(教会のベンチ形の)座席
 pewter	《U》白目(しろめ)(すずを主成分とした合金;昔,台所用品に用いた) / 《C》《U》《集合的に》白目製品 / 《形》白目製の
 peyote	《U》ペヨーテ(= ウバタマ:メキシコ中部から米国テキサス州南部原産サボテンの一種・幻覚をもたらす成分であるメスカリンを含有する)・それから得られる幻覚剤
-pf.,pfd.	《形》preferred(株式が)優先の
+pf.,pfd.	《略》《形》preferred(株式が)優先の
 pfennig	《C》ペニッヒ(西ドイツ青銅貨;1/100ドイツマルク)
-pg.	page
+pg.	《略》page
 phaeton	《C》フェートン(昔の2頭立て四輪馬車)
 phage	=bacteriophage
 phagocyte	《C》食細胞(異物・バクテリアなどの細胞を処理する血球)
@@ -1364,7 +1364,7 @@ phantasy	《U》《C》= fantasy 空想,幻想,気まぐれ
 phantom	《C》幽霊,お化け(ghost) / 《C》(心に浮かぶ) 幻影, 幻像 / 《形》幻の,幽霊のような
 pharaoh	《C》ファラオ(古代エジプト王の称号;聖書訳では「パロ」)
 pharisaic,pharisaical	《形》形式主義的な,偽善的な / 《形》《しばしばP-》パリサイ人の
-pharm.	pharmaceutical / pharmaceutically / pharmaceutics
+pharm.	《略》pharmaceutical / 《略》pharmaceutically / 《略》pharmaceutics
 pharmaceutical	《形》調剤の,製薬の,薬学の / 《名》調合薬,薬剤(drug)
 pharmaceutics	=pharmaceutical / 《U》薬学
 pharmacist	《C》薬剤師;製薬者(また《英》chemist)
@@ -1387,7 +1387,7 @@ phenotype	《名》表現型(遺伝子の作用と環境によって表面に出
 phew	《間》ちぇっ(いらだち・驚き・不快・嫌悪などを表す声);ふうー(疲労・安堵(あんど)などを表す声)
 phi	《名》ファイ(ギリシア語アルファベットの第21字Ф,φ;英語のphに相当)
 phial	=vial
-phil.	philosophical / philosophy / philosopher / philology
+phil.	《略》philosophical / 《略》philosophy / 《略》philosopher / 《略》philology
 philander	《自》〈男が〉戯れに恋をする,恋をもてあそぶ
 philanderer	《C》戯れに恋をする男
 philanthropic,philanthropical	《形》博愛の,慈善の
@@ -1399,11 +1399,11 @@ philately	《U》切手収集,切手研究
 philharmonic	《形》音楽を愛する / 《形》音楽協会の;交響楽団の / 《名》交響楽団;音楽協会;(音楽協会の催す)音楽会
 philhellene	《C》ギリシア[人]支持者,ギリシア[人]びいき
 philippic	《C》痛烈な弾劾(だんがい)演説
-philol.	philological / philology
+philol.	《略》philological / 《略》philology
 philological	《形》文献学の,言語学の;文献(言語)学的な
 philologist	《C》言語学者;文献学者
 philology	《U》言語学
-philos.	philosopher / philosophical / philosophy
+philos.	《略》philosopher / 《略》philosophical / 《略》philosophy
 philosopher	《C》『哲学者』;賢人 / 《C》困難にも冷静(沈着)な人
 philosopher's stone,philosophers' stone	《名》賢者の石,化金石(中世の錬金術で卑金属を金銀に変える力があると信じられていた想像上の物質)
 philosophic	《形》哲学の,哲学に関する・冷静な,理性的な
@@ -1430,7 +1430,7 @@ phonetic	《形》音声の;音声学の / 《形》音声記号で表した / �
 phonetically	《副》音声学的に;発音どおりに
 phonetician	《C》音声学者,発音学者
 phonetics	《U》《単数扱い》音声学,発音学
-phoney,phony	《形》〔話〕 にせの / 《形》にせの,いんちきの / 《C》〔話〕 にせ物; 〔話〕 いかさま師・にせ物,まがい物・ペテン師
+phoney,phony	《形》《話》にせの / 《形》にせの,いんちきの / 《C》《話》にせ物; 《話》 いかさま師・にせ物,まがい物・ペテン師
 phonic	《形》音の,音声の
 phonics	《U》音声学的教授方法
 phonogram	《C》発音文字
@@ -1461,7 +1461,7 @@ photoelectric cell	《C》光(ひかり)電池;光電管
 photoengrave	《他》…の写真版を作る
 photoengraving	《U》写真版製作[術] / 《C》写真印刷版(物)
 photoflash lamp	=flash bulb
-photog.	photographer / photographic / photography
+photog.	《略》photographer / 《略》photographic / 《略》photography
 photogenic	《形》写真写りのよい,写真向きの
 photograph	《C》『写真』,(…の)写真《+『of』+『名』》 / 《他》の『写真をとる』 / 《自》写真をとる;《副詞を伴って》写真に写る
 photographer	《C》写真をとる人,(特にプロの)写真家
@@ -1483,7 +1483,7 @@ photosynthesis	《U》(緑色植物の)光合成
 phototaxis	《U》走光性(生物が光源へ向かったり離れたりする運動)
 phototropism	《U》(植物の)屈光性,向日性
 photovoltaic	《形》光電池の
-phr.,phrs.	phrase
+phr.,phrs.	《略》phrase
 phrasal	《形》句の,句からなる
 phrasal verb	《C》動詞句(副詞や前置詞を伴って慣用的な意味を持つ動詞)
 phrase	《C》(文法で)『句』(2語以上の語の集まりで,節(clause)と違って「主語+述語動詞」の構造を持たず,文中で一つの品詞の働きをするもの) / 《C》成句,熟語,慣用句;語群,連語 / 《C》《U》『言葉づかい』,言い回し / 《C》簡潔な言葉;名言,寸言,警句 / 《C》(メロディーの一単位を構成する)楽句 / 《他》…を言葉で表す / 《他》〈曲〉を各楽句に分ける,楽句に区切って演奏する
@@ -1502,7 +1502,7 @@ physical	《形》『身体の,肉体の』(bodily) / 《形》《名詞の前�
 physical anthropology	《U》自然人類学・形質人類学
 physical education	《U》(学校教育としての)体育(《略》『PE』)
 physical geography	《U》地文学・自然地理学
-physical jerks	《名》《複数形》《英語》体操
+physical jerks	《名》《複数形》《英》体操
 physical science	《名》物理的科学(物理学・化学・天文学など無生物現象を扱う学問) / 《U》《C》自然科学(生物学は除く)
 physical therapy	《U》物理療法(熱・体操・電気などによる治療法)
 physical training	《U》体育
@@ -1513,7 +1513,7 @@ physics	《U》『物理学』
 physio	=physiotherapist
 physiognomy	《U》人相学,観相術 / 《C》人相,顔つき,面相 / 《U》(物,特に土地などの)外形,特徴,地形
 physiography	《U》自然地理学,地文学;地形学
-physiol.	physiological / physiologist / physiology
+physiol.	《略》physiological / 《略》physiologist / 《略》physiology
 physiological	《形》生理学上の;生理的な
 physiologist	《C》生理学者
 physiology	《U》生理学 / 《名》生理,機能
@@ -1549,10 +1549,10 @@ picket	《C》(先のとがった)くい / 《名》見張り兵;《集合的に
 picket fence	《C》杭垣(くいかき)(くいを並べた垣)
 picket line	《C》ピケライン(ストライキなどで就業を阻止する監視員の列)
 picking	《U》入念に選ぶこと,摘み取ること;《C》摘み取った物 / 《C》《話》《複数形で》摘み残し,残り物;役得,盗品
-pickle	《C》《複数形で》(野菜,特にキュウリの)『ピクルス』 / 《U》(ピクルス用の)つけ汁 / 《C》《単数形で》《話》苦境,窮地,困った立場(plight) / 《U》(金属などを洗う)希薄酸液 / 《C》《英語》いたずら小僧 / 《他》…をつけ汁につける,ピクルスにする
+pickle	《C》《複数形で》(野菜,特にキュウリの)『ピクルス』 / 《U》(ピクルス用の)つけ汁 / 《C》《単数形で》《話》苦境,窮地,困った立場(plight) / 《U》(金属などを洗う)希薄酸液 / 《C》《英》いたずら小僧 / 《他》…をつけ汁につける,ピクルスにする
 pickled	《形》(食物が)塩(酢)づけにした / 《形》《話》《補語にのみ用いて》酔っぱらった
 pickpocket	《C》すり
-pickup	《U》《C》pick upすること / 《C》(レコードプレーヤーの)ピックアップ / 《U》《C》(自動車の)加速[能力] / =pickup truck / 《C》《米話》(健康・景気・仕事・生産などの)好転,向上《+『in』+『名』》・拾うこと; 集めること, 集配; 車に乗せること; ふとした知り合い, 行きずりの女[男]; ヒッチハイカー[タクシー客](を拾うこと)・現場から本局への中継(組織); 放送現場; 〔話〕 疲労回復剤[飲料], 刺激 / 《形》よせ集めの, 即席の, (食事が)有り合わせの
+pickup	《U》《C》pick upすること / 《C》(レコードプレーヤーの)ピックアップ / 《U》《C》(自動車の)加速[能力] / =pickup truck / 《C》《米》《話》(健康・景気・仕事・生産などの)好転,向上《+『in』+『名』》・拾うこと; 集めること, 集配; 車に乗せること; ふとした知り合い, 行きずりの女[男]; ヒッチハイカー[タクシー客](を拾うこと)・現場から本局への中継(組織); 放送現場; 《話》 疲労回復剤[飲料], 刺激 / 《形》よせ集めの, 即席の, (食事が)有り合わせの
 pickup truck	《C》(荷台の屋根のない)小型集配用トラック
 picky	《形》ささいなことにやかましい,気むずかしい
 picnic	《名》『ピクニック』,(野外の食事を伴う)遠足 / 《名》《話》《通例否定文で単数形で用いて》楽な仕事,楽しい時 / 《自》ピクニックに行く
@@ -1569,7 +1569,7 @@ picture window	《C》(外の景色を見るための大きな)見晴らし窓
 picturesque	《形》『絵のように美しい』,絵のような / 《形》(文章・話しぶりなどが)生き生きした,真に迫った
 piddle	《自》だらだら時を過ごす / 《自》《小児語》おしっこする / 《他》〈時〉をだらだら過ごす
 piddling	《形》つまらない,ささいな
-pidgin	《U》《C》混合語(外国人同士が互いの,またはいくつかの言語を簡略化・混合して伝達に使う補助言語)・《one's~》《英話》仕事[businessの中国なまり]
+pidgin	《U》《C》混合語(外国人同士が互いの,またはいくつかの言語を簡略化・混合して伝達に使う補助言語)・《one's~》《英》《話》仕事[businessの中国なまり]
 pidgin English	《U》ピジン英語 (基盤となる英語に中国語・ポルトガル語・マレー語などが混合した言語; 中国の東部海岸で通商用語として広く使われた; 現在メラネシア・西アフリカなどで用いられている同様の混成語:中国人が外国人との取引きに使うなまりの多い英語)
 pie	《C》《U》パイ / =pi
 pie-eyed	《形》酔っぱらった
@@ -1610,7 +1610,7 @@ pigmentation	《U》色素の沈着
 pigmy	=pygmy
 pignut	=earthnut
 pigpen	=pigsty
-pigskin	《U》豚の皮;豚のなめし皮 / 《C》《米話》蹴球のボール(football)
+pigskin	《U》豚の皮;豚のなめし皮 / 《C》《米》《話》蹴球のボール(football)
 pigsty	《C》豚小屋 / 《C》きたない所
 pigswill	《U》(豚にやる)残飯;(特にどろっとした液状の)まずい食物
 pigtail	《C》お下げ髪;(昔の中国人の)弁髪
@@ -1655,7 +1655,7 @@ pimpernel	《名》ルリハコベ(小さな赤や白の花で曇ると花を閉
 pimple	《C》にきび
 pimpled	=pimply
 pimply	《形》にきびのある
-pin	《C》『ピン』 / 《C》留め針 / 《C》《しばしば複合語を作って》ピンの働きをする物 / 《C》(留め針の付いた)『記章』,『バッジ』 / 《C》(木・プラスチック・金属などの)留めくぎ,掛けくぎ(peg);(弦楽器の)糸巻き / 《C》《複数形で》《英話》脚(legs) / 《C》《a~》《否定文で》ほんのわずか / 《C》(ゴルフ・ボウリングの)ピン / 《他》(…に)…を『ピンで留める』《+『名』+『to』(『on』)+『名』》 / 《他》(人・物事に)〈望み・信頼など〉をかける《+『名』+『on』+『名』》 / 《他》(…に)…を動けなくする《+『名』+『against』(『to, under』)+『名』》 / 《他》《話》〈罪・過失など〉を(人の)せいだとする《+『名』+『on』+『名』〈人〉》
+pin	《C》『ピン』 / 《C》留め針 / 《C》《しばしば複合語を作って》ピンの働きをする物 / 《C》(留め針の付いた)『記章』,『バッジ』 / 《C》(木・プラスチック・金属などの)留めくぎ,掛けくぎ(peg);(弦楽器の)糸巻き / 《C》《複数形で》《英》《話》脚(legs) / 《C》《a~》《否定文で》ほんのわずか / 《C》(ゴルフ・ボウリングの)ピン / 《他》(…に)…を『ピンで留める』《+『名』+『to』(『on』)+『名』》 / 《他》(人・物事に)〈望み・信頼など〉をかける《+『名』+『on』+『名』》 / 《他》(…に)…を動けなくする《+『名』+『against』(『to, under』)+『名』》 / 《他》《話》〈罪・過失など〉を(人の)せいだとする《+『名』+『on』+『名』〈人〉》
 pin money	《U》妻のこづかい銭[pinを買う程度の予備のお金の意から]
 pinafore	《C》(特に女児用の)エプロンドレス
 pinata	《C》ピニャータ(色を塗って飾りたてた中南米の陶器つぼ)
@@ -1664,8 +1664,8 @@ pince-nez	《名》鼻めがね(耳にかける柄がない)
 pincers	《C》くぎ抜き,やっとこ,ペンチ / 《C》(カニなどの)はさみ
 pincers movement	《C》(軍隊の作戦での)はさみ打ち,挾撃
 pinch	《他》(…で)…を『つねる』,『つまむ』《+『名』+『in』+『名』》 / 《他》(靴などが)…を『締めつける』 / 《他》《しばしば受動態で》〈悲しみ・苦痛などが〉〈人・心・体など〉を苦しめる,悩ます / 《他》(木などの形を整えたりするために)〈芽・若枝など〉を摘み取る《+『off』(『back』)+『名,名』+『off』(『back』)》 / 《他》《俗》…を盗む,巻き上げる / 《他》《話》《受動態で》…を逮捕する / 《自》〈靴・帽子などが〉『締めつける』,きつく締まる / 《自》(…を)けちけちする《+『on』+『名』》 / 《名》(…を)『つねる』(『つまむ』)『こと』《+『on』+『名』》;(靴などが)きつくて痛いこと / 《名》(…の)一つまみ,少量《+『of』+『名』》 / 《名》《the pinch》(飢え・金銭上の)苦しみ,難儀 / 《名》危機,危急の時 / 《名》《俗》盗み / 《名》《俗》逮捕
-pinch hitter	《C》(野球で)ピンチヒッター,代表者 / 《C》《米話》代役,身代り
-pinch-hit	《自》(野球で)ピンチヒッターに立つ / 《自》《米話》(…の)代役を勤める《+『for』+『名』》
+pinch hitter	《C》(野球で)ピンチヒッター,代表者 / 《C》《米》《話》代役,身代り
+pinch-hit	《自》(野球で)ピンチヒッターに立つ / 《自》《米》《話》(…の)代役を勤める《+『for』+『名』》
 pinchbeck	《U》ピンチベック(銅と亜鉛の合金;金に見える) / 《C》《U》偽物
 pinched	《形》(財政・境遇などが)困って,窮して;(…に)困って《+『for』+『名』》
 pinchers	=pincers
@@ -1711,10 +1711,10 @@ pintsize,pintsized	《形》比較的小さい / 《形》重要でない,ささ
 pinup	《C》ピンで壁にとめる美人写真,ピンナップ
 pinwheel	《C》(また《米》windmill)おもちゃの風車 / 《C》火輪花火
 pinworm	《C》ギョウチュウ(人間の腸に寄生する蟯虫)
-pinx.	《他》pinxit(絵の署名に添えて)…画,…作
+pinx.	《略》《他》pinxit(絵の署名に添えて)…画,…作
 pioneer	《C》(未開地の)『開拓者』 / 《C》(研究・事業などの)『先駆者』,開拓者《+『in』(『of』)+『名』》 / 《C》(先発して本隊のために道路や橋を作る)工兵 / 《C》先駆動物(植物)(動・植物のなかった地域に最初に入り定着した動・植物) / 《他》〈土地など〉を開拓する,開拓して定住する / 《他》〈研究・事業など〉を開拓する,創始する / 《自》(新しい土地の)開拓者となる《+『in』+『名』》 / 《自》(…において)先駆者となる《+『in』+『名』(do『ing』)》
 pious	《形》『敬けんな』,信心深い / 《形》宗教的な,宗教上の / 《形》《軽べつして》敬けんを装った,信心ぶった
-pip	《C》(りんご・なしなどの)種 / 《U》《the~》飼鳥の舌の伝染病・《英話》意気消沈 / 《C》(ラジオ・電話の時報,鳥の鳴き声などの)ピッ[という音]・ピッという電子音 / 《C》《話》(さいころ・カード・ドミノのこまなどの)目,点 / 《C》ピップ(レーダーの映像板に光の点として現れる像) / 《C》《英話》(英国陸軍士官の肩章につける階級を示す)星 / 《他》…を打ち負かす / 《動》…を落第させる;…に落第する / 《他》…を撃つ
+pip	《C》(りんご・なしなどの)種 / 《U》《the~》飼鳥の舌の伝染病・《英》《話》意気消沈 / 《C》(ラジオ・電話の時報,鳥の鳴き声などの)ピッ[という音]・ピッという電子音 / 《C》《話》(さいころ・カード・ドミノのこまなどの)目,点 / 《C》ピップ(レーダーの映像板に光の点として現れる像) / 《C》《英》《話》(英国陸軍士官の肩章につける階級を示す)星 / 《他》…を打ち負かす / 《動》…を落第させる;…に落第する / 《他》…を撃つ
 pipal	=peepul
 pipe	《名》『管』,パイプ,筒(つつ) / 《C》(刻み用の)『パイプ』 / 《C》笛;(1本の管から成る)管楽器(フルート・クラリネット・オーボエなど);(パイプオルガンの)音管 / 《C》《複数形で》複数の管から成る楽器;パグパイプ(bagpipe),パンの笛(Panpipe) / 《C》(船で)甲板長の号笛(呼び子);その笛の音 / 《名》(鳥の)鳴き声;(人の)かん高い声 / 《C》(人間・動物の)管状器官;(特に)気管 / 《他》《しばしば受動態で》(…に)〈水・ガスなど〉を管で送る《+『名』+『to』(『into』)+『名』》 / 《他》〈家・部屋など〉に(…の)配管をする《+『名』+『for』+『名』》 / 《他》〈曲〉を笛で吹く / 《他》…をかん高い声で言う(歌う) / 《他》(甲板長が)〈船員〉を号笛を吹いて召集する / 《他》〈衣服など〉に玉縁飾りをつける,〈ケーキなど〉に砂糖のひも状飾りをする / 《自》笛を吹く / 《自》かん高い声で言う(歌う)
 pipe clay	《U》パイプ白土(たばこのパイプを作ったり,革製品の漂白に用いる)
@@ -1799,10 +1799,10 @@ pizza	《名》ピッツァ,ピザ(チーズ・トマトなどをパイ皮にの
 pizzeria	《C》ピッツァ(ビザ)の製造(販売)店
 pizzicato	《形》ピチカートの(弦楽器の弦を指ではじく奏法) / 《副》ピチカートで / 《C》ピチカートで演奏される部分
 pièce de résistance	《C》おもな料理 / 《C》主要な物(事件)
-pk.	pack / park / peak / peck
-pkg.	package
-pkwy.	parkway
-pl.	place / plural / plate
+pk.	《略》pack / 《略》park / 《略》peak / 《略》peck
+pkg.	《略》package
+pkwy.	《略》parkway
+pl.	《略》place / 《略》plural / 《略》plate
 placard	《C》はり紙,掲示,ポスター,ビラ / 《他》…にはり紙をする / 《他》…をはり紙で広告する
 placate	《他》…をなだめる
 placation	《U》なだめること
@@ -1905,7 +1905,7 @@ platitudinous	《形》平凡な,陳腐な / 《形》平凡(陳腐)な文句を
 platonically	《副》プラトン的に,プラトニックに,精神的に
 platoon	《C》(兵隊・警察官・消防夫の)小隊(中隊(company)を作る) / 《C》(アメリカンフットボールで)それぞれ攻撃・防御のどちらかを受け持つ一団
 platoon sergeant	《C》(米軍の,指揮権をもたない)軍曹
-platter	《C》《米》(食物を盛る,通例長円形の浅い)大皿 / 《C》(…の)大皿1杯分《+『of』+『名』》 / 《C》《米俗》音盤,レコード
+platter	《C》《米》(食物を盛る,通例長円形の浅い)大皿 / 《C》(…の)大皿1杯分《+『of』+『名』》 / 《C》《米》《俗》音盤,レコード
 platy	《C》プラティ(メキシコ産の淡水魚)
 platypus	《C》カモノハシ(カモのくちばしに似た吻(ふん)部をもち,泳ぎが巧みである)
 plaudit	《C》《複数形で》拍手かっさい;賞賛
@@ -1969,7 +1969,7 @@ plenipotentiary	《形》(特に外交使節などが)全権を有する / 《C�
 plenitude	《U》豊富,十分
 plenteous	= plentiful / 《形》『豊富な』,たっぷりの,たくさんの;豊富に生じる
 plentiful	《形》『豊富な』,たっぷりの,たくさんの;豊富に生じる
-plenty	《U》《C》(数・量が)『たくさん』(の),『たっぷり』(の)《+『of』+『名』》 / 《U》(あり余るほどの)豊かさ,豊富(abundance) / 《形》たくさんの,十分な / 《副》《話》全く(quite) / 《副》《米話》とても(very)
+plenty	《U》《C》(数・量が)『たくさん』(の),『たっぷり』(の)《+『of』+『名』》 / 《U》(あり余るほどの)豊かさ,豊富(abundance) / 《形》たくさんの,十分な / 《副》《話》全く(quite) / 《副》《米》《話》とても(very)
 plenum	《名》高圧状態・物質が充満した空間・充満・総会
 plethora	《名》(…の)過多,過度(+『of』+『名』)
 pleura	《名》ろく膜,胸膜
@@ -2001,7 +2001,7 @@ plover	《C》チドリ(千鳥)
 ploy	《C》(相手の先手をとる)手だて,たくらみ,策略
 pluck	《他》〈花・果物など〉を『摘む』,もぐ(pick) / 《他》(…から)〈羽毛など〉を『むしる』,引き抜く《+『名』+『from』(『off』)+『名』》 / 《他》…を羽毛を引き抜く / 《他》(指・つめなどで)〈楽器の弦〉をはじく,かき鳴らす / 《自》(…を)ぐいと引く,引っ張る《+『at』+『名』》 / 《C》ぐいと引くこと / 《U》(特に危険や困難に際して見せる)勇気,胆力 / 《U》《the~》(動物の)臓物
 plucky	《形》(特に思いがけず)勇気のある,勇敢な
-plug	《C》(穴・すきまなどをふさぐ)『栓』,くさび / 《C》(電気の)『差し込み』,プラグ / 《話》=spark plug / 《C》消火栓(fireplug) / 《名》(一口分に切った)かみたばこ / 《名》《話》(テレビ・ラジオの番組にはさんだ)宣伝,広告 / 《C》《米俗》老いぼれ馬 / 《他》〈穴・すきまなど〉を『ふさぐ』,にせんをする《+『up』+『名』,+『名』+『up』》 / 《他》…のプラグを差し込む《+『in』+『名,』+『名』+『in』》;(コンセントに)…のプラグを差し込む《+『名』+『into』+『名』》 / 《自》《話》(…に)こつこつ(せっせと)取り組む《+『away』(『along』)『at』+『名』》
+plug	《C》(穴・すきまなどをふさぐ)『栓』,くさび / 《C》(電気の)『差し込み』,プラグ / 《話》=spark plug / 《C》消火栓(fireplug) / 《名》(一口分に切った)かみたばこ / 《名》《話》(テレビ・ラジオの番組にはさんだ)宣伝,広告 / 《C》《米》《俗》老いぼれ馬 / 《他》〈穴・すきまなど〉を『ふさぐ』,にせんをする《+『up』+『名』,+『名』+『up』》 / 《他》…のプラグを差し込む《+『in』+『名,』+『名』+『in』》;(コンセントに)…のプラグを差し込む《+『名』+『into』+『名』》 / 《自》《話》(…に)こつこつ(せっせと)取り組む《+『away』(『along』)『at』+『名』》
 plug-ugly	《C》ならず者,乱暴者
 plughole	《C》(流しなどの)栓でふさぐ穴
 plum	《C》『西洋スモモ』;西洋スモモの木 / 《C》(プティング・パイなどに入れる)干しぶどう / 《U》(西洋スモモに似た)濃紫色 / 《C》《話》(人が)手に入れたがるもの(もうけ仕事など) / 《形》濃紫色の,スモモ色した
@@ -2021,7 +2021,7 @@ plunder	《他》〈村・町・国など〉を『略奪して荒らす』;(…�
 plunderer	《C》略奪者
 plunge	《他》…を『突っ込む』,押し込む《+『down』(『forward[s]』)+『名』,+『名』+『down』(『forward[s]』)》;(…に)…を突っ込む《+『名』+『into』+『名』》 / 《他》(ある状態に)…を追い込む《+『名』+『into』+『名』》 / 《自》『飛び込む』《+『in』(『down』)》,(…に)飛び込む《+『in』(『into,on,upon』)+『名』》 / 《自》(…へ)『突き進む』《+『into』(『through』)+『名』(do『ing』)》 / 《自》(ある状態に)陥る《+『into』+『名』》 / 《自》《副詞句を伴って》〈道路などが〉急に落ち込む / 《自》〈船が〉前後に揺れる,縦揺れする / 《他》《話》(かけ事や事業などに)多額の金をつぎ込む / 《名》(…に)飛び込むこと《+『into』+『名』》 / 《C》ひと泳ぎ(a swim)
 plunger	《C》(機械の)棒ピストン / 《C》プランジャー(柄の先にゴムの吸着カップがつき排水管の詰まりを取る)
-plunk	《他》〈弦楽器〉の弦をかき鳴らす,をはじく / 《他》《話》…をどすんと投げ出す,ぽんと置く《+『down』+『名』》 / 《自》《話》(…の上に)どすんと落ちる《+『down on』(『into』)+『名』》 / 《自》〈弦楽器が〉ポロンと鳴る / 《名》(弦楽器を)ポロンと鳴らすこと;ポロンと鳴る音 / 《名》《米話》ごつんとなぐること / 《副》ポロンと;どすんと
+plunk	《他》〈弦楽器〉の弦をかき鳴らす,をはじく / 《他》《話》…をどすんと投げ出す,ぽんと置く《+『down』+『名』》 / 《自》《話》(…の上に)どすんと落ちる《+『down on』(『into』)+『名』》 / 《自》〈弦楽器が〉ポロンと鳴る / 《名》(弦楽器を)ポロンと鳴らすこと;ポロンと鳴る音 / 《名》《米》《話》ごつんとなぐること / 《副》ポロンと;どすんと
 plural	《形》『複数の』 / 《形》(文法で)複数の / 《C》複数;《C》複数形[の語]
 pluralism	《名》(教会で二つ以上の)聖職兼任 / 《U》多元的共存(民族・宗教・信条を異にする人々が同一社会で平和的に共存すること) / 《U》多元論
 plurality	《U》複数,複数性 / 《C》多数 / 《C》《米》(3人以上の候補者がある場合の)最高得票数(他のどれよりも多いが過半数に達しない数);1位と2位の得票数の差
@@ -2037,9 +2037,9 @@ plutonium	《U》プルトニウム(放射性元素;化学記号はPu)
 pluvial	《形》雨の,雨の多い;雨水作用による
 ply	《C》(重ねた布・合板・紙などの)(…)層,重 / 《形》(糸・縄など)…本をよった / 《他》〈道具など〉を『せっせと使う』 / 《自》〈仕事〉に従事する,〈商売〉に励む / 《他》(…を)〈人〉にしきりにする,しつこくする《+『名』+『with』+『名』》 / 《他》〈船・自動車などが〉…を定期的に通う / 《自》(…の問を)〈船・自動車などが〉定期的に往復する《+『between』+『名』》
 plywood	《U》合板
-pm.	premium
-pmk.	postmark
-pmt.	payment
+pm.	《略》premium
+pmk.	《略》postmark
+pmt.	《略》payment
 pneumatic	《形》空気の,気体の / 《形》圧縮空気の詰まった / 《形》圧縮空気で動く,空気作用の
 pneumatically	《副》圧縮空気を含んで,圧縮空気の作用で
 pneumatics	《U》気学,気体力学
@@ -2111,7 +2111,7 @@ poker face	《C》ポーカーフェイス(ポーカーで大きな手が来て�
 pokey,poky	《C》監獄・刑務所 / 《形》(人などが)のろい,ぐずぐず(だらだら)している / 《形》(家などが)狭苦しい
 pokiness	《U》のろま,ぐず / 《U》狭苦しいこと
 pol	《C》《話》政治家
-pol.	political / politics
+pol.	《略》political / 《略》politics
 polar	《形》『極地の』;南(北)極の / 《形》正反対の
 polar bear	《C》北極グマ,白クマ
 polar lights	《U》《C》極光,オーロラ
@@ -2124,7 +2124,7 @@ pole vault	《C》(一回ごとの)棒高跳び / 《U》《the~》(スポーツ
 pole-vault	《自》棒高跳びをする
 pole-vaulter	《C》棒高跳びの選手
 poleax,poleaxe	《C》(中世の歩兵の)戦斧(せんぷ) / 《C》屠殺(とさつ)用のおの / 《他》(頭を強打して)…の気を失わせる / 《他》おので…を殺す(打つ)
-polecat	《C》ケナガイタチ(ヨーロッパ産の肉食動物;攻撃されると悪臭のある液体を出す) / 《C》《米話》スカンク(skunk)(北米産)
+polecat	《C》ケナガイタチ(ヨーロッパ産の肉食動物;攻撃されると悪臭のある液体を出す) / 《C》《米》《話》スカンク(skunk)(北米産)
 polemic	《形》論争の,議論の / 《形》(人が)論争好きな / 《C》論争,議論 / 《U》《複数形で》《単数扱い》論争術
 polestar	《名》北極星 / = Polaris
 police	《U》《the~》『警察』 / 《名》《複数扱い》『警察官』(policemen) / 《C》(警察的な組織をもつ)治安隊,保安隊 / 《他》(警察力で)…を取り締まる;〈場所〉の治安を保つ / 《他》…を管理する,監視する
@@ -2145,7 +2145,7 @@ poliomyelitis	《U》小児麻痺
 polish	《他》…を『磨く』,光らせる,のつやを出す / 《他》〈態度・言葉など〉を『洗練する』,上品にする / 《他》〈文章・演技など〉に磨きをかける / 《自》磨いてつやが出る,滑らかになる / 《U》《C》《a ~》光沢,つや / 《U》《C》つや出し,みがき粉 / 《名》《a ~》磨きをかけること / 《U》(態度・ふるまいの)洗練,上品さ
 polished	《形》磨かれた / 《形》洗練された,上品な
 polisher	《C》(金属・木工などの)みがき職人 / 《名》《しばしば複合語を作って》つや出し(みがき)器具,光沢剤
-polit.	political / politics
+polit.	《略》political / 《略》politics
 polite	《形》『礼儀正しい』,『ていねいな』 / 《形》『洗練された』,教養のある,上品な
 politesse	《U》(形式的な)礼儀正しさ・= politeness
 politic	《形》(態度・行動などが)賢明な / 《形》(人が)策をろうする
@@ -2205,7 +2205,7 @@ polyhedron	《C》多面体
 polymath	《C》博識家,物知り
 polymer	《U》《C》重合体(合一化物の分子が重合した高分子化合物)
 polymorphous	《形》多形の,多様な
-polynomial	《C》 (数学)多項式 / 《形》 多項式の / 《形》多項式を含む
+polynomial	《C》(数学)多項式 / 《形》多項式の / 《形》多項式を含む
 polyp	《C》ポリプ(ヒドラ,イソギンチャクなどの生物)・ポリープ(鼻などの粘膜にできるおでき)
 polyphasic	《形》多相性の(睡眠が1日に何回にも分かれる型などにいう)
 polyphonic	《形》(音楽で)対位法の,多声的な
@@ -2243,7 +2243,7 @@ pontiff	《固》《the P-》(ローマカトリック教の)教皇,法王(the P
 pontifical	《形》教皇の,法王の;祭司長の;司教の / 《形》横柄な,独断的な / 《C》《複数形で》司教の祭服
 pontificate	《自》教皇(祭司長,司教)の任を勤める / 《自》(…について)もったいぶった話し方(書き方)をする《+『about』(『on』)+『名』》 / 《名》司教(教皇)の職位(任期)
 pontoon	《C》(舟橋用の)鉄船 / 《C》(沈没船を引き揚げるときの)浮き箱 / 《C》(水上飛行機の)フロート / 《C》平底船 / =twenty-one
-pony	《C》小型の品種の馬;(一般に)小さい馬 / 《C》《米俗》(外国語や古典の対訳の)虎の巻
+pony	《C》小型の品種の馬;(一般に)小さい馬 / 《C》《米》《俗》(外国語や古典の対訳の)虎の巻
 pony express	《固》米国西部の馬を乗り継いで行った速達便
 ponytail,pony tail	《名》ポニーテール(髪を後ろで結んでたらす結い方)
 poo	= poo-poo / 《名》(幼児語)うんち / 《自》うんちをする
@@ -2305,7 +2305,7 @@ porcupine	《C》ヤマアラシ(全身に鋭いとげ状の毛を持つ小動�
 pore	《自》《pore over+名》(…を)熟読する,注意深く考える・没頭する, 熟考[熟視,熟読]する / 《C》気孔,毛穴
 porgy	《C》(地中海・大西洋沿岸産の)タイ,タイの類
 pork	《U》豚肉
-pork barrel	《C》《米》豚肉保存用たる / 《名》《米俗》議員が選挙民に取り入るため政府に支出させる開発事業などの補助金
+pork barrel	《C》《米》豚肉保存用たる / 《名》《米》《俗》議員が選挙民に取り入るため政府に支出させる開発事業などの補助金
 pork butcher	《C》豚肉屋
 porker	《C》(食用に肥らせる)子豚 / 《C》《おどけて》豚
 porkpie	《C》《主に英》豚肉パイ
@@ -2323,7 +2323,7 @@ porpoise	《名》ネズミイルカ(北太平洋,北大西洋にすむ鼻先の
 porridge	《名》ポリッジ(水や牛乳で煮たオートミールでおもに朝食用)
 porringer	《C》深皿(特に小児のためのスープ・ポリッジ用)
 port	《C》《U》『港』 / 《C》『港町』,『港市』 / 《名》(船の)左舷(さげん);(飛行機の)(機首に向かって)左側 / 《形》左舷の,左側の / 《他》〈かじなど〉を左舷に向ける / =porthole / 《C》(船の)荷役口 / 《C》(装甲車・城壁などの)銃眼,砲門 / 《U》《C》ポートワイン(ポルトガル原産の甘口のぶどう酒で深紅色) / 《C》控え銃(つつ)の姿勢(銃をからだの正面に斜めに保持し先端が左肩の近くにくる) / 《他》〈銃など〉を控え銃にする
-port of entry	《C》税関[空]港 / 《C》《入国者・輸入品の》 通関手続地, 通関港, 入国管理事務所のある港[空港] / 《C》通関手続港(空港を含む),出入国許可所
+port of entry	《C》税関[空]港 / 《C》《入国者・輸入品の》通関手続地, 通関港, 入国管理事務所のある港[空港] / 《C》通関手続港(空港を含む),出入国許可所
 portability	《U》持ち運び(携帯)のできること,軽便さ
 portable	《形》『持ち運びのできる』,携帯用の / 《C》携帯用器具,ポータブル(タイプ・ラジオなど)
 portage	《C》《U》(2水路間の貨物の)陸上輸送,連水陸路運搬 / 《C》連水陸路 / 《U》《a~》その運賃 / 《他》〈貨物など〉を連水陸送する
@@ -2353,7 +2353,7 @@ portraiture	《U》肖像画法 / 《U》《C》肖像画
 portray	《他》〈人物・風景〉を絵(彫刻,写真)で描く / 《他》…を言葉で描写する(describe) / 《他》(舞台・映画で)…を演じる
 portrayal	《U》(…についての)描写《+『of』+『名』》 / 《C》(…を)描写した絵(文)《+『of』+『名』》
 portulaca	《名》スベリヒユ(マツバボタンなどを含む植物)
-pos.	position / positive
+pos.	《略》position / 《略》positive
 pose	《自》(絵や写真のモデルとして)『姿勢をとる』《+『for』+『名』》 / 《自》(特に他人に印象づけようとして)気どる;(…の)ふりをする《+『as』+『名』》 / 《他》〈モデルなど〉に姿勢をとらせる;〈被写体など〉を適当な位置に配する / 《他》〈難問など〉が生じる / 《他》〈要求・質問など〉を述べる,提出する / 《C》(絵や写真のためにとる)『ポーズ』,『姿勢』 / 《名》(人に見せるための)ポーズ,見せかけ,気どり
 poser	《C》難題,難問 / 《C》(絵・写真の)モデル / =poseur
 poseur	《C》気どり屋,すまし屋
@@ -2366,8 +2366,8 @@ positively	《副》『断固として;積極的に』 / 《副》《話》『�
 positiveness	《U》明白さ,確実性;確信
 positivism	《U》実証主義 / 《U》積極性,明確性
 positron	《C》陽電子,ポジトロン
-poss.	possible
-posse	《C》(米国:保安官(sheriff)が犯人逮捕などのために召集する)武装隊・民兵隊・武装隊・捜索隊・《話》(通例共通の目的を持った)群衆・〔話〕 (大)集団・〔米〕 (麻薬犯罪などに関わる)ジャマイカ人暴力団
+poss.	《略》possible
+posse	《C》(米国:保安官(sheriff)が犯人逮捕などのために召集する)武装隊・民兵隊・武装隊・捜索隊・《話》(通例共通の目的を持った)群衆・《話》 (大)集団・《米》 (麻薬犯罪などに関わる)ジャマイカ人暴力団
 possess	《他》(財産として)…を『所有する』,持っている / 《他》(性質・特性として)…を持っている,備えている / 《他》《しばしば受動態で》〈悪霊・悪い考えなどが〉〈人〉に『とりつく』,に乗り移る
 possessed	《形》(強い感情・悪霊・狂気などに)とりつかれた,常軌を逸した / 《形》《文》《補語にのみ用いて》《『be possessed of』+『名』》(…を)持っている
 possession	《U》(…の)『所有』,所持《+『of』+『名』》 / 《C》《しばしば複数形で》『所有物』;財産(property) / 《C》領地,領土 / 《U》(悪魔などに)とりつかれること
@@ -2421,7 +2421,7 @@ postmistress	《C》女郵便局長
 postmortem	《形》死後の,検死の / 《形》事後の / 《C》《U》死体解剖,検死 / 《C》《U》事後の検討
 postnatal	《形》出産後の
 postoperative	《形》外科手術後の
-postpaid	《形》 郵便料金支払い済みの(差出人が料金を前払いした) / 《副》 郵便料金を前払いで
+postpaid	《形》郵便料金支払い済みの(差出人が料金を前払いした) / 《副》郵便料金を前払いで
 postpartum	《形》出産後の,分娩(ぶんべん)後の
 postpone	《他》…を『延期する』,延ばす
 postponement	《名》延期,あと回し
@@ -2485,10 +2485,10 @@ potter's wheel	《C》(陶工が使う)ろくろ
 potteries	《固》ポッタリーズ(英国の陶磁器生産地)
 pottery	《U》製陶術,陶器製造 / 《U》《集合的に》陶器類 / 《C》陶器製造所
 potting shed	《C》庭園用具小屋
-potty	《形》《おもに英話》(人が)ばかな,多少狂っている;(考えなどが)道理に合わない / 《形》《名詞の前にのみ用いて》《英》価値のない,取るに足りない / 《形》《補語にのみ用いて》《英話》(…に)熱狂的な,のぼせている《『+about+名』》 / 《C》幼児用便器,おまる
+potty	《形》《おもに英話》(人が)ばかな,多少狂っている;(考えなどが)道理に合わない / 《形》《名詞の前にのみ用いて》《英》価値のない,取るに足りない / 《形》《補語にのみ用いて》《英》《話》(…に)熱狂的な,のぼせている《『+about+名』》 / 《C》幼児用便器,おまる
 potty-trained	《形》(子供が)おまるを使えるようになった
 pouch	《C》(革製の)小袋(たばこ入れ・さいふなど);郵便袋;(兵隊の)弾薬袋 / 《C》(カンガルーなどの)腹袋 / 《C》(動物の)ほお袋 / 《C》《U》(目の下の)たるみ
-pouf,pouffe	《C》腰掛け用(足置き用)クッション / 《C》《英俗》ホモ,同性愛者
+pouf,pouffe	《C》腰掛け用(足置き用)クッション / 《C》《英》《俗》ホモ,同性愛者
 poult	《C》(七面鳥・鶏などの)ひな
 poulterer	《C》《英》鳥屋,鳥肉屋,家禽(かきん)商
 poultice	《C》パップ剤,湿布剤
@@ -2529,12 +2529,12 @@ powerhouse	=power plant / 《C》《話》精力家
 powerless	《形》力の無い,無能な
 powwow	《C》(病気回復,猟の成功,戦いの勝利などを祈る)北米インディアンの儀式 / 《C》北米インディアンの会議 / 《C》《おどけて》(一般に長ったらしい)会議,集会 / 《自》〈北米インディアンが〉儀式を行う / 《自》《おどけて》会合する
 pox	《名》《古》発疹(はっしん)の出る病気(水痘(chicken pox),ほうそう(small pox)など) / 《U》《the ~》《話》梅毒
-pp.	pages / pianissimo
-ppd.	postpaid / prepaid
-ppm	parts per million
-ppr.	《名》(またp.pr.)present participle現在分詞
-pptn.	precipitation
-pr.	pair[s] / present / price / pronoun
+pp.	《略》pages / 《略》pianissimo
+ppd.	《略》postpaid / 《略》prepaid
+ppm	《略》parts per million
+ppr.	《略》《名》(またp.pr.)present participle現在分詞
+pptn.	《略》precipitation
+pr.	《略》pair[s] / 《略》present / 《略》price / 《略》pronoun
 practicability	《U》実行できること,実用性
 practicable	《形》実行(実施)できる / 《形》(橋・道路などが)使用できる
 practicably	《副》実行可能に,実用的に
@@ -2576,7 +2576,7 @@ prawn	《C》《おもに英》テナガエビ,クルマエビ / 《他》エビ
 prawn cocktail	《名》エビカクテル(調理して冷やしたエビとレタスに辛いソースをかけた料理)
 praxis	《名》習慣,慣例 / 《U》《C》実習,練習
 pray	《自》(神に…を)『祈る』《『to』+『名』〈神〉+『for』+『名』》 / 《自》《話》(物事を)心から望む《+『for』+『名』》 / 《他》〈神〉に『祈願する』,祈る / 《自》《『pray』+『that』『節』》…であることを心から望む / 《他》《文》…を懇願する,請う / 《副》《改まった命令文で》どうか(please);《疑問文で》ねえ,もし
-prayer	《U》『祈ること』 / 《C》『願いごと』,祈り;嘆願 / 《C》(定められた)『祈りの言葉』,祈祷(きとう)文 / 《U》《しばしばP-》(教会の)礼拝,祈祷 / 《C》《通例複数形で》(家庭などの)おつとめ / 《名》《米話》《通例否定文で》成功の機会 / 《C》祈る人
+prayer	《U》『祈ること』 / 《C》『願いごと』,祈り;嘆願 / 《C》(定められた)『祈りの言葉』,祈祷(きとう)文 / 《U》《しばしばP-》(教会の)礼拝,祈祷 / 《C》《通例複数形で》(家庭などの)おつとめ / 《名》《米》《話》《通例否定文で》成功の機会 / 《C》祈る人
 prayer beads	《C》ロザリオ;じゅず
 prayer book	《C》祈祷(きとう)書
 prayer meeting	《C》(プロテスタントの)祈祷会
@@ -2592,7 +2592,7 @@ prearrange	《他》…を前もって打ち合わせる,あらかじめ準備�
 prearrangement	《名》前もっての打ち合わせ
 prebend	《C》聖堂参事会員の俸給・受給聖職者の職・聖職禄 / =prebendary
 prebendary	《C》聖職給受給有資格者
-prec.	preceded / preceding
+prec.	《略》preceded / 《略》preceding
 precancerous	《形》前癌(がん)症状の
 precarious	《形》危険な;心もともない,不確かな / 《形》あやふやな,いいかげんな(doubtful)
 precast	《形》建築用ブロックに作られた,前もって成形された / 《他》あらかじめ成形する
@@ -2633,7 +2633,7 @@ preconceived	《形》(考え方・意見などが)頭ごなしの,先入観に�
 preconception	《名》予想,予断
 precondition	《C》必要条件 / 《他》…をあらかじめ整える
 precursor	《C》(…の)前兆,前触れ《+『of』+『名』》
-pred.	predicate
+pred.	《略》predicate
 predaceous,predacious	=predatory 1
 predate	《他》…を実際の日付より前にする / 《自》…より早く起こる
 predation	《U》(動物の)捕食関係 / 《U》略奪[行為]
@@ -2675,7 +2675,7 @@ preemptive	《形》先買[権]の・先制の / 《形》(ブリッジで)相�
 preen	《他》〈鳥が〉〈羽〉をくちばしで整える / 《他》〈自分〉の身づくろいをする
 preexist	《自》〈人が〉別界に先在する / 《自》〈魂が〉肉体と合体する以前に存在する
 preexistence	《U》(霊魂の)先在・前世・生前の魂の存在
-pref.	preface / preference / preferred / prefix
+pref.	《略》preface / 《略》preference / 《略》preferred / 《略》prefix
 prefab	=prefabricated house
 prefabricate	《他》〈家〉をプレハブ方式で建てる(組み立て用の規格部品単位で製造すること) / 《他》〈部品など〉を前もって作り上げる
 prefabricated	《形》プレハブ方式の
@@ -2710,11 +2710,11 @@ prejudiced	《形》偏見をいだいた,不公平な
 prejudicial	《形》先入観(偏見)をいだかせる / 《形》《『be prejudicial to』+『名』》…に有害な
 prelacy	《C》(大司教など)高位聖職者の職(地位) / 《名》《the ~》《集合的に;《英》複数扱い》高位聖職者
 prelate	《C》高位聖職者,高僧(bishop,archbishop,cardinalなど)
-prelim.	preliminary
+prelim.	《略》preliminary
 preliminary	《形》『準備する』,『予備の』;前置きの / 《C》《通例複数形で》準備の処置,予備行動,下準備 / 《C》予備試験;前座試合;予選
 preliterate	《形》(文化・社会などが)記録(文献)を保存してない
 prelude	《名》《通例単数形で》(事件などの)前兆,前触れ《+『to』+『名』》 / 《C》プレリュード,前奏曲,序曲 / 《他》…の前触れとなる;…の前置きにする / 《他》…の前奏曲を奏する / 《自》(…の)前触れ(前兆)となる《+『to』+『名』》 / 《自》序曲を奏する
-prem.	premium
+prem.	《略》premium
 premarital	《形》結婚前の
 premature	《形》時期尚早の,早すぎた / 《形》早計の,早まった / 《形》早産の
 premature ejaculation	《名》早漏・早発射精
@@ -2739,9 +2739,9 @@ preoccupied	《形》(…に)心を奪われている,気をとられている,�
 preoccupy	《他》《しばしば受動態で》〈人・人の心〉をいっぱいにする
 preoperative	《形》手術前に起こる,手術前の
 preordain	《他》〈神・運命が〉…をあらかじめ定める
-prep	《U》《英話》宿題;予習・準備 / 《C》《米話》=preparatory school / 《形》(形容詞)大学入学準備の / 《他》〈動詞〉(に)備えて準備する / 《自》(大学進学のための)私立高校に通う / 《自》予習する
+prep	《U》《英》《話》宿題;予習・準備 / 《C》《米》《話》=preparatory school / 《形》(形容詞)大学入学準備の / 《他》〈動詞〉(に)備えて準備する / 《自》(大学進学のための)私立高校に通う / 《自》予習する
 prep school	=preparatory school
-prep.	preposition
+prep.	《略》preposition
 prepack	=prepackage
 prepackage	《他》〈食品など〉を販売前に包装する
 prepaid	《他》prepayの過去・過去分詞 / 《形》(運賃・郵税など)前払いの,支払い済みの
@@ -2765,8 +2765,8 @@ prepuce	《C》(陰茎の)包皮
 prerecord	《他》〈番組〉の録画(録音)をとる
 prerequisite	《形》必須の,あらかじめ必要な,条件として必要な;(…に)必須の《+『for』(『to』)+『名』》 / 《C》(…の)前提条件,前もって必要なもの《+『for』(『to』,『of』)+『名』(do『ing』)》
 prerogative	《C》(特定の人・階級の)特権,特典
-pres.	present
-pres.part.	present participle
+pres.	《略》present
+pres.part.	《略》present participle
 presage	《C》(…の)前兆,虫の知らせ,予感《+『of』+『名』》 / 《他》…の前兆となる;…を予言する
 presbyopia	《U》[老人性]遠視,老眼
 presbyter	《C》(キリスト教の)長老(=elder) / 《C》長老職の聖職者,司祭
@@ -2821,7 +2821,7 @@ press-up	《英》=push-up
 pressed	《形》(食品が)プレス加工の / 《形》《補語にのみ用いて》(…に)追われた,切迫して《+『for』+『名』》
 pressgang	《C》水兵強制徴募隊(18世紀に英国海軍が兵集めに組織した) / 《他》《話》(部隊などへ)…を強制編入させる《+『名』+『into』+『名』》
 pressing	《形》緊急の,差し迫った / 《形》(人・頼みなど)たっての,熱心な / 《C》(原盤よりプレスして作られた)レコード
-pressman	《C》印刷工 / 《C》《英語》新聞記者
+pressman	《C》印刷工 / 《C》《英》新聞記者
 pressmark	《C》(書籍につけた)書架記号
 pressure	《U》『押すこと』,『押しつけること』,圧搾,圧縮;《C》《U》『圧力』,圧力の強さ / 《U》『圧迫』,『強制』 / 《U》(不快な)圧迫感 / 《C》《U》(精神的な)重荷,苦悩;(時間・金銭的)切迫 / 《U》多忙,あわただしさ / 《他》《おもに米》…に圧力をかける,強制する(《英》pressurise)
 pressure cabin	《C》(飛行機内の)与圧室,気密室
@@ -2865,7 +2865,7 @@ prettiness	《U》きれいさ,かわいらしさ / 《U》こぎれいさ,す�
 pretty	《形》(女・子供などが)『きれいな』,『かわいらしい』;(事物・場所などが)きれいな,こぎれいな / 《形》(目・耳・心に)『快い』,楽しい / 《形》《名詞の前にのみ用いて》《しばしば皮肉に》みごとな,けっこうな;ひどい / 《形》《名詞の前にのみ用いて》《話》(数量・規模・範囲などが)『かなり大きい』,相当な / 《副》『かなり』(fairly);わりあいに(somewhat) / 《副》とても,ずいぶん(very) / 《C》《話》《まれ》《呼びかけに用いて》かわいい子(女)
 pretty-pretty	《形》(絵などが)ただきれいというだけの,飾り立てただけの
 pretzel	《C》プレッツェル(ねじり巻きにしたひもを結んだ形にして焼いた塩のきいたビスケット;ビールのつまみにする)
-prev.	previous / previously
+prev.	《略》previous / 《略》previously
 prevail	《自》《文》(…に)〈強さ・影響力が〉『勝る』,勝つ《+『over』(『against』)+『名』》 / 《自》(…に)『普及している』,広く行きわたる《『in』(『among』)+『名』》
 prevailing	《形》《名詞の前にのみ用いて》『最も一般の』;『広く行きわたっている』 / 《形》有力な,優勢な
 prevalence	《U》広く行きわたっていること,普及 / 《U》優勢,支配
@@ -2942,7 +2942,7 @@ primrose	《C》サクラソウ(桜草) / 《U》桜草色,淡黄色 / 《形》
 primrose path	《名》放蕩(ほうとう)暮らし;不品行
 primula	《C》プリムラ(サクラソウ属の草花)
 primus inter pares	《C》同輩の第一人者;同種類中の第一級品
-prin.	principal / principle
+prin.	《略》principal / 《略》principle
 prince	《C》『王子』,親王;王家(皇族)の男子 / 《C》(英国以外の)公爵,…公(《英》duke) / 《C》(封建時代の)諸侯,大名 / 《C》(小国の)王,君主 / 《C》《文》(…の)王者,大家,第一人者《+『of』(『among』)+『名』》
 prince charming	《名》理想の男性
 prince consort	《C》国王である女王の夫君の称号
@@ -3022,7 +3022,7 @@ pro	=professional / 《名》賛成論;賛成票(者) / 《副》賛成して
 pro forma	《形》形式上の,仮の
 pro rata	《副》一定の割合で,比例して / 《形》比例した
 pro-am	《形》《名詞の前にのみ用いて》(ゴルフの試合が)プロとアマ参加の
-prob.	probable / probably / problem
+prob.	《略》probable / 《略》probably / 《略》problem
 probability	《U》『ありそうなこと』,起こりそうなこと,見込み,公算(likelihood) / 《C》ありそうな(起こりそうな)事件(結果) / 《U》(数学で)確率;(哲学で)蓋然(がいぜん)性
 probable	《形》『ありそうな』,起こりそうな / 《C》起こりそうなこと;何かしそうな人,予想される勝利者,有望な候補者
 probably	《副》『たぶん』,『おそらく』
@@ -3038,7 +3038,7 @@ problem	《C》(特に解決の容易でない)『問題』,やっかいな事�
 problem child	《C》扱いにくい子,問題児
 problematic,problematical	《形》疑問のある,あやふやな;未決(定)の
 proboscis	《C》象(バクなど)の鼻 / 《C》(チョウやカなどの)口吻(ふん) / 《C》《おどけて》異常に大きい人間の鼻
-proc.	procedure / proceedings / process
+proc.	《略》procedure / 《略》proceedings / 《略》process
 procaine	《U》パロカイン(局所麻酔に用いる薬品)
 procathedral	《C》臨時司教座聖堂
 procedural	《形》(特に法的な)手続き[上]の,手順の
@@ -3065,12 +3065,12 @@ procrustean	《形》強引に画一化する,無理に規準に合わせる
 proctor	《C》(大学の)試験監督官;《英》(大学の)学生監,学生部長 / 《他》〈試験〉の監督をする
 procurable	《形》入手(取得)できる
 procurator	《C》(古代ローマの)[皇帝の]代官,行政長官
-procure	《他》…を『努力して手に入れる』 / 《他》《米》《英古》…を引き起こす,もたらす / 《他》[女]を売春のためかかえる
+procure	《他》…を『努力して手に入れる』 / 《他》《米》《英》《古》…を引き起こす,もたらす / 《他》[女]を売春のためかかえる
 procurement	《U》(…の)入手,獲得,調達《+『of』+『名』》
 procurer	《C》(必要な物や人を手配する)調達者 / 《C》売春のあっせん人,ポン引き
 procuress	《C》(女性の)売春あっせん人 / 《C》女ポン引き
 prod	《U》《C》突き刺す(つつく)こと / 《C》刺し針,突き棒 / 《名》(一般に)刺激 / 《他》(先のとがったもので)…を突き刺す,つつく《+『名』+『with』+『名』》 / 《他》…を刺激する,呼び起こす;〈人〉を励まして(…を)促す《+『名』〈人〉+『to』(『into』)+『名』(do『ing』)》 / 《自》(…を)突く,つつく《+『at』+『名』》
-prod.	produce / produced / producer / product / production
+prod.	《略》produce / 《略》produced / 《略》producer / 《略》product / 《略》production
 prodigal	《形》金を浪費する,金づかいの荒い;(…を)惜しげもなく使う《+『of』(『with』)+『名』》 / 《C》浪費家;放蕩者
 prodigality	《U》浪費,放蕩 / 《U》(いくら使っても尽きないほど)たくさんあること
 prodigious	《形》巨大な,ばく大な(vast)
@@ -3156,10 +3156,10 @@ prologue,prolog	《C》(詩・劇などの)序詞,序幕,プロローグ《+『t
 prolong	《他》(時間的・空間的に)…を『延ばす』,『延長する』
 prolongation	《U》(…を)(時間的・空間的に)長くすること,(…の)延長《+『of』+『名』》 / 《C》延長部分
 prolonged	《形》長引く,長期の
-prom	《C》《米話》(特に高校・大学などで公式に行う)ダンスパーティー / 《英話》=promenade concert / 《英話》=promenade2
-promenade	《U》《C》(公園などの)散歩,遊歩 / 《C》(また《英話》『prom』)遊歩場,散歩道,プロムナード / 《C》《米》(ダンスパーティーの開会の際の)お客たちの行進;(スクエアダンスの)踊りながらの行進 / 《自》散歩する,遊歩する / 《他》…を散歩(遊歩)する / 《他》〈人〉を見せびらかしに連れ歩く
+prom	《C》《米》《話》(特に高校・大学などで公式に行う)ダンスパーティー / 《英》《話》=promenade concert / 《英》《話》=promenade2
+promenade	《U》《C》(公園などの)散歩,遊歩 / 《C》(また《英》《話》『prom』)遊歩場,散歩道,プロムナード / 《C》《米》(ダンスパーティーの開会の際の)お客たちの行進;(スクエアダンスの)踊りながらの行進 / 《自》散歩する,遊歩する / 《他》…を散歩(遊歩)する / 《他》〈人〉を見せびらかしに連れ歩く
 promenade concert	《C》遊歩音楽会(聴衆の多くが立ったまま聞く)
-promenader	《C》遊歩する人 / 《C》《英話》プロムナードコンサートの常連
+promenader	《C》遊歩する人 / 《C》《英》《話》プロムナードコンサートの常連
 promethium	《U》プロメチウム(希土類元素;化学記号はPm)
 prominence	《名》突出部,目立つ物(場所) / 《U》目立つこと,傑出
 prominent	《形》『突き出た』,隆起した / 《形》目立った,すぐ目につく / 《形》『著名な』;卓越した,傑出した
@@ -3184,7 +3184,7 @@ promptly	《副》『敏速に』,即座に / 《副》時間どおりに
 promulgate	《他》〈法律など〉を発布する,公布する / 《他》〈信仰・思想など〉を広める,普及させる
 promulgation	《名》発布,公布 / 《U》《C》宣伝,普及
 promulgator	《C》公表者,発表者,公布者,普及者
-pron.	pronoun / pronunciation
+pron.	《略》pronoun / 《略》pronunciation
 prone	《形》《補語にのみ用いて》傾向がある / 《形》うつぶせの,平伏した
 prong	《C》(フォーク・くまでの)また;(雄ジカの)枝角(えだづの) / 《他》…をフォーク(角など)で刺す(突く);〈土・干し草〉をくまででかく
 pronghorn	《C》エダツノレイヨウ(北米西部産のカモシカ)
@@ -3205,7 +3205,7 @@ proofreading	《U》校正
 proofsheet	《C》校正刷り
 prop	《C》支柱,支え / 《C》支えとなる人(物) / 《他》…を支える / 《他》(…に)…を寄りかからせる《+『名』+『against』+『名』》 / 《C》(劇場の)小道具 / 《C》プロペラ
 prop man	《C》(芝居の)小道具係
-prop.	proprietor
+prop.	《略》proprietor
 propaganda	《U》(特定の主義・主張の)『宣伝』;宣伝活動
 propagandist	《C》(特定の主義・主張を)宣伝する人
 propagandize,propagandise	《他》〈主義・主張など〉を宣伝する / 《自》〈人やある国・地域など〉に宣伝する / 《自》宣伝する
@@ -3222,7 +3222,7 @@ proper	《形》(目的に)『適切な』,ふさわしい / 《形》《文》�
 proper fraction	《C》真分数(2/3,3/8など)
 proper motion	《名》(恒星の)固有運動
 proper noun	《C》固有名詞
-properly	《副》『適切に』,妥当に / 《副》基準にかなって,正式に / 《副》厳密に,正確に / 《副》《英話》完全に,ひどく
+properly	《副》『適切に』,妥当に / 《副》基準にかなって,正式に / 《副》厳密に,正確に / 《副》《英》《話》完全に,ひどく
 propertied	《形》財産(資産)のある
 property	《名》動産 / 《U》《集合的に》『財産』,資産;所有物 / 《U》『不動産』 / 《U》《具体的にはC》所有地,地所,土地(建物) / 《C》[通例複数形で](演劇)小道具 《劇場では通例 props; 《英》 では衣装も含む》
 property man	《C》小道具方
@@ -3330,7 +3330,7 @@ protuberant	《形》突き出した,隆起した
 proud	《形》(人が)『得意な,誇らしげな』 / 《形》(人が)『誇りを持った』,自尊心のある / 《形》(人が)高慢な,威張った / 《形》《名詞の前にのみ用いて》(物事が)誇るに足る,みごとな
 proud flesh	《U》(治った傷口に盛り上がってくる)肉芽(にくが)
 proudly	《副》威張って / 《副》誇りをもって / 《副》堂々と
-prov.	province / provincial / provisional / provost
+prov.	《略》province / 《略》provincial / 《略》provisional / 《略》provost
 provable	《形》証明できる
 prove	《他》…を『証明する』 / 《他》…を『試す』,検討する / 《自》《『prove』[『to be』]+『名』(『形』)》(…と)『証明される』,わかる・「で」あると判明する
 proven	《他》proveの過去分詞 / 《形》《名詞の前にのみ用いて》証明された
@@ -3340,7 +3340,7 @@ proverb	《C》『ことわざ』,格言,金言 / 《固》《Proverbs》(旧約
 proverbial	《形》ことわざの;ことわざにある / 《形》評判どおりの,周知の
 provide	《他》…を『供給する』,提供する,与える / 《他》《『provide』+『that』『節』》(法律などで)…と『規定する』 / 《自》(将来の安全・災害などに)『備える』,用意する / 《他》(家族などを)扶養する《+『for』+『名』》
 provided	《接》もし…ならば,…という条件で
-providence	《U》《しばしばP-》神意,摂理 / 《P-》(God) / 《U》《米》《英古》将来に対する配慮
+providence	《U》《しばしばP-》神意,摂理 / 《P-》(God) / 《U》《米》《英》《古》将来に対する配慮
 provident	《形》将来に備える / 《形》節約の,つましい
 providential	《形》神慮の,神意による / 《形》神の助けのような,幸運な(lucky)
 provider	《C》供給者
@@ -3364,7 +3364,7 @@ prowess	《U》《文》(特に戦場での)すばらしい勇気,武勇 / 《U�
 prowl	《自》《副詞[句]を伴って》(獣がえさを求めて,または人が盗みをしようと)足音をしのばせてうろつき回る / 《他》〈場所〉をうろつく / 《名》《単数形で》うろつくこと,さまよい歩き
 prowl car	《米》=patrol car
 prowler	《C》うろつく人;(えさを求めて)徘徊(はいかい)する動物
-prox.	《形》proximo (ラテン語)来月
+prox.	《略》《形》proximo (ラテン語)来月
 proximal	《形》(骨などが)近位の(体の中心に近いこと)
 proximate	《形》(時間・順序・血族などが)最も近い,直接の;(…の)直前(直後)の《+『to』+『名』》
 proximity	《U》(場所・時間・血族関係など)(…に)近いこと,近接《+『to』+『名』》
@@ -3376,7 +3376,7 @@ prudent	《形》『用心深い』,慎重な / 《形》倹約した
 prudential	《文》=prudent
 prudery	《U》上品ぶっていること / 《C》《通例複数形で》上品ぶった動作(言葉)
 prudish	《形》お上品ぶった
-prune	《他》(草木から)…を切り取る / 《他》〈草木〉を刈り込む / 《他》(不要なものを)…から除く / 《名》干しスモモ / 《C》《英話》間抜け
+prune	《他》(草木から)…を切り取る / 《他》〈草木〉を刈り込む / 《他》(不要なものを)…から除く / 《名》干しスモモ / 《C》《英》《話》間抜け
 pruning	《U》《C》(庭木などの)刈り込み,剪定(せんてい),枝打ち
 prurience	《U》好色,色情
 prurient	《形》好色な,みだらな
@@ -3388,7 +3388,7 @@ psalmist	《C》賛美歌作者
 psalmody	《U》聖歌吟唱[法] / 《C》(譜面つきの)聖歌集,賛美歌集
 psaltery	《C》ソルタリー(古代の弦楽器)
 psephology	《U》選挙学;[選挙]投票法研究
-pseud.	pseudonym
+pseud.	《略》pseudonym
 pseudo	《形》偽りの;見せかけの
 pseudonym	《C》偽名,変名;(特に作家の)筆名
 pseudonymous	《形》ペンネームで書かれた / 《形》偽名(変名)を用いる
@@ -3400,7 +3400,7 @@ psittacosis	《U》おうむ病(高熱を出す)
 psoriasis	《U》乾癬(かんせん)(慢性の非伝染性皮膚病)
 psst,pssst	《間》ちょっと,ほら,あのね(小声で相手の注意を引く時の言葉)
 psych	《他》…を心理的にまいらせる,げんなりさせる《+『out』+『名』,+『名』+『out』》
-psych.	psychologist / psychology
+psych.	《略》psychologist / 《略》psychology
 psychedelic	《形》幻覚の,幻覚を引き起こす;陶酔(恍惚(こうこつ))の境地に至らせる / 《形》(文学・芸術が)サイケ調の / 《C》《U》幻覚剤
 psychedelically	《副》幻覚的に;サイケ調に
 psychiatric,psychiatrical	《形》精神医学(病理学)の
@@ -3415,7 +3415,7 @@ psychoanalytic,psychoanalytical	《形》精神分析[学]の(に関する)
 psychoanalyze,psychoanalyse	《他》〈人〉を精神分析[法]で治療する
 psychogenic	《形》心因性の(精神・心理作用から生じる)
 psychokinesis	《U》念力[による物体の移動]
-psychol.	psychologist / psychology
+psychol.	《略》psychologist / 《略》psychology
 psychological	《形》《名詞の前にのみ用いて》心理学の,心理学的な / 《形》精神的な,心理的な
 psychologist	《C》心理学者
 psychology	《U》『心理学』 / 《名》《話》(個人・団体の)『心理』[『状態』]
@@ -3429,7 +3429,7 @@ psychotherapist	《C》精神(心理)療法医
 psychotherapy	《U》精神催眠療法,心理療法
 psychotic	《形》精神病の / 《C》精神病患者
 psychotically	《副》精神病的に,精神病患者のように
-pt.	pint[s] / part / point / payment
+pt.	《略》pint[s] / 《略》part / 《略》point / 《略》payment
 ptarmigan	《C》ライチョウ(雷鳥)(高地にすむ鳥)
 pteridophyte	《C》シダ植物
 pterodactyl	《C》プテロダクティル(絶滅した翼竜の一種)
@@ -3439,13 +3439,13 @@ ptomaine,ptomain	《名》プトマイン(動物・植物の腐敗,特に蛋白(
 ptyalin	《U》プチアリン(唾液酵素;でんぷんを糖に変える作用力を持つ)
 pub	《C》パブ(public house)
 pub-crawl	《C》はしご酒 / 《自》はしご酒をする
-pub.	public / publication / published / publisher / publishing
+pub.	《略》public / 《略》publication / 《略》published / 《略》publisher / 《略》publishing
 puberty	《U》(受胎能力が生じる)思春期,年ごろ
 pubes	《U》陰毛
 pubescent	《形》思春期の,年ごろの / 《形》(動植物が)羽毛(綿毛)におおわれた
 pubic	《形》恥丘の,恥骨の
 pubis	《C》恥骨
-publ.	public / publication / published / publisher
+publ.	《略》public / 《略》publication / 《略》published / 《略》publisher
 public	《形》《名詞の前にのみ用いて》『公の』,『公共の』,公衆の / 《形》公開の / 《形》《名詞の前にのみ用いて》『公務の』,公務に従事する / 《形》一般に知れ渡っている,周知の / 《名》《the~》《集合的に》『一般の人々』,公衆 / 《名》《the~》《a~》…界,…仲間
 public address system	《C》拡声装置一式(マイク・アンプ・スピーカーなどを含む;《略》『PT』)
 public assistance	《U》生活保護費
@@ -3456,7 +3456,7 @@ public corporation	《C》公団,公社
 public defender	《C》公選弁護人,国選弁護人,公費弁護人
 public domain	《U》(著作権・特許権の)権利消滅 / 《名》国(州)有地・公有 《時間の経過により著作権・特許権などが消滅した状態など》
 public house	《C》パブ,居酒屋
-public nuisance	《U》《C》公的不法妨害 / 《U》公害 / 《C》《英話》やっかい者
+public nuisance	《U》《C》公的不法妨害 / 《U》公害 / 《C》《英》《話》やっかい者
 public opinion poll	《C》世論調査
 public ownership	《U》(産業・財産の)国有[権]
 public prosecutor	《C》公訴官,検察官
@@ -3517,7 +3517,7 @@ puissant	《形》権力の,勢力のある
 puke	《他》…を吐く,もどす / 《名》嘔吐(おうと)した物 / 《U》吐くこと,嘔吐
 pulchritude	《U》(女性の)美しさ,美貌;肉体美
 pule	《自》〈赤ん坊が〉弱々しく泣く
-pull	《他》《しばしば副詞[句]を伴って》〈物〉を『引く』,『引っ張る』,引いて動かす / 《他》〈人・人の体の一部・衣服など〉を『ぐいと引っ張る』,強く引く / 《他》…を引き抜く,引き離す,取りはずす / 《他》《副詞[句]を伴って》〈布など〉を引き裂く,引きちぎる / 《他》〈筋肉など〉を引っ張って痛める,引きつらせる / 《他》《話》〈観客・支持者など〉を引きつける,集める / 《他》《話》(…に向かって)〈ナイフ・ピストルなど〉を引き抜く《+『名』+『on』+『名』》 / 《他》《米話》〈悪事・策略・冒険など〉をやってのける / 《自》『引っ張る』,引く / 《自》『引っ張られる』,引ける / 《自》引きずるように動く / 《自》こぐ,こいで進む / 《C》『引くこと』,一引き / 《C》《単数形で》(人の)引く力:《U》(自然の)引力 / 《C》《単数形で》必死に引っ張る(引きずる)こと / 《C》《複合語を作って》物を引っ張る道具;引き手,取っ手,引き綱 / 《C》(液体の)一飲み,(たばこの)一服《+『at』+『名』》 / 《U》《時にa pull》《話》引き,手づる,コネ / 《U》《米話》人を引きつける力 / 《C》(野球・ゴルフで)球を引っ張って打つこと
+pull	《他》《しばしば副詞[句]を伴って》〈物〉を『引く』,『引っ張る』,引いて動かす / 《他》〈人・人の体の一部・衣服など〉を『ぐいと引っ張る』,強く引く / 《他》…を引き抜く,引き離す,取りはずす / 《他》《副詞[句]を伴って》〈布など〉を引き裂く,引きちぎる / 《他》〈筋肉など〉を引っ張って痛める,引きつらせる / 《他》《話》〈観客・支持者など〉を引きつける,集める / 《他》《話》(…に向かって)〈ナイフ・ピストルなど〉を引き抜く《+『名』+『on』+『名』》 / 《他》《米》《話》〈悪事・策略・冒険など〉をやってのける / 《自》『引っ張る』,引く / 《自》『引っ張られる』,引ける / 《自》引きずるように動く / 《自》こぐ,こいで進む / 《C》『引くこと』,一引き / 《C》《単数形で》(人の)引く力:《U》(自然の)引力 / 《C》《単数形で》必死に引っ張る(引きずる)こと / 《C》《複合語を作って》物を引っ張る道具;引き手,取っ手,引き綱 / 《C》(液体の)一飲み,(たばこの)一服《+『at』+『名』》 / 《U》《時にa pull》《話》引き,手づる,コネ / 《U》《米》《話》人を引きつける力 / 《C》(野球・ゴルフで)球を引っ張って打つこと
 pull off	《他》~を引っ張って外す、起こす / 《自》車を道路脇へ寄せる、離れる、出発する / 《自》(困難な状況の中で)成功する / 《他》~をうまく[首尾よく]やる[やってのける・やり通す・やり遂げる・成し遂げる] / 《他》(急いで)脱ぐ
 pull-in	《C》ドライブイン(《米》drive-in)
 pull-on	《形》(チャック・ボタンなどがなく)かぶり着用の,引っ張ってはく
@@ -3619,7 +3619,7 @@ puritanical	《形》(道徳上・宗教上)厳格な,堅苦しい / 《形》�
 purity	《U》純粋(清浄)であること / 《U》罪(けがれ)のないこと,潔白 / 《U》(言語の)純正
 purl	《自》〈小川などが〉さらさらと流れる / 《名》さらさらと流れる音 / 《他》〈編み物〉を裏編みにする / 《自》裏編みする / 《名》裏編み / 《形》裏編みの
 purler	《C》《英》(くだけた表現)転倒 / 《名》すってんころりん
-purlieu	《C》(まれ)(都市の)周辺地域,郊外 / 《C》《文》《the purlieus》(…の)周辺,近隣《+『of』+『名』》
+purlieu	《C》《まれ》(都市の)周辺地域,郊外 / 《C》《文》《the purlieus》(…の)周辺,近隣《+『of』+『名』》
 purloin	《他》〈ささいな物〉を盗む / 《自》盗む
 purple	《U》『紫色』 / 《U》(特に,昔の王家や高位の人がつけた)紫布,紫衣 / 《名》《the ~》王位,高位 / 《形》『紫色の』
 purple passage	《C》(単調な文中の)美辞麗句を並べた部分
@@ -3673,7 +3673,7 @@ put-on	《形》見せかけの,偽りの / 《名》《単数形で》見せか
 put-up job	《C》あらかじめ仕組んだわな,計りごと,八百長(やおちょう)
 put-upon	《形》(人が)いいように利用された;酷使された
 putative	《形》推定[上]の;うわさに伝わる
-putdown	《U》制圧 / 《C》《米話》相手をばかにした言葉(ふるまい),ちゃかし,いじわる
+putdown	《U》制圧 / 《C》《米》《話》相手をばかにした言葉(ふるまい),ちゃかし,いじわる
 putout	《名》(野球で打者・走者を)アウト[にすること]
 putrefaction	《U》腐敗;腐敗物
 putrefactive	《形》腐敗の,腐敗しやすい;化膿させる
@@ -3691,8 +3691,8 @@ putty	《U》パテ(窓わくにガラスを固定したり,穴をふさいだ�
 puzzle	《名》《単数形で》(頭を)『悩ませる物』(『事』,『人』),難問,難物 / 《C》《しばしば複合語で用いて》(遊び用の)『パズル』,判じ物,なぞ / 《他》〈難問が〉〈人〉の頭を悩ませる;(…について)〈頭〉をひねって考える《+『名』+『about』(『over』)+『名』》 / 《自》(…に)頭を悩ませる,(…を)頭をひねって考える《+『about』(『as to, over』)+『名』》
 puzzlement	《U》当惑していること
 puzzler	《C》難問,困らせる質問;困らす人
-pvt.,Pvt.	private,Private
-pwt.	pennyweight
+pvt.,Pvt.	《略》private,Private
+pwt.	《略》pennyweight
 pylon	《C》(古代エジプトの寺院の)塔門 / 《C》(飛行機操縦上の)目標塔(特にレースで用いる) / 《C》(高圧線用の)鉄塔
 pylorus	《C》(胃の)幽門
 pyorrhea,pyorrhoea	《U》歯槽膿漏(しそうのうろう)

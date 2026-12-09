@@ -1,10 +1,10 @@
 Y,y	《U》yttrium(イットリウム)の化学記号 / 《C》英語アルファベットの第25字 / 《C》Y字形[のもの] / 《U》《C》(数学で)第2未知数(量) / y-axis
 Y-chromosome	《C》Y染色体
-Y.T.	Yukon Territory
-YMCA,Y.M.C.A.	《固》Young Men's Christian Association《通例 the YMCA,Y.M.C.A.》キリスト教青年会
-YMHA	《固》Young Men's Hebrew Association ユダヤ青年団
-YWCA,Y.W.C.A.	《固》Young Women's Christian Association《通例 the ~》キリスト教女子青年会
-YWHA	《固》Young Women's Hebrew Association ユダヤ女子青年団
+Y.T.	《略》Yukon Territory
+YMCA,Y.M.C.A.	《略》《固》Young Men's Christian Association《通例 the YMCA,Y.M.C.A.》キリスト教青年会
+YMHA	《略》《固》Young Men's Hebrew Association ユダヤ青年団
+YWCA,Y.W.C.A.	《略》《固》Young Women's Christian Association《通例 the ~》キリスト教女子青年会
+YWHA	《略》《固》Young Women's Hebrew Association ユダヤ女子青年団
 Yahweh,Yahwe	《固》ヤハウェ,エホバ(聖書にある神の名)
 Yangtze	《固》揚子江(東シナ海に注ぐ中国第一の大河)
 Yank	=Yankee
@@ -34,7 +34,7 @@ Yule	《U》クリスマス(Christmas) / =Yuletide
 Yule log	《C》クリスマス前夜に炉にたく大薪
 Yuletide	《U》《ときに y-》《おもに詩》クリスマスの季節
 y-axis	《C》(グラフの)y軸,縦軸
-y.	year / yard
+y.	《略》year / 《略》yard
 yacht	《C》『ヨット』,(大型で豪華な発動機つきの)快走船 / 《自》ヨットに乗る,ヨットを走らせる,ヨット競走をする
 yachting	《U》ヨット遊び,ヨット航海(競走);ヨット操縦術
 yachtsman	《C》ヨット操縦者;ヨット所有者
@@ -47,7 +47,7 @@ yammer	《自》めそめそ不平を言う,こぼす / 《自》大声でしゃ
 yang	《U》(中国思想の)陽
 yank	《他》…をぐいと引っ張る / 《自》(…を)ぐいと引っ張る《+at+名》 / 《名》ぐいと引っ張ること
 yap	《自》〈犬が〉やかましくほえる / 《自》《俗》うるさくしゃべる《+on(away)》 / 《C》(犬の)やかましいほえ声 / 《U》《俗》やかましいおしゃべり
-yard	《名》ヤード(長さの単位で3フィート,約91.4センチ;《略》yd.(複 yds.));(日本で布を測るときの)ヤール / 《U》《C》(特に建築業で)1立方ヤード / 《名》帆げた / 《名》(家・建物の周囲またはそれらに囲まれた)『庭』,中庭,構内 / 《C》(家畜などの)囲い,おり / 《C》《しばしば複合語を作って》仕事場,作業場,製造場;(駅の)操車場 / 《the Yard》《英話》=Scotland Yard
+yard	《名》ヤード(長さの単位で3フィート,約91.4センチ;《略》yd.(複 yds.));(日本で布を測るときの)ヤール / 《U》《C》(特に建築業で)1立方ヤード / 《名》帆げた / 《名》(家・建物の周囲またはそれらに囲まれた)『庭』,中庭,構内 / 《C》(家畜などの)囲い,おり / 《C》《しばしば複合語を作って》仕事場,作業場,製造場;(駅の)操車場 / 《the Yard》《英》《話》=Scotland Yard
 yard goods	《U》(ヤード単位で売られる)反物
 yardage	《U》ヤード単位
 yardarm	《C》(帆の)桁端(帆桁の両端)
@@ -62,7 +62,7 @@ yawl	《C》(2本マストの)小型帆船 / 《C》(オールでこぐ)船載�
 yawn	《自》『あくびをする』 / 《自》〈口・割れ目などが〉大きく開く / 《他》…とあくびをしながら言う / 《C》《U》『あくび』
 yaws	《U》いちご腫
 yclept,ycleped	《形》《古》…と呼ばれる
-yd.	yard[s]
+yd.	《略》yard[s]
 ye	=you / 《代》《主格で特に呼びかけとして》なんじ[ら]は(が) / =the(擬古文においてしばしばつかわれる.15世紀にþ(=th)をyと混同したことから)
 yea	《間》はい,さよう,しかり / 《副》全く,実に,げに / 《名》賛成,肯定,賛成の返事,賛成投票[者]
 yeah	=yes
@@ -141,8 +141,8 @@ youthful	《形》(人が)『若い』 / 《形》若者に特有の,青年に�
 youthfully	《副》若々しく,青年らしく
 youthfulness	《U》若々しさ,青年らしさ
 yowl	《名》(動物の)長く悲しそうな叫び声 / 《自》〈動物が〉長く悲しそうに叫ぶ(howl)[擬声語]
-yr.	year[s] / your
-yrs.	years / yours
+yr.	《略》year[s] / 《略》your
+yrs.	《略》years / 《略》yours
 ytterbium	《U》イッテルビウム(希土類元素;化学記号は Yb)
 yttrium	《U》イットリウム(希土類元素;化学記号は Y)
 yuan	《C》《U》ユアン,元(中華人民共和国の貨幣単位)

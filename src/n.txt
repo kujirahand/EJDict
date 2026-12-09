@@ -1,47 +1,47 @@
 N,N.,n	《U》nitrogenの化学記号 / North / Northern / 《C》英語アルファベットの第14字(子音字) / 《C》N字型のもの / 《C》《n》不定整数
 N-bomb	《C》核爆弾
-N.A.	North America / 《形》not applicable(不適格) / 《形》not available(該当なし)
-N.B.,n.b.	ラテン語
-N.C.,NC	North Carolina
-N.D.,ND	North Dakota
-N.Dak.	North Dakota
-N.E.,NE	New England / North-East[ern] / Nebraska / northeast[ern] / northeast; northeastern
-N.G.	《固》National Guard《米》州民軍,州兵 / (また『n.g.』)no good
-N.H.,NH	New Hampshire
-N.J.,NJ	New Jersey
-N.M.,NM,N.Mex.	New Mexico
-N.S.	Nova Scotia / New Style
-N.T.P.	《U》normal temperature and pressure 平常体温ならびに血圧
-N.Y.,NY	New York
-N.Y.C.	New York City
-N.Z.	New Zealand
-NAACP	《固》National Association for the Advancement of Colored People全米有色人種地位向上協会
-NAS	《固》National Academy of Sciences《米》連邦学術会議
-NASA	《固》The National Aeronautics and Space Administration 米国航空宇宙局
-NATO	North Atlantic Treaty Organization
-NB	Nebraska
-NBS	《固》National Bureau of Standards《米》規格基準局
-NCO	《C》Noncommissioned Officer陸軍下士官
-NEA	《固》National Education Association《米》連邦教育委員会
-NEB	《固》New English Bible新英訳聖書
-NET	《固》National Educational Television 米教育テレビジョン
-NF,N.F.	《U》no funds預金なし(銀行から小切手払出入への通知) / Norman French
-NGK.,N.GK.	New Greek
-NHI	《U》National Health Insurance(英国の)国民健康保険
-NHS	National Health Service
-NL	New Latin
-NNE	north-northeast
-NNW	north-northwest
-NORAD	《固》North American Air Defense Command北米大陸防空総軍司令部
-NRA	《固》National Recovery Administration 米国産業復興局
-NRC	《固》Nuclear Regulatory Commission 米国原子力規制委員会
-NS	《C》Nuclear ship 原子力船
-NSA	《固》National Security Agency(米国の)国家安全保障局
-NSC	《固》National Security Council(米国の)国家安全保障会議
-NSF	《固》National Science Foundation 全米科学財団 / 《U》not sufficient funds(銀行の)預金不足
-NT,N.T.	《固》New Testament 新約聖書
-NV	Nevada
-NW,N.W.,n.w.	northwest / northwestern
+N.A.	《略》North America / 《略》《形》not applicable(不適格) / 《略》《形》not available(該当なし)
+N.B.,n.b.	《略》ラテン語
+N.C.,NC	《略》North Carolina
+N.D.,ND	《略》North Dakota
+N.Dak.	《略》North Dakota
+N.E.,NE	《略》New England / 《略》North-East[ern] / 《略》Nebraska / 《略》northeast[ern] / 《略》northeast; northeastern
+N.G.	《略》《固》National Guard《米》州民軍,州兵 / 《略》(また『n.g.』)no good
+N.H.,NH	《略》New Hampshire
+N.J.,NJ	《略》New Jersey
+N.M.,NM,N.Mex.	《略》New Mexico
+N.S.	《略》Nova Scotia / 《略》New Style
+N.T.P.	《略》《U》normal temperature and pressure 平常体温ならびに血圧
+N.Y.,NY	《略》New York
+N.Y.C.	《略》New York City
+N.Z.	《略》New Zealand
+NAACP	《略》《固》National Association for the Advancement of Colored People全米有色人種地位向上協会
+NAS	《略》《固》National Academy of Sciences《米》連邦学術会議
+NASA	《略》《固》The National Aeronautics and Space Administration 米国航空宇宙局
+NATO	《略》North Atlantic Treaty Organization
+NB	《略》Nebraska
+NBS	《略》《固》National Bureau of Standards《米》規格基準局
+NCO	《略》《C》Noncommissioned Officer陸軍下士官
+NEA	《略》《固》National Education Association《米》連邦教育委員会
+NEB	《略》《固》New English Bible新英訳聖書
+NET	《略》《固》National Educational Television 米教育テレビジョン
+NF,N.F.	《略》《U》no funds預金なし(銀行から小切手払出入への通知) / 《略》Norman French
+NGK.,N.GK.	《略》New Greek
+NHI	《略》《U》National Health Insurance(英国の)国民健康保険
+NHS	《略》National Health Service
+NL	《略》New Latin
+NNE	《略》north-northeast
+NNW	《略》north-northwest
+NORAD	《略》《固》North American Air Defense Command北米大陸防空総軍司令部
+NRA	《略》《固》National Recovery Administration 米国産業復興局
+NRC	《略》《固》Nuclear Regulatory Commission 米国原子力規制委員会
+NS	《略》《C》Nuclear ship 原子力船
+NSA	《略》《固》National Security Agency(米国の)国家安全保障局
+NSC	《略》《固》National Security Council(米国の)国家安全保障会議
+NSF	《略》《固》National Science Foundation 全米科学財団 / 《略》《U》not sufficient funds(銀行の)預金不足
+NT,N.T.	《略》《固》New Testament 新約聖書
+NV	《略》Nevada
+NW,N.W.,n.w.	《略》northwest / 《略》northwestern
 Na	《名》sodium(ラテン語natrium)の化学記号
 Nairobi	《固》ナイロビ(ケニア)Kenya共和国の首都
 Nanking	《固》ナンキン(南京)(揚子江に臨む港市で,もと中国の首都)
@@ -67,7 +67,7 @@ Ne	《名》neonの化学記号
 Neanderthal man	《U》ネアンデルタール人(旧石器時代の原始人類) / 《C》《話》(頑強だが)鈍い男
 Neapolitan	《形》ナポリの,ナポリ風の / 《C》ナポリ[生まれの]人,ナポリの住人
 Near East	《固》《the~》近東
-Neb.,Nebr.	Nebraska
+Neb.,Nebr.	《略》Nebraska
 Nebraska	《固》ネブラスカ州(米国中部の州;州都はLincoln;《略》『Neb.,Nebr.,NB』)
 Negress	《C》黒人女性
 Negritude	《U》(特にアフリカの)黒人文化,黒人としての誇り
@@ -81,10 +81,10 @@ Neptune	《固》ネプチューン(ローマ神話の海神で,ギリシア神�
 Nereid	《名》ネレイス(ギリシア神話の海の精)
 Nero	《固》ネロ(キリスト教徒を迫害した残虐なローマ皇帝)
 Nestor	《名》《単数形で》《文》賢明な老人,長老
-Neth.	Netherlands
+Neth.	《略》Netherlands
 Netherlander	《C》オランダ人
 Netherlands	《固》『オランダ』(Hollandの公式名;首都はAmsterdam,政府所在地はThe Hague)
-Nev.	Nevada
+Nev.	《略》Nevada
 Nevada	《固》ネバダ州(米国西部の州;州都はCarson City;《略》『Nev.,NV』)
 New Deal	《名》ニューディール政策(米国大統領F.D.Rooseveltが1933年にとった経済復興と社会保障増進の政策)
 New Delhi	《固》ニューデリー(インド北部都市;インド共和国の首都)
@@ -107,11 +107,11 @@ New Yorker	《C》ニューヨーク市民,ニューヨーク州の住民
 New Zealand	《固》『ニュージーランド』(オーストラリア南東方の英国自治領;南北両島から成る;首都Wellington;《略》『N.Z.』)
 New-Year	《形》《名詞の前にのみ用いて》新年の,元日の
 Newcastle	《固》ニューカッスル(イングランド北部東海岸の貿易港;造船・製鉄の中心地;アメリカの同名の都市はNew Castleとつづる)
-Newf.	Newfoundland
+Newf.	《略》Newfoundland
 Newfoundland	《固》ニューファンドランド島(カナダ東部の大きな島;カナダ領) / 《C》ニューファンドランド犬(Newfoundland原産;水泳の巧みなスパニエル種の大型犬) / 《固》ニューファンドランド 《カナダ東端の島または同島および Labrador 地方を含む州;略 N.F., NFD, Nfd., Nfld., Newf.》
 Newton	《固》ニュートン(『Sir Isaac ~』;1642‐1727;英国の物理学者)
 Newtonian	《C》ニュートン学説信奉者
-Nfld,Nfd.	Newfoundland
+Nfld,Nfd.	《略》Newfoundland
 Ni	《名》nickelの化学記号
 Niagara Falls	《固》ナイアガラの滝(米国とカナダの国境を流れ,Niagara川にかかる大滝)
 Nicaragua	《固》ニカラグア(中米の共和国;首都はManagua)
@@ -132,13 +132,13 @@ Nisei	《C》二世(米国在住日本人の2代目)
 Nissen hut	《C》かまぼこ型組立兵舎,英国の技師 Peter Nissenの名前に由来する
 Nixon	《固》ニクソン(『Richard Milhous~』;1913‐;米国第37代大統領1969‐74)
 No	《U》nobeliumの化学記号
-No.,no.	《C》《数字の前に用い,冠詞をつけず》『…番』,第…号,…番地 / north / northern
+No.,no.	《略》《C》《数字の前に用い,冠詞をつけず》『…番』,第…号,…番地 / 《略》north / 《略》northern
 Noah	《固》ノア(ユダヤの信仰厚い家長;大洪水(the Flood)のとき,神の命により箱舟(ark)を作り,家族とすべての動物一つがいずつを入れて難を逃れた:旧約聖書「創世記」)
 Noah's ark	《固》ノアの箱舟
 Nobel Prize	《C》ノーベル賞
 Nobelist	《C》ノーベル賞受賞者
 Noel,Noël	《U》クリスマス / 《C》《n-》クリスマス祝歌(Christmas carol)
-Nor.	North / Norman / Norway; Norwegian
+Nor.	《略》North / 《略》Norman / 《略》Norway; Norwegian
 Nordic	《形》北欧人の(特にスカンジナビアのゲルマン人種をいう)
 Norman	《C》ノルマン人;《the Normans》ノルマン民族 / 《固》10世紀にノルマンジーを征服した古代スカンジナビア / 《名》1066年,英国を征服したフランス人と古代スカンジナビア人の混血の子孫 / 《C》(フランス北部ノルマンジー地方に住む人) / =Norman French / 《形》ノルマンジーの;ノルマン民族の / 《形》(建築が)ノルマン式の
 Norman Conquest	《固》(また『the Conquest』)ノルマン人の英国征服(1066年ノルマンジー公William the Conquerorによる英国征服)
@@ -159,25 +159,25 @@ Northern Hemisphere	《固》北半球
 Northern Ireland	《固》北アイルランド(アイルランドの北部の自治地方で英本国の一部;《略》『N.I』)
 Northman	《C》古代スカンジナビア人(特に8‐11世紀にフランス北部および英国に侵入した海賊)
 Northwest Territory	《固》《the~》(もと)北西部属領地域(現在はIllinois,Indiana,Michigan,Ohio,Wisconsin,およびMinnesota州の一部に分けられている) / 《名》《複数形で》(北カナダの)北西地区
-Norw.	Norway / Norwegian
+Norw.	《略》Norway / 《略》Norwegian
 Norway	《固》ノルウェー(スカンジナビア半島の西半分を占める王国;首都はOslo)
 Norwegian	《形》ノルウェーの / 《C》ノルウェー人 / 《U》ノルウェー語
-Nos.,nos.	Numbers
+Nos.,nos.	《略》Numbers
 Notre Dame	《固》(パリにある)ノートルダム寺院 / 《固》聖母マリア
-Nov.	November
+Nov.	《略》November
 Nova Scotia	《固》ノウァスコシア(カナダ南東部の半島,またその州)
 November	《名》11月(《略》Nov.)
 Novocaine	《U》ノボカイン(特に歯科治療などの局所麻酔剤の商標名)
 Np	《U》neptuniumの化学記号
 Number Ten	《固》No.10 Downing Streetダウニング街10番地(英国首相官邸所在地で政府中枢部)
 Numbers	《固》民数記(旧約聖書の第四書)
-Nv.	Nevada
-n.	noun / north / northern / noon / number / note / name / neuter
-n.d.	《副》no date日付なし
-n.e.s.,N.E.S.	《副》not elsewhere specified 特に別記なき場合は
-n.p.	《副》no pagination ページを付けずに / 《副》no place of publication 発行地名を付けずに / 《形》(また『N.P』)no protest(手形で)拒絶証書不要
-n.s.	《副》not specified 明記されずに
-n.u.	《名》name unknown 氏名不詳
+Nv.	《略》Nevada
+n.	《略》noun / 《略》north / 《略》northern / 《略》noon / 《略》number / 《略》note / 《略》name / 《略》neuter
+n.d.	《略》《副》no date日付なし
+n.e.s.,N.E.S.	《略》《副》not elsewhere specified 特に別記なき場合は
+n.p.	《略》《副》no pagination ページを付けずに / 《略》《副》no place of publication 発行地名を付けずに / 《略》《形》(また『N.P』)no protest(手形で)拒絶証書不要
+n.s.	《略》《副》not specified 明記されずに
+n.u.	《略》《名》name unknown 氏名不詳
 n/a	《名》no account取引きなし
 nab	《他》(現行犯で)…を逮捕する / 《他》…をひっつかむ,ひったくる
 nabob	《C》(18‐19世紀のイギリスで,アジアでもうけた)大金持ち;《軽べつして》大尽;お偉がた
@@ -254,7 +254,7 @@ nastily	《副》不快に / 《副》意地悪く / 《副》みだらに
 nastiness	《U》不快さ / 《U》意地悪さ / 《U》みだらさ
 nasturtium	《C》キンレンカ(黄や赤の花をつける園芸植物)
 nasty	《形》『意地悪な』,卑劣な / 《形》『不快な』,いやな(unpleasant) / 《形》みだらな,下品な / 《形》厄介な,ひどい
-nat.	national / natural
+nat.	《略》national / 《略》natural
 natal	《形》《おもに文》誕生の
 natality	《U》出生率
 nates	《C》《複数形》しり,臀部(でんぶ)
@@ -279,7 +279,7 @@ native	《形》《名詞の前にのみ用いて》『出生地の』,母国の
 nativism	《U》原住民保護主義(政策)
 nativity	《U》《C》出生(birth) / 《固》《the N-》キリストの降誕;キリスト降誕の図;キリスト降誕祭,クリスマス(Christmas)
 nativity play	《C》キリストの降誕劇
-natl	national
+natl	《略》national
 natter	《自》(…について)おしゃべりする《+『away on』(『about』)+『名』》 / 《名》たわいないおしゃべり,むだ話 / 《自》不平を言う
 nattily	《副》こぎれいに,きちんとして
 nattiness	《U》きちんとしていること
@@ -309,12 +309,12 @@ naughty	《形》(子供が)『いたずらな』 / 《形》《遠回しに》�
 nausea	《U》吐き気 / 《U》強い嫌悪(けんお)(loathing)
 nauseate	《他》…に吐き気を起こさせる / 《他》…にひどくいやな感じを与える
 nauseous	《形》吐き気を催すような / 《形》吐き気がする / 《形》(比喩的)不快な,むかむかする
-naut.	nautical
+naut.	《略》nautical
 nautch	《名》ノーチ(インドの踊り子の演じるショーダンス)
 nautical	《形》船の;船員の;航海の
 nautical mile	《C》海里(1,852メートル)
 nautilus	《C》オウムガイ(南太平洋・インド洋産の渦巻き貝)
-nav.	naval / navigable
+nav.	《略》naval / 《略》navigable
 naval	《形》『海軍の』;軍艦の
 nave	《C》(教会の)身廊(しんろう),会衆席
 navel	《C》へそ / 《C》中心(center)
@@ -348,7 +348,7 @@ neat	《形》(見た目に)『きちんと整った』,小ぎれいな / 《形
 neath,'neath	《詞》=beneath
 neatly	《副》きちんと,こぎれいに / 《副》手ぎわよく,てきぱきと
 neatness	《U》きちんとしていること,整然 / 《U》手ぎわのよいこと,器用
-nebbish	《C》《米俗》つまらぬ人,ろくでなし
+nebbish	《C》《米》《俗》つまらぬ人,ろくでなし
 nebula	《C》星雲
 nebular	《形》星雲の;星雲状の
 nebulize,nebulise	《他》…を霧状にする
@@ -386,10 +386,10 @@ needlessly	《副》用もないのに;いわれなく
 needlewoman	《C》お針子
 needlework	《U》針仕事
 needn't	《助》need notの短縮形
-needs	《C》《U》《直ちに, 当面》 必要なもの[こと], 要求, 要望されるもの
+needs	《C》《U》《直ちに, 当面》必要なもの[こと], 要求, 要望されるもの
 needy	《形》非常に暮らしに困っている / 《C》《名詞的に;the~》《集合的に;複数扱い》貧困者たち
 nefarious	《形》不正の,ふらちな,邪悪な
-neg.	negative
+neg.	《略》negative
 negate	《他》…を無効にする,無意味にする / 《他》〈存在・真実など〉を否定する(deny)
 negation	《名》否定,打ち消し / 《U》無,非存在
 negative	《形》『否定の』,反対の / 《形》『消極的な』,控えめの / 《形》陰電気の;(数値が)負の,マイナスの(minus);(写真が)陰画の,ネガの;(医学検査結果が)陰性の / 《名》『否定』,拒否,「いやだ」と言うこと / 《C》否定語[句] / 《C》《the~》(特に討論会の)反対者側,反対派 / 《C》(電気分解に用いる)陰極板 / 《C》(数値の)負数 / 《C》(写真の)陰画,ネガ / 《他》《しばしば受動態に用いて》…に反対投票をする / =negate
@@ -448,7 +448,7 @@ nervous breakdown	《名》神経衰弱
 nervous system	《C》《the ~》神経系統
 nervously	《副》神経質に,びくびくして,いらいらして
 nervousness	《U》神経質なこと,神経過敏;おく病
-nervy	《形》《米話》ずうずうしい,厚かましい(bold) / 《形》《英話》神経質な;神経衰弱の
+nervy	《形》《米》《話》ずうずうしい,厚かましい(bold) / 《形》《英》《話》神経質な;神経衰弱の
 ness	《C》《古》岬(みさき)
 nest	《C》(鳥・昆虫・魚類・小動物などの)『巣』,巣穴 / 《名》《集合的に》巣の中の鳥(動物など),(昆虫などの)群れ / 《C》居ごこちよい場所,落ちつける場所 / 《C》(犯罪などの)温床;(悪党などの)巣窟(そうくつ) / 《C》(入れ子式・重箱式などになった物の)一組,一そろい《+『of』+『名』》 / 《自》巣を作る,巣ごもる / 《他》…を巣に入れる / 《他》(巣に入れるように)…をすっぽり収める / 《他》…を入れ子式にする,重ね合わせる
 nest ce pas	《間》そうでしょ,そうじゃないかい(=Isn't it [so]?)
@@ -480,7 +480,7 @@ neurology	《U》神経学(神経・神経系の病気に関する学問)
 neuron	《C》神経単位,神経細胞,ニューロン,ノイロン
 neurosis	《名》神経症,ノイローゼ
 neurotic	《形》神経症の,ノイローゼの / 《C》神経症患者
-neut.	neuter
+neut.	《略》neuter
 neuter	《形》(文法で)中性の / 《名》(文法で)中性,中性名詞(形容詞,代名詞) / 《他》…を去勢する
 neutral	《形》『中立の』;中立国の / 《形》『公平な』,不偏不党の / 《形》(人・物が)特色のはっきりしない;(色が)はっきりしない,くすんだ / 《形》(酸性でもアルカリ性でもない)中性の / 《形》(電気が)中性の,(物体が)帯電していない / 《形》(自動車などのギアが)ニュートラルの / 《形》(文法で)中性の / 《C》(戦争・論争などで)中立の人;中立国民;中立国 / 《C》くすんだ色,灰色 / 《U》(自動車などのギヤの)ニュートラル(動力のかかっていない状態・位置)
 neutral spirits	《U》中性スピリット(ウィスキーなどの調合用アルコール)
@@ -558,7 +558,7 @@ nickel	《U》『ニッケル』(金属元素;化学記号は『Ni』) / 《C》
 nickel silver	《U》洋銀(ニッケル・銅・亜鉛の合金)
 nickel-plate	《他》防錆や装飾目的で行うニッケルめっきを施す処理を行う / 《C》ニッケルめっきされた金属板
 nickelodeon	《C》(昔の)5セント映画館 / 《C》初期のジュークボックス
-nicker	《自》《スコットランド英語》〈馬が〉いななく / 《名》(馬の)いななき / 《C》《英俗》1ポンド,《豪俗》金
+nicker	《自》《スコットランド英語》〈馬が〉いななく / 《名》(馬の)いななき / 《C》《英》《俗》1ポンド,《豪俗》金
 nicknack	=knickknack
 nickname	《C》(…に対する)『あだ名』,通り名,(…の)愛称,略称《+『for』+『名』》 / 《他》《『nickname』+『名』+『名』(『形』)》(…と)…にあだ名(愛称)を付ける,をあだ名で呼ぶ
 nicotine	《U》ニコチン(たばこに含まれる無色の毒物)
@@ -569,7 +569,7 @@ nifty	《形》しゃれた,いきな;うまくできた
 niggard	《C》けちんぼ(miser) / =niggardly
 niggardliness	《U》けちなこと,しみったれ
 niggardly	《形》けちな,しみったれた;(…に)けちけちする《+『of』+『名』》 / 《形》けちくさい,わずかの,乏しい / 《副》けちけちと,物惜しみして(stingily)
-nigger	《C》(黒人に対する極めて侮蔑的・差別的表現)
+nigger	《C》《差別表現》(黒人に対する極めて侮蔑的・差別的表現)
 niggle	《自》(ささいなことに)念を入れ過ぎる,あれこれ言う《+『about』(『over』)+『名』》 / 《他》(人などを)いらいらさせる《+『at』+『名』》
 niggling	《形》ささいなことにこだわる;いらいらさせる / 《形》(作品などが)細部に凝りすぎた,(仕事などが)細かくてめんどうな
 nigh	《形》近くの(near) / 《副》近くに(で) / 《副》ほとんど / 《前》…の近く(そば)に
@@ -636,8 +636,8 @@ ninny	《C》ばか
 ninon	《U》ニノン織り(軽いドレス用絹布)・薄絹
 ninth	《形》《the~》『第9の』,9番目の / 《形》9分の1の / 《U》《the~》『第9』・9番目[のもの];(月の)9日 / 《C》9分の1
 niobium	《U》ニオビウム(金属元素;化学記号は『Nb』)
-nip	《他》…をはさむ,つねる,ぎゅっとかむ / 《他》(…から)…を摘み取る,はさみ切る《+『of』+『名』(+『名』+『off』)+『from』+『名』》 / 《他》《まれ》…を縮みあがらせる,ずきっと痛くする / 《他》…の成長(進展)を止める / 《自》はさむ,つねる,かむ / 《自》《おもに英話》《方向などを表す副詞を伴って》すばやく動く,急ぐ / 《U》《C》はさむ(つまむ,かむ)こと / 《C》《しばしばa~》肌を刺す寒さ / 《U》《しばしばa~》《米》強い(刺激的な)味,つんと鼻にくる風味 / 《U》《C》《英話》急ぐこと / 《名》酒の一口,すすり
-nipper	《C》《複数形で》はさむ物;やっとこ,くぎ抜き,毛抜き,針金切りなど / 《C》《英話》少年
+nip	《他》…をはさむ,つねる,ぎゅっとかむ / 《他》(…から)…を摘み取る,はさみ切る《+『of』+『名』(+『名』+『off』)+『from』+『名』》 / 《他》《まれ》…を縮みあがらせる,ずきっと痛くする / 《他》…の成長(進展)を止める / 《自》はさむ,つねる,かむ / 《自》《おもに英話》《方向などを表す副詞を伴って》すばやく動く,急ぐ / 《U》《C》はさむ(つまむ,かむ)こと / 《C》《しばしばa~》肌を刺す寒さ / 《U》《しばしばa~》《米》強い(刺激的な)味,つんと鼻にくる風味 / 《U》《C》《英》《話》急ぐこと / 《名》酒の一口,すすり
+nipper	《C》《複数形で》はさむ物;やっとこ,くぎ抜き,毛抜き,針金切りなど / 《C》《英》《話》少年
 nipping	《形》(風・寒さなどが)身を切るように冷たい / 《形》(言葉・調子などが)辛らつな
 nipple	《C》(人間や動物の)乳首 / 《C》乳首に似た物;《米》(ほ乳びんの)乳首
 nippy	《形》すばしこい / 《形》身を切るような / 《形》ぴりっとくる
@@ -719,7 +719,7 @@ nolle prosequi	《名》(原告の)訴訟取り下げ
 nolo contendere	《名》不抗争の答弁(刑事訴訟で被告人が有罪を認めないが抗弁はしないということ)
 nom de guerre	《C》仮名,筆名,(戦時)仮名,ペンネーム
 nom de plume	《C》(作家の)ペンネーム(pen name)
-nom.	nominative
+nom.	《略》nominative
 nomad	《C》《しばしば複数形で》遊牧民 / 《C》放浪者
 nomadic	《形》遊牧の / 《形》放浪の
 nomenclature	《U》《C》(各分野で用いる)専門用語法 / 《U》《C》(体系に基づく)科学的命名法
@@ -802,7 +802,7 @@ nonviolence	《U》(戦術としての)非暴力主義(政策)
 nonviolent	《形》非暴力[主義]の
 nonvoter	《C》投票しない人,棄権者
 nonwhite	《形》白人でない / 《C》白人でない人
-noodle	《C》《U》ヌードル(平打ちうどんの類;スープなどに入れる) / 《C》ばか者 / 《C》《米俗》頭
+noodle	《C》《U》ヌードル(平打ちうどんの類;スープなどに入れる) / 《C》ばか者 / 《C》《米》《俗》頭
 nook	《C》隅(すみ)(corner);引っ込んだ所 / 《C》隔離された閑静な場所
 noon	《名》(また『noonday,noontide,noontime』)『正午』;真昼(midday) / 《U》《the noon》(…の)最盛期《+『of』+『名』》
 noonday	=noon 1 / 《形》正午の,正午(真昼)に起こる
@@ -917,7 +917,7 @@ nowhere	《副》『どこにも』(『どこへも』,『どこでも』)…『
 nowise	=noways
 noxious	《形》(健康上)有害な,身体に悪い / 《形》(道徳的に)有害な,不健全な
 nozzle	《C》(ホース・ふいごなどの)筒先,吹き口,ノズル
-nt.wt.,n.wt.	《名》net weight 正味[重量]
+nt.wt.,n.wt.	《略》《名》net weight 正味[重量]
 nth	《形》n番めの,n倍の,n次の
 nu	《名》ニュー(ギリシア語アルファベットの第13字Ν,ν;英語のN,nに相当)
 nuance	《名》(意味・色彩などの)微妙な違い,陰影,ニュアンス
@@ -956,7 +956,7 @@ nullah	《C》(インドで大雨の後などにできる)水路
 nullification	《U》《C》無効,破棄,取り消し / 《U》無効の状態
 nullify	《他》…を無効にする / 《他》…をゼロにする,台なしにする
 nullity	《U》(法律上の)無効;《C》(文書・行為などの)法律上無効のもの / 《U》無;無力,無意味 / 《C》つまらぬ人(物)
-num.	numeral; numerals
+num.	《略》numeral; numerals
 numb	《形》麻痺(まひ)した,感覚を失った,しびれた / 《他》…の感覚を失わせる,をしびれさせる
 number	《U》《C》(数えて得られる)『数,数量』 / 《C》(概念としての)『数,数字』 / 《C》『番号』 / 《C》(演奏会や演劇の)番組,出し物;曲目 / 《C》(雑誌の)号 / 《U》(文法で)数(すう) / 《名》《複数形で》数の上の優勢 / 《U》《複数形で》算数 / 《C》《単数形で》《話》(商品としての)洋服の1点;商品,売り物 / 《C》《単数形で》《俗》女の子 / 《他》…を数える / 《他》(…の中に,…として)…を含める,加える《+『among』(『with, as』)+『名』》 / 《他》…に番号をつける / 《他》…の数となる / 《他》《しばしば受動態で》…の数を制限する / 《自》総計(…に)なる《+『in』+『名』〈数〉》
 number one	《代》《話》本人自身,自分独自 / 《C》(組織などの)長,指揮者,ボス / 《形》《名詞の前または後に形容詞的に用いて》第一,最高級

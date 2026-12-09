@@ -5,25 +5,25 @@ T-intersection	《C》T字路(《英》T-junction)
 T-man	《C》(財務省の)特別税務調査員
 T-shirt	《C》ティーシャツ(丸首の半そでシャツ)
 T-square	《C》T 定規(T 字形をした製図用定規)
-T.	tablespoon; tablespoonful / Territory / Testament / true / Tuesday
-T.M.O.	《名》telegraph money order 電信為替
-T.O.	《名》telegraph office 電信局
-T.U.C.	《固》Trade Union Congress [英国]労働組合会議
-TB,T.B.	《U》tuberculosis 結核
-TC	《名》Teachers College 教員養成大学
-TD	touchdown; touchdowns / Treasury Department
-THC	《U》テトラヒドロカンナビノール(マリファナの最有効成分)
-THI	temperature-humidity index
-TKO	technical knockout
-TM	trademark
-TN	Tennessee
-TNT,T.N.T.	trinitrotoluene
-TT	《略》 teetotal / teetotaller / tuberculin-tested
-TV	television
+T.	《略》tablespoon; tablespoonful / 《略》Territory / 《略》Testament / 《略》true / 《略》Tuesday
+T.M.O.	《略》《名》telegraph money order 電信為替
+T.O.	《略》《名》telegraph office 電信局
+T.U.C.	《略》《固》Trade Union Congress [英国]労働組合会議
+TB,T.B.	《略》《U》tuberculosis 結核
+TC	《略》《名》Teachers College 教員養成大学
+TD	《略》touchdown; touchdowns / 《略》Treasury Department
+THC	《略》《U》テトラヒドロカンナビノール(マリファナの最有効成分)
+THI	《略》temperature-humidity index
+TKO	《略》technical knockout
+TM	《略》trademark
+TN	《略》Tennessee
+TNT,T.N.T.	《略》trinitrotoluene
+TT	《略》teetotal / 《略》teetotaller / 《略》tuberculin-tested
+TV	《略》television
 TV dinner	《C》テレビ食(冷凍食品で,レンジで温めさえすれば食べられる)
-TVA	《固》Tennessee Valley Authority テネシー川流域開発公社
-TWX	teletypewriter exchange
-TX,Tex.	Texas
+TVA	《略》《固》Tennessee Valley Authority テネシー川流域開発公社
+TWX	《略》teletypewriter exchange
+TX,Tex.	《略》Texas
 Ta	《名》tantalumの化学記号
 Tabasco	《名》タバスコ(商標名;とうがらし入りの強い香りのソース)
 Tacoma	《固》タコマ(米国 Washington 州の Puget 湾に臨む港市)
@@ -59,19 +59,19 @@ Tell	《固》テル(William~;14世紀のスイスの伝説的英雄)
 Telstar	《名》テルスター(通信衛星の商標名)
 Temperate Zone	《C》温帯
 Ten Commandments	《固》十戒(旧約聖書でモーセがシナイ山頂で神から授かった)
-Tenn.	Tennessee
+Tenn.	《略》Tennessee
 Tennessee	《固》テネシー州(米国南東部の州;州都はNashville;州の住民をTennesseanという;《略》『Tenn.,TN』) / 《固》《the ~》テネシー川
 Tennyson	《固》テニスン(Alfred Tennyson;1809‐92;英国の詩人)
 Territorial Army	《固》国防義勇軍
 Tertiary	《形》(地質時代の)第三紀の / 《形》《t-》第3[位]の / 《U》《C》(地質時代の)第三紀
-Test.	Testament
-Teut.	Teuton / Teutonic
+Test.	《略》Testament
+Teut.	《略》Teuton / 《略》Teutonic
 Teuton	《C》チュートン人 / 《C》ドイツ人
 Teutonic	《形》チュートン人(語)の / 《形》ドイツの;ドイツ人の / 《名》チュートン語
 Texas	《固》テキサス州(米国西南部の州;州都は Austin;《略》Tex.,TX)
 Th	《名》thorium の化学記号
-Th.	Thursday
-Th.D.	《名》Doctor of Theology 神学博士
+Th.	《略》Thursday
+Th.D.	《略》《名》Doctor of Theology 神学博士
 Thai	《形》タイの / 《形》タイ人の / 《形》タイ語の / 《C》タイ人 / 《U》タイ語
 Thailand	《固》タイ(東南アジア中部の王国;首都は Bangkok)
 Thailander	=Thai 2
@@ -86,8 +86,8 @@ Third World	《名》《the ~》《しばしば t- w-》第三世界(非同盟�
 Thor	《固》(北欧神話の)トール(雷神)
 Thousand Islands	《固》《the ~》サウザンド諸島(米国とカナダの国境のSt. Lawrence 川にある約1,700の島;米国領およびカナダ領)
 Thousand and One Nights	《the~》=Arabian Nights' Entertainments
-Thu.	Thursday
-Thur.,Thurs.	Thursday
+Thu.	《略》Thursday
+Thur.,Thurs.	《略》Thursday
 Thursday	《名》『木曜日』(《略》Thu,Thur.,Thurs.)
 Ti	《名》titanium の化学記号
 Tiber	《固》テベレ川(ローマ市を流れ地中海に注ぐ川)
@@ -131,14 +131,14 @@ Trotsky	《固》トロツキー(Leon ~;1879‐1940;ロシアの革命家・著�
 Trotskyist	《C》トロツキー主義者
 Troy	《固》(小アジア北西部の古都;トロイ戦争が行われたといわれる地)
 Truman	《固》トルーマン(Harry S~;1884‐1972);米国第33代大統領1945‐53
-Tu.	Tuesday
-Tues.	Tuesday
+Tu.	《略》Tuesday
+Tues.	《略》Tuesday
 Tuesday	《名》『火曜日』(《略》Tu.,Tues.)
 Tunis	《固》チュニス(Tunisia の首都)
 Tunisia	《固》チュニジア(アフリカ北部の共和国;首都 Tunis)
 Turin	《固》トリノ(イタリア北西部の都市)
 Turk	《C》トルコ人
-Turk.	Turkey / Turkish
+Turk.	《略》Turkey / 《略》Turkish
 Turkey	《固》『トルコ』(小アジアからヨーロッパ南東部にわたる共和国;首都は Ankara)
 Turkic	《U》チュルク語 / 《形》チュルク語の,チュルク語を話す人の
 Turkish	《形》『トルコの』;トルコ人(語)の / 《U》トルコ語
@@ -148,8 +148,8 @@ Turkish towel	《C》トルコタオル(けばの長い厚地のタオル)
 Tuscarora	《C》タスカローラ族[の人](北米インディアンの一種族) / 《U》タスカローラ語
 Tutankhamen	《固》ツタンカーメン(紀元前14世紀のエジプト第18王朝の王)
 Twain	《固》マーク・トウェイン(Mark~;1835‐1910;米国の小説家で,本名はSamuel Langhorne Clemens)
-t.	teaspoon; teaspoonful / temperature / tense / time / ton / transit / transitive / troy
-t.p.	title page
+t.	《略》teaspoon; teaspoonful / 《略》temperature / 《略》tense / 《略》time / 《略》ton / 《略》transit / 《略》transitive / 《略》troy
+t.p.	《略》title page
 ta	《間》ありがとう
 tab	《C》(開けるための)つまみ;(持つ・つるすための)ひもの輪;(区別するための)付け札,ラベル / 《C》(衣服につける装飾用の)ひも,輪,垂れ飾り;(靴の)舌革など / 《名》《話》(食事などの)勘定;つけ
 tabard	《C》(中世の騎士がよろいの上に着たそでなしで家紋入りの)陣羽織 / 《C》伝令官(herald)の上着(1に似た形で,主君の紋章が付いている)
@@ -400,7 +400,7 @@ taximeter	《C》タクシーの料金メーター
 taxonomic	《形》分類の, 分類学上の
 taxonomy	《U》《C》分類学;分類法
 taxpayer	《C》納税者,被課税者
-tbs.,tbsp.	tablespoon / tablespoonful
+tbs.,tbsp.	《略》tablespoon / 《略》tablespoonful
 tea	《U》『茶』,(特に)紅茶 / 《U》(乾燥した)茶の葉;茶の木 / 《U》茶に似た飲料,煎じ茶 / 《C》《U》『午後のお茶』 / 《C》《U》『お茶の会』(午後の軽食を出すパーティー)
 tea bag	《C》ティーバッグ(1人前の茶の葉を入れた紙や布の袋)
 tea break	《C》(午前・午後の中ごろの)お茶の時間
@@ -431,7 +431,7 @@ teahouse	《C》(日本や中国の)茶屋
 teak	《名》チークの木(東インド産で材質が堅いので造船・家具に用いる);《U》チーク材
 teakettle	《C》湯沸かし,やかん
 teal	《名》マガモ・カルガモの類(飛ぶのが速い)
-tealeaf	《名》茶の葉;茶がら / 《C》《英俗》泥棒
+tealeaf	《名》茶の葉;茶がら / 《C》《英》《俗》泥棒
 team	《C》(スポーツの)『チーム』 / 《C》(共に仕事などをする)『一団』,一組 / 《C》(荷車を引く2頭以上の牛馬などの)一組 / 《他》〈動物〉を一組にする / 《他》…を一組の動物で運ぶ / 《自》(…と)『チームを作る』,チームを組む,協力する《+up with+名》
 team spirit	《U》団体(共同)精神
 teammate	《C》チーム仲間
@@ -453,7 +453,7 @@ teaspoonful	《C》(…の)茶さじ1杯[分](tablespoonful の3分の1の量)�
 teat	《C》(哺乳瓶の)乳首 / 《C》(哺乳類動物の)乳首(nipple)
 teatable	《C》= tea table 茶をたてる小テーブル,茶卓
 teatime	《U》《C》(午後の)お茶の時間
-tech.	technical
+tech.	《略》technical
 technetium	《U》テクネチウム(マンガン属の元素;化学記号は Tc)
 technic	=technique
 technical	《形》『専門の』,専門的な / 《形》『工業の』,工芸の / 《形》技術の,技術上の
@@ -493,11 +493,11 @@ teetotal	《形》絶対禁酒[主義]の
 teetotaler,teetotaller	《C》絶対禁酒主義者
 tegument	《U》《C》おおい,外被(integument)
 tektite	《C》テクタイト(天然のガラス質物質)
-tel.	telephone / telegram / telegraph
+tel.	《略》telephone / 《略》telegram / 《略》telegraph
 tele	=television
 telecast	《他》…をテレビで放送する / 《名》テレビ放送,テレビ番組
 telecommunications	《U》電信・ラジオ・テレビによる遠距離通信
-teleg.	telegraphy
+teleg.	《略》telegraphy
 telegenic	《形》テレビ映りのよい
 telegram	《C》『電報』,電文
 telegraph	《U》『電信』,電報 / 《C》電信機 / 《他》〈伝言など〉を『電報(電信)で知らせる』(wire) / 《自》(…に)電報を打つ,打電する《+to+名》
@@ -541,7 +541,7 @@ tellurium	《U》テルリウム(非金属元素;化学記号は Te)
 telly	=television
 temblor	《C》地震(earthquake)
 temerity	《U》蛮勇,無鉄砲,向こう見ず
-temp.	temperature / temporary / in the time of
+temp.	《略》temperature / 《略》temporary / 《略》in the time of
 temper	《C》《U》『立腹』,かんしゃく(rage) / 《C》『気質』,気性(disposition);『気分』,きげん / 《U》(心の)『落ち着き』,平静,冷静(composure) / 《U》(鉄・金属などの)硬度 / 《他》(…で)〈…の強さ・激しさなど〉を和らげる,ゆるめる《+名+with+名》 / 《他》(苦労などで)…を強くする,鍛える《+名+by+名》 / 《他》〈鋼鉄・粘土など〉を適度の硬さにする,焼き入れする
 temper tantrum	《C》かんしゃく
 tempera	《U》《C》テンペラ画[法](壁画などに水性絵の具を卵黄などで溶いて用いた画法) / 《U》テンペラ絵の具
@@ -589,7 +589,7 @@ tenebrous	《形》(また tenebrious) 暗い,陰気な
 tenement	《C》住居,家屋;(特に)借家 / 《C》(また tenement house)(特にスラム街にある)安アパート,長屋
 tenet	《C》(個人や団体の)教義,主義,信条
 tenfold	《形》10倍の,十重(とえ)の / 《副》10倍に,十重に
-tenner	《C》10ポンド[紙幣];《米話》10ドル[紙幣]
+tenner	《C》10ポンド[紙幣];《米》《話》10ドル[紙幣]
 tennis	《U》『テニス』,庭球
 tennis elbow	《U》《C》テニスひじ(テニスなどで使いすぎたひじの痛み)
 tenon	《C》(木工で)ほぞ
@@ -614,7 +614,7 @@ tepee	《C》(毛皮などで作ったアメリカインディアンの円すい
 tepid	《形》なまぬるい(lukewarm) / 《形》熱意のない
 tepidity	《U》生ぬるいこと
 tequila	《U》テキーラ(メキシコ産のリュウゼツランから作る強い酒)
-ter.	terrace / territorial / territory
+ter.	《略》terrace / 《略》territorial / 《略》territory
 terbium	《U》テルビウム(希金属元素;化学記号はTb)
 tercentenary	《形》300年の / 《名》300年[祭]
 tercentennial	=tercentenary
@@ -717,7 +717,7 @@ thatcher	《C》屋根を葺く人・屋根葺き職人
 thaw	《自》〈氷・雪などが〉『解ける』《+『out』》 / 《自》冷えた体が暖かくなる《+out》 / 《自》《it を主語にして》暖かくなる,氷や雪が解ける気候になる / 《自》〈人・態度などが〉打ち解ける,和らぐ / 《他》〈氷・凍りついたものなど〉を『解かす』 / 《U》《C》(氷などが)解けること,雪解け / 《C》雪解けの季節,解氷期 / 《名》(心が)打ち解けること
 the	《冠》《前述の名詞または文脈でそれと分かる名詞に付けて》『その』,あの,名の / 《冠》《唯一の事物に付けて》 / 《冠》《方角・自然現象に付けて》 / 《冠》《用具・楽器・特定の病気などに付けて》 / 《冠》《修飾語[句]を伴う名詞に付けて》 / 《冠》《単数普通名詞に付けて》(1)《種族全体》…『というもの』 / 《冠》《複数名詞または集合名詞に付けて》 / 《副》《単位》『…につき;…単位[で]』 / 《冠》《身体の一部に付けて,所有格に代わる》 / 《冠》《形容詞に付けて》 / 《冠》《固有名詞に付けて》 / 《形》《強意用法に》『随一の』,典型的な / 《副》《「the+比較級,the+比較級」の形で》『…すればするほどそれだけ』 / 《副》《比較級の前に》(…につれて,のために)『それだけ』,ますます
 the Internal Revenue Service	《固》内国歳入庁, 国税庁 《略 IRS》
-theat.	theater / theatrical
+theat.	《略》theater / 《略》theatrical
 theater,theatre	《C》『劇場』,映画館 / 《C》《the ~》『劇』,演劇 / 《C》(事件・活動の)『現場』,舞台 / =lecture theater / =operating theater
 theater-in-the-round,theatre-in-the-round	《C》円形劇場(=arena theater)
 theatergoer,theatregoer	《C》芝居の常連,芝居通
@@ -745,7 +745,7 @@ thenceforward	thenceforth
 theocracy	《U》神政・神権政治(王に代わって僧侶・神官たちあるいは教会が神託によって行う政治体制) / 《C》神政国
 theocratic	《形》神政の
 theodolite	《C》経緯儀(鉛直角・水平角を測定するのに使う器械)
-theol.	theological / theology
+theol.	《略》theological / 《略》theology
 theologian	《C》(特にキリスト教の)神学者
 theological	《形》神学の,神学的
 theology	《名》神学
@@ -785,7 +785,7 @@ thereunto	《副》それに,そこへ
 thereupon	《副》その後ただちに / 《副》その結果,それゆえに
 therewith	《副》それとともに,それで / 《副》その後ただちに
 therewithal	《副》それに加えて;それとともに
-therm.	thermometer
+therm.	《略》thermometer
 thermal	《形》熱の,熱による / 《形》熱い / 《C》(暖まった)上昇気流
 thermal barrier	heat barrier
 thermal pollution	《U》(工場の熱廃水による川・湖などの)熱公害
@@ -961,7 +961,7 @@ throughout	《前》《期間》『…じゅう[ずっと]』 / 《前》《場�
 throughput	《名》(工場などで)一定時間内にこなされる仕事量 / 《名》一定時間内にコンピューターで処理される仕事量
 throughway	=thruway
 throve	《自》thriveの過去
-throw	《他》…を『投げる』,ほうる / 《他》(…に)…を『投げつける』,〈ミサイル・弾丸など〉を発射する《+名+at+名》 / 《他》《副詞[句]を伴って》〈相手〉を投げ倒す,振り落とす / 《他》(…に)〈光・影〉を投げかける,浴びせる,向ける《+名+on(over)+名》 / 《他》〈視線・言葉など〉を投げる,投げかける / 《他》《副詞[句]を伴って》(ある場所・位置・状態に)…を投げ込む;…を急に(…の)状態に落とし込む / 《他》…を急いで着る(脱ぐ)《+on(off)+名,+名+on(off)》;(…に)…をさっと掛ける《+名+over+名》 / 《他》《副詞[句]を伴って》〈手・足など〉をぐいと動かす / 《他》〈声〉を張り上げる;(腹話術で)〈声〉を別の場所から聞こえてくるように思わせる / 《他》〈スイッチ・連結レバー〉を動かす / 《他》〈陶器〉をろくろにかけて形造る / 《他》〈家畜が〉〈子〉を産み落とす / 《他》《話》〈パーティーなど〉を催す / 《他》《米話》〈試合・勝負事〉を投げる,わざと負ける,八百長で負ける / 《他》《俗》〈人〉を仰天させる,めんくらわせる / 《自》投げる,ほうる / 《名》『投げること』,投球;発射 / 《C》投げて届く距離,射程 / 《C》ショール,スカーフ,えりまき
+throw	《他》…を『投げる』,ほうる / 《他》(…に)…を『投げつける』,〈ミサイル・弾丸など〉を発射する《+名+at+名》 / 《他》《副詞[句]を伴って》〈相手〉を投げ倒す,振り落とす / 《他》(…に)〈光・影〉を投げかける,浴びせる,向ける《+名+on(over)+名》 / 《他》〈視線・言葉など〉を投げる,投げかける / 《他》《副詞[句]を伴って》(ある場所・位置・状態に)…を投げ込む;…を急に(…の)状態に落とし込む / 《他》…を急いで着る(脱ぐ)《+on(off)+名,+名+on(off)》;(…に)…をさっと掛ける《+名+over+名》 / 《他》《副詞[句]を伴って》〈手・足など〉をぐいと動かす / 《他》〈声〉を張り上げる;(腹話術で)〈声〉を別の場所から聞こえてくるように思わせる / 《他》〈スイッチ・連結レバー〉を動かす / 《他》〈陶器〉をろくろにかけて形造る / 《他》〈家畜が〉〈子〉を産み落とす / 《他》《話》〈パーティーなど〉を催す / 《他》《米》《話》〈試合・勝負事〉を投げる,わざと負ける,八百長で負ける / 《他》《俗》〈人〉を仰天させる,めんくらわせる / 《自》投げる,ほうる / 《名》『投げること』,投球;発射 / 《C》投げて届く距離,射程 / 《C》ショール,スカーフ,えりまき
 throw rug	=scatter rug
 throw-in	《C》スローイン(サッカーなどでライン外からボールを投げ入れること)
 throwaway	《C》ちらし,びら,投げ捨てられる空き瓶など / 《形》(言葉が)無造作な / 《形》使い捨ての
@@ -972,7 +972,7 @@ thru	=through
 thrum	=strum / 《他》〈テーブルなど〉を指でコツコツたたく / =strum / 《自》(テーブルなどを)指でコツコツたたく《+on+名》 / 《自》〈大型機械が〉低いうなり音をたてる / 《U》《C》つま弾くこと(音);コツコツ[擬声音]
 thrush	《C》ツグミ(ヨーロッパ産は song thrush といい,鳴き鳥として有名) / 《U》鵞口瘡(乳児の口内炎) / 《U》《話》膣炎
 thrust	《他》《様態・方向の副詞句を伴って》…を『強く押す』,急に押す,押し付ける / 《他》(…に)…を『突っ込む』,突き刺す《+名~into(through)+名》 / 《他》(ある立場・境遇・状態などへ)〈人など〉を急に押しやる《+名+into+名》 / 《自》(…を)『押す』,突く《+at+名》 / 《自》(…を)押し分けて進む《+through+名》 / 《C》『一押し』,『一突き』 / 《名》電撃的攻撃 / 《名》(プロペラ・ロケット・ジェットなどの)推進力
-thruster	《C》(宇宙船の)高度制御ロケット / 《C》《英俗》(キツネ狩りで)猟犬に近づき過ぎる狩猟家 / 《C》《話》でしゃばり屋
+thruster	《C》(宇宙船の)高度制御ロケット / 《C》《英》《俗》(キツネ狩りで)猟犬に近づき過ぎる狩猟家 / 《C》《話》でしゃばり屋
 thruway	《名》《米》高速道路
 thud	《名》ドサッ(ドシン)[という音] / 《自》ドサッ(ドシン)と響く
 thug	《C》悪漢;人殺し
@@ -1012,13 +1012,13 @@ ti	《名》シ(全音階の第7音)
 tiara	《C》(宝石をちりばめた)婦人用頭飾り / 《C》(ローマ教皇の)三重冠
 tibia	《C》脛骨
 tic	《C》(眼・手足の)けいれん
-tick	《名》(時計まどの)カチカチ[という音] / 《C》《英語》瞬間 / 《C》照合(点検)済みの印(✓の印),チェック / 《自》〈時計などが〉カチカチ音がする《+away》 / 《自》〈時が〉過ぎる,経過する《+by(away)》 / 《自》《話》〈人が〉行動する,〈機械などが〉動く / 《C》(ふとん・まくらなどの)表布 / 《C》ダニ
+tick	《名》(時計まどの)カチカチ[という音] / 《C》《英》瞬間 / 《C》照合(点検)済みの印(✓の印),チェック / 《自》〈時計などが〉カチカチ音がする《+away》 / 《自》〈時が〉過ぎる,経過する《+by(away)》 / 《自》《話》〈人が〉行動する,〈機械などが〉動く / 《C》(ふとん・まくらなどの)表布 / 《C》ダニ
 tick fever	《U》ダニ熱(ダニが媒介する熱病)
 tick-tack	《U》《C》(時計・心臓などの)カチカチ,ドキドキ[という音]
 tick-tack-toe,tick-tac-toe	《名》チックタックトウ(縦横三つずつ,計九つの区画に交互に○と×を記入し,先に同じ符号を三つ1列に並べたほうが勝ちというゲーム)
 ticker	《C》カチカチ音を出すもの / 《C》株式相場表示器(取引所からの電信を自動的に印写する受信機) / 《名》《俗》心臓
 tickertape	《名》株式相場表示機(ticker)から刻々出てくるテープ
-ticket	《C》『切符』,乗車券;入場券;(宝くじなどの)券,札 / 《C》正札,値札,(品質・サイズなどの)表示札 / 《C》《米》(政党の)公認候補者名簿 / 《C》《話》交通違反者の呼び出し状 / 《U》《the~》《話》必要なもの / 《U》《the ~》《古・話》正しいこと,適切なこと / 《他》〈商品〉に正札(品質標示札など)を付ける,〈荷物など〉に札を付ける / 《他》《米》…に交通違反の呼び出し状を渡す
+ticket	《C》『切符』,乗車券;入場券;(宝くじなどの)券,札 / 《C》正札,値札,(品質・サイズなどの)表示札 / 《C》《米》(政党の)公認候補者名簿 / 《C》《話》交通違反者の呼び出し状 / 《U》《the~》《話》必要なもの / 《U》《the ~》《古》《話》正しいこと,適切なこと / 《他》〈商品〉に正札(品質標示札など)を付ける,〈荷物など〉に札を付ける / 《他》《米》…に交通違反の呼び出し状を渡す
 ticking	《U》(ふとん・まくら・テント用の)じょうぶな綿布
 ticking off	《U》しかること
 tickle	《他》〈人・身体の一部など〉を『くすぐる』,むずむずさせる / 《他》〈人の心・気持ち〉をくすぐる,くすぐってうれしがらせる(楽しませる) / 《自》くすぐったい,むずむずする / 《U》くすぐったい(むずがゆい)感じ
@@ -1201,11 +1201,11 @@ tittle-tattle	《名》うわさ話;(くだらない)おしゃべり / 《自》
 titty	=tit
 titular	《形》名義上の,名ばかりの,有名無実の / 《形》表題の,題の
 tizzy	《U》興奮;身震い
-tk.	tank / truck
-tkt	ticket
-tn.	ton / town / train
-tng.	training
-tnpk.	turnpike
+tk.	《略》tank / 《略》truck
+tkt	《略》ticket
+tn.	《略》ton / 《略》town / 《略》train
+tng.	《略》training
+tnpk.	《略》turnpike
 to	《前》《方向》(1)(到着の意を含めて)…『へ』,に,まで / 《前》《状況の変化》…[のほう]へ;…に[なるまで],その結果…になる / 《前》《適用範囲》(1)《動詞に伴って》『…に対して』,に,へ / 《前》(2)《形容詞[句]・[代]名詞に伴って》『…に対して』 / 《前》《程度・範囲》『…[に至る]まで』 / 《前》《時間の終り》『…まで』(till) / 《前》《to one's+『名』の形で》(…が)『…したことに[は]』 / 《前》《比較・対比・割合》『…と比べて』,より,に対して / 《前》《一致・適合》『…に合わせて』,に合って,に応じて / 《前》《目的・意図》『…のために』 / 《前》《運命・境遇》『…に』 / 《前》《所属・関係》『…へ』,に[対して] / 《前》《付加・付着・固執》『…に』 / 《前》《対立・対向》…に[対して] / 《副》いつもの状態(位置)に / 《副》停止(閉鎖)の状態に / 《副》活動状態に(へ),仕事に / 《名詞的用法》『…すること』 / 《形容詞的用法》『…するための,すべき』 / 《副詞的用法》『…するために』,して,するとは,すれば / 《独立用法》 / 《文全体を修飾する慣用語句》…すれば,してみると,…だが / 《縮》短縮文
 to and fro	《副》あち(ら)こち(ら)に, 行ったり来たり
 to-and-fro	《形》(比較変化なし)あちこちに動く,前後[左右]に動く / =to and fro / 《名》(…の)往復運動,前後運動,交互に反対方向に向かう運動(流れ)《+of+名》
@@ -1332,7 +1332,7 @@ toothpowder	《U》歯磨き粉
 toothsome	《形》おいしい,うまい / 《形》愉快な,気持ちのよい
 toothy	《形》出っ歯の;歯をむき出した
 tootle	《他》〈笛など〉をゆるやかに吹く / 《自》ゆるやかに吹く / 《自》《副詞[句]を伴って》ゆっくり行く / 《名》ゆっくり吹くこと(音)
-tootsie	《名》(男女の)いちゃつき;《米俗》なれあい, テーブルの下で他の人に分からないように足を使って軽くいちゃつくこと / 《C》あんよ
+tootsie	《名》(男女の)いちゃつき;《米》《俗》なれあい, テーブルの下で他の人に分からないように足を使って軽くいちゃつくこと / 《C》あんよ
 top	《C》《the ~》(…の)『いちばん上の部分』,最先端,頂上 / 《C》《the ~》(…の)『最上面』,表面《+of+名》 / 《名》《the ~》(…の)『最高位』,『首位』;上座《+of+名》 / 《名》《the ~》(…の)『最高の程度』,頂点《+of+名》 / 《C》《the ~》(びんなどの)ふた,栓;(車の)屋根[カバー],ほろ《+of+名》 / 《C》《複数形で》(根菜の)葉の部分《+of+名》 / 《C》(上下の服の)上 / 《形》《通例名詞の前にのみ用いて》『最も高い』,いちばんの / 《形》『最上位の』,第一位(一級)の / 《形》最高程度の / 《他》…に『おおい(ふた)を付ける』 / 《他》…の頂上にある,頂上をおおう / 《他》…の頂上に達する,を登りきる / 《他》…をしのぐ,にまさる / 《他》〈野菜・果実など〉の葉の部分を切る(刈り込む) / 《他》(ゴルフで)〈球〉の上をたたく / 《C》こま
 top boot	《C》(通例ひざまでの)長靴
 top brass	《名》高級将校;高級官僚
@@ -1360,14 +1360,14 @@ topless	《形》(女性が)上半身裸の / 《形》(衣装が)上半身の�
 topmast	《C》トップマスト,中檣
 topmost	《形》いちばん高い,最高の
 topnotch	《形》飛び切り上等の,第一級(一流)の
-topog.	topography
+topog.	《略》topography
 topographer	《C》地形学者,地図作成者
 topographic,topographical	《形》地形学の,地形(地勢)図の,地形(上)の
 topography	《U》地形学,(ある地域の)地形図作成 / 《U》地形,地勢
 topper	=top hat
 topping	《形》この上ない,すてきな / 《U》《C》(ケーキなどにかける)糖衣,(料理の)添え物,ソース
 topple	《自》ぐらぐらする,ぐらついて倒れる《+over》 / 《他》…を倒す,引っくり返す
-tops	《形》《補語にのみ用いて》《米話》最上の,最高の
+tops	《形》《補語にのみ用いて》《米》《話》最上の,最高の
 topsail	《C》(船の)中檣帆,トップスル
 topside	《C》《U》(特に牛の)腰肉の切り身 / 《副》上側へ(に,で) / 《副》甲板上に(で)
 topsider	《C》《米》デッキシューズ(ボート用の滑りにくい靴) / 《C》上層階の住人
@@ -1411,7 +1411,7 @@ torturous	《形》拷問のような,残酷な,苦痛の
 toss	《他》…を『軽く投げ上げる』,ほうる / 《他》…を上下に揺さぶる《+名+about,+about+名》 / 《他》〈体の一部〉をひょいと上げる(動かす) / 《他》(…と,…に)…を軽く混ぜ合わせる《+名+with(in)+名》 / 《他》(表・裏で物事を決めるため)〈コイン〉をはじき上げる《+名+up,+up+名》;(…を)〈人〉とトス(コイン投げ)で決める《+名〈人〉+for+名》 / 《自》『寝返りを打つ』,(特に,睡眠中に)ころげ回る《+about》 / 《自》前後に揺れる,振り回される《+about》 / 《自》(…を)コインを投げて決める《+[《英》up]for+名》 / 《C》軽く投げること,ほうり上げること,トス / 《U》《時にa ~》一投げ,一投げの距離 / 《U》《the ~》コインを投げて表か裏かで物事を決めること
 tossup	《C》《単数形で》(表裏どちらかが出るか)硬貨をほうり上げること / 《U》《しばしばa ~》《話》五分五分の見込み
 tot	《C》幼児,小児 / 《名》(特に酒類の)少量,一杯,一口 / 《他》…を合計する《+up+名,+名+up》 / 《自》合計(…に)なる《+up to+名》
-tot.	total
+tot.	《略》total
 total	《形》『総計の』,全体の / 《形》『全くの』,完全な(absolute) / 《C》《U》『合計』,総額,総数,総量(sum) / 《他》…を合計する / 《自》合計…になる,総額が…にのぼる(amount to)
 totalitarian	《形》全体主義の / 《C》全体主義者
 totalitarianism	《U》全体主義
@@ -1499,9 +1499,9 @@ toxicology	《U》毒物学
 toxin	《名》(特にバクテリアの)毒素
 toy	《C》『おもちゃ』,玩具 / 《C》小さくてちゃちな物 / 《形》《名詞の前にのみ用いて》おもちゃの,愛玩用の / 《自》(…を)いじくり回す,もてあそぶ《+with+名(doing)》
 toyshop	《C》おもちゃ屋
-tp.	township
-tpk.	turnpike
-tr.	transitive / translated, translation, translator / transpose / transposition / treasure / troop / trill
+tp.	《略》township
+tpk.	《略》turnpike
+tr.	《略》transitive / 《略》translated, translation, translator / 《略》transpose / 《略》transposition / 《略》treasure / 《略》troop / 《略》trill
 trace	《C》《U》(過去に存在した人・物・事件などの)『跡』,形跡,痕跡;(人・動物・車などの通った)跡,足跡《+of+名》 / 《C》(…の)かすかなきざし,気味,微量《+of+名》 / 《C》(記録計器の描く)線 / 《他》…の『跡をつける』,を追跡する,〈足跡など〉をたどる / 《他》(…まで)…の由来(起源,原因など)をさかのぼる《+名+back(+back+名)+to+名》 / 《他》(複写紙などを使って)…を『[線をたどって]書き写す』 / 《他》〈線・図形〉を『描く』《+out+名,+名+out》 / 《他》〈文字〉をていねいに書く / 《他》…を捜しあてる,見つけ出す / 《自》(…に)『さかのぼる』《+back to+名》 / 《名》(馬車や荷車などに馬や牛などをつなぐための)引き革,引き綱
 trace element	《名》(生化学で)微量元素,痕跡[性]元素
 traceable	《形》(…まで)跡をたどることができる,さかのぼれる;(…に)起因する《+to+名》 / 《形》見分けられる,描くことができる
@@ -1594,7 +1594,7 @@ tranquil	《形》『静かな』,平穏な,穏やかな
 tranquility,tranquillity	《U》平穏,平静
 tranquilize,tranquillize,tranquillise	《他》…を静かに(平穏に)する / 《自》静まる,落ち着く
 tranquillizer,tranquilliser	《名》精神安定剤,鎮静剤
-trans.	transitive / transportation
+trans.	《略》transitive / 《略》transportation
 transact	《他》〈業務など〉を行う,処理する;(…と)〈交渉,取り引きなど〉をする《+名+with+名》
 transaction	《U》《the ~》(業務などの)『処理』,処置《+of+名》 / 《C》業務,商取り引き / 《C》《複数形で》(学術協会などの)報告書
 transalpine	《形》(比較変化なし)(特にイタリアから見て)アルプスの北側の(から,にある)
@@ -1641,7 +1641,7 @@ transitional	《形》移り変わりの,過渡期の
 transitive	《形》(動詞が)目的語をとる,他動の / 《C》他動詞
 transitively	《副》他動詞的に,他動詞として
 transitory	=transient 1
-transl.	translated / translation
+transl.	《略》translated / 《略》translation
 translatable	《形》翻訳できる / 《形》移すことのできる
 translate	《他》(ある言語から他の言語へ)〈話・文章〉を『翻訳する』《+名+from+名+into+名》 / 《他》…を他の言葉で説明する;(…に)…を言い換える《+名+into+名》 / 《他》《文》(…に)…の性質(状態など)を変える,を変化させる《+名+into+名》 / 《自》『翻訳する』,翻訳者を務める / 《自》〈文章などが〉(…に)翻訳できる《+into+名》
 translation	《U》『訳すこと,翻訳』 / 《C》翻訳されたもの
@@ -1666,7 +1666,7 @@ transnational	《形》国境を越えた
 transoceanic	《形》大洋横断の / 《形》大洋の向こうの
 transom	《C》(また transom window)《米》(ドアの上にあり,ちょうつがいで開閉できる)明かり取り窓,欄間(《英》fanlight) / 《C》無目(ドアと上部の窓・欄間などを水平に仕切る横材) / 《C》窓を水平に仕切る木や石の横材 / 《C》横材で仕切られた窓
 transonic	《形》(また transsonic)音速に近い,音速前後の
-transp.	transportation
+transp.	《略》transportation
 transpacific	《形》太平洋横断の / 《形》太平洋の向こう岸の
 transparence	《U》透明性,透明度
 transparency	《U》透明 / 《名》透明なもの,(特に)スライド[写真]
@@ -1802,7 +1802,7 @@ triangle	《C》三角形 / 《C》三角形の物 / 《C》《米》三角定�
 triangular	《形》三角の;三角形(柱,錐の) / 《形》3人(三つ組)から成る;三者を含む
 triangulate	《他》…を三角形に分ける / 《他》…の三角測量をする
 triangulation	《名》三角測量
-trib.	tributary
+trib.	《略》tributary
 tribal	《形》部族の;部族的な
 tribalism	《U》部族組織
 tribe	《名》《集合的に》《単数・複数扱い》『部族』 / 《C》《しばしば軽べつして》(…の)仲間,集団,連中《+of+名》 / 《C》(動植物の)族(family(科)と genus(属)の間の分類単位)
@@ -1841,7 +1841,7 @@ trifling	《形》『ささいな』,取るに足りない;わずかの
 trifocals	《名》三焦点めがね
 trifoliate	《形》(植物) 三葉の, 葉が三つ又の・三小葉の・三小葉の葉をもつ
 trig	《形》きちんとした,こぎれいな / 《形》元気な,健康な
-trig.	trigonometry / trigonometric
+trig.	《略》trigonometry / 《略》trigonometric
 trigger	《C》(銃砲の)引き金 / 《形》《話》敏しょうな,抜け目のない / 《他》〈一連の事件・反応など〉を起こす,誘発する《+off+名,+名+off》
 trigger-happy	《形》すぐに発砲したがる / 《形》すぐ荒っぽい手段に訴える
 trigonometric	《形》三角法の,三角法による
@@ -1926,7 +1926,7 @@ troop	《C》《U》(特に,移動中の人・野生の動物の)『群れ』,�
 troop carrier	《C》軍隊輸送機(船)
 trooper	《C》騎兵,装甲隊員 / 《C》《米》騎馬警官,(自動車に乗った)警官 / 《C》騎兵の馬 / 《C》《米》州警察の警官
 troopship	《C》軍隊輸送船
-trop.	tropic / tropical
+trop.	《略》tropic / 《略》tropical
 trope	《C》修辞[的表現]
 trophy	《C》《U》(狩猟・戦争などで得た)『戦利品』,記念品 / 《C》(競技の)トロフィー;優勝記念品;優勝旗(杯・たて)
 tropic	《C》回帰線 / 《U》《C》《the tropics》熱帯地方 / 《形》熱帯[地方]の(tropical)
@@ -2026,7 +2026,7 @@ tryst	《C》(特に恋人同士の)密会の約束 / 《C》約束した密会,
 tsar	=czar
 tsarina	=czarina
 tsetse fly	《C》ツェツェバエ(吸血性で眠り病を媒介する南アフリカ産のイエバエの一種)
-tsp	teaspoon / teaspoonful
+tsp	《略》teaspoon / 《略》teaspoonful
 tu-whit tu-whoo	《間》ホーホー(フクロウの鳴声)
 tub	《C》『おけ』,たらい / 《話》bath 2 / 《C》《U》(また tubful)おけ1杯[の量](の…)《+of+名》 / 《C》《話》のろくてぶかっこうな船;《俗》でぶ,太っちょ
 tub thumper	《C》熱弁家
@@ -2202,16 +2202,16 @@ twirler	《C》(バトンなどを)くるくる回す人
 twirp	=twerp
 twist	《他》〈糸・なわなど〉を『よる』,より合わせる,(糸・なわなどに)…をよる《+名+into(in)+名》 / 《他》…をよって(より合わせて)作る,なう;(…から)…をよって作る《+名+from(out of)+名》 / 《他》(…に)…を『巻きつける』,からませる《+名+around(《英》round)+名》 / 《他》…をねじる,よじる,しぼる / 《他》〈足首・関節など〉をくじく,ねんざする / 《他》〈顔など〉をゆがめる,しかめる;…をゆがめて(…に)する《+名+into+名》 / 《他》〈言葉・文章など〉の意味を曲げる,を曲解する / 《他》…を回す,の向きを変える / 《自》よじれる,ねじれる,ゆがむ / 《自》身をよじる,体をくねらせる / 《自》縫うように進む,曲がりくねる / 《C》『より合わせること』;より,ねじれ,ゆがみ / 《C》より合わせて(よって)作ったもの(より糸,なわ,ねじりパンなど) / 《C》(意味などを)ねじ曲げること,曲解,こじつけ / 《C》(道・流れなどの)曲がり,くねり / 《C》(性質・態度などの)癖,かたより,ゆがみ / 《C》(事件などの)意外な急変 / 《C》《U》(野球で)カーブ,曲球 / 《固》《the ~》ツイスト(1960年代に流行した体をひねって踊る強烈な踊り)
 twist drill	《C》ねじれきり(ドリル)
-twister	《C》(他人をだます)不正直者 / 《C》むずかしい仕事,難問 / 《C》《米話》旋風,つむじ風 / 《C》ツイストを踊る人 / 《C》(野球で)曲球
+twister	《C》(他人をだます)不正直者 / 《C》むずかしい仕事,難問 / 《C》《米》《話》旋風,つむじ風 / 《C》ツイストを踊る人 / 《C》(野球で)曲球
 twisty	《形》曲がりくねった
-twit	《他》(…のことで)〈人〉をあざける,からかう《+名〈人〉+about(on,with)+名》 / 《C》《英俗》ばか,あほう
+twit	《他》(…のことで)〈人〉をあざける,からかう《+名〈人〉+about(on,with)+名》 / 《C》《英》《俗》ばか,あほう
 twitch	《自》(無意識に)ぴくんと動く / 《自》(…を)急にぐいと引く《+at+名》 / 《他》〈体の一部〉をぴくっと動かす / 《他》…を急にぐいと引く(引っ張る) / 《名》(無意識に)ぴくぴく動くこと,(筋肉の)けいれん / 《C》(…を)ぐいと引くこと《+at+名》
 twitter	《自》〈鳥が〉さえずる / 《自》(神経質に興奮して)(…について)ぺちゃぺちゃしゃべる《+on(about)+名》 / 《自》くすくす笑う / 《名》《the ~》(鳥などの)さえずり,さえずる声 / 《C》《a ~》(興奮による)身震い,そわそわ
 twittery	《形》よくさえずる / 《形》震える,身震いする
 two	《C》(数の)『2』,2の記号 / 《U》2時,2分;2歳 / 《C》《複数扱い》二人;2個 / 《C》二つ(二人,2個)1組のもの / 《C》(カードゲーム)2の札,(さいころの)2の目 / 《形》2の;二人の;二つの,2個の / 《形》《補語にのみ用いて》2歳の(で)
-two bits	《名》《米話》25セント(twenty-five cents, quarter) / 《U》つまらないもの,つまらないこと,言い分,少額
+two bits	《名》《米》《話》25セント(twenty-five cents, quarter) / 《U》つまらないもの,つまらないこと,言い分,少額
 two step	《名》ツーステップ(2拍子で踊る社交ダンス) = two-step
-two-bit	《形》《米俗》取るに足らない,つまらない
+two-bit	《形》《米》《俗》取るに足らない,つまらない
 two-edged	《形》(剣などが)両刃の / 《形》(議論などが,良くも悪くも)両方の意味にとれる
 two-fisted	《形》強くて元気のよい
 two-handed	《形》両手で使う / 《形》(特に道具などが)二人用の / 《形》両手のある,両手のきく
@@ -2228,14 +2228,14 @@ twofold	《形》2倍の,2重の / 《副》2倍に,2重に
 twopence	《U》2ペンス[の金額] / 《C》(またtwopenny piece)2ペンス青銅貨
 twopenny	《形》2ペンスの / 《形》安っぽい,つまらない
 twosome	《C》二つ組,2人組 / 《C》(ゴルフなど)2名一組でする試合
-twp.	township
+twp.	《略》township
 tycoon	《C》(資産と権力のある)実業界の大立て者 / 《名》《しばしば T-》大君(徳川幕府の将軍に対する外人の呼称)
 tying	《他》tie の現在分詞
 tympana	《C》tympanumの複数形
 tympani	=timpani
 tympanic membrane	《C》鼓膜
 tympanum	=tympanic membrane / =middle ear
-typ.	typographer / typographical
+typ.	《略》typographer / 《略》typographical
 type	《C》(…の)『型』,タイプ,類型,種類(kind)《+of+名》 / 《C》(その種類の特質を最もよく表している)『典型』,手本,模範《+of+名》 / 《U》《集合的に》活字;《C》(1個の)活字 / 《U》(印刷された)字体,活字 / 《C》(貨幣・メダルなどの)模様,図柄 / 《C》血液型(blood group) / 《他》…をタイプに打つ / 《他》(…として)…を分類する《+名+as+名(doing)》 / 《他》…の型を決める / 《自》タイプライターを打つ
 type founder	《C》活字鋳造工(業者) = typefounder
 typecast	《他》(体格・態度・個性などによって)〈俳優〉をはまり役に割り当てる
@@ -2254,7 +2254,7 @@ typically	《副》典型的に,代表的に / 《副》典型的な場合に / 
 typify	《他》…の典型である,を代表する / 《他》…の特徴を示す / 《他》…を象徴する
 typing pool	《C》(会社の)タイピスト集団
 typist	《C》『タイピスト』 / 《C》タイプの上手な人
-typo.,typog.	typographer / typographical / typography
+typo.,typog.	《略》typographer / 《略》typographical / 《略》typography
 typographer	《C》活版印刷工,活版植字工
 typographic	《形》活版印刷術の,印刷上の
 typographical	=typographic

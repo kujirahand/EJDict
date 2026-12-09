@@ -1,35 +1,35 @@
 O Level	《C》普通課程(中等学校終了資格試験(G.C.E.)の15‐16歳の課程)
 O'	《前》ofの短縮形
-O,o	《間》《呼び掛けの名前の前につけて》『おお』,あ / 《間》(驚き・恐れ・喜び・苦痛などを表して)『おお』,ああ,まあ / 《間》《肯定・否定を強めて》 / 《名》oxygenの化学記号 / 《名》ohmオーム / Old / 《C》アルファベット第15字 / 《C》O字形[のもの] / 《名》(数学で)ゼロ(zero)
-O.	Ocean / October / Ohio / order / Oregon
-O.D.	《C》Doctor of Optometry 検眼医 / 《名》oculus dexter(ラテン語)右目
-O.P.	《名》observation post [弾着]監視所・Order of Preachersドミニコ修道会・(またo.p.)out of print絶版になって・opposite prompt(舞台の)上手(かみて)
-O.S.	《名》oculus sinister(ラテン語)左目
-O.S.F.	《固》Order of St.Francisフランシスコ修道会
-OAP	《C》Old Age Pensioner 老齢年金受給者
-OAS	《固》Organization of American States 米州機構
-OAU	《固》Organization of African Unity アフリカ統一機構
-OCAS	《固》Organization of Central American States 米中央州機構
-OCD	《U》Obsessive-Compulsive Disorder(強迫性障害;強迫神経症)
-OCR	《他》~をOCR処理する、~をスキャナで読み込んでデジタル化する / 《C》=optical character reader 光学式文字読取装置 / 《U》=optical character recognition 光学式文字認識
-OCS	《C》officer candidate school(軍の)幹部候補生学校
-OD	《自》[致死量まで]麻薬を飲み過ぎる / 《名》麻薬[など]の飲み過ぎ
-OE,OE.,O.E.	Old English
-OECD	《固》Organization for Economic Cooperation and Development経済協力開発機構
-OEO	《固》Office of Economic Opportunity《the~》《米》経済機会局
-OF	《U》OLD French古[代]フランス語
-OH	Ohio
-OK,O.K.	《固》Oklahoma(オクラホマ州)の略 / 《形》 大丈夫な / 《形》問題ない / 《形》許容できる / 《間》 わかった / 《間》いいよ / 《間》了解 / 《副》 よく / 《副》問題なく / 《他》 …を承認する / 《他》認可する
-OM	ostmark
-OPEC	《固》Organization of Petroleum Exporting Countries石油輸出国機構
-OR	Oregon
-OT	Old Testament / overtime
+O,o	《間》《呼び掛けの名前の前につけて》『おお』,あ / 《間》(驚き・恐れ・喜び・苦痛などを表して)『おお』,ああ,まあ / 《間》《肯定・否定を強めて》 / 《名》oxygenの化学記号 / 《名》ohmオーム / 《略》Old / 《C》アルファベット第15字 / 《C》O字形[のもの] / 《名》(数学で)ゼロ(zero)
+O.	《略》Ocean / 《略》October / 《略》Ohio / 《略》order / 《略》Oregon
+O.D.	《略》《C》Doctor of Optometry 検眼医 / 《略》《名》oculus dexter(ラテン語)右目
+O.P.	《略》《名》observation post [弾着]監視所・Order of Preachersドミニコ修道会・(またo.p.)out of print絶版になって・opposite prompt(舞台の)上手(かみて)
+O.S.	《略》《名》oculus sinister(ラテン語)左目
+O.S.F.	《略》《固》Order of St.Francisフランシスコ修道会
+OAP	《略》《C》Old Age Pensioner 老齢年金受給者
+OAS	《略》《固》Organization of American States 米州機構
+OAU	《略》《固》Organization of African Unity アフリカ統一機構
+OCAS	《略》《固》Organization of Central American States 米中央州機構
+OCD	《略》《U》Obsessive-Compulsive Disorder(強迫性障害;強迫神経症)
+OCR	《略》《他》~をOCR処理する、~をスキャナで読み込んでデジタル化する / 《略》《C》=optical character reader 光学式文字読取装置 / 《略》《U》=optical character recognition 光学式文字認識
+OCS	《略》《C》officer candidate school(軍の)幹部候補生学校
+OD	《略》《自》[致死量まで]麻薬を飲み過ぎる / 《略》《名》麻薬[など]の飲み過ぎ
+OE,OE.,O.E.	《略》Old English
+OECD	《略》《固》Organization for Economic Cooperation and Development経済協力開発機構
+OEO	《略》《固》Office of Economic Opportunity《the~》《米》経済機会局
+OF	《略》《U》OLD French古[代]フランス語
+OH	《略》Ohio
+OK,O.K.	《略》《固》Oklahoma(オクラホマ州)の略 / 《形》大丈夫な / 《形》問題ない / 《形》許容できる / 《間》わかった / 《間》いいよ / 《間》了解 / 《副》よく / 《副》問題なく / 《他》…を承認する / 《他》認可する
+OM	《略》ostmark
+OPEC	《略》《固》Organization of Petroleum Exporting Countries石油輸出国機構
+OR	《略》Oregon
+OT	《略》Old Testament / 《略》overtime
 Oakland	《固》オークランド(米国California州のサンフランシスコ湾に臨む港市)
 Obscurity	《U》暗さ,薄暗がり / 《U》よく知られていないこと / 《U》(…の意味などが)分かりにくいこと;見分け(聞き分け)にくいこと《+『of』+『名』》 / 《U》理解しにくい人(物);難解な点
 Occident	《固》西洋(the West)(ヨーロッパおよびアメリカ)
 Occidental	《形》西洋の(Western) / 《C》西洋人
 Oceania	《固》オセアニア,大洋州(中部・南太平洋上の島々の総称;時にオーストラリア・マレー諸島を含む)
-Oct.	October
+Oct.	《略》October
 October	《名》『10月』(《略》『Oct.』)
 Odessa	《固》オデッサ(旧ソ連南西部の港市)
 Odin	《固》オーデン(北欧神話で知識・文化・戦争などをつかさどる最高神)
@@ -39,7 +39,7 @@ Oedipus	《固》オイディプス(ギリシア神話で『Sphinx』のなぞ�
 Oedipus complex	《名》エディプス複合(特に男の子が無意識のうちに母に抱く性的な気持ち)
 Ohio	《固》オハイオ州(米国中西部の州;州都はColumbus;《略》『O.,OH』) / 《固》《the~》オハイオ川(米国中東部を南西に流れてMississippi川に合流する)
 Ohm's law	《U》オームの法則
-Okla.	Oklahoma
+Okla.	《略》Oklahoma
 Oklahoma	《固》オクラホマ州(米国南中部の州;州都はOklahoma City;《略》『Okla』.,『OK』)
 Old Dutch	《U》古オランダ語
 Old English	《U》古英語(450年ごろから1150年ごろまでの英語;《略》『OE,OE.,O.E.』)
@@ -57,12 +57,12 @@ Olympic	《形》オリンピア(Olympia)平原の;オリンポス(Olympus)山�
 Olympic Games	《固》古代オリンピア競技会 / 《固》(現代の)国際オリンピック大会
 Olympus	《固》オリンポス山(『Mount』(『Mt.』)~;ギリシヤ北部の高峰;その山頂はギリシヤの神々の住居と伝えられる)
 Omaha	《固》オマハ(米国Nebraska州最大の都市)
-Ont.	Ontario
+Ont.	《略》Ontario
 Ontario	《固》オンタリオ州(カナダ南部の州;州都はToronto;《略》『Ont.』) / 《固》オンタリオ湖(『Lake』~;ニューヨーク州とカナダのオンタリオ州の間にある五大湖(the Great Lakes)の最小の湖)
 Open University	《固》(英国の)放送大学
 Orangeman	《C》オレンジ党員(18世紀末,北アイルランドの新教徒の秘密結社員)
 Order of the Garter	《固》ガーター勲位;ガーター勲章(英国の最も重要なナイト(騎士)爵位および勲章)
-Ore.,Oreg.	Oregon
+Ore.,Oreg.	《略》Oregon
 Oregon	《固》オレゴン州(米国太平洋岸北部の州;州都はSalem;《略》『ORE.,Oreg.,OR』)
 Orient	《名》『東洋』(the East)
 Oriental	《形》『東洋の』 / 《名》東洋人
@@ -109,7 +109,7 @@ oat	《C》《まれに》(植物としての)『カラスムギ』,オートム
 oatcake	《C》オートケーキ(オートミールで作った堅焼きビスケット)
 oath	《C》《U》『誓い』,誓約 / 《C》のろいの言葉,悪態;下品な言葉
 oatmeal	《U》オートミール(あらくひいたカラスムギ) / 《名》オートミールのかゆ(普通牛乳と砂糖をかけて朝食に食べる)
-ob.	《自》obiit 彼(彼女)死せり
+ob.	《略》《自》obiit 彼(彼女)死せり
 obbligato	《名》助奏(普通の伴奏以外につける装飾的伴奏) / 《形》(伴奏などが)不可欠の,省略できない
 obduracy	《U》強情,がん固;冷酷
 obdurate	《形》がん固な,言うことをきかない / 《形》冷酷な
@@ -129,7 +129,7 @@ obit	=obituary
 obiter	《副》ついでに
 obiter dictum	《C》(判事の)付随意見 / 《名》付言,余録
 obituary	《C》(新聞などの)死亡記事 / 《形》死亡の,死者に関する
-obj.	object / objective
+obj.	《略》object / 《略》objective
 object	《C》(見たり,触れたりできる)『物』,物体 / 《C》(…の)『対象となる人』(『物』,『事』),(…の)的《+『of』+『名』》 / 《C》(…の)『目的』,目当て(aim)《+『of』(『in』)+『名』(do『ing』)》 / 《C》(文法で)『目的語』 / 《自》(…に)『反対する』,異議を唱える《+『to』(『against』)+『名』(a person's do『ing』,『wh-節』)》 / 《自》(…を)いやに思う《+『to』(『against』)+『名』(a person's do『ing』,『wh』‐『節』)》 / 《他》《『object』+『that節』》…だと反対して言う
 object glass	《C》(顕微鏡などの)対物レンズ
 object lesson	《C》(原理の)具体的例証 / 《C》(…の)実物教育,訓話《+『in』+『名』》
@@ -143,7 +143,7 @@ objectivity	《U》客観性;客観的実在
 objector	《C》反対者
 objet d'art	《C》(フランス語)骨董品,小美術品,オブジェ
 objurgate	《他》…を激しく非難する,厳しく叱る
-obl.	oblique / oblong
+obl.	《略》oblique / 《略》oblong
 oblate	《形》扁球の,扁円の
 oblate sphere	《C》(横に広い)扁球
 oblation	《名》《しばしば複数形で》《文》(神への)奉納物,供物;(聖体祭儀の)パンとぶどう酒
@@ -165,7 +165,7 @@ obloquy	《U》(特に大勢の人から)非難,悪口 / 《名》(非難・悪�
 obnoxious	《形》有害な / 《形》非常に不愉快な,いやな
 oboe	《C》オーボエ(木管楽器)
 oboist	《C》オーボエ奏者
-obs.	obsolete
+obs.	《略》obsolete
 obscene	《形》(言葉・思想・絵などが)みだらな,わいせつな
 obscenity	《U》(言葉・思想・絵などの)わいせつ,みだらなこと(状態) / 《C》わいせつなもの(言葉,行い)
 obscurantism	《U》反啓蒙主義,教化(開化)反対 / 《U》故意にあいまいにすること
@@ -192,7 +192,7 @@ obsolescence	《U》すたれてきたこと
 obsolescent	《形》すたれかけている,すたれてきて
 obsolete	《形》(言葉・習慣などが)すたれた / 《形》時代遅れの,旧式の(out of date)
 obstacle	《名》(…に対する)『障害』[『物』],邪魔[物]《+『to』+『名』》
-obstet.	obstetric / obstetrics
+obstet.	《略》obstetric / 《略》obstetrics
 obstetric,obstetrical	《形》産科の
 obstetrician	《C》産科医
 obstetrics	《U》産科,産科学
@@ -217,8 +217,8 @@ obvious	《形》(一見して)『明白な』,明らかな,すぐ分かる;見�
 obviously	《副》明らかに,明白に
 obviousness	《U》明白さ
 ocarina	《C》オカリーナ(10個の指穴のついた卵型の笛,おもに陶器製)
-occ.	occupation
-occas.	occasional / occasionally
+occ.	《略》occupation
+occas.	《略》occasional / 《略》occasionally
 occasion	《C》(事が起こる,特定の)『時』,場合 / 《C》『でき事』;(しばしば)意義深いでき事 / 《U》《C》『機会』,好機 / 《U》《C》『理由』,根拠;必要 / 《他》…を引き起こす,生じさせる
 occasional	《形》『時たまの』,時おりの / 《形》《文》特別な場合のための / 《形》《文》(家具が)予備の,補助の
 occasionally	《副》『たまに』,時おり
@@ -246,7 +246,7 @@ oceanologist	《C》海洋学者,海洋研究家
 oceanology	《U》海洋学,海洋研究
 ocelot	《C》オセロット(はん点のある中型のヤマネコ;中・南米産)
 ocher,ochre	《名》黄土(おうど)(絵の具の原料となる黄色の土) / 《名》オーカー色,黄土色 / 《形》オーカー色の,黄土色の
-oct.	octavo
+oct.	《略》octavo
 octagon	《C》八角形,八辺形;八角(八辺)形の物
 octagonal	《形》八角形の,八辺形の
 octane	《U》オクタン(石油に含まれる炭化水素の一つ)
@@ -307,7 +307,7 @@ off-the-record	《形》公表されない,記録にとどめない / 《副》�
 off-the-shelf	《形》でき合いの,すぐに役立つ
 off-track	《形》場外馬券販売制の
 off-white	《形》純白でない, 灰色(黄色)がかった白色の / 《U》灰色(黄色)がかった白色
-off.	office / officer / official
+off.	《略》office / 《略》officer / 《略》official
 offal	《U》(特に殺した動物の)くず肉,臓物,あら / 《U》(一般に)くず,がらくた(garbage)
 offbeat	《名》オフビート,弱拍(強勢をつけない拍子) / 《形》《話》型破りの,とっ拍子もない
 offence,offense	《C》『罪』;(法律・規則などの)違反《+『against』+『名』》 / 《U》『人の感情を傷つけること』,無礼 / 《C》(人・感覚などに)不快なもの(こと)《+『to』+『名』》 / 《U》『攻撃』 / 《C》(フットボール・バスケットボールなどの)攻撃側,攻撃する選手
@@ -393,7 +393,7 @@ old hand	《C》(…の)熟練者,ベテラン《+『at』+『名』(do『ing』
 old hat	《形》使い古された,陳腐な
 old lady	《C》うちの女房,家内 / 《C》うちのおふくろ
 old maid	《C》《話》《軽べつして》老嬢,オールドミス / 《C》《話》口やかましい人 / 《U》(カードゲームの)ばば抜き
-old man	《C》うちの亭主(主人) / 《C》うちのおやじ / 《間》《英話》《冠詞をつけずに》(親しい友に)やあ[君] / 《C》《時にO- M-》(雇用主などを指して)親方,ボス
+old man	《C》うちの亭主(主人) / 《C》うちのおやじ / 《間》《英》《話》《冠詞をつけずに》(親しい友に)やあ[君] / 《C》《時にO- M-》(雇用主などを指して)親方,ボス
 old master	《C》《the old masters》大画家,巨匠(特に16‐18世紀の有名な画家da Vinci,Michelangelo,Raphael,Rembrandt,Rubensなど) / 《C》その作品
 old school	《名》保守派
 old school tie	《C》旧友・学閥によるつながり / 《名》派閥的な絆 / 《U》《C》(けなして)特権階級のコネや仲間意識 / 《C》《英》名門パブリックスクール出身者が身につけるネクタイ
@@ -491,7 +491,7 @@ onside	《形》(フットボールなどで選手が)正規の位置にいる,�
 onsite,on-site	《形》現場の,現地の / 《副》現場で,現地で
 onslaught	《名》(…への)猛攻撃,猛襲《+『on』+『名』》
 onstage	《副》舞台の上で(に) / 《形》舞台上の
-onto,on to	《前》…[『の上』]『へ』(『に』) / 《前》《米話》…に気づいて
+onto,on to	《前》…[『の上』]『へ』(『に』) / 《前》《米》《話》…に気づいて
 ontogeny	《U》(生物体の組織における)個体発生
 ontological	《形》存在学(本体論)の
 ontology	《U》存在学,本体論(哲学の一分野)
@@ -500,7 +500,7 @@ onward	《副》(空間的・時間的に)『前へ』(『に』),『先へ』(�
 onwards	=onward
 onyx	《名》シマメノウ
 oodles	《U》多量,多数,たくさん(の…)《+『of』+『名』》
-oof	《間》ウー,ウーン(腹部を殴られて出す声) / 《U》《英古俗》お金
+oof	《間》ウー,ウーン(腹部を殴られて出す声) / 《U》《英》《古》《俗》お金
 oomiak	=umiak
 oomph	《U》活力,精力 / 《U》性的魅力
 oops	《間》おっとっと,しまった
@@ -509,8 +509,8 @@ ooze	《自》(…から,…を通して)にじみ出る《+『from』(『throug
 oozy	《形》にじみ出る,じくじくする / 《形》どろどろした,泥のような
 op	=op art
 op art	《U》オプアート(抽象的な光学芸術)[optical artの略]
-op.	opus / operation
-op.cit.	《前》opere citato引用(前掲)書の中に
+op.	《略》opus / 《略》operation
+op.cit.	《略》《前》opere citato引用(前掲)書の中に
 opacity	《U》不透明性,不透明(であること) / 《U》曖昧さ / 《名》IT用語で透明度を指定する項目名 / 《C》不透明な物質
 opal	《C》《U》オパール,蛋白石(乳白色でにじ色に変化する光をもつ宝石)
 opalescence	《U》オパールのような光,乳白光
@@ -579,7 +579,7 @@ opinion poll	《C》世論調査 / 《C》意見調査
 opinionated	《形》自説を曲げない,がん固な,片意地な
 opium	《U》アヘン(阿片)ケシの種子から製造;催眠剤・鎮痛剤として使われる
 opossum	《C》フクロネズミ(米国南部産の樹上に住む有袋動物)
-opp.	opposite
+opp.	《略》opposite
 opponent	《C》(討論・試合などで)(…の)『相手』;敵対者,反対者《+『of』+『名』》 / 《形》相手の,反対の,敵対する
 opportune	《形》(行為・事などが)適切な / 《形》(時が)ちょうどよい
 opportunism	《U》ひより見主義,ご都合主義
@@ -597,7 +597,7 @@ opprobrious	《形》(行為が)不名誉な / 《形》(言葉が)侮べつ的�
 opprobrium	《U》不名誉 / 《U》非難,悪口
 ops	《C》軍事作戦
 opt	《自》(…を)選ぶ《+『for』+『名』》;(…するほうを)選ぶ《+『to』 do》
-opt.	optical / optician / optics / optional
+opt.	《略》optical / 《略》optician / 《略》optics / 《略》optional
 optative	《形》願望を表す / 《U》(文法の)願望法;《C》願望法の動詞
 optic	《形》目の;視覚の
 optical	《形》視覚の,視力の / 《形》光学用の
@@ -637,7 +637,7 @@ oratory	《U》雄弁術 / 《U》雄弁 / 《C》小礼拝堂
 orb	《C》球,球体 / 《C》天体(太陽,月,星など) / 《C》宝珠(しゃく(scepter)とともに英国王権の象徴;十字架がついている) / 《名》《詩》《通例複数形で》眼球;目
 orbit	《C》《U》(天体・人工衛星の)『軌道』;軌道の1周 / 《名》(活動・影響・知識の)範囲 / 《他》(軌道に沿って)…の周りを回る / 《他》〈人工衛星〉を軌道に乗せる / 《自》軌道に沿って回る,軌道に乗る
 orbital	《形》軌道の
-orch.	orchestra
+orch.	《略》orchestra
 orchard	《C》『果樹園』 / 《名》《集合的に》(果樹園の)果樹
 orchestra	《C》『オーケストラ』,管弦楽団 / 《名》オーケストラの楽器一式 / 《C》(またorchestra pit)(劇場の)オーケストラ席(舞台と客席の間に一段低く設けられている) / 《C》《米》(劇場の1階前方の)上等席;1階[席]
 orchestra pit	=orchestra 3
@@ -645,7 +645,7 @@ orchestral	《形》オーケストラの,管弦楽団の(による)
 orchestrate	《他》…をオーケストラ用に作曲(編曲)する / 《他》(努力・材料など)を結集する,編成する,整える
 orchestration	《U》管弦楽作曲法 / 《名》調和のとれた編成
 orchid	《C》ラン;ランの花 / 《U》薄紫色(bluish-purple) / 《形》薄紫色の
-ord.	order / ordnance
+ord.	《略》order / 《略》ordnance
 ordain	《他》…を聖職(牧師)に任命する;(聖職などに)〈人〉を任命する《+『名』〈目〉+『名』〈補〉》 / 《他》〈法律また神・運命などが〉…を定める,規定する
 ordeal	《C》(…にとっての)きびしい試練,試金石《+『for』+『名』》 / 《U》試罪法(古代チュートン民族で過酷な試練を課して罪の有無を決めた裁判法)
 order	《C》《しばしば複数形で》『命令』,指図,指令 / 《U》(物事の)『順序』,順番 / 《U》(自然界の)『秩序』 / 《U》(社会の)治安,秩序 / 《U》整頓(せいとん)された状態,きちんとしていること《good,badなどを伴って》(一般に物事の)調子, 状態 / 《U》(商品などの)『注文』《+『for』+『名』》 / 《C》注文品 / 《C》(レストランなどでの料理の)一盛り / 《C》種類,等級,品質(kind, sort) / 《C》(動植物分類の)目(もく) / 《C》聖職者の階級;《複数形で》聖職 / 《C》《しばしばO-》教団,教派;(ある特殊な)社会 / 《C》《しばしばO-》勲位,勲章 / 《C》(古代ギリシアの)建築様式,様式 / 《他》…を『命令する』,指図する;〈人〉に命令する / 《他》《方向を表す副詞[句]を伴って》〈人〉に行くように命じる / 《他》〈商品など〉を『注文する』;…をあつらえる / 《他》…を整頓(せいとん)する,きちんとする / 《自》命令する;注文する
@@ -669,7 +669,7 @@ ordnance	《U》《集合的に》軍需品(武器・弾薬などを含む) / �
 ordure	《U》《遠回しに》糞(ふん),排せつ物・《文》汚れ,ごみ・汚物;みだらなこと[言葉]
 ore	《名》鉱石,原鉱
 oregano	《U》オリガノ(香辛料をとる植物)
-org.	organic / organization / organized
+org.	《略》organic / 《略》organization / 《略》organized
 organ	《C》『オルガン』,パイプオルガン(pipe organ),リードオルガン(reed organ),電子オルガン(electronic organ),手回しオルガン(barrel organ) / 《C》(動植物の)『器官』 / 《C》(政党・会社などの)機関誌,機関紙 / 《名》《しばしば複数形で》(行動・実施などの)組織,機関
 organ grinder	《C》(大道の)手回しオルガン奏者
 organ loft	《C》オルガン席(教会などのパイプオルガンを設置する上階)
@@ -695,7 +695,7 @@ orientalist	《C》東洋学者,東洋に通じた人
 orientate	=orient
 orientation	《C》(新入生などへの)オリエンテーション / 《U》《C》方向 / 《U》《C》向き / 《U》《C》方位 / 《名》(思想・態度などの)方向性 / 《名》志向 / 《名》生活指導・順応訓練
 orifice	《C》(管・耳・鼻などの)開口部,口・出口
-orig.	origin / original / originally
+orig.	《略》origin / 《略》original / 《略》originally
 origin	《U》《C》(…の)『起源』,発端;もと,原因《+『of』+『名』》 / 《U》『生まれ』,素性,血統 / 《U》《C》(数学で,座標の)原点
 original	《形》『以前にはなかった』,新しい / 《形》『独創的な』 / 《形》《名詞の前にのみ用いて》『最初の』,原始の,本来の / 《形》(コピーや翻訳でない)もとの,原文(原作・原型)の / 《C》『原物』;原作 / 《U》《C》《the~》『原文』;原語 / 《C》《軽べつして》奇人,変人
 original sin	《U》原罪(AdamとEveの堕落以来人間が持っている罪)
@@ -780,7 +780,7 @@ ourself	《代》余自身,我みずから
 ourselves	《代》《強意用法》《weと同格に用いて》『私たち自身』,自分たちみずから / 《代》《再帰用法》《動詞・前置詞の目的語として》『私たち自身を』(『に』),自分たちを(に) / 《代》《まれ》《おもにthan,butなどの後でweの代用として》我々,私たち
 ousel	=ouzel
 oust	《他》(場所・地位などから)…を追い払う,追い出す《+『名』+『from』+『名』》
-out	《副》(ある位置・状態から)『外へ』(『で』),外出して;戸外に;外国に / 《副》(隠れた所から表面に)『現れ出て』;世に出て;発表されて;(花・葉などが)出て来て,咲いて / 《形》『無くなって』,消えて;終わって;流行遅れの,すたれた / 《副》『最後まで』,すっかり / 《副》大声で,はっきりと,隠さずに / 《副》(政権・現職から)離れて,去って / 《副》仕事を休んで;ストライキをやって / 《副》(調子が)狂って,乱れて,(関節などが)はずれて;まちがって;損をして / 《形》(野球・クリケットで)アウトになって(ボクシングで)ノックアウトになって / 《形》支配権を失った,政権から離れた / 《形》(野球・クリケットで打者・走者が)アウトになった / 《形》(衣服などが)並はずれて大きい,特大の / 《形》遠く離れた / 《前》《米》…から[外に(を)] / 《前》《米》…に沿って外へ,のはずれに / 《C》《U》(野球・クリケットで)アウト;《the outs》守備側 / 《C》《複数形で》失業者 / 《名》《米話》言い訳,口実 / 《自》ばれる,露見する / 《間》出て行け
+out	《副》(ある位置・状態から)『外へ』(『で』),外出して;戸外に;外国に / 《副》(隠れた所から表面に)『現れ出て』;世に出て;発表されて;(花・葉などが)出て来て,咲いて / 《形》『無くなって』,消えて;終わって;流行遅れの,すたれた / 《副》『最後まで』,すっかり / 《副》大声で,はっきりと,隠さずに / 《副》(政権・現職から)離れて,去って / 《副》仕事を休んで;ストライキをやって / 《副》(調子が)狂って,乱れて,(関節などが)はずれて;まちがって;損をして / 《形》(野球・クリケットで)アウトになって(ボクシングで)ノックアウトになって / 《形》支配権を失った,政権から離れた / 《形》(野球・クリケットで打者・走者が)アウトになった / 《形》(衣服などが)並はずれて大きい,特大の / 《形》遠く離れた / 《前》《米》…から[外に(を)] / 《前》《米》…に沿って外へ,のはずれに / 《C》《U》(野球・クリケットで)アウト;《the outs》守備側 / 《C》《複数形で》失業者 / 《名》《米》《話》言い訳,口実 / 《自》ばれる,露見する / 《間》出て行け
 out-and-out	《形》全くの;徹底的な
 out-of-date	《形》流行遅れの,旧式の(outmoded)
 out-of-doors	《副》戸外で,屋外で / =outdoor / =outdoors
@@ -1101,7 +1101,7 @@ oyster bed	《C》カキ養殖床
 oyster cracker	《名》(カキのスープに添える)塩味のクラッカー
 oystercatcher	《C》ミヤコドリ(カキなどを食べる水鳥)
 oysterman	《C》カキ採取(養殖)人,カキ売り
-oz	ounce
+oz	《略》ounce
 ozone	《U》オゾン / 《U》《話》(海岸などの)新鮮な空気
 ozonic	《形》オゾンの;オゾンを含む
-ozs.	ounces
+ozs.	《略》ounces

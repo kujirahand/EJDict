@@ -1,5 +1,5 @@
 Z,z	《C》英語アルファベットの第26字(最後の字) / 《C》z 字形[のもの]
-Z.,z.	zone
+Z.,z.	《略》zone
 ZPG	《略》zero population growth
 Zaire	《固》ザイール(アフリカ中部の共和国;旧名 Congo;首都 Kinshasa)
 Zambezi	《固》(南アフリカの)ザンベジ川
@@ -47,18 +47,18 @@ zilch	《U》ゼロ,無 / 《C》とるに足らぬ人間
 zillion	《名》何兆億という数,無数
 zinc	《U》亜鉛(金属元素;化学記号は Zn)
 zinc oxide	《U》酸化亜鉛,亜鉛華
-zing	《名》ヒューン(ビューン)という音 / 《U》《米話》活力,元気 / 《自》ビューンという音を立てる,ビューンと動く(飛ぶ)
+zing	《名》ヒューン(ビューン)という音 / 《U》《米》《話》活力,元気 / 《自》ビューンという音を立てる,ビューンと動く(飛ぶ)
 zinnia	《C》ヒャクニチソウ(百日草)(キク科の一年生植物)
 zip	《U》(弾丸が飛ぶときまたは布地の裂けるときの)ビュッという音 / 《U》《話》元気,力 / 《C》《英》(また zip fastener)=zipper / 《自》ビュッと音を立てる(音を立てて飛ぶ) / 《自》《話》勢いよくやる(進む) / 《他》…をチャックで締める(あける)
 zip gun	《C》手製のピストル
-zipcode,zip code,zip-code	《C》郵便番号[制] / 《英》 postcode / (ZIPとは「Zone Improvement Plan」の略)
+zipcode,zip code,zip-code	《C》郵便番号[制] / 《英》postcode / (ZIPとは「Zone Improvement Plan」の略)
 ziplock	《C》ジッパーのついたビニール袋
 zipper	《C》ジッパー,ファスナー,チャック
 zippy	《形》元気な,快活な,活気のある
 zircon	《U》《C》ジルコン,風信子石(鉱物の一種)
 zirconium	《U》ジルコニウム(金属元素;化学記号は Zr)
 zither	《C》チター(多数の弦を指にはめたツメで弾いて演奏する平たい弦楽器)
-zizz	《C》《しばしば a ~》《英話》うたた寝
+zizz	《C》《しばしば a ~》《英》《話》うたた寝
 zloty	《C》ズローティー(ポーランドのニッケル貨および貨幣単位)
 zodiac	《固》《the ~》黄道帯,獣帯 / 《C》十二宮図(黄道帯を12等分し,一つずつ星座を配した図;占星術に用いる)
 zodiacal	《形》(天文学で)黄道帯(獣帯)の十二宮[図]の
@@ -68,7 +68,7 @@ zone	《C》(何らかの目的・特徴などによって他の地域と区別�
 zoning	《U》(都市計画の)区画制,地区制
 zonked	《形》《おもに米俗》(麻薬で)うっとりしている;(酒で)酔っている
 zoo	《C》『動物園』
-zool.	zoological / zoology
+zool.	《略》zoological / 《略》zoology
 zoological	《形》動物の;動物学の
 zoological garden	《C》動物園 = zoo
 zoologist	《C》動物学者

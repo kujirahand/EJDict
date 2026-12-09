@@ -32,7 +32,7 @@ Yukon	《固》ユーコン州(カナダ西北部の州) / 《固》《the~》�
 Yukon Territory	《固》ユーコンテリトリー(カナダ北西部の準州)
 Yule	《U》クリスマス(Christmas) / =Yuletide
 Yule log	《C》クリスマス前夜に炉にたく大薪
-Yuletide	《U》《ときに y-》《おもに詩》クリスマスの季節
+Yuletide	《U》《ときに yuletide》《おもに詩》クリスマスの季節
 y-axis	《C》(グラフの)y軸,縦軸
 y.	《略》year / 《略》yard
 yacht	《C》『ヨット』,(大型で豪華な発動機つきの)快走船 / 《自》ヨットに乗る,ヨットを走らせる,ヨット競走をする

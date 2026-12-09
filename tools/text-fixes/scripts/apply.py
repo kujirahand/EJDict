@@ -84,7 +84,11 @@ U,C は《U》《C》)。- と ? には入れない。何度当てても結果�
      《名》を除く (区分の先頭のものは --pos で除く。PR #86 の作者の判断)。《名》だけのものは残す
   8. 品詞と同じ用法: 区分の先頭の「《形》《形容詞的に》」「《副》《副詞的に》」から、品詞のタグと同じことを示す
      用法の注記を除く (PR #86 の作者の指摘)。区分の途中のものは残す
-  9. タグの後の空白: 区分の先頭のタグの間と直後の空白を除く (「《話》 にせの」→「《話》にせの」。人の判断 2026-12-09)
+  9. 大文字の表示: 頭文字を大文字 (小文字) で書くことを示す表示 (《C-》《the A-》《しばしばM-》《a-》) を、可算の
+     《C》と紛らわしいので、見出し語の語を前から順に当てて綴りに書き戻す (Curie「《C-》」→「《Curie》」、abbey
+     「《the A-》」→「《the Abbey》」、air force「《A- F-》」→「《Air Force》」、Alpine「《a-》」→「《alpine》」。
+     PR #86 の作者の指摘)。書き戻せないものは止める (fixes-pos.txt で直す)
+  10. タグの後の空白: 区分の先頭のタグの間と直後の空白を除く (「《話》 にせの」→「《話》にせの」。人の判断 2026-12-09)
 """
 
 import argparse
@@ -422,9 +426,27 @@ def apply_pos(args):
 
 # --tags: 品詞以外のタグ
 TAG_RULES = ("組み合わせのラベル", "別の書き方", "法", "後ろのタグ", "略", "tag.tsv", "略の位置", "途中の《名》の重なり",
-             "品詞と同じ用法", "タグの後の空白")
+             "品詞と同じ用法", "大文字の表示", "タグの後の空白")
 # 区分の先頭の品詞のタグと同じことを示す用法の注記 (「《形》《形容詞的に》」。PR #86 の作者の指摘)
 SAME_USAGE = {"形": "形容詞的に", "副": "副詞的に"}
+# 頭文字を大文字 (または小文字) で書くことを示す表示の「C-」「c-」(《the C-》《しばしばc-》の中)
+CAPITAL = re.compile(r"(?<![A-Za-z])([A-Za-z])-(?![A-Za-z])")
+
+
+def expand_capital(word, tag):
+    """タグの中の「C-」「c-」を、見出し語の語を前から順に当てて、その大文字・小文字の綴りに書き戻す
+    (当てられなければ None)。
+    後ろに当たる語がなければ最初の語から当て直す (father「《[the] F-,Our F-》」→「《[the] Father,Our Father》」)。"""
+    words, k, out, last = word.split(",")[0].split(), 0, [], 0
+    for m in CAPITAL.finditer(tag):
+        found = [j for j in range(k, len(words)) if words[j][0].lower() == m[1].lower()] or \
+                [j for j in range(len(words)) if words[j][0].lower() == m[1].lower()]
+        if not found:
+            return None
+        k = found[0]
+        out += [tag[last:m.start()], m[1] + words[k][1:]]
+        last, k = m.end(), k + 1
+    return "".join(out) + tag[last:]
 
 # 別の書き方のラベル → 登録されたタグ (書いてある位置のまま直す)
 VARIANTS = {
@@ -528,6 +550,18 @@ def fix_sense(word, sense, recorded, combined, stats):
         # 先頭の品詞のタグと同じことを示す用法の注記を除く (PR #86 の作者の指摘)
         stats["品詞と同じ用法"] += 1
         sense = tag_text(t for t in tags if t not in same) + sense[end:]
+    # 頭文字を大文字 (小文字) で書くことを示す表示 (《C-》《the A-》《a-》) を、可算の《C》と紛らわしいので見出し語の
+    # 綴りに書き戻す (Curie「《C-》」→「《Curie》」、abbey「《the A-》」→「《the Abbey》」、Alpine「《a-》」→「《alpine》」。
+    # PR #86 の作者の指摘)
+    def capital(m):
+        new = expand_capital(word, m[0])
+        if new is None:
+            sys.exit(f"大文字の表示を見出し語から書き戻せない: {word}\t{m[0]}")
+        return new
+    new = re.sub(r"《[^《》]*》", lambda m: capital(m) if CAPITAL.search(m[0]) else m[0], sense)
+    if new != sense:
+        stats["大文字の表示"] += 1
+        sense = new
     tags, end = lead_span(sense)
     new = tag_text(tags) + sense[end:].lstrip()
     if tags and new != sense:

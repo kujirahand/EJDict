@@ -8,10 +8,10 @@
 
 | 段階 | データ | 適用 | `src/` で変わる行 |
 | :-- | :-- | :-- | --: |
-| 区切りの修正 | `fixes-pos.txt` | `apply.py --fixes tools/text-fixes/fixes-pos.txt` | 435 (見出しを分けた 2 行が増える) |
+| 区切りの修正 | `fixes-pos.txt` | `apply.py --fixes tools/text-fixes/fixes-pos.txt` | 441 (見出しを分けた 2 行が増える) |
 | 区分を分ける | (規則だけ) | `apply.py --split` | 383 (398 区分を分ける。4.11) |
 | 品詞のタグ | `pos.tsv` | `apply.py --pos` | 41,392 |
-| 品詞以外のタグ | `tag.tsv`・`tag-combined.tsv` | `apply.py --tags` | 2,128 |
+| 品詞以外のタグ | `tag.tsv`・`tag-combined.tsv` | `apply.py --tags` | 2,535 |
 
 ```
 python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-pos.txt --write
@@ -191,7 +191,7 @@ abalone	《C》アワビ;《U》アワビの身   →   abalone	《C》アワビ
 - 分けた後ろの区分の値は、その先頭の《U》《C》から決まる (U・C・U,C・C,U)。前の区分は元の値のまま。
 - 先頭に名詞でない品詞のタグや《形容詞的に》がある区分は分けない (budget「《形》『budget book』;《C》予算書…」は複合語の例の続き)。
 - 括弧の中の「;」(Alabama「(米国南東部の州;州都Montgomery;《略》AL,Ala.)」) では分けない。
-- 「;」の後が《U》《C》以外のタグのものは分けない (6.5)。
+- 「;」の後が《U》《C》以外のタグのものは分けない (6.4)。
 
 ## 5. 品詞以外のタグ (`apply.py --tags`)
 
@@ -237,6 +237,7 @@ biggie	《C》重要人物 / 重大なこと《略式》 / =big shot
   - 《略》176 区分: arith・cert・tsp のような小文字の略語の見出しで、英語の展開だけの区分 (121)。略語らしい見出し語で、上の規則に当たらず、略語の意味を示す区分 (「AI《略》《U》人工知能」「viz.《略》《副》すなわち」など 55)。人の判断で、「=」だけの区分、普通の語の意味の区分 (ABC・DEW の「露」・RE・SOS)、語として定着した OK には入れない。
 - **途中の《名》の重なり：** 区分の途中の「《名》《C》」「《名》《U》」から《名》を除く (「『August heat wave』《名》《C》8月の熱波」→「…《C》8月の熱波」など 10 区分。先頭のものは `--pos` で除く。4.2)。「『bird feathers』《名》鳥の羽」のように《名》だけのものは残す。
 - **品詞と同じ用法：** 区分の先頭の「《形》《形容詞的に》」「《副》《副詞的に》」から、品詞のタグと同じことを示す用法の注記を除く (August・baggage・freezing・please など 12 区分。間にタグが挟まる heap「《副》《複数形で》《副詞的に》」・mite「《副》《a ~》《副詞的に》」を含む)。区分の途中のもの (alumna・atomic power) は残す。
+- **大文字の表示：** 頭文字を大文字 (または小文字) で書くことを示す表示 (《C-》17・《the C-》19・《しばしばC-》14 など 468 区分) は、可算の《C》と紛らわしいので、見出し語の語を前から順に当てて綴りに書き戻す (PR #86 の作者の指摘)。Curie「《C》《C-》キュリー」→「《C》《Curie》キュリー」、abbey「《the A-》」→「《the Abbey》」、air force「《A- F-》」→「《Air Force》」、Alpine「《通例a-》」→「《通例alpine》」。書き戻せないものと誤記は `fixes-pos.txt` で直した (curia「《しばしばD-》」→ C-、grandmaster「《G- M-》」→「《Grand Master》」、bill of rights「《B-of R-》」→「《B- of R-》」、小文字の見出し語の left・proceeding・saint の「《しばしばl-》」などを大文字に)。
 - **タグの後の空白：** 区分の先頭のタグの間と直後の空白を除く (「〔話〕 にせの」から来た「《話》 にせの」を「《話》にせの」にする。60 区分)。《a ~》のようにタグの中にある空白は残す。
 
 `tag.tsv` は、見出し語に続けて、区分ごとのタグを `,` でつないで (なければ `-`) タブで区切って並べる (`pos.tsv` と同じ形)。タグを付ける区分のある見出しだけを載せる。`tag-combined.tsv` は、元のラベルと、分けたタグを `,` でつないだものをタブで区切る (`米・英話<TAB>米,英,話`)。
@@ -268,11 +269,7 @@ python3 tools/text-fixes/scripts/scan.py tags compare      # work/tagscan/compar
 
 侮蔑のラベルがあっても、民族・人種を指す語でないものには《差別表現》を入れていない: queer 4 (同性愛)・Mongolian 4 (ダウン症)・papist・Romish (宗教)・redneck・WASP・longhair(ed) など。ラベルのない呼び名 (honky・piccaninny・fag など) にも入れていない。
 
-### 6.4 大文字の表示
-
-《C-》17・《the C-》19・《しばしばC-》14・《M-》13 など、頭文字を大文字にすることを示す表示がある。《C》《U》のタグと見た目が紛らわしい。
-
-### 6.5 区分の途中の「;」の後のタグ
+### 6.4 区分の途中の「;」の後のタグ
 
 「;」の後に《U》《C》のある区分は分けた (4.11)。次のものは残っている。
 

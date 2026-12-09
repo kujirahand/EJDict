@@ -33,7 +33,7 @@ A.P.A.	American Psychiatric Association 米国精神医学会
 A.R.V.	American Revised Version 米国標準改訳聖書(1901年初版)
 A.S.V.	American Standard Version 米国標準改訳聖書
 A.V.	Authorized Version / 価格に比例して(ad valorem)
-A.W.O.L.,a.w.o.l.	absent without leave (軍務の)無断欠勤, 無断外出, 許可なしで休む
+A.W.O.L.,a.w.o.l.	absent without leave (軍務の)無断欠勤, 無断外出 / 許可なしで休む
 A/C	account / account current 取引勘定
 A/O,a/o	And/Or (AまたはB、またはその両方) / Account Of …の理由で / As Of …の時点で
 A/P	account paid 支払済 / accounts payable 支払勘定
@@ -100,7 +100,7 @@ Aesop	イソップ(イソップ物語を書いたといわれる古代ギリシ�
 Aesopian	イソップの;イソップ物語風な
 Afghan	アフガニスタンの / アフガニスタン人 / アフガニスタン語
 Afghanistan	アフガニスタン(アジア南西部にある共和国;首都はKabul)
-Afr.	Africa;African
+Afr.	Africa / African
 Africa	『アフリカ』(《略》Afr.)
 African	『アフリカの』 / アフリカ黒人の / アフリカ[黒]人
 African violet	アフリカすみれ
@@ -152,7 +152,7 @@ Am	americiumの化学記号
 Am.	America / American
 Amazon	アマゾン(ギリシア神話で,昔黒海の近くにいたという女武者の一族) / 《しばしばa-》女傑(じょけつ),勇ましい女 / 《the ~》アマゾン川(南米にある大河)
 Amazonian	アマゾンのような / アマゾン川の / (女性が)男まさりの,勇猛な
-Amer.	American(アメリカの,アメリカ人) の略
+Amer.	American(アメリカの) の略 / American(アメリカ人) の略
 Amerasian	アメリカ人とアジア人の混血(の人)
 America	『アメリカ合衆国』,米国,アメリカ(《略》『Am.,Amer.』) / 《the Americas》南北アメリカ[イタリアの商人・航海者・探検家Amerigo Vespucciの名前に由来]
 American	『アメリカ合衆国の』,米国の;アメリカ人の / 北アメリカの;北米人の / 南アメリカの;南米人の / 南北アメリカの;南北アメリカ人の / 米国人,アメリカ人 / 北(南)アメリカ人 / =American English
@@ -797,7 +797,7 @@ admit	(場所・会・学校などへ)…を『入れる』,に入ることを�
 admittance	(場所への)入場,入場許可《+『to』+『名』》
 admitted	認められた;明白な / (悪いことを)自認している
 admittedly	明らかに,疑いなく
-admix	(…と)…を混合する《+『名』+『with』+『名』》 / 混合する,まざる(mix)
+admix	(…と)…を混合する《+『名』+『with』+『名』》 / 混合する / まざる(mix)
 admixture	混合すること;《C》混合物;混入物,添加物
 admonish	〈人〉に注意する,忠告する,を穏やかにさとす
 admonishment	=admonition
@@ -831,7 +831,7 @@ adulator	へつらう人,おべっか使い
 adulatory	こびへつらう,おもねる
 adult	『おとなの』,成人した,成熟した / 成人向きの / 『おとな』,成人
 adult education	成人教育(さらなる教育)
-adulterant	(品質を落とす)混ぜ物 / 混ぜ物をする
+adulterant	(品質を落とす)混ぜ物
 adulterate	(粗悪なものを)…に混ぜて品質をおとす《+『名』+『with』+『名』》
 adulteration	《U》混ぜ物をすること / 《C》粗悪(不良)品
 adulterer	姦通(かんつう)者,姦夫(かんぷ),間男
@@ -1528,13 +1528,13 @@ anachronism	《U》《C》時代錯誤 / 《C》時代おくれの人(物)
 anachronistic	年代を取り違えた,時代錯誤の / 時代おくれの
 anaconda	アナコンダ(7‐8m以上になる南米産の大ヘビ) / (一般に)大ヘビ
 anadem	(頭に飾る)花輪,花かずら
-anaemia,anemia	=anemia / 貧血,貧血症
-anaemic,anemic	=anemic / 貧血の,貧血症の
+anaemia,anemia	貧血,貧血症
+anaemic,anemic	貧血の,貧血症の
 anaerobe	嫌(けん)気性生物(空気・遊離酸素を必要としない細菌類)
 anaerobic	嫌気性の
-anaesthesia,anesthesia	=anesthesia / 麻酔 / 感覚まひ[症状],無感覚症
-anaesthetic,anesthetic	=anesthetic / 麻酔の;感覚がまひした / 麻酔薬(剤)
-anaesthetist,anesthetist	=anesthetist / 麻酔専門医;(手術の)麻酔担当看護婦
+anaesthesia,anesthesia	麻酔 / 感覚まひ[症状],無感覚症
+anaesthetic,anesthetic	麻酔の;感覚がまひした / 麻酔薬(剤)
+anaesthetist,anesthetist	麻酔専門医;(手術の)麻酔担当看護婦
 anagram	《C》文字のつづりかえ(lived→devilのように文字を置き換えて新しい語句を作る) / 《複数形で》《単数扱い》文字のつづりかえ遊び
 anal	肛門(こうもん)(anus)の
 analgesia	無痛覚[症]
@@ -1545,7 +1545,7 @@ analogue computer	アナログ計算機(数量を長さ・電圧などにかえ�
 analogue,analog	類似物,相似物
 analogy	(…間の)類似《+『between』+『名』》,(…との)類似《+『to』(『with』)+『名』》 / (論理・言語などの)類推
 analysand	精神分析を受けている患者
-analyse,analyze	=analyze / 〈状況など〉を『分析する』,詳細に検討する / 〈物質など〉を(…に)『分析する』,分解する《+『名』+『into』+『名』》;(数学で)…を解析する / 《米》〈人〉を精神分析する(psychoanalyze) / 〈文〉を[文法的に]分解する
+analyse,analyze	〈状況など〉を『分析する』,詳細に検討する / 〈物質など〉を(…に)『分析する』,分解する《+『名』+『into』+『名』》;(数学で)…を解析する / 《米》〈人〉を精神分析する(psychoanalyze) / 〈文〉を[文法的に]分解する
 analysis	(内容・状況などの)『分析』,分解;(詳細な)検討 / (化学・物理で)分析;《米》(心理学で)[精神]分析;(数学で)解析
 analyst	(状況などの)分析者,解説者 / (科学・経済・政治の)分析者 / 《米》精神分析家(医)(psychoanalyst)
 analytic geometry	解析幾何学
@@ -2069,7 +2069,7 @@ arcane	神秘的な,不可思議な
 arch	(建物の)『アーチ』,迫持(せりもち) / アーチ型の記念碑,弓形門 / 『弓形のもの』 / (足の)土踏まず / …を弓形にする / …にアーチをかける / 弓形になる,弓状に伸びる / 《名詞の前にのみ用いて》おもな,主要な(chief) / (おもに女・子供が)ずるそうな,いたずらそうな(mischievous)
 archaeological,archeological	考古学の,考古学的な / =archaeological
 archaeologist,archeologist	考古学者 / =archaeologist
-archaeology,archeology	考古学 / =archaeology
+archaeology,archeology	考古学
 archaeopteryx,archeopteryx	始祖鳥(絶滅した鳥類の祖先)
 archaic	(言葉が)今は一般に用いられない,古風な,すたれた / 古代の
 archaism	古語,古風な表現 / 《U》古文体,擬古体
@@ -2186,7 +2186,7 @@ around	《beなどの状態を表す動詞,また動作を表す動詞と共に�
 arouse	(眠りなどから)〈人〉を起こす,の目を覚ます《+『名』+『from』+『名』》 / 〈物事が〉〈ある行為・感情など〉を『呼び起こす』;…を刺激する(excite) / 〈物事が〉〈人〉を刺激して(…)させる,(…に)かり立てる《+『名』+『to』+『名』(do『ing』)》
 arpeggio	アルペジオ(同一和音に属する各音を連続急速に演奏すること)
 arquebus	火縄銃
-arr.	arranged(by)編曲… / arrival / arrive / arrived
+arr.	arranged(by) 編曲… / arrival / arrive / arrived
 arrack	アラック酒(東インド諸島などの強い蒸留酒)
 arraign	(法廷に呼び出して)〈被告〉に起訴事実の認否を問う / 《文》〈言動など〉をとがめる,糾弾(きゅうだん)する;(…に関して)〈人〉をとがめる,非難する《+『名』+『for』+『名』》
 arraignment	罪状認否(被告を法廷に呼び出して起訴事実に対する答弁を求める手続) / 非難,糾弾
@@ -2458,7 +2458,7 @@ atomic energy	原子エネルギー
 atomic mass unit	原子質量単位(質量数12の炭素原子の質量を12.0000として他の原子の質量を表す)
 atomic number	原子番号(《略》『at.no.』)
 atomic pile	=nuclear reactor
-atomic power	原子力《形容詞的に》『atomic power plant』(『station』)《名》《C》原子力発電所
+atomic power	原子力《形容詞的に》 / 『atomic power plant』(『station』)《名》《C》原子力発電所
 atomic weight	原子量(《略》『at.wt.』)
 atomism	原子論(すべての物質の窮極的な構成要素はそれ以上不可分な微粒子であるという哲学上の説)
 atomize,atomise	〈固体〉をみじんに砕く;〈液体〉を霧に吹く / 〈場所〉を原爆攻撃する

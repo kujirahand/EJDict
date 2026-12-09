@@ -314,7 +314,7 @@ def apply_pos(args):
     pos = dict(read_pos(POS_PATH))
     stats, problems, changed, n_lines = collections.Counter(), [], {}, 0
     for letter in LETTERS:
-        path = os.path.join(SRC, f"{letter}.txt")
+        path = os.path.join(args.src, f"{letter}.txt")
         with open(path, encoding="utf-8") as f:
             lines = f.read().split("\n")
         for k, line in enumerate(lines):

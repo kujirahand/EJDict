@@ -12,7 +12,7 @@
 | `tag.tsv` | LLM の調査や人の判断で区分に付けると決めた品詞以外のタグ (形式は `pos.tsv` と同じ) |
 | `tag-combined.tsv` | 組み合わせのラベル (《米話》など) と分けた形 (置き換えの記録) |
 | `pos.tsv` | 訳語の区分ごとの品詞 |
-| `scripts/apply.py` | `fixes.txt` (`fixes-pos.txt`) を `src/` に適用する。`--pos` で `pos.tsv` の品詞のタグを入れ、`--tags` で品詞以外のタグを機械的な規則と `tag.tsv` で入れて整える |
+| `scripts/apply.py` | `fixes.txt` (`fixes-pos.txt`) を `src/` に適用する。`--split` で区分の途中の《U》《C》で区分を分け、`--pos` で `pos.tsv` の品詞のタグを入れ、`--tags` で品詞以外のタグを機械的な規則と `tag.tsv` で入れて整える |
 | `scripts/check.py` | `fixes.txt` を作る。誤りの検出 (機械的な検査と LLM)、LLM の修正案、2 つのモデルの突き合わせ、採否の記録 |
 | `scripts/pos.py` | 訳語の区分ごとに品詞を付ける。品詞と同時に区分の誤りと修正案を LLM に出させ、2 つのモデルを突き合わせ、採否を記録し、`fixes-pos.txt` と `pos.tsv` を書き出す |
 | `scripts/scan.py` | 区分の一部を 2 つのローカル LLM に調べさせ、突き合わせる (品詞の付け直し、名詞の《U》《C》・固有名詞、品詞以外のタグの付け漏れ) |
@@ -113,6 +113,7 @@ python3 tools/text-fixes/scripts/apply.py --write   # src/ を書き換える
 
 ```
 python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-pos.txt --write   # 区切りの修正
+python3 tools/text-fixes/scripts/apply.py --split --write  # 区分を分ける
 python3 tools/text-fixes/scripts/apply.py --pos --write    # 品詞のタグ
 python3 tools/text-fixes/scripts/apply.py --tags --write   # 品詞以外のタグ
 ```

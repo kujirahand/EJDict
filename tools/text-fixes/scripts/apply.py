@@ -1,7 +1,8 @@
 """修正の記録 fixes.txt を src/ に適用する (標準ライブラリのみ)。
 
---pos のときは修正の記録の代わりに pos.tsv の品詞のタグを、--tags のときは品詞以外のタグを src/ に入れる
-(後述)。src/ の書き換えには作者の承認が要るので、どちらも --write は承認の後に使う。--pos を先に当てる。
+--split のときは修正の記録の代わりに区分の途中の《U》《C》で区分を分け、--pos のときは pos.tsv の品詞のタグを、
+--tags のときは品詞以外のタグを src/ に入れる (後述)。src/ の書き換えには作者の承認が要るので、どれも --write は
+承認の後に使う。--split・--pos・--tags の順に当てる。
 
 fixes.txt の形式:
   「## <誤りの種類>」の行は種類の見出し。それ以外の「#」で始まる行は注記。
@@ -22,10 +23,18 @@ fixes.txt は check.py decide が書き出す (このファイルの write_fixes
   python3 tools/text-fixes/scripts/apply.py           # 適用できるかの確認だけ
   python3 tools/text-fixes/scripts/apply.py --write   # src/ を書き換える
   python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-pos.txt --write
+  python3 tools/text-fixes/scripts/apply.py --split          # 分ける区分の一覧と数 (--write で書き換える)
   python3 tools/text-fixes/scripts/apply.py --pos            # 規則ごとの集計 (--diff で変わる行の一覧も)
   python3 tools/text-fixes/scripts/apply.py --pos --write    # src/ を書き換える (作者の承認の後)
   python3 tools/text-fixes/scripts/apply.py --tags           # 変わる行の一覧と規則ごとの集計
   python3 tools/text-fixes/scripts/apply.py --tags --write   # src/ を書き換える (作者の承認の後)
+
+区分を分ける (--split):
+区分の途中で、括弧の外の「;」の直後に《U》《C》を含むタグが続くところで区分を分ける (abalone「《C》アワビ;《U》アワビの身」→
+「《C》アワビ / 《U》アワビの身」。PR #86 の作者の指摘)。区分の先頭に《形》《形容詞的に》などの名詞でない品詞のタグがある
+区分 (budget「《形》『budget book』;《C》予算書…」の複合語の例) は分けない。分けた後ろの区分の pos.tsv の値は、その先頭の
+《U》《C》から決まり、前の区分は元の値のまま (前の区分の《U》《C》は区分全体に付いていたもので、見直しの対象)。
+何度当てても結果は変わらない。pos.tsv・tag.tsv は分けた後の区分に合わせて記録する。
 
 品詞のタグ (--pos):
 pos.tsv の値を区分の先頭のタグにする。名・代・形・副・他・自・前・接・間・助・動・接尾・U・C は同じ名前の
@@ -313,6 +322,60 @@ def pos_sense(sense, value, stats):
     return (sense if front + new_have + others == tags and body == sense[end:] else new), None
 
 
+# 区分を分けない先頭のタグ (名詞でない品詞と、名詞を形容詞的に使う複合語の例)
+NO_SPLIT = (POS_TAG_SET - set(COUNT_TAGS) - {"名", "固"}) | {"形容詞的に"}
+SPLIT_AFTER = re.compile(r"\s*((?:《[^《》]*》)+)")
+
+
+def split_uc(sense):
+    """区分の途中の、括弧の外の「;」の直後に《U》《C》を含むタグが続くところで分けた区分のリストを返す。"""
+    if NO_SPLIT & set(lead_tags(sense)):
+        return [sense]
+    depth, cuts = 0, []
+    for i, ch in enumerate(sense):
+        if ch in "(（[〔":
+            depth += 1
+        elif ch in ")）]〕":
+            depth -= 1
+        elif ch == ";" and depth == 0:
+            m = SPLIT_AFTER.match(sense, i + 1)
+            if m and any(t in COUNT_TAGS for t in lead_tags(m.group(1))):
+                cuts.append(i)
+    if not cuts:
+        return [sense]
+    bounds = [-1] + cuts + [len(sense)]
+    return [sense[a + 1:b].strip() for a, b in zip(bounds, bounds[1:])]
+
+
+def apply_split(args):
+    changed, n_senses, n_lines = {}, 0, 0
+    for letter in LETTERS:
+        path = os.path.join(args.src, f"{letter}.txt")
+        with open(path, encoding="utf-8") as f:
+            lines = f.read().split("\n")
+        for k, line in enumerate(lines):
+            if "\t" not in line:
+                continue
+            word, meaning = line.split("\t", 1)
+            senses = split_senses(meaning)
+            if SEP.join(senses) != meaning:
+                sys.exit(f"区分に分けて戻すと元に戻らない: {word}")
+            new = [part for sense in senses for part in split_uc(sense)]
+            if new != senses:
+                n_senses += sum(len(split_uc(s)) > 1 for s in senses)
+                after = f"{word}\t{SEP.join(new)}"
+                print(f"- {line}\n+ {after}\n")
+                lines[k] = after
+                changed[path] = lines
+                n_lines += 1
+    print(f"分ける区分: {n_senses} (変わる行: {n_lines})")
+    if args.write:
+        for path, lines in changed.items():
+            with open(path, "w", encoding="utf-8") as f:
+                f.write("\n".join(lines))
+        print(f"src/ を書き換えた ({len(changed)} ファイル)")
+
+
 def apply_pos(args):
     pos = dict(read_pos(POS_PATH))
     stats, problems, changed, n_lines = collections.Counter(), [], {}, 0
@@ -523,6 +586,8 @@ def main():
     ap.add_argument("--fixes", default=FIXES, help="修正の記録 (既定: tools/text-fixes/fixes.txt)")
     ap.add_argument("--src", default=SRC, help="適用先の src/ (既定: リポジトリの src/)")
     mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--split", action="store_true",
+                      help="修正の記録の代わりに、区分の途中の《U》《C》で区分を分ける")
     mode.add_argument("--pos", action="store_true",
                       help="修正の記録の代わりに、pos.tsv の品詞のタグを区分の先頭に入れる")
     mode.add_argument("--tags", action="store_true",
@@ -530,7 +595,7 @@ def main():
     ap.add_argument("--diff", action="store_true", help="--pos で、変わる行の一覧も出す")
     ap.add_argument("--write", action="store_true", help="src/ を書き換える (指定しなければ確認だけ)")
     args = ap.parse_args()
-    apply_pos(args) if args.pos else apply_tags(args) if args.tags else apply(args)
+    apply_split(args) if args.split else apply_pos(args) if args.pos else apply_tags(args) if args.tags else apply(args)
 
 
 if __name__ == "__main__":

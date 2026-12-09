@@ -264,7 +264,7 @@ Arkansas	固
 Arlington	固	固
 Armageddon	固	U,C
 Armenia	固
-Armenian	形	C,U
+Armenian	形	C,U	U
 Armistice Day	固
 Artemis	固
 Arthur	固
@@ -289,7 +289,7 @@ Atlantic Ocean	固
 Atlas	固	C
 Atropos	固
 Att.Gen.	-
-Attic	形	形	U,C
+Attic	形	形	U,C	U
 Attica	固
 Atty.Gen.	-
 Au	U
@@ -334,7 +334,7 @@ abaci	C
 aback	副
 abacus	C
 abaft	副	前
-abalone	C
+abalone	C	U
 abandon	他	U
 abandoned	形	形
 abandonment	名	U
@@ -342,7 +342,7 @@ abase	他
 abasement	U
 abash	他
 abate	他	他	自
-abatement	U,C
+abatement	U,C	C
 abatis	名
 abattoir	C
 abbacy	名
@@ -352,7 +352,7 @@ abbey	C	名	C
 abbot	C
 abbr.	-	-
 abbreviate	他
-abbreviation	U,C
+abbreviation	U,C	C
 abdicate	他	自
 abdication	名
 abdomen	C
@@ -369,7 +369,7 @@ abet	他
 abettor,abetter	C
 abeyance	U
 abhor	他
-abhorrence	U,C
+abhorrence	U,C	U
 abhorrent	形
 abide	自	自	他	他
 abiding	形
@@ -410,7 +410,7 @@ aboriginal	形	C
 aborigine	C
 aborning	形
 abort	他	自	自	自	他
-abortion	U,C	U
+abortion	U,C	U	C
 abortional	形	形	形
 abortionist	C	C
 abortive	形	形	形
@@ -480,7 +480,7 @@ abstracted	形	形
 abstraction	U	C	U	U	C
 abstruse	形
 absurd	形
-absurdity	U,C
+absurdity	U,C	C
 abt.	-
 abundance	U,C
 abundant	形
@@ -519,7 +519,7 @@ accentuation	名	U
 accept	他	他	他	他	他	他
 acceptability	U
 acceptable	形
-acceptance	U	U
+acceptance	U	U	C
 acceptation	C
 accepted	形
 acceptor,accepter	C	C
@@ -715,7 +715,7 @@ adamantine	形
 adapt	他	他	自
 adaptability	U
 adaptable	形	形
-adaptation	U	U
+adaptation	U	U	C
 adapter	C	C
 adaptive	形
 adaptor	C	C
@@ -798,7 +798,7 @@ admittance	U
 admitted	形	形
 admittedly	副
 admix	他	自	自
-admixture	U,C
+admixture	U,C	C
 admonish	他
 admonishment	-
 admonition	C,U
@@ -920,7 +920,7 @@ affability	U
 affable	形
 affair	C	C	名	C	C
 affect	他	他	他	他	名
-affectation	C,U	U,C
+affectation	C,U	U,C	C
 affected	形	形	形	形
 affecting	形
 affection	U	C
@@ -935,7 +935,7 @@ affiliation order	C
 affinity	C	U,C	U,C
 affirm	他	他	自
 affirmation	U,C
-affirmative	形	U,C	C
+affirmative	形	U,C	C	C
 affirmative action	U
 affix	他	他	C
 afflatus	U
@@ -992,7 +992,7 @@ agar	名
 agate	U	C
 agave	C
 agcy.	-
-age	U	U	U	U	U,C	C	自	他
+age	U	C	U	U	U	C	U,C	C	自	他
 age group	C
 age limit	C
 age of consent	U
@@ -1149,7 +1149,7 @@ airily	副
 airing	U	C	名
 airing cupboard	C
 airless	形	形
-airlift	U,C
+airlift	U,C	U,C
 airline	C	C
 airliner	C
 airlock	C	C
@@ -1286,11 +1286,11 @@ allergic	形	形
 allergist	C
 allergy	名
 alleviate	他
-alleviation	U,C
+alleviation	U,C	C
 alley	C	C	C	名	C
 alley cat	C
 alleyway	C
-alliance	U,C	U,C	U,C
+alliance	U,C	C	U,C	U,C
 allied	形	形
 alligator	C	U
 alligator pear	-
@@ -1298,10 +1298,10 @@ alliterate	自	他
 alliteration	U,C
 alliterative	形
 allocate	他
-allocation	名
+allocation	名	C
 allopathy	U
 allot	他
-allotment	U	C
+allotment	U	C	C
 allotropy	U
 allover	形
 allow	他	他	他	他
@@ -1422,7 +1422,7 @@ ambidexterity	U	U
 ambidextrous	形	形
 ambience	U,C
 ambient	形
-ambiguity	U,C
+ambiguity	U,C	C
 ambiguous	形	形
 ambit	名	名
 ambition	名	C
@@ -1446,11 +1446,11 @@ amelioration	U,C
 amen	間
 amenable	形	形
 amend	他	他	自
-amendment	名
+amendment	名	C
 amends	U
 amenity	名	U,C
 americium	U
-amethyst	U	U
+amethyst	U	C	U
 amiability	U
 amiable	形
 amiably	副
@@ -1661,7 +1661,7 @@ annals	名	名	名
 anneal	他	他
 annelid	C	形
 annex	他	他	他	C	C
-annexation	U	U
+annexation	U	C	U	C
 annexe	-
 annihilate	他
 annihilation	U
@@ -1713,7 +1713,7 @@ ant bear	C
 ant lion	C
 ant.	-	-
 antacid	形	名
-antagonism	名
+antagonism	名	U
 antagonist	C
 antagonistic	形
 antagonize	他
@@ -1822,7 +1822,7 @@ antisepsis	U
 antiseptic	形	名
 antiserum	名
 antisocial	形	形	形
-antithesis	U	C	U
+antithesis	U	C	U	C
 antithetic,antithetical	形	形
 antitoxin	C	U
 antitrades	名
@@ -1833,7 +1833,7 @@ antonym	C
 antrum	C
 anus	C
 anvil	C	C
-anxiety	U	C	U
+anxiety	U	C	U	C
 anxious	形	形
 anxiously	副
 any	形	形	代	代	副	副
@@ -1962,7 +1962,7 @@ applesauce	U
 appliance	C
 applicable	形
 applicant	C
-application	U	U,C	U	U
+application	U	U,C	C	U	C	U
 applicator	C
 applied	形
 applique	名	他
@@ -1971,7 +1971,7 @@ appoint	他	他
 appointed	形	形
 appointee	C
 appointive	形
-appointment	C	U	C
+appointment	C	U	C	C
 apportion	他
 apportionment	名	名
 appose	他
@@ -1999,7 +1999,7 @@ approbation	U	名
 approbatory	形	形
 appropriate	他	他	形
 appropriately	副
-appropriation	U	U,C
+appropriation	U	U,C	C
 appropriator	C	C
 approval	名
 approve	他	他	自
@@ -2191,9 +2191,9 @@ arrack	U
 arraign	他	他
 arraignment	名	U
 arrange	他	他	他	他	他	自	自
-arrangement	U	C	C	名	C,U	U
+arrangement	U	C	C	名	C,U	U	C
 arrant	形
-arras	名
+arras	名	C
 array	他	他	U	名	U
 arrears	U
 arrest	他	他	他	名	名
@@ -2323,7 +2323,7 @@ assay	名	C	他
 assayer	C
 assemblage	C	U
 assemble	他	他	他	自
-assembly	C	名	U
+assembly	C	名	U	C
 assembly line	C
 assembly room	C
 assemblyman	C
@@ -2351,7 +2351,7 @@ assize	U	C
 assn.	-
 assoc.	-	-
 associate	他	他	自	自	C	C	C	形	形
-association	U	U	C	U
+association	U	U	C	U	C
 association football	-
 associative	形
 assonance	名
@@ -2390,7 +2390,7 @@ astral	形
 astray	副
 astride	前	副
 astringency	U	U
-astringent	形	形	名
+astringent	形	形	名	U
 astrobiology	U
 astrodome	C	C
 astrodynamics	U
@@ -2413,7 +2413,7 @@ astrophysicist	C
 astrophysics	U
 astute	形
 asunder	副	副
-asylum	名
+asylum	名	U
 asymmetric,asymmetrical	形
 asymptote	C
 at	前	前	前	前	前	前	前	前	前	前
@@ -2471,13 +2471,13 @@ atony	U
 atop	前	副
 atrium	C	C
 atrocious	形	形
-atrocity	U	C
+atrocity	U	C	C
 atrophy	U,C	U,C	自	他
 attaboy	間
 attach	他	他	他	他	他	自
 attache case,attaché case	C
 attache,attaché	C
-attachment	U	C	U
+attachment	U	C	C	U
 attack	他	他	他	他	自	U,C	C	U
 attain	他	他	自
 attainable	形
@@ -2488,7 +2488,7 @@ attar	U
 attempt	他	他	名	C	名
 attempted	形
 attend	他	他	自	自	自	自	自
-attendance	U	名	U
+attendance	U	C	名	U
 attendance book	C
 attendance unit	C
 attendant	形	形	C	C	C
@@ -2871,7 +2871,7 @@ Boccaccio	固
 Boer	C
 Bogota	固
 Bohemia	固
-Bohemian	形	形	C	C
+Bohemian	形	形	C	U	C
 Boise	固
 Bol.	-
 Bolivia	固
@@ -3110,7 +3110,7 @@ bagpiper	C
 bags	名	C	間
 baguette	C	C
 bah	間
-bail	U,C	他	C	C	他	自	C
+bail	U,C	C	他	C	C	他	自	C
 bailable	形
 bailey	C	C
 bailiff	C	C
@@ -3197,7 +3197,7 @@ balsam fir	C,U
 baluster	C	-
 balustrade	C
 bambino	C	C
-bamboo	U,C
+bamboo	U,C	C
 bamboo curtain	固
 bamboozle	他
 ban	名	C,U	C	他
@@ -3376,7 +3376,7 @@ barrow	-	C	C
 barrow boy	C
 barstool	C
 bartender	C
-barter	他	自	U,C
+barter	他	自	U,C	C
 bas-relief	C,U
 basal	形	形
 basal metabolism	U
@@ -3472,7 +3472,7 @@ battering-ram	C
 battery	C	C	C	C	U
 batting	U	U
 batting crease	C
-battle	C	C	U	自	自
+battle	C	U	C	U	自	自
 battle ax,battle axe	C	C
 battle cruiser	C
 battle cry	C	C
@@ -3629,7 +3629,7 @@ bedtime	名
 bedtime story	C	C
 bee	C	C	C	C
 beebread	U
-beech	C,U
+beech	C,U	U
 beech mast	U
 beechnut	C
 beef	U	C	U	C	自	他
@@ -3647,7 +3647,7 @@ beeline	名
 been	自
 beep	名	自	他
 beeper	C
-beer	U	C
+beer	U	C	C
 beer money	U
 beerhouse	C
 beery	形	形
@@ -3774,7 +3774,7 @@ bemire	他	他
 bemoan	他
 bemuse	他
 bemused	形	形
-bench	C	U	C	名	C	C	C	他
+bench	C	U	C	名	C	U	C	C	他
 bench warrant	C
 bencher	C
 benchmark	C	名
@@ -4036,7 +4036,7 @@ binaural	形	形
 bind	他	他	他	他	他	他	他	他	自	自	自	C
 binder	C	C	C,U	C
 bindery	C
-binding	形	U	C	U
+binding	形	U	C	C	U
 bindweed	名
 binge	C
 bingo	名
@@ -4117,7 +4117,7 @@ bisection	U,C
 bisector	C
 bisexual	形	形	C
 bishop	C	C
-bishopric	C,U
+bishopric	C,U	C
 bismuth	U
 bison	名
 bisque	U,C	U,C
@@ -4266,7 +4266,7 @@ bleeding-heart	C	C
 bleep	名
 blemish	C	他
 blench	自
-blend	他	自	自	名
+blend	他	自	自	名	C
 blended whiskey	U
 blender	C	C
 blent	-
@@ -4458,7 +4458,7 @@ bn.	-
 boa	C	C
 boa constrictor	C
 boar	C	-
-board	C	C	C	C	C	名	他	他	他	自
+board	C	C	C	U	C	C	名	他	他	他	自
 board of education	C	固
 board of trade	C	固
 boarder	C
@@ -4691,7 +4691,7 @@ borderland	U	名
 borderline	名	形	形
 bore	他	他	自	自	他	C	名	名	他	C	名
 boreal	形	形
-boredom	名
+boredom	名	C
 borer	C	C
 boric acid	U
 boring	形	U,C
@@ -4920,7 +4920,7 @@ breadwinner	C
 break	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	自	自	自	自	自	自	自	自	名	名	C	C	C	名	U,C	名
 break-in	C	名	C,U
 breakable	形	名
-breakage	U	U	C	C
+breakage	U	C	U	C	C
 breakaway	C	名	C	C	形	形
 breakdown	名	名	名
 breaker	C	C	C
@@ -4942,7 +4942,7 @@ breastfeed	他
 breastplate	C
 breaststroke	名
 breastwork	名
-breath	U	C	C
+breath	U	C	C	C
 breathalyse	他
 breathalyser	C
 breathe	自	自	自	自	他	他	他	他
@@ -4978,7 +4978,7 @@ brew	自	自	他	他	U,C
 brew-up	名
 brewer	C	C
 brewery	C
-brewing	U,C
+brewing	U,C	C
 briar	-
 bribe	名	他
 bribery	U
@@ -5566,7 +5566,7 @@ Canton	固
 Cantonese	U	C	形
 Cape Colored,Cape Coloured	C
 Cape Town,Capetown	固
-Capitol	名	名
+Capitol	名	C	名
 Capitol Hill	固	固
 Capricorn	固	固
 Capuchin	C
@@ -5782,7 +5782,7 @@ Cyclops	名
 Cypriot,Cypriote	C	形	U
 Cyprus	固
 Cyrillic	形
-Czech	U,C	形
+Czech	U,C	U	形
 Czechoslovak	C	形
 Czechoslovakia	固
 Czechoslovakian	形	形	C
@@ -6116,7 +6116,7 @@ canto	C
 canton	C
 cantonment	C
 cantor	C
-canvas	U	U	C	U
+canvas	U	U	C	C	U
 canvasback	C
 canvass	他	他	自	U,C	名
 canvasser	C
@@ -6162,7 +6162,7 @@ capitulate	自
 capitulation	U	C	C	C
 capon	C
 capriccio	C
-caprice	C	C
+caprice	C	U	C
 capricious	形
 capriole	C
 caps.	-	-
@@ -6479,7 +6479,7 @@ catchphrase	C
 catchup	-
 catchword	C	C
 catchy	形	形
-catechism	U	C	C
+catechism	U	C	C	C
 catechist	C	名
 catechize,catechise	他	他
 categorical	形	形
@@ -6527,7 +6527,7 @@ causal	形
 causality	U
 causation	U	-
 causative	形	形	C
-cause	U	U	名	U,C	他
+cause	U	C	U	名	U,C	他
 cause celebre	C
 causeless	形
 causerie	名	C
@@ -6575,7 +6575,7 @@ ceasefire	C,U
 ceaseless	形
 cecropiamoth	C
 cecum	C
-cedar	U,C
+cedar	U,C	U
 cedar chest	C
 cede	他
 cedilla	C
@@ -6584,7 +6584,7 @@ celandine	C
 celebrant	C
 celebrate	他	他	他	自	自
 celebrated	形
-celebration	名
+celebration	名	C
 celebrator	C
 celebrity	C	U
 celerity	U
@@ -6710,7 +6710,7 @@ cervix	C
 cesium	U
 cess	U
 cessation	U,C
-cession	U,C
+cession	U,C	C
 cesspit	C	C
 cesspool	-
 cetacean	形
@@ -6755,7 +6755,7 @@ chalkboard	C
 chalkiness	U
 chalky	形	形
 challah	名
-challenge	U,C	U	C	U,C	U,C	他	他	他	他	他
+challenge	U,C	C	U	C	U,C	U,C	他	他	他	他	他
 challenger	C	C	C
 challenging	形	形
 challis	U
@@ -6805,7 +6805,7 @@ chantey	C
 chanticleer	C
 chantry	U,C	C
 chanty	-
-chaos	U	U
+chaos	U	U	C
 chaotic	形
 chaotically	副
 chap	C	名
@@ -6834,10 +6834,10 @@ characterless	形
 charactery	名
 charades	U
 charbroil	他	自
-charcoal	U	C
+charcoal	U	C	C
 charcoal burner	C	C
 chard	C	U
-charge	C	U	C	C	U,C	C	C	他	他	他	他	他	他	自	自	自
+charge	C	U	C	C	C	U,C	C	C	他	他	他	他	他	他	自	自	自
 charge account	C
 charge card	C
 charge sheet	C
@@ -6852,7 +6852,7 @@ charisma	名
 charismatic	形
 charitable	形	形	形
 charitably	副	副
-charity	U	U	C	U
+charity	U	U	C	C	U
 charity school	C
 charlady	-
 charlatan	C
@@ -6901,10 +6901,10 @@ cheaply	-
 cheapness	U
 cheapskate	C
 cheat	他	他	自	自	U,C	C
-check	C	C	C	C	U	C	C	C	他	他	他	他	他	他	他	他	自
+check	C	C	C	C	U	C	C	C	C	他	他	他	他	他	他	他	他	自
 checkbook,chequebook	C
 checked	形
-checker	C	U	他
+checker	C	U	C	他
 checkerboard	C
 checkered	形	形
 checking account	C
@@ -6980,7 +6980,7 @@ chevalier	C	C
 cheviot	U
 chevron	C	C
 chevy,chevvy	-
-chew	他	他	自	名
+chew	他	他	自	名	C
 chewing gum	名
 chewy	形
 chg.	-	-
@@ -7319,7 +7319,7 @@ cissy	-
 cistern	C
 cit.	-	-	-
 citadel	C	C
-citation	U	C	C
+citation	U	C	C	C
 cite	他	他	他	他
 citify	他
 citizen	C	C	C
@@ -7687,7 +7687,7 @@ coadjutor	C	C
 coagulant	名
 coagulate	他	自
 coagulation	U
-coal	U	C	他	自
+coal	U	C	C	他	自
 coal gas	U
 coal oil	U
 coal tar	U
@@ -7808,7 +7808,7 @@ coexistence	U
 coexistent	形
 coextensive	形
 cofeature	C
-coffee	U	U	C	U
+coffee	U	C	U	C	U
 coffee bar	C
 coffee break	C
 coffee mill	C
@@ -7855,10 +7855,10 @@ coiffeur	-
 coiffeuse	C
 coiffure	名
 coil	C	C	C	他	自
-coin	C,U	他	他	他
-coinage	U	U	U	U
+coin	C,U	U	他	他	他
+coinage	U	U	U	U	C
 coincide	自	自
-coincidence	U	U
+coincidence	U	U	C
 coincident	形
 coincidental	形
 coiner	C
@@ -7949,12 +7949,12 @@ collins	名
 collision	名	名
 collision course	C
 collocate	他	自
-collocation	C,U	U
+collocation	C,U	U	C
 collodion	U
 colloid	形	名
 colloidal	形
 colloquial	形
-colloquialism	U,C
+colloquialism	U,C	C
 colloquium	C
 colloquy	名
 collude	自
@@ -7978,7 +7978,7 @@ colophon	C	C
 color bar,colour bar	-
 color line	名
 color scheme	C
-color,colour	C,U	C	U	U	C,U	U	C	他	他	自	自
+color,colour	C,U	C	U	U	C,U	U	U	C	他	他	自	自
 color-blind,colour-blind	形	形
 colorant	名
 coloration,colouration	名
@@ -8015,7 +8015,7 @@ combat fatigue	U
 combatant	形	形	C
 combative	形
 comber	C	C
-combination	U	U	C	C
+combination	U	C	U	C	C	C
 combination lock	C
 combinatorial	形
 combine	他	他	他	自	自	C,U	C
@@ -8037,7 +8037,7 @@ comedian	C	C	C
 comedienne	C
 comedo	C
 comedown	名
-comedy	U	U,C
+comedy	U	C	U,C
 comely	形
 comer	C	C
 comestible	名	形
@@ -8106,7 +8106,7 @@ commiserate	自
 commiseration	U	C
 commissar	C
 commissary	C	C	C
-commission	U,C	U	C	C	名	U	U	C	他	他	他
+commission	U,C	U	C	C	名	U	C	U	C	U	他	他	他
 commission merchant	C
 commissionaire	C
 commissioner	C	C	C
@@ -8226,7 +8226,7 @@ competent	形	形	形
 competition	U,C	C
 competitive	形
 competitor	C
-compilation	U,C
+compilation	U,C	C
 compile	他	他
 compiler	C
 complacence	-
@@ -8307,7 +8307,7 @@ compulsive	形
 compulsorily	副
 compulsory	形	形
 compunction	U
-computation	U,C
+computation	U,C	C
 compute	他	自
 computer	C
 computerize,computerise	他	他	自
@@ -8374,7 +8374,7 @@ concluder	C
 conclusion	C	U,C
 conclusive	形
 concoct	他	他
-concoction	U	C	C
+concoction	U	C	C	C
 concomitant	形	名
 concord	U	C	U	U
 concordance	U	C
@@ -8384,7 +8384,7 @@ concourse	U	名	C	C
 concrescence	U
 concrete	形	形	形	U	名	他
 concrete noun	C
-concretion	U	C
+concretion	U	C	C
 concubinage	U
 concubine	C
 concupiscence	U
@@ -8441,7 +8441,7 @@ confectioner	C
 confectionery	U	C	U
 confederacy	C	-
 confederate	形	形	C	C	C	自	他
-confederation	U	固
+confederation	U	C	固
 confer	自	他	他
 conference	C	U,C	C
 conferment	U,C
@@ -8476,7 +8476,7 @@ conflict	名	名	自	自
 conflict of interest	C,U
 conflicting	形
 conflictive	形
-confluence	U	C
+confluence	U	C	C
 confocal	形
 conform	自	他
 conformable	形	形
@@ -8525,7 +8525,7 @@ congresswoman	C
 congruence	U	U
 congruency	-
 congruent	形
-congruity	U	U
+congruity	U	C	U
 congruous	-
 conic	形
 conical	-
@@ -8541,7 +8541,7 @@ conjugate	他	自	自	形
 conjugation	C	U	U
 conjunct	形
 conjunction	C	U,C	U
-conjunctive	形	形	名
+conjunctive	形	形	名	U
 conjuncture	C
 conjure	他	他	他	自
 conjurer,conjuror	C
@@ -8551,7 +8551,7 @@ conker	C	名
 connect	他	他	他	自	自
 connected	形	形	形
 connecting rod	C
-connection,connexion	C,U	C,U	C	C	U
+connection,connexion	C,U	C,U	C	C	U	C
 connective	形	C
 connector	C	C
 conning tower	C	C
@@ -8612,7 +8612,7 @@ considering	前	副	接
 consign	他	他	他
 consignee	C
 consigner,consignor	C
-consignment	U,C
+consignment	U,C	C
 consist	自	自	自
 consistency	U	U
 consistent	形	形
@@ -8647,7 +8647,7 @@ constellation	C	C
 consternation	U
 constipate	他
 constipation	名
-constituency	C	U
+constituency	C	U	U
 constituent	形	形	C	C
 constituent assembly	C
 constitute	他	他	他
@@ -8743,9 +8743,9 @@ contingent	形	形	C	C
 continual	形	形
 continually	副
 continuance	U,C	名	C
-continuation	U	U	C
+continuation	U	U	C	C
 continue	他	他	自	自	自
-continuity	U	U
+continuity	U	U	C
 continuo	名
 continuous	形
 continuum	U,C	C
@@ -8832,7 +8832,7 @@ conventionality	U	C
 conventionalize,conventionalise	他
 conventioneer	C
 converge	自	自	他
-convergence	U,C
+convergence	U,C	C
 convergent	形	形
 conversant	形
 conversation	名
@@ -8848,12 +8848,12 @@ convex	形	名
 convexity	U,C
 convey	他	他	他
 conveyable	形
-conveyance	U	U	C	U
+conveyance	U	U	C	U	C
 conveyancer	C
 conveyancing	U
 conveyer,conveyor	C	C
 convict	他	他	C
-conviction	U,C	U	U
+conviction	U,C	U	U	C
 convince	他
 convinced	形
 convincing	形
@@ -8984,7 +8984,7 @@ corkscrew	C	形	他	自
 corky	形	形
 corm	C
 cormorant	C	C
-corn	U	U	C	他	名
+corn	U	C	U	C	他	名
 corn exchange	C
 corn snow	U
 corn sugar	U
@@ -9347,7 +9347,7 @@ cpd.	-
 cpl.	-
 cps	名
 cr.	-	-	-
-crab	C	C	自	他	-
+crab	C	U	C	自	他	-
 crab louse	C
 crabapple	C
 crabbed	形	形
@@ -9558,7 +9558,7 @@ criteria	C
 criterion	C
 critic	C	C
 critical	形	形	形	形	形
-criticism	U,C	U,C
+criticism	U,C	C	U,C
 criticize,criticise	他	他	自
 critique	C	U
 croak	名	自	自	他
@@ -9594,7 +9594,7 @@ cross-country	形	形	名
 cross-cultural	形
 cross-examination	名	名
 cross-examine	他	他
-cross-eye	U,C
+cross-eye	U,C	C
 cross-eyed	形
 cross-fertilization	U
 cross-fertilize	他
@@ -9675,7 +9675,7 @@ cruciform	形
 crucify	他	他
 crude	形	形	形	-
 crude oil	U
-crudity	U	U	U
+crudity	U	U	C	U	C
 cruel	形	形
 cruelly	副
 cruelty	U	C
@@ -9700,7 +9700,7 @@ crusader	C	C
 cruse	C
 crush	他	他	他	他	他	他	自	自	自	C	C	U	C
 crush barrier	C
-crust	C,U	C,U	自
+crust	C,U	C	C,U	自
 crustacean	C
 crusty	形	形
 crutch	C	C
@@ -9714,7 +9714,7 @@ cryonics	U
 cryosurgery	U
 crypt	C
 cryptic,cryptical	形
-cryptogram	C
+cryptogram	C	C
 cryptograph	-
 cryptographer	C
 cryptography	U
@@ -9724,7 +9724,7 @@ crystal gazing	U
 crystal set	C
 crystalline	形	形
 crystalline lens	C
-crystallization	U,C
+crystallization	U,C	C
 crystallize,crystallise	他	他	他	自	自
 crystallography	U
 crème	名
@@ -10459,7 +10459,7 @@ deckhand	C
 deckle edge	名
 deckle-edged	形
 declaim	自	他
-declamation	U,C
+declamation	U,C	C
 declamatory	形
 declarable	形
 declaration	U	C	C
@@ -10475,7 +10475,7 @@ decline	他	他	自	自	自	名
 declivity	名
 declutch	他
 decoct	他
-decoction	U,C
+decoction	U,C	C
 decode	他
 decolonization,decolonisation	U
 decolonize,decolonise	他
@@ -10556,7 +10556,7 @@ defect	C	U,C	自
 defection	C,U
 defective	形	形	C
 defector	C
-defence,defense	-	U	C	U	U
+defence,defense	-	U	C	U	C	U	C
 defend	他	他	他	自
 defendant	C
 defender	C	C	C
@@ -10654,7 +10654,7 @@ delegate	C	他	他
 delegation	U	C
 delete	他
 deleterious	形
-deletion	U,C
+deletion	U,C	C
 delft	U
 deli	C	U	-
 deliberate	形	形	形	他	自
@@ -10777,7 +10777,7 @@ denigration	U,C
 denim	U	C
 denizen	C	C
 denominate	他
-denomination	C	C	C
+denomination	C	U	C	C
 denominational	形
 denominator	C
 denotation	U	C
@@ -10847,7 +10847,7 @@ deportment	U	U
 depose	他	自
 deposit	他	他	他	C,U	C,U	C,U	C
 deposit account	C
-deposition	U	C	U
+deposition	U	C	U	C
 depositor	C
 depository	C
 depot	C	C	C	C
@@ -10886,7 +10886,7 @@ deregulate	他
 derelict	C	C	形	形
 dereliction	U,C	U
 deride	他
-derision	名
+derision	名	C
 derisive	形
 derisory	形
 deriv.	-	-	-
@@ -11029,7 +11029,7 @@ detestation	U	C
 dethrone	他	他
 dethronement	名
 detonate	他	自
-detonation	U,C
+detonation	U,C	C
 detonator	C
 detour	名	自	他
 detoxify	他
@@ -11387,7 +11387,7 @@ disagreeable	形	形
 disagreement	U	C
 disallow	他
 disappear	自
-disappearance	U,C
+disappearance	U,C	U,C
 disappoint	他	他
 disappointed	形	形
 disappointing	形
@@ -11461,7 +11461,7 @@ discontinuance	名
 discontinue	他	自
 discontinuity	U	C
 discontinuous	形
-discord	U	U,C	C	自
+discord	U	U,C	C	U	自
 discordance	-
 discordant	形	形
 discotheque,discothèque	C
@@ -11478,7 +11478,7 @@ discourtesy	U	C
 discover	他	他
 discoverable	形
 discoverer	C
-discovery	U
+discovery	U	C
 discredit	他	他	他	U	U	C
 discreditable	形
 discreet	形
@@ -11547,7 +11547,7 @@ dishevel	他
 disheveled,dishevelled	形
 dishful	C
 dishonest	形	形
-dishonesty	U,C
+dishonesty	U,C	C	U
 dishonor,dishonour	U	C	他	他
 dishonorable,dishonourable	形
 dishpan	C
@@ -11589,7 +11589,7 @@ dislocate	他	他	他
 dislocation	U,C	C	U,C
 dislodge	他
 disloyal	形
-disloyalty	U,C
+disloyalty	U,C	C
 dismal	形	形
 dismantle	他	他
 dismast	他
@@ -11616,7 +11616,7 @@ disparage	他	他
 disparagement	名	U,C
 disparagingly	副
 disparate	形
-disparity	U,C
+disparity	U,C	C
 dispassionate	形	形
 dispatch	他	他	他	U	U	C
 dispatch box	C
@@ -11624,7 +11624,7 @@ dispatch rider	C
 dispel	他	他
 dispensable	形
 dispensary	C	C
-dispensation	U	C	U	C,U
+dispensation	U	C	C	U	C,U
 dispense	他	他	他
 dispenser	C	C	C
 dispensing chemist	C
@@ -11648,8 +11648,8 @@ disposed	形	形
 disposition	名	C	U	U	U
 dispossess	他
 dispraise	他
-disproof	U,C
-disproportion	U,C
+disproof	U,C	C
+disproportion	U,C	C
 disproportionate	形
 disprove	他
 disputable	形
@@ -11682,7 +11682,7 @@ dissemble	他	他	自
 dissembler	C
 disseminate	他
 dissemination	U
-dissension	名
+dissension	名	C
 dissent	自	自	U,C	U
 dissenter	C	C
 dissenting	形	形
@@ -11692,7 +11692,7 @@ dissever	他
 dissidence	U
 dissident	形	C
 dissimilar	形
-dissimilarity	U,C
+dissimilarity	U,C	C
 dissimilitude	-
 dissimulate	-
 dissimulation	U
@@ -11724,7 +11724,7 @@ distension,distention	U,C
 distich	C
 distill,distil	他	他	他	他	自	自
 distillate	U,C
-distillation	U	C
+distillation	U	C	U
 distiller	C	C
 distillery	C
 distinct	形	形	形
@@ -11735,7 +11735,7 @@ distinguish	他	他	他	他	自
 distinguishable	形
 distinguished	形
 distort	他	他
-distortion	U	U	C,U
+distortion	U	U	C	C,U
 distr.	-	-	-
 distract	他	他
 distracted	形	形
@@ -11788,7 +11788,7 @@ divers	形
 diverse	形	形
 diversification	名
 diversify	他
-diversion	U	C	U
+diversion	U	C	U	C
 diversionary	形	形
 diversity	U,C	名
 divert	他	他	他
@@ -12165,7 +12165,7 @@ dramatically	副
 dramatics	U	名
 dramatis personae	C	C
 dramatist	C
-dramatization,dramatisation	U,C
+dramatization,dramatisation	U,C	C
 dramatize,dramatise	他	他	自
 drank	他,自
 drape	他	他	他	自	C	U
@@ -12738,7 +12738,7 @@ eccentricity	C	U
 ecclesiastic	C	-
 ecclesiastical	形
 echelon	名	名
-echo	C,U	C,U	C,U	他	他	自
+echo	C,U	C,U	C,U	C	他	他	自
 echolocation	U
 eclair,éclair	C
 eclat	U
@@ -12760,7 +12760,7 @@ economically	副	副
 economics	U	名
 economist	C
 economize,economise	自	他
-economy	U
+economy	U	C
 ecosystem	C
 ecru	-
 ecstasy	U
@@ -12773,7 +12773,7 @@ eczema	名
 eddy	C	自
 edelweiss	名
 edema	名
-edge	C	C	U	他	他	他	他	他	自	自
+edge	C	C	U	U	他	他	他	他	他	自	自
 edgeways	-
 edgewise	副	副
 edging	名
@@ -12836,7 +12836,7 @@ effortless	形
 effrontery	U
 effulgence	U
 effulgent	形
-effusion	U	C
+effusion	U	C	C
 effusive	形
 egad	間
 egalitarian	形	C
@@ -12875,7 +12875,7 @@ eh	間
 eider	C	-
 eiderdown	U	C
 eidolon	C
-eight	C	U	U	C	C	形	形
+eight	C	U	U	C	C	U	形	形
 eight ball	C
 eight track	C
 eighteen	C	U	U	C	形	形
@@ -12893,7 +12893,7 @@ either-or	名
 ejaculate	他	他
 ejaculation	名	U,C
 eject	他	他
-ejection	U	U
+ejection	U	U	C
 ejection seat	C
 ejector	C
 eke	他	副
@@ -13273,7 +13273,7 @@ endorsement	名	U,C
 endoscope	C
 endothermic	形
 endow	他	他
-endowment	C	C
+endowment	C	U	C
 endowment policy	C
 endue	他
 endurable	形
@@ -13285,7 +13285,7 @@ enduring	形	形
 enduro	C
 endways	副	副	副
 endwise	-
-enema	C,U
+enema	C,U	C
 enemy	C	名	C	形
 energetic	形
 energetically	副
@@ -13380,7 +13380,7 @@ ensure	他	他
 entablature	C
 entail	他	他	名
 entangle	他	他	他
-entanglement	U
+entanglement	U	U
 entente	C,U	U
 enter	自	他	自	他	他	自	他	自	自
 enteritis	U
@@ -13425,7 +13425,7 @@ entreatingly	副
 entreaty	C,U
 entrench	他	他	自
 entrenched	形	形
-entrenchment	名
+entrenchment	名	C
 entrepot	C	C
 entrepreneur	C	C
 entresol	C
@@ -13535,7 +13535,7 @@ equipment	U	U	U
 equipoise	U	C
 equitable	形
 equitably	副
-equity	U	U	U
+equity	U	C	U	U
 equiv.	-
 equivalence	U	名
 equivalent	形	C
@@ -13636,7 +13636,7 @@ espy	他
 esquire	C	C	名
 essay	C	名	他
 essayist	C
-essence	U	U,C	U	U
+essence	U	U,C	U	U	C
 essential	形	形	形	C
 essentially	副	副
 est.	-	-	-
@@ -13933,7 +13933,7 @@ exemplification	U	C
 exemplify	他
 exempt	他	形
 exemption	U,C
-exercise	U	C	U,C	名	C	他	他	他	他	自
+exercise	U	C	C	U,C	名	C	他	他	他	他	自
 exert	他
 exertion	U,C	U,C
 exeunt	自
@@ -14687,7 +14687,7 @@ fee-paying	形	形
 feeble	形	形	形	形
 feebleminded	形	形
 feebly	副
-feed	他	他	他	他	他	自	U	C
+feed	他	他	他	他	他	自	U	C	C
 feedback	名	名
 feedbag	C
 feeder	C	C	C	C	C
@@ -14713,7 +14713,7 @@ felloe	C
 fellow	C	C	C	C	C	C	形
 fellow traveler	C	C
 fellowman	名
-fellowship	U	C	C	C
+fellowship	U	C	U	C	C
 felon	C	C
 felonious	形
 felony	C
@@ -15223,7 +15223,7 @@ flare path	C
 flared	形
 flares	C
 flash	U,C	U,C	C	C	C	自	自	自	自	他	他	他	他	形	形
-flash-forward	名
+flash-forward	名	C
 flashback	C
 flashbulb	C
 flashcard	C
@@ -15313,7 +15313,7 @@ flick-knife	-
 flicker	自	自	C,U	C
 flied	他
 flier,flyer	C	C	C	C
-flight	U	C	C	U	C	C	U,C
+flight	U	C	C	C	U	C	C	U,C
 flight bag	C
 flight deck	C	C
 flight lieutenant	C
@@ -15359,7 +15359,7 @@ flock	C	C	U,C	自
 floe	C
 flog	他
 flogging	名
-flood	C	C	固	C	他	自	自	自
+flood	C	U	C	固	C	他	自	自	自
 floodgate	C
 floodlight	名	他
 floodplain	C
@@ -15594,12 +15594,12 @@ fool's errand	C
 fool's gold	U
 fool's mate	C
 fool's paradise	名
-foolery	U
+foolery	U	C
 foolhardily	副
 foolhardiness	U
 foolhardy	形
 foolish	形	形	形
-foolishness	U
+foolishness	U	C
 foolproof	形
 foolscap	U	-	C
 foot	C	C	C	U,C	C	C	C	他
@@ -15832,7 +15832,7 @@ fortuitous	形
 fortuity	U	C
 fortunate	形	形
 fortunately	副
-fortune	U	U,C	U
+fortune	U	U,C	U	C
 fortune hunter	C
 fortuneteller	C
 forty	C	U	U	名	形	形
@@ -16183,7 +16183,7 @@ frumpish	形
 frumpy	-
 frusta	C
 frustrate	他	他
-frustration	U	U
+frustration	U	C	U
 frustum	C
 frwy.	-
 fry	他	自	他	名	名
@@ -16198,7 +16198,7 @@ fucking	副
 fuddle	他	名
 fuddy-duddy	C
 fudge	U,C	自	他
-fuel	U	U	他	自
+fuel	U	C	U	他	自
 fuel injection	U
 fuel injector	C
 fug	U
@@ -16512,7 +16512,7 @@ gaffe	C
 gaffer	C	C
 gag	名	名	他	他	自	自	名
 gaga	形
-gage	名	-
+gage	名	U	-
 gaggle	C	U	C
 gaiety,gayety	U	C	U
 gaily,gayly	副	副
@@ -16535,7 +16535,7 @@ galena	U
 gall	名	U	U	名	他	他	自	名
 gallant	形	形	形	C	C	C
 gallantly	副	副	副
-gallantry	U	U
+gallantry	U	U	C
 gallbladder	C
 galleon	C
 gallery	C	C	名	C	名	C
@@ -17090,7 +17090,7 @@ glorify	他	他	他
 glorious	形	形	形	形
 glory	U	U	U	U	C	U	自
 glory hole	C
-gloss	U	U	他	C	C	他
+gloss	U	C	U	他	C	C	他
 glossary	C	C
 glossily	副
 glossiness	U
@@ -17334,7 +17334,7 @@ gradually	副
 graduate	C	C	自	自	自	形	形
 graduation	U	C	C
 graffito	C
-graft	C	C	他	他	自	名	自
+graft	C	C	他	他	自	名	C	自
 grafter	C	C
 graham	形
 grain	C	U	C	C	C	U
@@ -17342,7 +17342,7 @@ grain alcohol	-
 grainy	形	形
 gram atom,gramatom	名
 gram,gramme	C
-grammar	U	U
+grammar	U	C	U
 grammar school	C	C
 grammarian	C
 grammatical	形	形
@@ -17499,7 +17499,7 @@ greedily	副	副
 greediness	U
 greedy	形	形
 greedy-guts	C
-green	形	形	形	形	形	形	形	形	U	C	C	C
+green	形	形	形	形	形	形	形	形	U	C	C	C	C
 green bean	C
 green corn	U
 green fingers	名
@@ -17853,7 +17853,7 @@ Hades	固	U
 Hague	固
 Hail Mary	-
 Haiti	固
-Haitian	形	C,U
+Haitian	形	C,U	U
 Halley comet	固
 Halloween,Hallowe'en	名
 Hamburg	固
@@ -17994,7 +17994,7 @@ Hun	名	C
 Hun.	-	-
 Hundred Years War	固
 Hung.	-	-
-Hungarian	形	名
+Hungarian	形	名	U
 Hungary	固
 Hunnish	形	形
 Huron	固
@@ -18009,7 +18009,7 @@ ha-ha	間	C
 habanera	名
 habeas corpus	名
 haberdasher	C	C
-haberdashery	U	U
+haberdashery	U	C	U	C
 habiliment	名
 habit	U,C	C	C
 habit-forming	形
@@ -18799,7 +18799,7 @@ hexagon	C
 hexagonal	形
 hexagram	C
 hexahedron	C
-hexameter	名
+hexameter	名	C
 hexapod	C
 hey	間
 hey presto	副	間
@@ -19116,7 +19116,7 @@ homewards	-
 homework	U	U	U
 homey,homy	形	-
 homicidal	形
-homicide	U
+homicide	U	C
 homiletic	形
 homiletics	U
 homily	C	C
@@ -19422,7 +19422,7 @@ huckaback	U
 huckleberry	C,U
 huckster	C	C	C
 huddle	自	自	他	他	名	C
-hue	名	名
+hue	名	U,C	名
 huff	U,C	自	他	他
 huffily	副
 huffiness	U
@@ -19450,7 +19450,7 @@ humanist	C
 humanistic	形	形
 humanitarian	形	C
 humanitarianism	U
-humanity	U	名	U	名
+humanity	U	名	U	C	名
 humanize,humanise	他	他
 humankind	U
 humanly	副	副
@@ -19468,8 +19468,8 @@ humidity	U
 humidor	C
 humiliate	他
 humiliating	形
-humiliation	U,C
-humility	名
+humiliation	U,C	C
+humility	名	C
 humming	形	形
 hummingbird	C
 hummock	C	C
@@ -19602,7 +19602,7 @@ hyperacidity	U
 hyperactive	形
 hyperbaric	形
 hyperbola	C
-hyperbole	U,C
+hyperbole	U,C	C
 hyperbolic	形	形
 hyperborean	形
 hypercritical	形
@@ -19630,7 +19630,7 @@ hypo	名	C
 hypocenter	C
 hypochondria	U
 hypochondriac	C	形
-hypocrisy	U,C
+hypocrisy	U,C	C
 hypocrite	C
 hypocritical	形
 hypodermic	形	名
@@ -19728,7 +19728,7 @@ Indo-European	名
 Indochina	固
 Indochinese	形	C
 Indonesia	固
-Indonesian	形	名
+Indonesian	形	名	U
 Indus	固
 Industrial Revolution	固
 Inland Revenue	固	U
@@ -19744,7 +19744,7 @@ Iowa	固
 Ir	名
 Ir.	-	-
 Iran	固
-Iranian	形	C
+Iranian	形	C	U
 Iraq,Irak	固
 Iraqi	C	U	形
 Ire.	-
@@ -19832,7 +19832,7 @@ idealism	U	U
 idealist	C	C	C
 idealistic	形
 idealistically	副	副
-idealization,idealisation	U,C
+idealization,idealisation	U,C	C
 idealize,idealise	他	自
 ideally	副	副
 ideation	U
@@ -19854,7 +19854,7 @@ ideological	形	形
 ideologist	C
 ideology	C	U
 ides	名
-idiocy	U,C
+idiocy	U,C	C
 idiom	C	U
 idiomatic,idiomatical	形
 idiopathic	形
@@ -19918,7 +19918,7 @@ ill-treat	他
 ill-use	他	名
 ill.	-	-	-
 illegal	形
-illegality	U,C
+illegality	U,C	C
 illegible	形
 illegitimacy	U	U
 illegitimate	形	形
@@ -20057,7 +20057,7 @@ impenetrable	形	形	形
 impenitence	U
 impenitent	形
 imper	-
-imperative	形	形	形	C
+imperative	形	形	形	C	C
 imperceptible	形	形
 imperceptibly	副
 imperceptive	形
@@ -20086,7 +20086,7 @@ impertinence	U	C	U
 impertinent	形	形
 imperturbable	形
 impervious	形	形
-impetuosity	U,C
+impetuosity	U,C	C
 impetuous	形	形
 impetus	U	C
 impiety	U
@@ -20137,7 +20137,7 @@ impracticable	形	形
 impractical	形
 impracticality	U	C
 imprecate	他
-imprecation	C,U
+imprecation	C,U	U
 impregnability	U
 impregnable	形	形
 impregnate	他	他	他
@@ -20321,7 +20321,7 @@ incommunicable	形
 incommunicado	形
 incommunicative	形
 incomparable	形
-incompatibility	U,C
+incompatibility	U,C	C
 incompatible	形
 incompatibly	副
 incompetence	U
@@ -20368,7 +20368,7 @@ incorruptibility	U	U
 incorruptible	形	形
 incorruptibly	副
 incr.	-	-	-
-increase	自	他	U,C
+increase	自	他	U,C	C
 increasing	形
 increasingly	副
 incredibility	U
@@ -20376,7 +20376,7 @@ incredible	形	形
 incredibly	副
 incredulity	U
 incredulous	形	形
-increment	U	U
+increment	U	C	U
 incremental	形
 incriminate	他
 incrimination	U
@@ -20472,7 +20472,7 @@ indigestion	U,C
 indignant	形
 indignantly	副
 indignation	U
-indignity	U	U
+indignity	U	C	U	C
 indigo	C	U	形
 indirect	形	形	形
 indirect narration	名
@@ -20533,7 +20533,7 @@ induction coil	C
 inductive	形	形
 indue	-
 indulge	他	他	自
-indulgence	U	U,C	C	U
+indulgence	U	U,C	C	U	C
 indulgent	形
 indurate	他	他	他	自	形
 industrial	形	形	形
@@ -20568,9 +20568,9 @@ ineluctable	形
 ineluctably	副
 inept	形	形
 ineptitude	U	C
-inequality	U,C	名	U
+inequality	U,C	名	U	C
 inequitable	形
-inequity	U,C
+inequity	U,C	C
 ineradicable	形
 inerrant	形
 inert	形	形	形
@@ -20670,7 +20670,7 @@ inflationary	形
 inflationary spiral	C
 inflationist	C
 inflect	他	他	他
-inflection,inflexion	U	U	U,C
+inflection,inflexion	U	C	U	U,C
 inflectional	形
 inflexibility	U	U	U
 inflexible	形	形	形
@@ -20690,13 +20690,13 @@ informal	形	形	形
 informality	U	C
 informally	副	副
 informant	C	C
-information	U	U
+information	U	U	C
 informative	形
 informed	形	形
 informer	C
 infra	副
 infra dig	形
-infraction	名
+infraction	名	C
 infrared	形
 infrastructure	U	名
 infrequency	U
@@ -20736,7 +20736,7 @@ inhabitable	形
 inhabitant	C
 inhabited	形
 inhalant	名
-inhalation	U,C
+inhalation	U,C	C
 inhalator	C
 inhale	他	自
 inhaler	C	C	C
@@ -20763,7 +20763,7 @@ iniquity	U
 init.	-
 initial	形	C	名	他
 initiate	他	他	他	形	C
-initiation	U	U	U
+initiation	U	U	C	U
 initiative	名	名	U	C
 inject	他	他
 injection	U,C	C
@@ -21121,7 +21121,7 @@ intermission	C	C	U,C
 intermit	他	自
 intermittent	形
 intermix	他	自
-intermixture	U,C
+intermixture	U,C	C
 intern,interne	C	C	C	他
 internal	形	形	形
 internal combustion engine	C
@@ -21201,7 +21201,7 @@ intl.	-
 into	前	前	前	前	前	前
 intolerable	形
 intolerably	副
-intolerance	U	U
+intolerance	U	U	C
 intolerant	形	形
 intonation	U,C	名
 intone	他	自
@@ -21444,7 +21444,7 @@ isothermal	形
 isotonic	形
 isotope	C
 issuance	U,C
-issue	U	C	U	C	U	C	自	自	自	他	他	他
+issue	U	C	U	C	C	U	C	自	自	自	他	他	他
 isthmian	形	形
 isthmus	C
 it	代	代	代	代	代	代	代	代	C	U	U
@@ -21636,7 +21636,7 @@ japonica	C	名
 jar	C	C	他	他	自	自	自	名	C,U	名	C,U
 jardinière	C
 jargon	U,C	U	C
-jasmine,jasmin	名
+jasmine,jasmin	名	U
 jasper	名
 jato	C
 jaundice	U	U	U
@@ -21833,9 +21833,9 @@ jubilation	U	U,C	C	C
 jubilee	C	名
 judder	自
 judge	C	C	C	他	他	他	自	自
-judgement,judgment	-	U	U,C	C,U
+judgement,judgment	-	U	U,C	C	C,U
 judgeship	名
-judicatory	形	名
+judicatory	形	名	U
 judicature	U	C
 judicial	形	形	形
 judiciary	形	C	C	名
@@ -21845,7 +21845,7 @@ juggle	他	他	自	他	名	名
 juggler	C	C
 jugular	形	-
 jugular vein	C	C
-juice	U,C	C	U	他
+juice	U,C	U	C	U	他
 juiciness	U
 juicy	形	形
 juju	名
@@ -21969,7 +21969,7 @@ Knt.	-
 Knuckleduster	-
 Koran	固
 Korea	固
-Korean	形	名,形	C,U
+Korean	形	名,形	C,U	U
 Kr	名
 Kremlin	固
 Kremlinology	U
@@ -22117,7 +22117,7 @@ kindergarten	C
 kindergartner,kindergartener	C	C
 kindhearted	形
 kindle	他	他	他	自	自	自
-kindliness	U	U
+kindliness	U	C	U
 kindling	名
 kindly	形	形	形	副	副	副
 kindness	U	C
@@ -22168,7 +22168,7 @@ kitbag	C
 kitchen	C
 kitchen garden	C
 kitchen maid	C
-kitchen police	C,U
+kitchen police	C,U	C
 kitchen-sink drama	C
 kitchenette	C
 kitchenware	U
@@ -22193,7 +22193,7 @@ knacker	C	C
 knackered	形
 knapsack	C
 knave	C	-
-knavery	U
+knavery	U	C
 knavish	形
 knead	他	他
 knee	C	C	他
@@ -22218,7 +22218,7 @@ knight-errant	C
 knighthood	U	U,C	名
 knightly	形
 knish	C
-knit	他	他	他	自	自	U,C
+knit	他	他	他	自	自	U,C	C
 knitted	形	形
 knitter	C	C
 knitting	U	名
@@ -22564,7 +22564,7 @@ lamentation	U	固
 lamia	C	C
 lamina	C
 laminate	他	他	C
-lamination	U
+lamination	U	C
 lamming	名
 lamp	C	C	U,C
 lampblack	U
@@ -22612,7 +22612,7 @@ landmark	C	C	C	C
 landmass	C
 landmine	C
 landowner	C
-landscape	C	C	他
+landscape	C	C	U	他
 landscape gardener	C
 landscape gardening	U
 landslide	C	U	C
@@ -22872,7 +22872,7 @@ leatherette	U
 leathern	形	形
 leatherneck	C
 leathery	形
-leave	他	他	他	他	他	他	他	他	自	U	U	U
+leave	他	他	他	他	他	他	他	他	自	U	U	C	U
 leave of absence	名
 leave-taking	名
 leaved	形
@@ -22903,7 +22903,7 @@ leery	形
 lees	U
 leeward	形	副	U
 leeway	U	U	U
-left	他	形	形	副	U	C,U	U	C
+left	他	形	形	副	U	C,U	U	C	C
 left luggage office	C
 left-hand	形	形
 left-handed	形	形	形	形	形
@@ -22937,7 +22937,7 @@ legate	C
 legatee	C
 legation	C	名
 legato	副
-legend	C	C	C	C
+legend	C	U	C	C	C
 legendary	形	形
 leger	C
 legerdemain	U	U
@@ -23195,17 +23195,17 @@ lightweight	C	C	形	形
 ligneous	形
 lignify	自	他
 lignite	U
-lignum vitae	U,C
+lignum vitae	U,C	U
 likable,likeable	形	-
 like	他	他	自	C	形	副	形	前	形	形	副	C	前	接
 likelihood	U,C
 likely	形	形	形	副
 likeminded	形
 liken	他
-likeness	U	C	U
+likeness	U	C	C	U
 likewise	副	副
 liking	U
-lilac	C	U	形
+lilac	C	U	U	形
 lilo	C
 lilt	自	他	C
 lily	C	C	形
@@ -23218,7 +23218,7 @@ lima bean	C
 limb	C	C
 limber	形	他	自	C	他
 limbless	形
-limbo	名
+limbo	名	C
 lime	U	U	他	他	名	名	C
 limeade	名
 limejuice	名
@@ -23295,7 +23295,7 @@ linkman	C	C
 links	-	名
 linkup	C	名
 linnet	C
-linocut	U,C
+linocut	U,C	C
 linoleum	U
 linotype	C
 linseed	U
@@ -23476,7 +23476,7 @@ localize,localise	他	他
 locally	副
 locate	他	他	自
 located	形
-location	U	C	C
+location	U	C	C	U
 loch	C
 loci	C
 lock	C	C	C	C	C	他	他	自	自	C	名	C
@@ -23508,9 +23508,9 @@ loden	U
 lodestar	C	C
 lodestone	C
 lodge	C	C	C	C	C	他	他	他	他	自	自	自
-lodgement,lodgment	-	名	C	U	U	C
+lodgement,lodgment	-	名	C	U	C	U	C
 lodger	C
-lodging	U	C
+lodging	U	C	C
 lodging house	C
 loess	U
 loft	C	C	C	他
@@ -23938,7 +23938,7 @@ Magellan	固	固
 Magi	C
 Magna Charta,Magna Carta	固
 Magnificat	固
-Magyar	形	C,U
+Magyar	形	C,U	U
 Mahican	名
 Mahomet	-
 Maine	固
@@ -23947,7 +23947,7 @@ Majorca	固
 Malacca	固	固
 Malacca cane	C
 Malawi	固
-Malay	形	C
+Malay	形	C	U
 Malay Archipelago	固
 Malay Peninsula	固
 Malaya	-
@@ -23956,7 +23956,7 @@ Malaysia	固	固
 Malaysian	形	C
 Maldives	固
 Malta	固
-Maltese	C	形	C
+Maltese	C	U	形	C
 Maltese cat	C
 Malthus	固
 Malthusian	形
@@ -24035,7 +24035,7 @@ Mediterranean	-	名	形
 Mediterranean Sea	固
 Mekong	固
 Melanesia	固
-Melanesian	形	C,U
+Melanesian	形	C,U	U
 Melba toast	U,C
 Melbourne	固
 Member of Parliament	C
@@ -24408,7 +24408,7 @@ malevolence	名
 malevolent	形
 malfeasance	名
 malfeasant	形
-malformation	名
+malformation	名	C
 malformed	形
 malfunction	C,U	自
 malice	U
@@ -24510,7 +24510,7 @@ manic-depressive	形	C
 manicure	U,C	名	他	他
 manicurist	C
 manifest	形	他	C
-manifestation	U	C
+manifestation	U	C	C
 manifestly	副
 manifesto	C
 manifold	形	形	C	C
@@ -24572,13 +24572,13 @@ manufacturer	C
 manumission	U,C
 manumit	他
 manure	名	他
-manuscript	C	C
+manuscript	C	U	C
 many	形	形	名	名	U	C
 many-sided	形	形	形
 mao-tai	名
 map	C	他
 map-reader	C
-maple	C,U
+maple	C,U	U
 maple sugar	U
 maple syrup	U
 mapping	名	名	名
@@ -24598,7 +24598,7 @@ marbleize	他
 marbling	名	U
 marc	U
 marcasite	U
-march	自	自	自	他	他	U	U	U	C	名	固	自
+march	自	自	自	他	他	U	C	U	U	C	名	固	自
 march-past	C
 marcher	C
 marching orders	C	-
@@ -24612,20 +24612,20 @@ marginalia	名
 margrave	C
 marguerite	C
 maria	名
-mariachi	名
+mariachi	名	C	U
 mariculture	U
 marigold	C
 marijuana,marihuana	U	U
 marimba	C
 marina	C
-marinade	U,C	-
+marinade	U,C	C	-
 marinate	他
 marine	形	形	U	C
 mariner	C
 marionette	C
 marital	形
 maritime	形
-marjoram	名
+marjoram	名	U
 mark	C	C	C	C	C	C	C	C	U	C	U	C	他	自	他	他	他	他	他	C
 markdown	名	名
 marked	形	形	形
@@ -24697,7 +24697,7 @@ masc.	-
 mascara	U
 mascon	C
 mascot	C
-masculine	形	形	形	形	名
+masculine	形	形	形	形	名	U
 masculinely	副
 masculinity	U
 maser	C
@@ -24733,7 +24733,7 @@ massiveness	U
 massless	形
 massy	形
 mast	C	C	名
-mastectomy	C,U
+mastectomy	C,U	U
 master	C	C	C	C	C	固	C	U	C	形	形	形	形	他	他
 master card	C	C
 master key	C
@@ -24773,7 +24773,7 @@ matchlock	C
 matchmaker	C	C
 matchstick	C
 matchwood	U	C
-mate	C	C	C	C	C	C	他	他	自	自	-	U,C
+mate	C	C	C	C	C	C	他	他	自	自	-	U,C	C
 material	U,C	U,C	U	名	形	形	形	形	形
 materialism	U	U
 materialist	C	C
@@ -24799,7 +24799,7 @@ matriarchy	U
 matrices	C
 matricide	U,C	C
 matriculate	他	自
-matriculation	U,C
+matriculation	U,C	U
 matrimonial	形
 matrimony	U
 matrix	名	C	C
@@ -25006,7 +25006,7 @@ melodrama	C	U	C
 melodramatic	形	名
 melodramatically	副
 melody	U	C
-melon	C,U
+melon	C,U	U
 melt	自	自	自	自	他	他	他
 melt water	U
 melting point	C
@@ -25032,7 +25032,7 @@ memory	C,U	C	U	C
 men	C
 men's room	C
 men-at-arms	C
-menace	U	C	他
+menace	U	C	C	他
 menacing	形
 menad	-
 menagerie	名	C
@@ -25108,9 +25108,9 @@ merge	自	自	他
 merger	C
 meridian	C	U	U
 meridional	形
-meringue	名
+meringue	名	C
 merino	C	U
-merit	U	C	他
+merit	U	C	C	他
 meritocracy	名
 meritorious	形
 merle,merl	C
@@ -25157,7 +25157,7 @@ metabolite	C
 metabolize,metabolise	他	自
 metacarpus	C
 metagalaxy	名
-metal	C	U	U	U	他	他
+metal	C	U	U	U	U	他	他
 metalanguage	U
 metallic	形	形	形
 metalloid	C
@@ -25538,7 +25538,7 @@ mirth	U
 mirthful	形
 mirthless	形
 miry	形
-misadventure	C,U
+misadventure	C,U	C
 misadvise	他
 misalliance	C
 misanthrope,misanthropist	C
@@ -25605,7 +25605,7 @@ misgovernment	U
 misguide	他
 misguided	形
 mishandle	他	他
-mishap	名
+mishap	名	U
 mishear	他	自
 mishit	他	自	C,U
 mishmash	名
@@ -25994,7 +25994,7 @@ mortgagee	C
 mortgagor,mortgager	C
 mortice,mortise	C	他	他
 mortician	C
-mortification	U	U	U
+mortification	U	C	U	U
 mortify	他	他
 mortise lock	C
 mortuary	C	形
@@ -26251,7 +26251,7 @@ murrain	U
 mus	-	-
 muscat	名
 muscatel	U,C
-muscle	U	U	自
+muscle	U	C	U	自
 muscle-bound	形	形
 muscled	形	形
 muscleman	C	C
@@ -26354,11 +26354,11 @@ mystification	名	名
 mystifier	C	C
 mystify	他	他
 mystique	U	U,C
-myth	C	C	C
+myth	C	U	C	C
 mythical	形	形
 mythological	形	形
 mythologist	C
-mythology	U	U
+mythology	U	C	U
 ménage à trois,menage a trois	C
 ménage,menage	C	U
 N,N.,n	U	-	-	C	C	C
@@ -26437,7 +26437,7 @@ Negritude	U
 Negro	名	形
 Negroid	形	C
 Nehru	固
-Nemesis	固	U
+Nemesis	固	U	C
 Neolithic	形
 Nepal	固
 Neptune	固	固
@@ -26559,7 +26559,7 @@ nailbrush	C
 nainsook	U
 naive,naïve	形	形
 naivety,naïvety	-
-naiveté,naïveté,naivete	U
+naiveté,naïveté,naivete	U	C
 naked	形	形	形	形
 namby-pamby	形	名
 name	C	U	C	C	形	他	他	他	他
@@ -27126,7 +27126,7 @@ nonessential	形	C
 nonesuch	C
 nonetheless	副
 nonevent	C
-nonexistence	U
+nonexistence	U	C
 nonexistent	形
 nonfiction	U	名
 nonflammable	形
@@ -27309,7 +27309,7 @@ nudist	C
 nudity	U	C
 nugatory	形	形
 nugget	C
-nuisance	C,U
+nuisance	C,U	U
 nuisance tax	名
 nuisance value	U
 nuke	C	C	他	名
@@ -27318,7 +27318,7 @@ null set	C
 nullah	C
 nullification	U,C	U
 nullify	他	他
-nullity	U	U	C
+nullity	U	C	U	C
 num.	-
 numb	形	他
 number	U,C	C	C	C	C	U	名	U	C	C	他	他	他	他	他	自
@@ -27361,7 +27361,7 @@ nutcracker	名	C
 nuthatch	C
 nuthouse	C
 nutmeat	名
-nutmeg	名
+nutmeg	名	U
 nutpick	C
 nutria	C	U
 nutrient	形	C
@@ -27579,7 +27579,7 @@ obstet.	-	-
 obstetric,obstetrical	形
 obstetrician	C
 obstetrics	U
-obstinacy	U	U
+obstinacy	U	C	U
 obstinate	形	形
 obstreperous	形
 obstruct	他	他	他
@@ -27701,7 +27701,7 @@ offer	他	他	他	他	他	自	自	自	C	C
 offering	U	C
 offertory	名	U,C
 offhand	形	形	副
-office	C	名	C,U	C	C	C	C
+office	C	名	C,U	C	C	U	C	C
 office block	C
 office boy	C
 office girl	C
@@ -27981,7 +27981,7 @@ opprobrium	U	U
 ops	C
 opt	自
 opt.	-	-	-	-
-optative	形	U
+optative	形	U	C
 optic	形
 optical	形	形
 optical art	-
@@ -28112,7 +28112,7 @@ orthodoxy	U	C
 orthoepy	U
 orthogonal	形
 orthographic,orthographical	形	形
-orthography	U	C
+orthography	U	C	U
 orthopedic,orthopaedic	形
 orthopedics,orthopaedics	U
 orthopedist,orthopaedist	C
@@ -28120,7 +28120,7 @@ ortolan	C
 oryx	C
 oscillate	自	自
 oscillating current	名
-oscillation	U	U,C
+oscillation	U	C	U,C
 oscillator	C	C
 oscillograph	C
 oscilloscope	C
@@ -28223,7 +28223,7 @@ outing	C
 outlandish	形	形
 outlast	他
 outlaw	C	C	他	他
-outlay	U,C	他
+outlay	U,C	C	他
 outlet	C	C	C	C
 outline	C	C	C	他	他
 outlive	他	他
@@ -28364,7 +28364,7 @@ overlay	他	他	C
 overleaf	副
 overleap	他
 overlie	自
-overload	他	他	C,U
+overload	他	他	C,U	U
 overlook	他	他	他	他
 overlord	C	C
 overly	副
@@ -28408,7 +28408,7 @@ oversleep	自
 overspill	U,C
 overspread	他	他
 overstate	他
-overstatement	C,U
+overstatement	C,U	C
 overstay	他
 oversteer	自
 overstep	他
@@ -28614,7 +28614,7 @@ Philippines	固	固
 Philistine	C	C	形	形
 Phnom Penh	固
 Phoenicia	固
-Phoenician	形	U,C
+Phoenician	形	U,C	U
 Photostat	C	名	他
 Picasso	固
 Piccadilly	固
@@ -28693,10 +28693,10 @@ Protestant	C	形
 Protestant Episcopal Church	固
 Protestantism	U	U
 Prov.	-	-
-Provencal	形	U,C
+Provencal	形	U,C	U
 Provence	固
 Prussia	固
-Prussian	形	C
+Prussian	形	C	U
 Prussian blue	U
 Ps.,Psa.	-
 Psalms	固
@@ -28791,7 +28791,7 @@ paeony,peony	C
 pagan	C	C	形	形
 paganism	U
 page	C	名	C	他	C	C	C	他
-pageant	C	C
+pageant	C	C	U
 pageantry	名	名	名
 pageboy	C	C	名
 pagination	U	名	C
@@ -28942,7 +28942,7 @@ pantywaist	C	C
 panzer	C
 pap	U	C	C
 papa	C
-papacy	U	U	U
+papacy	U	C	U	U
 papadum	C
 papal	形
 papaw,pawpaw	名	-
@@ -28983,7 +28983,7 @@ paraclete	固
 parade	C,U	C	C	C	C	自	自	他	他	他
 paradigm	C	C
 paradigmatic	形	形
-paradise	C,U	C
+paradise	C,U	C	U
 paradisiacal	形
 paradox	C	名
 paradoxical	形	形
@@ -29099,7 +29099,7 @@ parrot	C	C	他
 parrot fever	U
 parrot-cry	名
 parrot-fashion	副
-parry	他	他	U
+parry	他	他	U	C
 parse	他
 parsimonious	形
 parsimony	U
@@ -29146,7 +29146,7 @@ partition	U	C	C	他	他
 partitive	形	C
 partly	副
 partner	C	C	C	C	C	他	他
-partnership	U	U
+partnership	U	U	C
 partook	自
 partridge	C
 parturition	U
@@ -29200,7 +29200,7 @@ pasta	名
 paste	名	名	名	名	他	他	他
 paste-up	C
 pasteboard	名
-pastel	U	U	形	形
+pastel	U	C	U	形	形
 pastern	C
 pasteurization,pasteurisation	U
 pasteurize,pasteurise	他
@@ -29269,7 +29269,7 @@ patriarchate	C,U
 patriarchy	U,C
 patrician	C	C	形	形
 patricidal	形
-patricide	U,C
+patricide	U,C	C
 patrimonial	形
 patrimony	名	名	名
 patriot	C
@@ -29414,7 +29414,7 @@ pedicab	C
 pedicel	C	C
 pedicle	-
 pedicure	U,C
-pedigree	C	C
+pedigree	C	U	C
 pedigreed	形
 pediment	C	C
 pedometer	C
@@ -29587,7 +29587,7 @@ percipient	形
 percolate	他	自	他	自	自	自
 percolation	U
 percolator	C
-percussion	U	U,C	名
+percussion	U	C	U,C	名
 percussion cap	C
 percussion instrument	C
 percussionist	C
@@ -29610,7 +29610,7 @@ perfectionist	C
 perfectly	副	副
 perfecto	C
 perfidious	形
-perfidy	U
+perfidy	U	C
 perforate	他	他	自
 perforation	U	C
 perforce	副
@@ -29659,7 +29659,7 @@ periwig	C
 periwinkle	C	C
 perjure	他
 perjurer	C
-perjury	U,C
+perjury	U,C	C
 perk	他	他	名	-
 perkily	副
 perkiness	U
@@ -29694,7 +29694,7 @@ peroxide of hydrogen	-
 perp.	-	-
 perpendicular	形	C	U
 perpetrate	他
-perpetration	U,C
+perpetration	U,C	C
 perpetrator	C
 perpetual	形	形	形
 perpetual motion	U
@@ -29704,7 +29704,7 @@ perpetuation	U
 perpetuity	U	C
 perplex	他
 perplexed	形	形
-perplexity	U
+perplexity	U	C
 perquisite	C
 pers.	-	-
 persecute	他	他
@@ -29770,7 +29770,7 @@ pervasion	U
 pervasive	形
 perverse	形
 perversion	U,C	U,C
-perversity	U,C
+perversity	U,C	C
 perversive	形
 pervert	他	他	他	C
 perverted	形	形
@@ -29808,7 +29808,7 @@ petition	C	U,C	他	自
 petitioner	C
 petnapping	U
 petrel	C
-petrifaction	U,C
+petrifaction	U,C	C
 petrify	他	他	自	自
 petrochemical	C	形
 petrography	U
@@ -29910,7 +29910,7 @@ phlox	C,U
 phobia	C
 phoebe	C
 phoenix	C
-phone	U,C	他	自	C
+phone	U,C	C	他	自	C
 phone collect	他
 phone-in	C
 phoneme	C
@@ -29958,7 +29958,7 @@ photographer	C
 photographic	形	形
 photographically	副
 photography	U
-photogravure	名
+photogravure	名	C
 photojournalism	U
 photometer	C
 photomicrograph	C
@@ -30038,7 +30038,7 @@ pickerel	C
 picket	C	名	C	他	他	他	他	自
 picket fence	C
 picket line	C
-picking	U	C
+picking	U	C	C
 pickle	C	U	C	U	C	他
 pickled	形	形
 pickpocket	C
@@ -30122,7 +30122,7 @@ pilgrim	C	C	固
 pilgrimage	C	C
 piling	U	C
 pill	名	C	C
-pillage	U,C	他
+pillage	U,C	C,U	他
 pillager	C
 pillar	C	C	C
 pillar-box	C
@@ -30370,7 +30370,7 @@ plasterboard	名
 plastered	形
 plasterer	C	C
 plastering	U	名
-plastic	U	形	形	形	形
+plastic	U	C	形	形	形	形
 plastic credit	名
 plastic explosive	名
 plastic surgery	U
@@ -30402,7 +30402,7 @@ plaudit	C
 plausibility	U
 plausible	形
 plausibly	副
-play	自	自	自	他	自	自	自	自	自	自	自	他	他	他	他	他	他	他	他	他	他	他	他	他	C	U	U	U	C	U	U,C	U	U
+play	自	自	自	他	自	自	自	自	自	自	自	他	他	他	他	他	他	他	他	他	他	他	他	他	C	U	U	U	C	U	U	U,C	U	U
 play hooky	自
 play on words	名	自
 play-by-play	名	U,C
@@ -30512,7 +30512,7 @@ plunderer	C
 plunge	他	他	自	自	自	自	自	他	名	C
 plunger	C	C
 plunk	他	他	自	自	名	名	副
-plural	形	形	C
+plural	形	形	C	C
 pluralism	名	U	U
 plurality	U	C	C
 pluralize,pluralise	他
@@ -30867,7 +30867,7 @@ possessive case	名
 possessive pronoun	C
 possessor	C
 posset	名
-possibility	C	C	C	C
+possibility	C	C	C	C	C
 possible	形	形	形	形	U	C
 possibly	副	副
 possum	-
@@ -30919,7 +30919,7 @@ postprandial	形
 postscript	C	C
 postulant	C
 postulate	他	C
-posture	U	C	自	自
+posture	U	C	C	自	自
 postwar	形
 posy	C	C
 pot	C	C	C	C	U	C	U	C	U	-	他	他	他	他
@@ -31105,7 +31105,7 @@ precious stone	C
 precipice	C	名
 precipitant	形	形
 precipitate	他	他	他	他	自	自	形	名
-precipitation	U	U	名
+precipitation	U	U	U	名
 precipitous	形	形
 precis	C	U	他
 precise	形	形	形	形
@@ -31313,7 +31313,7 @@ pressgang	C	他
 pressing	形	形	C
 pressman	C	C
 pressmark	C
-pressure	U	U	U	C,U	U	他
+pressure	U	C,U	U	U	C,U	U	他
 pressure cabin	C
 pressure cooker	C
 pressure gauge	C
@@ -31447,7 +31447,7 @@ principally	副
 principle	C	C	U
 principled	形
 prink	-
-print	他	他	他	他	他	自	自	自	U	C	U	C	C
+print	他	他	他	他	他	自	自	自	U	C	U	C	C	C
 print shop	C
 printable	形
 printed circuit	C
@@ -31620,13 +31620,13 @@ progress	U	U	自	自
 progression	U	U	C
 progressive	自	自	形	自	形	形	C
 prohibit	他	他
-prohibition	U	U	固
+prohibition	U	C	U	固
 prohibitionist	C
 prohibitive	形	形
 prohibitory	形
 project	他	他	他	他	他	他	自	C	C	-
 projectile	形	C
-projection	U	U,C	U	C	U,C
+projection	U	C	U,C	C	U	C	U,C
 projection booth	C
 projectionist	C
 projector	C	C
@@ -31637,7 +31637,7 @@ prolegomenon	名
 proletarian	C	形
 proletariat	名
 proliferate	自	他
-proliferation	U	U
+proliferation	U	U	C
 prolific	形	形
 prolifically	副
 prolix	形
@@ -31687,7 +31687,7 @@ pronouncement	C
 pronto	副
 pronunciamento	C
 pronunciation	U,C
-proof	U	C	U	C,U	形	形	他	他
+proof	U	C	C	U	C,U	形	形	他	他
 proof spirit	U
 proofread	他	自
 proofreader	C
@@ -31726,7 +31726,7 @@ prophylactic	形	名
 prophylaxis	U
 propinquity	U
 propitiate	他
-propitiation	U,C
+propitiation	U,C	C
 propitiatory	形
 propitious	形	形
 propjet	C
@@ -31736,7 +31736,7 @@ proportional	形	形
 proportional representation	U
 proportionality	U
 proportionate	形
-proposal	U	C
+proposal	U	C	C
 propose	他	他	他	他	自
 proposer	C
 proposition	名	名	C	C	他
@@ -31775,7 +31775,7 @@ prosperity	U
 prosperous	形
 prostate	C
 prostatitis	U
-prosthesis	U
+prosthesis	U	C
 prosthetics	U
 prostitute	C	他	他
 prostitution	U	U
@@ -31859,7 +31859,7 @@ proximal	形
 proximate	形
 proximity	U
 proximo	形
-proxy	U	C
+proxy	U	C	C
 prude	C
 prudence	U	U
 prudent	形	形
@@ -32527,7 +32527,7 @@ Romance	形
 Romance languages	名
 Romanesque	U	形
 Romania	固
-Romanian	形	C,U
+Romanian	形	C,U	U
 Romantic Movement	名
 Romany	C	U	形
 Rome	固
@@ -32556,7 +32556,7 @@ Rumanian	-
 Russ.	-
 Russell	固
 Russia	固	固
-Russian	形	C,U
+Russian	形	C,U	U
 Russian Orthodox Church	固
 Russian Soviet Federated Socialist Republic	固
 Russian roulette	U
@@ -32613,7 +32613,7 @@ rackety	形	形
 raconteur	C
 racy	形	形	形
 rad.	-	-	-
-radar	U,C
+radar	U,C	C
 radarscope	C
 radial	形	形	形	-
 radial-ply tire	C
@@ -32635,7 +32635,7 @@ radically	副	副
 radicand	C
 radicle	C
 radii	C
-radio	U,C	C	U	形	他	自
+radio	U,C	C	U	C	形	他	自
 radio astronomy	U
 radio beacon	C
 radio beam	C
@@ -32937,7 +32937,7 @@ reader	C	C	C
 readership	U,C	名	名
 readily	副	副
 readiness	U	U	U
-reading	U	U	U	U	C	C	自	形
+reading	U	U	U	C	U	C	C	自	形
 reading desk	C
 readjust	他	自
 readjustment	名
@@ -32962,7 +32962,7 @@ realistic	形	形	形
 realistically	副	副	副
 reality	U	C
 realizable,realisable	形	形	形	形
-realization,realisation	U	U	U
+realization,realisation	U	C	U	U
 realize,realise	他	他	他
 realizer,realiser	C	C	C
 really	副	副	副	間
@@ -33139,7 +33139,7 @@ recreance	U	U
 recreancy	-
 recreant	形	C
 recreate	他	他	自
-recreation	名	名
+recreation	名	C	名
 recreation ground	C
 recreation room	C
 recreational	形
@@ -33267,13 +33267,13 @@ refection	U	C
 refectory	C
 refer	他	他	他	自	自	自
 referee	C	C	他	自
-reference	U	U	C
+reference	U	C	U	C	C
 reference book	C
 reference library	C	名
 reference mark	C
 referendum	C
 referent	C
-referral	U	C
+referral	U	C	C
 refill	他	C
 refine	他	他
 refined	形
@@ -33405,7 +33405,7 @@ reimburse	他
 reimbursement	名
 rein	名	名	他	他
 reincarnate	他
-reincarnation	名
+reincarnation	名	C
 reindeer	C
 reinforce	他	他
 reinforced concrete	U
@@ -33430,7 +33430,7 @@ rel.	-	-	-	-	-
 relapse	自	自	名	C
 relate	他	他	自	自
 related	形
-relation	U	U	C	名	U
+relation	U	U	C	名	U	C
 relational	形	形	形
 relationship	-	名
 relative	形	形	形	形	名	C
@@ -33463,7 +33463,7 @@ reliance	U	C
 reliant	形
 relic	C	C	C
 relict	C	C	形
-relief	U,C	U	C	U	U	C,U	U
+relief	U,C	U	C	U	U	C	C,U	U
 relief map	C
 relief road	C
 relief works	名
@@ -33690,7 +33690,7 @@ res.	-	-	-	-	-
 resale	名
 rescind	他
 rescript	C	C
-rescue	他	名
+rescue	他	名	C
 rescuer	C
 research	名	他	自
 researcher	C
@@ -33738,7 +33738,7 @@ resole	他
 resolute	形
 resolutely	副
 resoluteness	U
-resolution	U	C	U	U	U
+resolution	U	U	C	U	U	U
 resolvable	形	形
 resolve	他	他	他	他	自	自	U	C
 resolved	形
@@ -33936,7 +33936,7 @@ reviser	C	C
 revision	C	C	U
 revisionism	U
 revitalize,revitalise	他
-revival	U,C	U,C	C	U
+revival	U,C	U,C	C	U	C
 revivalism	U	U
 revivalist	C
 revive	他	他	他	自
@@ -33945,14 +33945,14 @@ revocation	名
 revoke	他
 revolt	自	自	他	C,U
 revolting	形
-revolution	U,C	C	U	U,C	U,C
+revolution	U,C	C	U	C	U,C	U,C
 revolutionary	形	形	形	C
 revolutionist	C
 revolutionize,revolutionise	他
 revolve	自	自	自	自	自	他	他
 revolver	C
 revolving	形
-revue	C,U
+revue	C,U	U
 revulsion	U	名
 reward	U,C	C	名	他	他
 rewarding	形
@@ -34319,7 +34319,7 @@ root crop	名
 rooted	形	形
 rootless	形	形
 rootstock	名
-rope	U	C	U	C	C	他	他	他	自	他
+rope	U	C	C	U	C	C	他	他	他	自	他
 rope ladder	C
 ropedancer	C
 ropewalk	C
@@ -34434,7 +34434,7 @@ royal prerogative	名
 royal road	C	C
 royalist	C	C	形
 royally	副	副
-royalty	C	U	C
+royalty	C	U	U	C
 rpm	名
 rps	名
 rpt.	-	-
@@ -34512,7 +34512,7 @@ rumple	他	自	名
 rumpus	名
 rumpus room	C
 rumrunner	C
-run	自	自	自	自	自	自	自	自	自	他	自	自	自	自	自	自	自	自	自	自	自	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	C	C	C	C	C	C	名	C	C	C	C	C
+run	自	自	自	自	自	自	自	自	自	他	自	自	自	自	自	自	自	自	自	自	自	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	C	U	C	C	C	C	C	名	C	C	C	C	C
 run-in	C	-
 run-of-the-mill	形
 run-on	C	形	C
@@ -34633,7 +34633,7 @@ Salvation Army	固
 Sam.	固
 Samaritan	C	-	形
 Samoa	固
-Samoan	形	C,U
+Samoan	形	C,U	U
 Samson	固	C
 Samuel	固	固
 San Diego	固
@@ -34721,7 +34721,7 @@ Septuagesima	名
 Septuagint	固
 Serb	-
 Serbia	固
-Serbian	形	名
+Serbian	形	名	U
 Serg.,Sergt.	-
 Sermon on the Mount	固
 Sexagesima	名
@@ -34884,7 +34884,7 @@ Surgeon General	C	C
 Surinam	固
 Surrey	固
 Sussex	固
-Swahili	U,C
+Swahili	U,C	C
 Swaziland	固
 Swed.	-	-
 Swede	C
@@ -34913,7 +34913,7 @@ saber saw	C
 saber,sabre	U	C	U	他
 saber-toothed tiger	C	C
 saberrattling,sabrerattling	U
-sable	C	U	名	形	形
+sable	C	U	U	名	形	形
 sabot	C
 sabotage	U,C	他
 saboteur	C
@@ -34936,7 +34936,7 @@ sacrament	C,U
 sacramental	形	名
 sacred	形	形	形	形
 sacred cow	C	C
-sacrifice	U,C	C,U	C,U	C	他	他	他	他	自	自
+sacrifice	U,C	C	C,U	C	C,U	C	他	他	他	他	自	自
 sacrificial	形	形
 sacrilege	U
 sacrilegious	形
@@ -34998,7 +34998,7 @@ sago	U	-
 sago palm	C
 saguaro	C
 said	他	形
-sail	C,U	C	C	C	自	自	自	自	自	他	他
+sail	C,U	C	C	C	U	自	自	自	自	自	他	他
 sailboat	C
 sailcloth	U
 sailfish	名
@@ -35047,7 +35047,7 @@ salicylic acid	U
 salient	形	形	C
 saliferous	形
 salify	他
-saline	形	U,C
+saline	形	U,C	C
 salinity	U
 salinometer	C
 saliva	U
@@ -35056,7 +35056,7 @@ salivate	自
 salivation	U
 sallow	形	他	C
 sally	C	C	C	C	自
-salmon	C	U
+salmon	C	U	U
 salmon trout	名
 salmonella	名
 salon	C	名	C	C
@@ -35079,7 +35079,7 @@ saltwater	名	形
 salty	形	形	形
 salubrious	形
 salutary	形	形
-salutation	名
+salutation	名	C
 salutatorian	C
 salutatory	C	形
 salute	他	他	自	自	名	名
@@ -35190,7 +35190,7 @@ sash cord	C
 sash window	C
 sashay	自	自
 sass	U	他
-sassafras	C,U
+sassafras	C,U	U
 sassy	-
 sat	自
 satanic	形	形
@@ -35239,7 +35239,7 @@ saute,sauté	他	形	名
 savage	形	形	形	C	C	C	他
 savagely	副
 savageness	U
-savagery	U	U
+savagery	U	U	C
 savanna,savannah	名
 savant	C
 save	他	他	他	他	他	自	自	名	前
@@ -35273,7 +35273,7 @@ saxophone	C
 saxophonist	C
 say	他	他	他	他	接	間	他	他	自	間	U,C	C,U	U
 say-so	U	C
-saying	U	C
+saying	U	C	C
 says	他
 sc.	-	-	-
 scab	C	C	自
@@ -35293,7 +35293,7 @@ scale	名	C	自	他	名	名	他	他	自	名	名	名	C	名	C	名	他	他	他
 scale insect	C
 scalene triangle	C
 scallion	C
-scallop	C	C	他	他
+scallop	C	U	C	他	他
 scallop shell	C
 scalp	名	C	C	他	他
 scalpel	C
@@ -35584,7 +35584,7 @@ sculptor	C
 sculptress	C
 sculptural	形
 sculpture	U	C	他	他	他	自
-scum	U	名	自
+scum	U	名	C	自
 scumbag	C
 scummy	形	形
 scupper	C
@@ -35742,7 +35742,7 @@ sectarian	形	形	C
 sectarianism	U
 sectary	-
 sectile	形
-section	C	C	U	C	他	他
+section	C	C	U	C	C	他	他
 section gang	C
 sectional	形	形	形
 sectionalism	U
@@ -35801,7 +35801,7 @@ seep	自
 seepage	U	名
 seer	C
 seersucker	U
-seesaw	C	U	自
+seesaw	C	U	U	自
 seethe	自	自
 segment	C	C	他	自
 segmentation	U
@@ -36114,7 +36114,7 @@ servant	C	C	C
 serve	他	自	他	他	他	他	他	他	他	他	自	自	自	自	自	名
 server	C	C	C
 servery	C
-service	U,C	C,U	C,U	C	C	C	U	U	U	C	C,U	C,U	他	他	-	形	形	形
+service	U,C	C,U	C,U	C	U	C	U	C	U	U	U	C	C,U	C,U	他	他	-	形	形	形
 service area	名	名
 service charge	名
 service flat	C
@@ -36139,7 +36139,7 @@ sesame	名
 sesquicentennial	形	C
 sesquipedalian	形	形
 sessile	形	形
-session	C	C	C	C	C
+session	C	U	C	C	C	C
 set	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	自	自	C	形
 set piece	C	C
 set theory	U
@@ -36327,7 +36327,7 @@ sheepdog,sheep dog	C
 sheepfold	C
 sheepherder	C
 sheepish	形	形
-sheepskin	U	U	C
+sheepskin	U	C	U	C
 sheer	形	形	形	副	副	自	自
 sheet	C	C	C	C	他	他	C
 sheet anchor	C	C
@@ -36508,7 +36508,7 @@ short-range	形
 short-tempered	形
 short-term	形
 short-winded	形
-shortage	U,C
+shortage	U,C	C
 shortbread	U	名
 shortcake	名	名
 shortchange	他	他
@@ -36648,7 +36648,7 @@ sicken	自	自	自	他	他
 sickening	形
 sickle	C
 sickly	形	形	形	形
-sickness	U	U
+sickness	U	C	U
 sickness benefit	C,U
 sickout	C
 sickroom	C
@@ -36755,7 +36755,7 @@ silkworm	C	C
 silky	形
 sill	C
 sillabub,syllabub	U,C	-
-silliness	U,C
+silliness	U,C	C
 silly	形	形	C
 silo	C	C
 silt	U	他	自
@@ -36781,7 +36781,7 @@ similar	形	形
 similarity	U	C
 similarly	副	副
 simile	C
-similitude	U	C
+similitude	U	C	C
 simmer	自	自	他	名
 simon-pure	形
 simonize,simonise	他
@@ -37032,7 +37032,7 @@ skyrocket	C	自	他
 skyscraper	C
 skyward	副	形
 skywards	-
-skywriting	名
+skywriting	名	U
 slab	C
 slack	形	形	形	形	形	U	C	他	自	副	U
 slacken	他	他	他	自	自	自
@@ -37367,7 +37367,7 @@ snips	C
 snitch	他	自	C
 snivel	自	自	自
 snob	C
-snobbery	U,C
+snobbery	U,C	C
 snobbish	形
 snog	自	名
 snood	C
@@ -37655,7 +37655,7 @@ soothsayer	C
 sooty	形	形
 sop	C	C	他	他	他
 soph	-
-sophism	U,C
+sophism	U,C	U
 sophist	C	C
 sophistic	形
 sophisticate	他	他	C	C
@@ -37939,7 +37939,7 @@ spheroid	C
 sphincter	C
 sphinx	C	固	C
 sphygmomanometer	C
-spice	C	U	名	他	他
+spice	C	U	U	名	他	他
 spicily	副	副
 spiciness	U	U
 spick-and-span	形
@@ -37952,7 +37952,7 @@ spiffy	形
 spigot	C	C
 spike	C	C	C	他	他	他	C	C
 spike heel	C
-spikenard	C	C
+spikenard	C	U	C
 spiky	形	形	形
 spill	他	他	他	他	自	U,C	名	C	C
 spillover	U,C
@@ -38193,7 +38193,7 @@ square-shaped	形
 squarely	副	副	副	副
 squareness	U	U
 squarish	形
-squash	他	他	他	自	自	名	U	U	-	C
+squash	他	他	他	自	自	名	U	C	U	-	C
 squash rackets	名
 squash tennis	名
 squashy	形
@@ -38441,7 +38441,7 @@ steadiness	U
 steady	形	形	形	形	形	他	自	C
 steady state theory	名
 steak	C,U
-steal	他	他	他	自	自	U	C	C
+steal	他	他	他	自	自	U	C	C	C
 stealer	C
 stealing	U	C
 stealth	U
@@ -38547,7 +38547,7 @@ stg.	-
 stibium	U	U
 stick	他	他	他	他	他	他	他	自	自	自	C	C	名	C	C	C	U,C	名	名
 stick insect	C
-stick shift	C,U
+stick shift	C,U	U
 stick-in-the-mud	C
 stick-to-itive	形
 sticker	C	C	C
@@ -38566,7 +38566,7 @@ stiff	形	形	形	形	形	形	形	形	形	形	C	C	C	副
 stiff-arm	他	名
 stiff-necked	形	形
 stiffen	他	他	自	自	自
-stiffener	名
+stiffener	名	U
 stiffening	名
 stiffly	副
 stiffness	U
@@ -38578,9 +38578,9 @@ stile	C	C
 stiletto	C	C
 stiletto heel	C
 still	形	形	他	他	自	U	C	副	副	副	接	C
-still life	名
+still life	名	C
 still-life	形
-stillbirth	名
+stillbirth	名	C
 stillborn	形
 stillness	U
 stillroom	C	C
@@ -38617,7 +38617,7 @@ stitch	C	C	C	U	C	他	自
 stitchery	U
 stk.	-
 stoat	C
-stock	C,U	C,U	U	U	U,C	U	U,C	U	C	C	C	C	C	C	C	C	他	他	他	自	形	形	形
+stock	C,U	C,U	U	U	U,C	U	U,C	C	U	C	C	C	C	C	C	C	C	他	他	他	自	形	形	形
 stock company	C	C
 stock cube	C
 stock exchange	C,U
@@ -39004,7 +39004,7 @@ subculture	名
 subcutaneous	形
 subdebutante	C
 subdivide	他	自
-subdivision	U,C
+subdivision	U,C	C
 subdue	他	他	他
 subdued	形	形
 subedit	他
@@ -39103,7 +39103,7 @@ subterfuge	C	U
 subterranean	形	形
 subtitle	C	C
 subtle	形	形	形	形	形
-subtlety	U	U	U	U
+subtlety	U	C	U	U	U
 subtly	副	副	副	副
 subtopia	名
 subtotal	C
@@ -39171,7 +39171,7 @@ suffocate	他	他	他	他	自	自
 suffocating	形
 suffocation	U
 suffragan	C
-suffrage	U
+suffrage	U	C
 suffragette	C
 suffuse	他
 suffusion	U,C
@@ -39355,7 +39355,7 @@ supersession	U
 supersonic	形
 supersonics	U
 superstar	C
-superstition	U,C
+superstition	U,C	C
 superstitious	形
 superstructure	名
 supervene	自	他
@@ -39382,7 +39382,7 @@ supplication	名
 supplier	C
 supply	他	他	他	U	C	名	U	名	副
 supply teacher	C
-support	他	他	他	他	他	他	U	U	C	U
+support	他	他	他	他	他	他	U	U	C	U	U
 supportable	形
 supporter	C	C	C
 supporting part	C
@@ -39418,7 +39418,7 @@ surefire	形
 surefooted	形
 surely	副	副	副	間
 sureness	U
-surety	U	U
+surety	U	U	C
 surf	名	U	自	形
 surface	C,U	名	形	形	形	自	他
 surface mail	U
@@ -39545,7 +39545,7 @@ swaybacked	形
 swear	自	自	自	他	他	他
 swearer	C	C
 swearword	C
-sweat	U	U	U	U	U	自	自	自	他	他	他	他	他
+sweat	U	U	U	C	U	U	自	自	自	他	他	他	他	他
 sweat gland	C
 sweatband	C
 sweated	形
@@ -39572,7 +39572,7 @@ sweetbread	U,C
 sweetbriar,sweetbrier	C
 sweeten	他	他	自
 sweetener	名
-sweetening	U,C
+sweetening	U,C	U,C
 sweetheart	C	U
 sweetheart contract	C
 sweetie	C	C	名
@@ -40007,7 +40007,7 @@ tam	-
 tam-o'-shanter	C
 tamable,tameable	形
 tamale	C
-tamarack	U,C
+tamarack	U,C	U
 tamarind	C	U
 tamarisk	C
 tambour	C	C	C
@@ -40069,7 +40069,7 @@ tapir	C
 taproom	-
 taproot	C
 tar	U	他	C
-tarantella	C,U
+tarantella	C,U	C,U
 tarantula	C
 tarboosh	C
 tardily	副
@@ -40178,7 +40178,7 @@ teaching machine	C
 teacup	C	U,C
 teagarden	C	C
 teahouse	C
-teak	名
+teak	名	U
 teakettle	C
 teal	名
 tealeaf	名	C
@@ -40213,7 +40213,7 @@ technically	副
 technician	C	C
 technicolor	名
 technique	U	C
-technocracy	U	C
+technocracy	U	C	C
 technocrat	C	C
 technological	形
 technologist	C
@@ -40458,7 +40458,7 @@ thank-you	形	名
 thankful	形
 thankless	形	形
 thanks	間	名
-thanksgiving	U	-
+thanksgiving	U	C	-
 that	代	代	代,形	代	代	形	接	副	形	形	形	接	接	接	接	接	接	接	接	接	接	接	接	副
 that's	縮
 thatch	U	C	C	他
@@ -41093,7 +41093,7 @@ top-heavy	形
 top-level	形
 top-ranking	形
 top-secret	形
-topaz	U,C
+topaz	U,C	C
 topcoat	C	C,U
 topdress	他
 topdressing	U
@@ -41210,7 +41210,7 @@ tourniquet	C
 tousle	他
 tout	自	自	他	他	C	C
 tout ensemble	U
-tow	他	C	C	U
+tow	他	C	U	C	U
 tow truck	C
 tow-away	U,C
 toward	前	前	前	前	前	副	副
@@ -41496,7 +41496,7 @@ treasury bill	C
 treat	他	他	他	他	他	他	自	自	自	C	C	名
 treater	C	C
 treatise	C
-treatment	U	U
+treatment	U	U	C
 treaty	C	C	U
 treaty port	C
 treble	形	形	名	C,U	他	自
@@ -41654,7 +41654,7 @@ trivalent	形
 trivet	C	C
 trivia	U
 trivial	形	形
-triviality	U
+triviality	U	C
 trivialize,trivialise	他
 trivium	名
 trochaic	形
@@ -41755,7 +41755,7 @@ trunk call	-
 trunk line	C	C
 trunk road	C
 truss	C	C	名	他	他	他
-trust	U	C	U	U	U	C	C	他	他	他	他	他	自	自	自
+trust	U	C	U	U	U	C	U	C	他	他	他	他	他	自	自	自
 trust fund	名
 trust territory	C
 trustee	C	C
@@ -41855,7 +41855,7 @@ turbine	C
 turbofan	C
 turbojet	C	C
 turboprop	C	C
-turbot	名
+turbot	名	U
 turbulence	名	名
 turbulent	形	形
 turd	C	C
@@ -41986,7 +41986,7 @@ tympani	-
 tympanic membrane	C
 tympanum	-	-
 typ.	-	-
-type	C	C	U	U	C	C	他	他	他	自
+type	C	C	U	C	U	C	C	他	他	他	自
 type founder	C
 typecast	他
 typeface	C
@@ -42372,9 +42372,9 @@ understaffed	形
 understand	他	他	他	他	他	自	自	自
 understandable	形
 understandably	副
-understanding	U	U	U	U	U	形
+understanding	U	U	U	U	C	U	形
 understate	他
-understatement	名
+understatement	名	C
 understood	他	形	形
 understudy	C	他	他
 undersurface	名	形
@@ -42535,7 +42535,7 @@ unidirectional	形
 unification	U
 uniform	形	形	C	他	他
 uniformed	形
-uniformity	U	U
+uniformity	U	C	U	C
 uniformly	副
 unify	他	他
 unihemispheric	形
@@ -42573,7 +42573,7 @@ unit trust	C
 unite	他	他	他	自
 united	形	形	形
 unitize,unitise	他
-unity	U	C,U	U
+unity	U	C	C,U	U
 univ.	-	-
 univalent	形
 univalve	C	形
@@ -42811,7 +42811,7 @@ untrained	形
 untried	形	形
 untrodden	形
 untrue	形	形
-untruth	U,C
+untruth	U,C	C
 untruthful	形	形
 untutored	形
 untwist	自	他
@@ -43051,7 +43051,7 @@ Victorian	形	形	C
 Vienna	固
 Vientiane	固
 Vietnam,Viet-Nam	固
-Vietnamese	形	名
+Vietnamese	形	名	U
 Vigilance committee	C
 Viking	C
 Vinci	固
@@ -43113,7 +43113,7 @@ vainly	副	副
 val.	-	-	-
 valance	C	C
 vale	C
-valediction	U,C
+valediction	U,C	U
 valedictorian	C
 valedictory	C	形
 valence	U,C
@@ -43318,7 +43318,7 @@ verifiable	形
 verification	U,C
 verify	他	他	他
 verily	副
-verisimilitude	U,C
+verisimilitude	U,C	C
 veritable	形
 veritably	副
 verity	U	C
@@ -43474,7 +43474,7 @@ vigorous	形
 vigorously	副
 vile	形	形	形
 vile.	-
-vilification	名
+vilification	名	U
 vilify	他
 villa	C	C
 village	C	名
@@ -43940,7 +43940,7 @@ want ad	-
 wanting	形	前
 wanton	形	形	形	C
 wapiti	C
-war	U	U	自
+war	U	C	U	C	自
 war baby	C
 war bonnet	C
 war bride	C
@@ -43953,7 +43953,7 @@ war of nerves	U,C
 war paint	U
 warble	自	自	他	C,U	名
 warbler	C	C
-ward	C	C	U	C	U	他
+ward	C	C	U	C	C	U	他
 ward heeler	C
 warden	C	C	C
 warder	C	C
@@ -44053,7 +44053,7 @@ wastepaper basket	-
 waster	C
 wasting	他
 wastrel	C
-watch	他	他	他	他	自	自	自	C	U	C	C
+watch	他	他	他	他	自	自	自	C	U	C	U	C
 watch chain	C
 watch night	C
 watchband	C
@@ -44549,7 +44549,7 @@ whitening	-
 whitethroat	名
 whitewall	C
 whitewash	U	C,U	C,U	他	他	他
-whitey	C
+whitey	C	C
 whither	副	副	副
 whithersoever	副
 whiting	C	名
@@ -44783,7 +44783,7 @@ wire service	C
 wire wool	U
 wirehair	C
 wirehaired	形
-wireless	U	U	形	形
+wireless	U	U	C	形	形
 wiretap	他	自	名	C
 wiretapping	U
 wireworm	C

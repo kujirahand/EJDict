@@ -1,14 +1,25 @@
-# 訳語の誤りの修正
+# 訳語の修正と品詞のタグ
 
-`src/` の訳語に見付かった誤り 376 語の修正。
+`src/` の訳語について、次の作業の記録とスクリプト。
+
+- 訳語に見付かった誤り 376 語の修正 (`fixes.txt`。#79)
+- 訳語の区分ごとの品詞と、`tags.tsv` の記法のタグの付与 (`fixes-pos.txt`・`pos.tsv`・`tag.tsv`・`tag-combined.tsv`。詳細は [POS.md](POS.md))
 
 | ファイル | 内容 |
 | :-- | :-- |
 | `fixes.txt` | 修正の記録 (修正前と修正後の行、必要なものには理由) |
-| `scripts/apply.py` | `fixes.txt` を `src/` に適用する (ほかのファイルに依存しない) |
+| `fixes-pos.txt` | 品詞付けのための区分の修正の記録 (形式は `fixes.txt` と同じ) |
+| `tag.tsv` | LLM の調査や人の判断で区分に付けると決めた品詞以外のタグ (形式は `pos.tsv` と同じ) |
+| `tag-combined.tsv` | 組み合わせのラベル (《米話》など) と分けた形 (置き換えの記録) |
+| `pos.tsv` | 訳語の区分ごとの品詞 |
+| `scripts/apply.py` | `fixes.txt` (`fixes-pos.txt`) を `src/` に適用する。`--split` で区分の途中の《U》《C》で区分を分け、`--pos` で `pos.tsv` の品詞のタグを入れ、`--tags` で品詞以外のタグを機械的な規則と `tag.tsv` で入れて整える |
 | `scripts/check.py` | `fixes.txt` を作る。誤りの検出 (機械的な検査と LLM)、LLM の修正案、2 つのモデルの突き合わせ、採否の記録 |
+| `scripts/pos.py` | 訳語の区分ごとに品詞を付ける。品詞と同時に区分の誤りと修正案を LLM に出させ、2 つのモデルを突き合わせ、採否を記録し、`fixes-pos.txt` と `pos.tsv` を書き出す |
+| `scripts/scan.py` | 区分の一部を 2 つのローカル LLM に調べさせ、突き合わせる (品詞の付け直し、名詞の《U》《C》・固有名詞、品詞以外のタグの付け漏れ) |
+| `scripts/common.py` | スクリプトに共通の定義 (`src/` の読み込み、区分への分割、誤りの種類、`pos.tsv` の読み込み、区分のタグの読み取りなど) |
 | `scripts/llm.py` | ローカル LLM を呼び出すモジュール |
-| `PROMPT.md` | `check.py` が LLM に送るプロンプト (サブコマンドごとの節) |
+| `PROMPT.md` | `check.py`・`pos.py`・`scan.py` が LLM に送るプロンプト (サブコマンドごとの節) |
+| `POS.md` | 品詞とタグの説明 (データの形式、作り方、`src/` にタグを入れる規則、確認が必要な点) |
 
 スクリプトはすべて Python の標準ライブラリだけで動く。作業中のデータ (誤りの一覧 `issues.tsv`、採否の記録 `decisions.tsv`、モデルの出力 `work/`) はリポジトリには含めない。
 
@@ -19,7 +30,7 @@
 - Qwen3.8-Flash-Next (Strata、ISTA-DASLab GSQ-RCO GGUF の IQ3_S)
 - Gemma 4 31B (Ollama、`gemma4:31b-it-qat`)
 
-1. **誤りの検出：** `check.py` の検出と、品詞付けの際に 2 つの LLM が示した問題を、Claude Opus 5.5 がすべて確認し、誤りと判定したものを一覧にした。品詞付けのスクリプトはここには含めない。
+1. **誤りの検出：** `check.py` の検出と、品詞付けの際に 2 つの LLM が示した問題を、Claude Opus 5.5 がすべて確認し、誤りと判定したものを一覧にした。品詞付けの作業は [POS.md](POS.md) にまとめた。
 2. **修正案：** 誤りの箇所と種類を示して、2 つの LLM にそれぞれ修正後の行を出させた。
 3. **採否：** 2 つの案を突き合わせた一覧で Claude Opus 5.5 が案を比べ、適切な方を採った。どちらも採らなかったものは、採らなかった理由を添えて出させ直した (最大 5 周)。
 4. **確認：** 書き出した `fixes.txt` を人が確認し、必要なものは直した。
@@ -48,6 +59,7 @@ Claude Opus 5.5 が書いたのは、誤りの判定、案の採否、`fixes.txt
 
 - `## <誤りの種類>` の行は種類の見出し。それ以外の `#` で始まる行は注記。
 - 1 つの修正は、`- ` に続く修正前の行と `+ ` に続く修正後の行の 2 行で、修正ごとに空行で区切る。行は `src/` と同じ「見出し語<TAB>訳語」。
+- 無関係な語が 1 つの見出しになっているものは、`+` の行を複数にして見出しを分ける (`fixes-pos.txt` の prise,prize など)。分けた行は見出し語の順の位置に入る。
 - 1 つの見出し語に複数の種類の誤りがあるものは、主な種類の節に置く。
 - 区分の削除や訳語の書き換えなど、修正前後の行と種類だけでは意図が分からない修正には、`-` の行の前に理由を 1 行置く。節の中は理由のある修正を先に置き、すべての修正に理由がある節はファイルの先頭に置く。
 
@@ -93,4 +105,15 @@ Claude Opus 5.5 が書いたのは、誤りの判定、案の採否、`fixes.txt
 ```
 python3 tools/text-fixes/scripts/apply.py           # 確認だけ
 python3 tools/text-fixes/scripts/apply.py --write   # src/ を書き換える
+```
+
+## 品詞とタグ
+
+`src/` の訳語の区分 (` / ` で区切られた部分) ごとに品詞を調べ (`pos.tsv`)、`tags.tsv` の記法の品詞のタグと品詞以外のタグを区分の先頭に入れる。データの形式、作り方、タグを入れる規則は [POS.md](POS.md) にまとめた。`src/` には次の順に当てる (どれも何度当てても同じ。`--write` を付けなければ確かめるだけ)。
+
+```
+python3 tools/text-fixes/scripts/apply.py --fixes tools/text-fixes/fixes-pos.txt --write   # 区切りの修正
+python3 tools/text-fixes/scripts/apply.py --split --write  # 区分を分ける
+python3 tools/text-fixes/scripts/apply.py --pos --write    # 品詞のタグ
+python3 tools/text-fixes/scripts/apply.py --tags --write   # 品詞以外のタグ
 ```

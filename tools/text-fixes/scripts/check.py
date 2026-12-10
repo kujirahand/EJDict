@@ -46,49 +46,17 @@ import sys
 import time
 
 from apply import FIXES, SECTIONS, head, parse_fixes, src_file, write_fixes
+from common import (CLOSES, DEFAULT_NAMES, HERE, KINDS, LETTERS, PAIRS, SEP, WORK, CallError,
+                    is_balanced, load_prompt, parse_letters, read_src, read_words, split_naive,
+                    split_senses)
 from llm import PROVIDERS, chat, content_of
 
-# このスクリプトは tools/text-fixes/scripts/ にあり、データは tools/text-fixes/ に置く
-HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ROOT = os.path.dirname(os.path.dirname(HERE))
 ISSUES = os.path.join(HERE, "issues.tsv")
 DECISIONS = os.path.join(HERE, "decisions.tsv")
-WORK = os.path.join(HERE, "work")
-PROMPTS = os.path.join(HERE, "PROMPT.md")
-SRC = os.path.join(ROOT, "src")
-LETTERS = "abcdefghijklmnopqrstuvwxyz"
-
-PAIRS = {
-    "(": ")", "[": "]", "{": "}", "（": "）", "【": "】", "『": "』", "《": "》",
-    "「": "」", "〔": "〕", "〖": "〗", "〈": "〉", "｛": "｝",
-}
-
-CLOSES = {c: o for o, c in PAIRS.items()}
-
-SEP = " / "
-
-
-# 誤りの種類と説明 (説明は修正案を出させるプロンプトに使う)。順序は、複数の種類がある見出し語の主な種類を決める優先順
-KINDS = {
-    "区切りの過剰": "用法の注記や訳語の一部だけが、「 / 」で切り離されて 1 つの区分になっている",
-    "括弧の巻き込み": "閉じていない括弧が、後の区分を巻き込んでいる",
-    "訳語と見出し語の不一致": "訳語の品詞や内容が見出し語と合わない",
-    "区切りの不足": "別の語義が「・」や空白などでつながり、「 / 」で区切られていない",
-    "括弧": "括弧の対応が崩れている",
-    "重複": "同じ訳語の区分が重複している",
-    "誤字": "誤字・脱字がある",
-    "文法": "助詞の誤りなど、文法の誤りがある",
-    "書式": "先頭・末尾の「・」、末尾のピリオド、『』の中の読点、「…を」の「…」の抜けなど、書き方の誤りがある",
-    "取り違え": "別の語の訳語が入っている",
-    "注釈の混入": "辞書の訳語でない説明文や感想が入っている",
-    "見出し語の綴りの誤り": "見出し語の綴りが誤っている",
-    "欠落": "訳語が抜けている、または途中で切れている (注記や構文の表示だけが残り、対応する訳語がない区分を含む)",
-}
 
 assert sorted(SECTIONS) == sorted(KINDS)
 
 MODELS = ("qwen", "gemma")
-DEFAULT_NAMES = {"strata": "qwen", "ollama": "gemma"}
 
 # detect で探させる誤りの種類。括弧の対応は check.py で機械的に検出できるので LLM には判定させない
 DETECT_KINDS = {k: v for k, v in KINDS.items() if k not in ("括弧", "括弧の巻き込み")}
@@ -129,72 +97,6 @@ RE_POLITE = re.compile(r"(?:です|でしょう|ません|ください|[しり�
 # 『』で強調した日本語の末尾に読点が入った形 (《+『名,』+…》の構文表示は正当)
 RE_COMMA_IN_EMPH = re.compile(r"『(?!名,』)[^』]*" + JA + r"[^』]*,』")
 
-
-
-def is_balanced(text):
-    """括弧が正しく対応していれば True。"""
-    stack = []
-    for ch in text:
-        if ch in PAIRS:
-            stack.append(ch)
-        elif ch in CLOSES:
-            if not stack or stack[-1] != CLOSES[ch]:
-                return False
-            stack.pop()
-    return not stack
-
-
-def split_naive(meaning):
-    return meaning.split(SEP)
-
-
-def split_senses(meaning):
-    """訳語を意味区分のリストに分割する。"""
-    if not is_balanced(meaning):
-        return split_naive(meaning)
-    senses, depth, start, i = [], 0, 0, 0
-    while i < len(meaning):
-        ch = meaning[i]
-        if ch in PAIRS:
-            depth += 1
-        elif ch in CLOSES:
-            depth -= 1
-        elif depth == 0 and meaning.startswith(SEP, i):
-            senses.append(meaning[start:i])
-            i += len(SEP)
-            start = i
-            continue
-        i += 1
-    senses.append(meaning[start:])
-    return senses
-
-
-def read_src(letter):
-    """src/<letter>.txt の (行番号, 見出し語, 訳語) を順に返す。"""
-    path = os.path.join(SRC, f"{letter}.txt")
-    with open(path, encoding="utf-8") as f:
-        for lineno, line in enumerate(f, 1):
-            line = line.rstrip("\n")
-            if not line:
-                continue
-            word, _, meaning = line.partition("\t")
-            yield lineno, word, meaning
-
-
-def parse_letters(spec):
-    """"a-c,x" のような指定を文字のリストにする。省略時は a〜z。"""
-    if not spec:
-        return list(LETTERS)
-    result = []
-    for part in spec.split(","):
-        m = re.fullmatch(r"([a-z])-([a-z])", part)
-        if m:
-            result += [c for c in LETTERS if m[1] <= c <= m[2]]
-        elif part in LETTERS:
-            result.append(part)
-        else:
-            raise ValueError(f"文字の指定が不正: {part}")
-    return result
 
 
 def read_tsv(path):
@@ -336,22 +238,6 @@ def scan_main(args):
         print(f"{n:6d}  {kind}", file=sys.stderr)
 
 
-def load_prompt(name):
-    """PROMPT.md の「## <name>」の節の文を返す。"""
-    sections, current = {}, None
-    with open(PROMPTS, encoding="utf-8") as f:
-        for line in f:
-            if line.startswith("## "):
-                current = line[3:].strip()
-                sections[current] = []
-            elif current is not None:
-                sections[current].append(line)
-    if name not in sections:
-        sys.exit(f"PROMPT.md に「## {name}」の節がない")
-    # 本文との間を 1 行空ける
-    return "".join(sections[name]).strip() + "\n\n"
-
-
 def call(prompt, body, meaning, args):
     """プロンプトと本文を送り、(返答, エラー) を返す。通信の失敗は CallError。"""
     max_tokens = MAX_TOKENS_BASE + MAX_TOKENS_PER_CHAR * len(meaning)
@@ -398,10 +284,6 @@ def parse_response(text, word, issues):
     if head.strip() != word and not any(k == "見出し語の綴りの誤り" for _, k in issues):
         return None, f"見出し語が変わった: {head}"
     return f"{head.strip()}\t{meaning.strip()}", None
-
-
-class CallError(Exception):
-    pass
 
 
 def propose(task, prompt, args):
@@ -714,13 +596,6 @@ def compare_detect(args):
             f.write("\n")
     print(f"指摘のある見出し {len(rows)}", file=sys.stderr)
     print(f"出力: {path}", file=sys.stderr)
-
-
-def read_words(path):
-    if not path:
-        return None
-    with open(path, encoding="utf-8") as f:
-        return {line.rstrip("\n") for line in f if line.strip()}
 
 
 def propose_main(args):

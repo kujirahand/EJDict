@@ -12,6 +12,9 @@ tag	category	meaning	example	old
 《助》	品詞	助動詞	can, must	[助]
 《接頭》	品詞	接頭辞	un-	
 《接尾》	品詞	接尾辞	-ness	
+《固》	品詞	固有名詞(名詞の細分)	London	
+《冠》	品詞	冠詞	a, the	
+《縮》	品詞	短縮形(品詞をまたぐもの)	I'm, let's	
 《C》	可算性	可算名詞(数えられる名詞)	apple, book	〈C〉
 《U》	可算性	不可算名詞(数えられない名詞)	water, information	〈U〉
 《米》	地域	アメリカ英語	apartment	《米国》 (米国) (米)

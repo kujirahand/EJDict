@@ -396,7 +396,7 @@ abnormal	形
 abnormality	U	U
 abo	C
 aboard	副	前
-abode	C	U	自
+abode	C	U	動
 abolish	他
 abolition	名	名
 abolitionary	形
@@ -2424,7 +2424,7 @@ at.wt.	-
 atavism	U,C
 atavistic	形
 atchoo	間
-ate	他
+ate	動
 atelier	C
 atheism	U
 atheist	C
@@ -2664,7 +2664,7 @@ avenge	他
 avenger	C
 avenue	C	C	名
 aver	他
-average	U,C	名	形	他	自	自
+average	U,C	名	形	他	他	自
 averse	形
 aversion	U	C
 aversive	形
@@ -2718,7 +2718,7 @@ awkwardly	副
 awkwardness	U
 awl	C
 awning	C
-awoke	他
+awoke	動
 awry	副	副	形	形
 ax,axe	C
 axes	C	C
@@ -3082,7 +3082,7 @@ bad	形	形	形	形	形	形	形	形	形	U	副
 bad blood	U
 bad-tempered	形
 baddie,baddy	C
-bade	他
+bade	動
 badge	C	名
 badger	C	他
 badinage	U	他
@@ -3557,7 +3557,7 @@ beast of prey	C
 beastly	形	形	副
 beat	他	他	他	他	他	他	他	自	自	自	自	名	C,U	C	C,U	-	形	形
 beat-up	形
-beaten	-	形	形	形	形
+beaten	動	形	形	形	形
 beater	C	C	C
 beatific	形
 beatifically	副
@@ -3588,7 +3588,7 @@ beaver	C	U	C	C
 beaverboard	名
 bebop	U
 becalm	他
-became	自
+became	動
 because	接	接	接
 beck	名	C
 beckon	他	他	自
@@ -3671,12 +3671,12 @@ befoul	他
 befriend	他
 befuddle	他
 beg	他	他	自	自
-began	他
+began	動
 beget	他	他
 beggar	C	C	C	他
 beggarly	形	形
 beggary	U	U
-begging	-	形	名
+begging	動	形	名
 begin	自	自	他	他
 beginner	C	C
 beginning	名	名	名
@@ -3689,7 +3689,7 @@ begrimed	形
 begrudge	-
 beguile	他	他
 beguine	名
-begun	自
+begun	動
 behalf	U
 behave	自	自	自	他
 behavior,behaviour	U	名
@@ -3938,7 +3938,7 @@ bicycle	C	自
 bicyclist	C
 bid	他	他	他	他	自	自	C	C	C	名
 biddable	形
-bidden	他
+bidden	動
 bidder	C	C
 bidding	U	C	C
 biddy	C	C
@@ -4129,7 +4129,7 @@ bitchy	形
 bite	他	他	他	他	自	自	自	U,C	C	C	U	U
 biter	C
 biting	形	形
-bitten	他
+bitten	動
 bitter	形	形	形	形	形	副	C	U	名
 bitterly	副	副
 bittern	C
@@ -4269,13 +4269,13 @@ blench	自
 blend	他	自	自	名	C
 blended whiskey	U
 blender	C	C
-blent	-
+blent	動
 blepharitis	U
 bless	他	他	他	他	間	他
 blessed	形	形	形	形
 blessing	C	C	U,C	C
-blest	-
-blew	自
+blest	他
+blew	動
 blight	U	C	U	他	他
 blighter	C	C
 blimey	間
@@ -4389,7 +4389,7 @@ blowgun	C
 blowhard	C
 blowhole	C	C	C	C
 blowlamp	C
-blown	自
+blown	動
 blowout	C	名	名
 blowpipe	C	-
 blowsy,blowzy	-	形	形	形
@@ -4696,7 +4696,7 @@ borer	C	C
 boric acid	U
 boring	形	U,C
 born	形	形
-borne	他
+borne	動
 boron	U
 borough	C	C
 borrow	他	他	自
@@ -4746,7 +4746,7 @@ boudoir	C
 bouffant	形
 bougainvillea	名
 bough	C
-bought	他
+bought	動
 bouillabaisse	名
 bouillon	U
 boulder	C
@@ -4756,7 +4756,7 @@ bounce	自	自	他	C	U	U
 bouncer	C	C	C
 bouncing	形
 bouncy	形	形
-bound	自	自	名	名	名	名	他	他	自	形	形	他	形	形	形	形	形	形
+bound	自	自	名	名	名	名	他	他	自	形	形	動	形	形	形	形	形	形
 boundary	C	名
 bounden	形
 bounder	C
@@ -4952,7 +4952,7 @@ breathless	形	形	形
 breathtaking	形
 breathy	形
 breccia	名
-bred	自
+bred	動
 breech	C	C
 breech delivery	名
 breechcloth	C
@@ -5079,8 +5079,8 @@ broguish	形
 broider	-
 broil	他	他	自	自	名
 broiler	C	名
-broke	他	形
-broken	他	形	形	形	形	形	形	形	形	形	形
+broke	動	形
+broken	動	形	形	形	形	形	形	形	形	形	形
 broken-down	形	形
 brokenhearted	形
 broker	C
@@ -5352,7 +5352,7 @@ burning	形	形	形
 burnish	他
 burnoose,burnous	C
 burnout	名	名
-burnt	自	形
+burnt	動	形
 burnt offering	名	C
 burnt sienna	名	U
 burnt-out,burned-out	形	形
@@ -6519,7 +6519,7 @@ cattycornered	-
 catwalk	C
 caucus	C	自
 caudal	形
-caught	他
+caught	動
 cauliflower	名
 cauliflower ear	C
 caulk	他
@@ -7162,8 +7162,8 @@ chorister	C	C
 chortle	自	C,U
 chorus	C	C	C	C	U	他	他
 chorus girl	C
-chose	他
-chosen	他	形
+chose	動
+chosen	動	形
 chow	C
 chowder	名
 chowmein	U
@@ -7483,7 +7483,7 @@ cleavage	U,C	名	U	名
 cleave	他	他	自	自	自	自
 cleaver	C
 clef	C
-cleft	他	C
+cleft	動	C
 cleft palate	名
 clematis	C
 clemency	U	C	U
@@ -7643,9 +7643,9 @@ cloudless	形
 cloudlet	C
 cloudy	形	形	形
 clout	C	U	他
-clove	名	U,C	C	他
+clove	名	U,C	C	動
 clove hitch	C
-cloven	他
+cloven	動
 cloven hoof	C
 clover	U,C
 cloverleaf	C	C
@@ -8446,7 +8446,7 @@ confer	自	他	他
 conference	C	U,C	C
 conferment	U,C
 confess	他	他	他	自	自
-confessed	形	形	形	他
+confessed	形	形	形	動
 confessedly	副
 confession	U,C	C	U,C
 confessional	C	形
@@ -9527,7 +9527,7 @@ cribbage	U
 crick	C	他
 cricket	C	U	名
 cricketer	C
-cried	自
+cried	動
 crier	C	C	C	C
 cries	自
 crikey	間
@@ -11959,7 +11959,7 @@ don	固	C	C	C	他
 don't	助	C
 donate	他	自
 donation	名	C
-done	他	形	形
+done	動	形	形
 donjon	C
 donkey	C	C
 donkey engine	C
@@ -12075,7 +12075,7 @@ doughty	形
 doughy	形	形
 dour	形	形
 douse	他	他
-dove	C	C	自
+dove	C	C	動
 dovecot,dovecote	C
 dovetail	名	自	自	他
 dowager	C	C
@@ -12186,7 +12186,7 @@ drawing card	C
 drawing pin	C
 drawing room	C	C
 drawl	自	他	名
-drawn	-	形	形	形	形
+drawn	動	形	形	形	形
 drawn butter	U
 drawstring	C
 dray	C	他
@@ -12204,7 +12204,7 @@ dreamily	副
 dreamland	U,C	U
 dreamless	形
 dreamlike	形
-dreamt	自
+dreamt	動
 dreamy	形	形	形	形
 drear	-
 drearily	副
@@ -12224,12 +12224,12 @@ dressing-down	C
 dressmaker	C
 dressmaking	U
 dressy	形	形
-drew	他
+drew	動
 dribble	他	自	他	他	名	名
 dribblet	-
 driblet	名	C
 dribs	U
-dried	他	形
+dried	動	形
 dried fruit	U,C
 dried milk	-
 dried-up	形
@@ -12246,7 +12246,7 @@ drill press	C
 drilling	名	名
 drillmaster	C
 drily	-
-drink	他	他	他	他	自	自	自	自	U,C	U	C
+drink	他	他	他	他	他	自	自	自	U,C	U	C
 drinkable	形
 drinker	C
 drinking	U	U
@@ -12259,7 +12259,7 @@ drive	他	他	他	他	他	他	他	他	他	他	自	自	自	C	U	C	U,C	C	U	U	C	U,C	
 drive shaft	C
 drive-in	形	C
 drivel	自	自	名	U,C
-driven	他
+driven	動
 driver	C	C	C	C
 driver's license	C
 driveway	C
@@ -12291,7 +12291,7 @@ dropsy	-
 dross	U	U
 drought	名
 drouth	-
-drove	他	C	C
+drove	動	C	C
 drover	C
 drown	他	他	他	他	自
 drowse	自	自	U
@@ -12316,7 +12316,7 @@ drumhead court-martial	C
 drumlin	C
 drummer	C	C
 drumstick	C	C
-drunk	他	形	形	C
+drunk	動	形	形	C
 drunkard	C
 drunken	形	形
 drunkometer	C
@@ -12382,7 +12382,7 @@ duffel bag	C
 duffel coat	C
 duffel,duffle	U	名
 duffer	C
-dug	他	名
+dug	動	名
 dugong	C
 dugout	C	C	C
 duke	C	C
@@ -12716,7 +12716,7 @@ easy chair	C
 easygoing	形
 eat	他	他	他	他	自
 eatable	形	C,U
-eaten	他
+eaten	動
 eater	C
 eatery	C
 eating apple	C
@@ -14670,7 +14670,7 @@ feckless	形
 fecund	形	形
 fecundate	他	他
 fecundity	U	U
-fed	他	C
+fed	動	C
 fed up	形
 fed.	-	-	-
 fedayeen	C
@@ -14718,7 +14718,7 @@ felon	C	C
 felonious	形
 felony	C
 felspar	-
-felt	他	名	形
+felt	動	名	形
 felt-tip pen	C
 felucca	C
 fem	-	-
@@ -15282,7 +15282,7 @@ fleabane	名
 fleabite	C	名
 fleapit	C
 fleck	C	名	他
-fled	自
+fled	動
 fledge	他	他	自
 fledged	形
 fledgling,fledgeling	C	C
@@ -15301,7 +15301,7 @@ fleshly	形	形
 fleshpot	C
 fleshy	形	形	形
 fleurdelis,fleurdelys	C	C
-flew	自
+flew	動
 flex	他	C
 flexi time	U
 flexibility	U
@@ -15415,7 +15415,7 @@ flowerless	形	形
 flowerpot	C
 flowery	形	形	形
 flowing	自	形	形
-flown	自
+flown	動
 flu	U
 flub	他	自	C
 fluctuate	自
@@ -15436,7 +15436,7 @@ fluky,flukey	形
 flume	C	C
 flummery	U	名	名
 flummox	他
-flung	他
+flung	動
 flunk	他	他	自
 flunkey	-
 flunky	C	C
@@ -15767,11 +15767,11 @@ forgetful	形
 forging	C
 forgivable	形
 forgive	他	他	自
-forgiven	他
+forgiven	動
 forgiveness	U	U
 forgiving	形
 forgot	他
-forgotten	他
+forgotten	動
 forint	C
 fork	C	C	C	他	自	自
 forked	形
@@ -15855,7 +15855,7 @@ fossilize,fossilise	他	他	自
 foster	他	他	他	形
 foster home	C
 fosterling	C
-fought	自
+fought	動
 foul	形	形	形	形	形	形	副	C	-	他	他	他	自	自	自
 foul ball	C
 foul line	C
@@ -16070,7 +16070,7 @@ friction	U	U,C
 friction tape	U,C
 frictional	形
 fridge	C
-fried	他	形
+fried	動	形
 fried cake	C
 friend	C	C	C	C	名
 friendless	形
@@ -16155,8 +16155,8 @@ frowningly	副
 frowst	U	自
 frowsty	形
 frowzy,frowsy	形	形
-froze	自
-frozen	自	形	形	形
+froze	動
+frozen	動	形	形	形
 frt.	-
 fructification	名	名
 fructify	他	他	自	自
@@ -16715,7 +16715,7 @@ gauss	C
 gauze	名
 gauzy	形
 gavage	U
-gave	他
+gave	動
 gavel	C
 gavotte	名
 gawk	自
@@ -16990,7 +16990,7 @@ give	他	他	他	他	他	他	他	他	他	他	他	他	自	自	自	U
 give the finger	自
 give-and-take	名	名
 giveaway	C	C
-given	他	形	形	形	接	前,接
+given	動	形	形	形	接	前,接
 given name	C
 giver	C
 gizmo	C
@@ -17222,7 +17222,7 @@ golosh	-
 gonad	C
 gondola	C	C	C
 gondolier	C
-gone	自	形	形	形	形
+gone	動	形	形	形	形
 goner	C
 gonfalon	C
 gong	C
@@ -17287,9 +17287,9 @@ gospel truth	U
 gossamer	名	名	形
 gossip	U,C	U	C	自
 gossipy	形	形
-got	他
+got	動
 gotta	縮
-gotten	他
+gotten	動
 gouache	U	U	C
 gouge	C	C	C	他	他	他
 goulash	U
@@ -17532,7 +17532,7 @@ gremlin	C
 grenade	C
 grenadier	C	名
 grenadine	U
-grew	自
+grew	動
 greyhound	C
 grid	名	C	名	C
 griddle	C
@@ -17598,7 +17598,7 @@ grotto	C
 grotty	形
 grouch	自	C	U
 grouchy	形
-ground	U	U	C	名	C	U	U	C	U	名	U	他	他	他	他	他	他	他	自	自	他	-	形	形
+ground	U	U	C	名	C	U	U	C	U	名	U	他	他	他	他	他	他	他	自	自	他	動	形	形
 ground bait	名
 ground bass	名
 ground cloth	C
@@ -17645,7 +17645,7 @@ grower	C	C
 growing pains	名	U,C
 growl	自	自	自	他	名	名
 growler	C
-grown	自	形	形
+grown	動	形	形
 grownup	形	形	C
 growth	U	U	U	C	C
 grub	他	自	自	C	U
@@ -18517,7 +18517,7 @@ healthiness	U
 healthy	形	形
 heap	C	名	副	他	他	他
 hear	他	他	他	自	自	他
-heard	他
+heard	動
 hearer	C
 hearing	U	U,C	C	U,C	C	C	U
 hearing aid	C
@@ -18634,7 +18634,7 @@ heir presumptive	C
 heiress	C
 heirloom	C
 heist	他	C
-held	-
+held	動
 helical	形
 helicoid,helicoidal	形
 helicopter	C
@@ -18793,7 +18793,7 @@ heuristic	形	形
 heuristics	U
 hew	他	他	他	自
 hewer	C	C
-hewn	他
+hewn	動
 hex	他	U,C	C
 hexagon	C
 hexagonal	形
@@ -19391,7 +19391,7 @@ housing	U	名	名	名	C
 housing association	C
 housing development	C
 housing estate	C
-hove	他
+hove	動
 hovel	C	C
 hover	自	自	自
 hovercraft	C
@@ -19488,7 +19488,7 @@ hundred	名	C	名	C	形	形
 hundredfold	形
 hundredth	形	形	U	C
 hundredweight	C
-hung	他
+hung	動
 hunger	U	C	自	自
 hunger march	C
 hunger strike	C
@@ -19591,7 +19591,7 @@ hygienic	形
 hygienically	副
 hygrometer	C
 hygroscopic	形
-hying	自
+hying	動
 hymeneal	形
 hymn	C	C	他
 hymnal	形	C
@@ -22029,7 +22029,7 @@ kendo	名
 kennel	C	名	他
 keno	名
 kepi	C
-kept	他
+kept	動
 kept woman	C
 kerb	-
 kerbstone	-
@@ -22207,7 +22207,7 @@ kneel	自
 kneepad	C
 knell	C,U	C	自
 knelt	自
-knew	他
+knew	動
 knickerbockers	C
 knickers	-	C	間
 knickknack	C
@@ -22258,7 +22258,7 @@ knowingly	副	副
 knowledge	U,C	U
 knowledgeable	形	形
 knowledgeably	副
-known	他	形
+known	動	形
 knuckle	C	名	他	自	自
 knucklebone	C
 koala	C
@@ -22511,7 +22511,7 @@ lad	C	C
 ladder	C	C	名	他	他	自
 laddie,laddy	C
 lade	他	他	自	自
-laden	他	形	形
+laden	動	形	形
 ladies' man,lady's man	C
 ladies' room,ladies room	C
 ladies,ladies'	C
@@ -22534,7 +22534,7 @@ lagging	U	名
 lagniappe	名
 lagoon	C	C
 lah-di-dah	-	U,C	形
-laid	他	-
+laid	動	-
 laid-back	形
 lain	自
 lair	C
@@ -22848,16 +22848,16 @@ leal	形
 lean	形	形	形	U	自	自	自	自	自	他	他	U
 lean-to	C
 leaning	U,C
-leant	自
+leant	動
 leap	自	自	他	他	C,U	C
 leap year	C
 leapfrog	名
-leapt	自
+leapt	動
 learn	他	他	他	自	自
 learned	形	形	名
 learner	C
 learning	U	U
-learnt	他
+learnt	動
 lease	C	C	他	他
 leasehold	名
 leaseholder	C
@@ -22890,7 +22890,7 @@ lecture	C	C	自	他	他
 lecture theater,lecture theatre	C
 lecturer	C	C
 lectureship	名
-led	他
+led	動
 ledge	C	C
 ledger	C
 lee	U,C	形
@@ -22903,7 +22903,7 @@ leery	形
 lees	U
 leeward	形	副	U
 leeway	U	U	U
-left	他	形	形	副	U	C,U	U	C	C
+left	動	形	形	副	U	C,U	U	C	C
 left luggage office	C
 left-hand	形	形
 left-handed	形	形	形	形	形
@@ -22996,7 +22996,7 @@ lenient	形
 lenitive	形
 lenity	U
 lens	C	C
-lent	他
+lent	動
 lentil	C,U	C
 lento	形	副
 leonine	形
@@ -23347,7 +23347,7 @@ listener	C
 listing	U	C
 listless	形
 lists	C
-lit	他	-	-	-
+lit	動	-	-	-
 litany	名	固	C	C
 litchi	C	C
 litchi nut	C
@@ -23656,7 +23656,7 @@ loser	C
 losing	形
 loss	U	C	U,C	U	C
 loss leader	C
-lost	他	形	形	形	形
+lost	動	形	形	形	形
 lost cause	C
 lost property	U
 lot	C	U	C	C	C	C	U	副	C
@@ -23754,7 +23754,7 @@ lozenge	C	C
 lt.	-
 luau	C
 lubber	C	C
-lube	名,他
+lube	名
 lubricant	名
 lubricate	他	自
 lubricating oil	名
@@ -24238,7 +24238,7 @@ madden	他	自
 maddening	形
 madder	C	U	U
 madding	形
-made	他	形	形	自
+made	動	形	形	自
 made-to-measure	-
 made-to-order	形
 made-up	形	形
@@ -24626,7 +24626,7 @@ marionette	C
 marital	形
 maritime	形
 marjoram	名	U
-mark	C	C	C	C	C	C	C	C	U	C	U	C	他	自	他	他	他	他	他	C
+mark	C	C	C	C	C	C	C	C	U	C	U	C	他	他	他	他	他	他	他	C
 markdown	名	名
 marked	形	形	形
 markedly	副
@@ -24885,7 +24885,7 @@ meanly	副	副	副
 meanness	U	C
 means	C	U
 means test	C
-meant	他
+meant	動
 meantime	副	副	U	-
 meanwhile	-
 meany	C
@@ -25682,7 +25682,7 @@ mistrustful	形
 misty	形	形	形
 misunderstand	他	自
 misunderstanding	名
-misunderstood	他
+misunderstood	動
 misuse	他	他	U
 mite	C	U	C	副
 miter,mitre	C	名
@@ -26126,7 +26126,7 @@ moving stairway	-
 moving van	C
 mow	他	他	自	名	C
 mower	C	C	C
-mown	他
+mown	動
 mpg	U
 mph,m.p.h.	U
 msec	C
@@ -28304,7 +28304,7 @@ overage	形	U,C
 overall	形	形	副	副	C	C
 overarch	他	自
 overarm	-
-overate	他
+overate	自
 overawe	他
 overbalance	他	他	自
 overbear	他
@@ -28328,7 +28328,7 @@ overcrop	他
 overcrowd	他
 overdevelop	他
 overdo	他	他	自
-overdone	他	形	形
+overdone	動	形	形
 overdose	C,U	他
 overdraft	名	名
 overdraw	他	他
@@ -28353,7 +28353,7 @@ overhaul	他	他	他	C
 overhead	副	形	C
 overhear	他
 overheat	他	他
-overhung	他	形
+overhung	動	形
 overindulge	他	自	自
 overindulgence	名
 overjoyed	形
@@ -28399,7 +28399,7 @@ oversexed	形
 overshadow	他	他
 overshoe	C
 overshoot	他	他	自
-overshot	-	形	形
+overshot	動	形	形
 overside	形
 oversight	名
 oversimplify	他
@@ -28796,7 +28796,7 @@ pageantry	名	名	名
 pageboy	C	C	名
 pagination	U	名	C
 pagoda	C
-paid	他
+paid	動
 paid-up	形
 pail	C	名
 pailful	C
@@ -30451,7 +30451,7 @@ pleb	C
 plebeian	形	形	C	C
 plebiscite	C
 plectrum	C
-pled	自
+pled	動
 pledge	C,U	C	U	C	C	他	他	他	他
 plena	名
 plenary	形	形
@@ -31823,7 +31823,7 @@ proudly	副	副	副
 prov.	-	-	-	-
 provable	形
 prove	他	他	自
-proven	他	形
+proven	動	形
 provenance	名
 provender	U	U
 proverb	C	固
@@ -32754,7 +32754,7 @@ rampant	形	形	形
 rampart	C	C
 ramrod	C
 ramshackle	形
-ran	自
+ran	動
 ranch	C	C	自
 ranch house	C	C
 rancher	C
@@ -32930,7 +32930,7 @@ reactivate	他	自
 reactive	形	形
 reactivity	U	U
 reactor	C	-
-read	他	他	他	他	他	自	他	他	自	自	自	自	他	形
+read	他	他	他	他	他	自	他	他	自	自	自	自	動	形
 readability	U	U
 readable	形	形
 reader	C	C	C
@@ -33559,7 +33559,7 @@ renovate	他
 renovation	U,C	名
 renown	U
 renowned	形
-rent	C	名	U,C	他	他	自	他
+rent	C	名	U,C	他	他	自	動
 rent roll,rent-roll	C	U
 rent strike	C
 rent-free	形	副
@@ -33571,7 +33571,7 @@ reopen	他	他	自
 reorganize,reorganise	他
 rep	C	名	名	C	名	U
 rep.	-	-	-	-	-
-repaid	他
+repaid	動
 repair	他	他	他	自	U,C	U	自
 repairable	形	形
 repairer	C
@@ -34031,7 +34031,7 @@ ricksha,rickshaw	C
 ricochet	自	C,U
 rid	他
 riddance	U
-ridden	-	形
+ridden	動	形
 riddle	C	C	他	自	C	他	他	他
 ride	自	自	自	自	自	自	自	他	他	他	他	他	名	C	C	C,U	他
 rider	C	C
@@ -34232,7 +34232,7 @@ rocking horse	C
 rocky	形	形	形	形	形
 rococo	U	形	形
 rod	C	名	名	C	C
-rode	自
+rode	動
 rodent	C	形	形
 rodeo	名	C
 rodomontade	名
@@ -34409,7 +34409,7 @@ route march	C	名
 routine	名	C	U	形	形
 roux	U
 roué	C
-rove	自	自	他
+rove	他	自	他
 rover	C	C	C
 roving	形	形
 roving eye	U
@@ -34523,7 +34523,7 @@ runaround	名
 runaway	C	形	形	形
 rundown	C,U	C	形	形
 rune	C	C
-rung	他	C
+rung	動	C
 runnel	C
 runner	C	C	C	C	C	C
 runner bean	C
@@ -34997,7 +34997,7 @@ saggy	形
 sago	U	-
 sago palm	C
 saguaro	C
-said	他	形
+said	動	形
 sail	C,U	C	C	C	U	自	自	自	自	自	他	他
 sailboat	C
 sailcloth	U
@@ -35192,7 +35192,7 @@ sashay	自	自
 sass	U	他
 sassafras	C,U	U
 sassy	-
-sat	自
+sat	動
 satanic	形	形
 satchel	C
 sate	他	他
@@ -35263,7 +35263,7 @@ sawed-off shotgun	C
 sawfish	C
 sawhorse	C
 sawmill	C
-sawn	他
+sawn	動
 sawn-off shotgun	-
 sawpit	C
 sawyer	C
@@ -35796,7 +35796,7 @@ seeming	形
 seemingly	副	副
 seemliness	U
 seemly	形
-seen	他
+seen	動
 seep	自
 seepage	U	名
 seer	C
@@ -36013,7 +36013,7 @@ sensual	形	形
 sensualist	C
 sensuality	U
 sensuous	形
-sent	他
+sent	動
 sentence	C	C,U	他
 sententious	形	形	形
 sentient	形
@@ -36183,7 +36183,7 @@ sewer	C	C
 sewerage	名	-
 sewing	U
 sewing machine	C
-sewn	自
+sewn	動
 sex	U,C	U,C	U	U	U	他
 sex appeal	U
 sex change	名
@@ -36237,7 +36237,7 @@ shaggy-dog story	C	C
 shagreen	U	名	形
 shake	他	他	他	他	他	他	自	自	他	C	名
 shakedown	名	名	C	形
-shaken	他
+shaken	動
 shaker	C	C
 shakeup	C,U
 shakily	副
@@ -36299,7 +36299,7 @@ shatter	他	他	自
 shatterproof	形
 shave	他	他	他	自	自	名	名
 shaved ice	名
-shaven	他
+shaven	動
 shaver	C	C
 shaving	U	U
 shaving cream	U
@@ -36453,7 +36453,7 @@ shoemaker	C
 shoeshine	名
 shoestring	C	C
 shoetree	C
-shone	自
+shone	動
 shoo	間	他	名
 shoo-in	C
 shook	他
@@ -36530,7 +36530,7 @@ shortsighted	形	形
 shortstop	C
 shortwave	名
 shorty	C	C
-shot	他	C	C	C	C	C	U	C	C	C	C	C	C	形	形	形	形
+shot	動	C	C	C	C	C	U	C	C	C	C	C	C	形	形	形	形
 shot put	U
 shote	-
 shotgun	C
@@ -36564,7 +36564,7 @@ showiness	U
 showing	名	名
 showman	C	C
 showmanship	U
-shown	他
+shown	動
 showoff	C	U
 showpiece	C
 showplace	C
@@ -36592,14 +36592,14 @@ shrinking	形
 shrinking violet	C
 shrive	他	自
 shrivel	自	他
-shriven	他
+shriven	動
 shroud	C	名	C	他	他
 shrove	他
 shrub	C
 shrubbery	U	C
 shrug	他	自	名
-shrunk	自
-shrunken	自	形
+shrunk	動
+shrunken	動	形
 sht.	-
 shtick,shtik	C
 shuck	名	他	他
@@ -37116,7 +37116,7 @@ sleigh	C	自
 sleight-of-hand	U	C,U
 slender	形	形	形
 slenderize,slenderise	他	他	他	自
-slept	自
+slept	動
 sleuth	C
 slew	他	他	自	名
 slewed	形
@@ -37124,7 +37124,7 @@ slice	名	他,自	自
 slicer	C	C
 slick	形	形	形	形	名	C	他
 slicker	C	C
-slid	自
+slid	動
 slide	自	自	他	他	名	名
 slide fastener	C
 slide rule	C
@@ -37267,7 +37267,7 @@ smell	他	他	他	自	自	自	自	U	C	C
 smelliness	U
 smelling salts	名
 smelly	形
-smelt	他	他	他	C
+smelt	動	他	他	C
 smelter	C	C
 smidgen,smidgeon	名
 smilax	名	C
@@ -37416,7 +37416,7 @@ snowstorm	C
 snowy	形	形	形
 snub	他	U,C	形
 snub-nosed	形
-snuck	自
+snuck	動
 snuff	C	U	他	自	他	自
 snuffbox	C
 snuffer	C
@@ -37546,7 +37546,7 @@ solar plexus	C	C
 solar system	名
 solar year	C
 solarium	C
-sold	他
+sold	動
 solder	U	他
 soldering iron	C
 soldier	C	C	自
@@ -37699,7 +37699,7 @@ soubrette	C	C
 soubriquet	-
 souffle,soufflé	名
 sough	自	名
-sought	他
+sought	動
 sought-after	形
 soul	C,U	U	U	C	C	C	形
 soul brother	C
@@ -37832,7 +37832,7 @@ spasm	名	C
 spasmodic	形	形	形
 spasmodically	副
 spastic	C
-spat	C	C	名	自	他	他
+spat	C	C	名	自	他	動
 spatchcock	他	C	他
 spate	名	名
 spatial	形	形
@@ -37896,7 +37896,7 @@ speculate	自	自	他
 speculation	U,C	U,C
 speculative	形	形	形
 speculator	C	C
-sped	他
+sped	動
 speech	U	C	U	C	U
 speech therapy	U
 speechify	自
@@ -37920,12 +37920,12 @@ spellbound	形
 spelldown	C
 speller	C	C
 spelling	U	C
-spelt	他
+spelt	動
 spend	他	他	他	自
 spender	C
 spending money	名
 spendthrift	C	形
-spent	他	形	形
+spent	動	形	形
 sperm	C	U
 sperm oil	U
 sperm whale	C
@@ -37957,7 +37957,7 @@ spiky	形	形	形
 spill	他	他	他	他	自	U,C	名	C	C
 spillover	U,C
 spillway	C
-spilt	他
+spilt	動
 spin	他	他	他	他	自	自	自	自	C,U	C	C	C
 spin-dry	他
 spin-off	C
@@ -38048,10 +38048,10 @@ spoilage	U	名
 spoiler	C	C	C
 spoils system	名
 spoilsport	C
-spoilt	他
+spoilt	動
 spoke	自	C	C	C
 spoke shave	C
-spoken	自	形	形	形
+spoken	動	形	形	形
 spokesman	C
 spokeswoman	C
 spoliation	U
@@ -38146,11 +38146,11 @@ sprocket	C	-
 sprocket wheel	C
 sprout	C	名	C	自	自	他
 spruce	形	他	自	C	U
-sprung	自
+sprung	動
 spry	形
 spud	C	名
 spume	U	自
-spun	他
+spun	動
 spun sugar	名
 spunk	U
 spunky	形
@@ -38656,7 +38656,7 @@ stokehold	C
 stokehole	-	C
 stoker	C	C
 stole	C	C	他
-stolen	他
+stolen	動
 stolid	形
 stolidity	U
 stoma	C
@@ -38682,7 +38682,7 @@ stonework	C	C
 stonily	副	副
 stony	形	形	形
 stony-broke	形
-stood	自
+stood	動
 stooge	C	C	自	自
 stool	C	C	名
 stoolpigeon	C	C
@@ -38724,7 +38724,7 @@ storyteller	C	C
 stoup	C
 stout	形	形	形	名
 stouthearted	形
-stove	C	C	他
+stove	C	C	動
 stovepipe	C	C
 stow	他	他
 stowage	U	U	U
@@ -38832,12 +38832,12 @@ strewth	間
 stria	C	C	C
 striated	形
 striation	C	C
-stricken	他	形	形
+stricken	動	形	形
 strict	形	形	形	形
 strictly	副	副	副
 strictness	U
 stricture	名	名
-stridden	自
+stridden	動
 stride	自	他	他	C,U
 stridency	U
 strident	形
@@ -38897,7 +38897,7 @@ strontium90	U
 strop	C	他
 strophe	C	C
 strove	自
-struck	他
+struck	動
 structural	形	形
 structuralism	名
 structure	C	U	C	他
@@ -38915,7 +38915,7 @@ stubbornly	副
 stubbornness	U
 stubby	形	形	形
 stucco	U	C	他
-stuck	他	形	形	-
+stuck	動	形	形	-
 stuck-up	形
 stud	C	名	C	C	C	他	自	他
 stud farm	C
@@ -38949,8 +38949,8 @@ stump	C	C	C	他	自	自
 stumper	C	C	C
 stumpy	形	形
 stun	他	他
-stung	他
-stunk	自
+stung	動
+stunk	動
 stunner	C
 stunning	形	形
 stunt	他	C	名	自
@@ -39272,10 +39272,10 @@ sundrenched	形
 sundry	形	名
 sunfish	C
 sunflower	C
-sung	他
+sung	動
 sunglasses	C
-sunk	他
-sunken	自	形	形	形
+sunk	動
+sunken	動	形	形	形
 sunlamp	C
 sunless	形	形
 sunlight	U
@@ -39632,7 +39632,7 @@ swiz	名
 swizzle	C
 swizzle stick	C
 swob	-
-swollen	自	形	形
+swollen	動	形	形
 swollen head	-
 swoon	C,U	自	自
 swoop	自	他	C
@@ -39645,10 +39645,10 @@ swordsman	C
 swordsmanship	U
 swordstick	C
 swore	自
-sworn	自	形	形
+sworn	動	形	形
 swot	C	U	自	他
-swum	自
-swung	他
+swum	動
+swung	動
 sybarite	C
 sybaritic	形
 sycamore	C	U
@@ -39971,7 +39971,7 @@ taint	名	U	名	他	他	自
 take	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	他	自	自	自	自	自	名	名
 take-home pay	U
 takeaway	-
-taken	他
+taken	動
 takeoff	C,U	C	C
 takeover	C,U
 taking	U	名	形
@@ -40119,7 +40119,7 @@ tattoo	C	C	名	C,U	他	他
 tattooist	C
 tatty	形
 tau	C
-taught	他
+taught	動
 taunt	他	名
 tauntingly	副
 taupe	名	形
@@ -40645,7 +40645,7 @@ thoroughness	U
 those	代	代	代	形	形
 thou	代	名
 though	接	接	接
-thought	他	U	C,U	U	C,U	U	副
+thought	動	U	C,U	U	C,U	U	副
 thought-out	形
 thoughtful	形	形	形
 thoughtfully	副
@@ -40717,7 +40717,7 @@ throw-in	C
 throwaway	C	形	形
 throwback	C	C
 thrower	C
-thrown	他
+thrown	動
 thru	-
 thrum	-	他	-	自	自	U,C
 thrush	C	U	U
@@ -41009,7 +41009,7 @@ toke	C	他
 token	C	C	C	形
 token nigger	C
 tokenism	U
-told	他
+told	動
 tolerable	形	形
 tolerably	副
 tolerance	名	名	C
@@ -41135,7 +41135,7 @@ tore	他
 toreador	C
 torment	他	他	U	C
 tormentor,tormenter	C
-torn	他
+torn	動
 tornado	C	C
 torpedo	C	C	C	他
 torpedo boat	C
@@ -41385,7 +41385,7 @@ transiency	-
 transient	形	形	C
 transistor	C	C
 transistorize,transistorise	他
-transit	名	U,C	C	自
+transit	名	U,C	C	他
 transition	C,U
 transitional	形
 transitive	形	C
@@ -41582,7 +41582,7 @@ tricot	U
 tricuspid	形	C
 tricycle	C
 trident	C	C
-tried	他	形
+tried	動	形
 triennial	形	形	C	C
 trier	C
 trifle	C	C	U,C	自	自	他
@@ -41660,8 +41660,8 @@ trivium	名
 trochaic	形
 troche	C
 trochee	C
-trod	他
-trodden	他
+trod	動
+trodden	動
 troglodyte	C	C
 troika	C	名
 troll	自	自	他	名	C	C
@@ -41770,7 +41770,7 @@ truth serum	名
 truthful	形	形
 try	他	他	他	他	他	他	自	名	C
 try square	C
-trying	-	形
+trying	動	形
 tryout	C
 tryst	C	C
 tsar	-
@@ -41980,7 +41980,7 @@ twopenny	形	形
 twosome	C	C
 twp.	-
 tycoon	C	名
-tying	他
+tying	動
 tympana	C
 tympani	-
 tympanic membrane	C
@@ -42182,7 +42182,7 @@ unbeliever	C
 unbelieving	形	形
 unbend	他	他	他	自	自
 unbending	形	形	形
-unbent	他
+unbent	動
 unbiased,unbiassed	形
 unbidden	形	形
 unbind	他	他
@@ -42375,7 +42375,7 @@ understandably	副
 understanding	U	U	U	U	C	U	形
 understate	他
 understatement	名	C
-understood	他	形	形
+understood	動	形	形
 understudy	C	他	他
 undersurface	名	形
 undertake	他	他	他
@@ -42713,7 +42713,7 @@ unruliness	U
 unruly	形
 unsaddle	他	他
 unsafe	形
-unsaid	-	形
+unsaid	他	形
 unsalted	形
 unsanitary	形
 unsatisfactory	形
@@ -44345,7 +44345,7 @@ wen	C
 wench	C
 wend	自
 went	自
-wept	自
+wept	動
 were	自	自
 weren't	助
 werewolf,werwolf	C
@@ -44822,7 +44822,7 @@ withal	副	-
 withdraw	他	他	他	他	自	自	自	他
 withdrawal	名	名	名
 withdrawal symptom	C
-withdrawn	-	形	形
+withdrawn	動	形	形
 withdrew	他
 withe	C
 wither	自	自	自	他	他	他
@@ -44861,7 +44861,7 @@ woeful	形	形
 wog	C
 wok	C
 woke	自
-woken	自
+woken	動
 wold	C
 wolf	C	U	C	C	他
 wolf cub	C
@@ -44887,7 +44887,7 @@ wombat	C
 women	名
 women's lib	U
 womenfolk	名	名
-won	自	名
+won	動	名
 won't	助
 wonder	C	U	自	自	他	他
 wonderful	形
@@ -45032,7 +45032,7 @@ worm-eaten	形	形
 wormhole	C	C
 wormwood	名	U
 wormy	形	形
-worn	他	形	形
+worn	動	形	形
 worn-out	形	形
 worried	形
 worriment	U	C
@@ -45060,10 +45060,10 @@ would-be	形
 wouldest	-
 wouldn't	助
 wouldst	-
-wound	他	C	名	他	他
+wound	動	C	名	他	他
 wounded	形
 wove	他
-woven	他
+woven	動
 wow	間	C	名
 wpm	U
 wpn	-
@@ -45118,7 +45118,7 @@ writing	U	U	U	U,C	C	U
 writing desk	C
 writing materials	名
 writing paper	U	名
-written	-	形
+written	動	形
 wrnt.	-
 wrong	形	形	形	形	形	U	C,U	副	副	他
 wrong side	名

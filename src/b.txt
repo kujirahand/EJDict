@@ -829,8 +829,8 @@ beating	《C》打つこと;(罰としての)むち打ち / 《C》打ち負か�
 beatitude	《U》《C》至福,至上の幸福 / 《固》《the Beatitudes》八福[の教え](キリストが山上の垂訓中に説いた幸福の教え)
 beatnik	《C》ビート族[の一人]
 beau	《C》男友達,ボーイフレンド / 《C》しゃれ男;色男(複beaus,beaux)
+beau geste	《名》(しばしばうわべだけの)優雅なしぐさ
 beau ideal,beau idéal	《C》理想(美)の極地,最高の理想(複beaus ideal,beaux ideal)
-beaugeste	《名》(しばしばうわべだけの)優雅なしぐさ
 beaut	《C》すばらしいもの(こと) / 《形》すてきな,申しぶんのない
 beauteous	《形》(人が)まことにうるわしき(beautiful)
 beautician	《C》美容師

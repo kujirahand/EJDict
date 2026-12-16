@@ -722,15 +722,22 @@ def main():
     p.add_argument("ipa", help="例: ˈrɛkɚd")
     p.add_argument("--spell", default="", help="綴り (英音の r の扱いと英音に使う)")
     args = ap.parse_args()
-    if args.command == "arpa":
-        show(args.arpabet, args.spell)
-        return
-    a, info = from_moby(args.pron, args.spell) if args.command == "moby" else from_ipa(args.ipa, args.spell)
-    if a is None:
-        raise SystemExit(f"変換できない: {info}")
-    if info:
-        print("印\t" + "・".join(sorted(info)))
-    show(a, args.spell or None)
+    try:
+        if args.command == "arpa":
+            show(args.arpabet, args.spell)
+            return
+        a, info = from_moby(args.pron, args.spell) if args.command == "moby" else from_ipa(args.ipa, args.spell)
+        if a is None:
+            raise SystemExit(f"変換できない: {info}")
+        if info:
+            print("印\t" + "・".join(sorted(info)))
+        show(a, args.spell or None)
+    except KeyError as e:
+        # 未定義の音素や不正な強勢番号は、トレースバックではなく理由を表示する (#93)
+        key = str(e.args[0]) if e.args else "?"
+        if key.isdigit():
+            raise SystemExit(f"変換できない: 強勢番号は 0・1・2 のいずれかです: {key}") from None
+        raise SystemExit(f"変換できない: 未定義の音素です: {key} (母音には強勢番号 0・1・2 が必要です)") from None
 
 
 if __name__ == "__main__":

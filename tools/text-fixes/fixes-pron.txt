@@ -1,0 +1,54 @@
+# 発音を付けるための見出し語の綴りの修正。2 語を詰めた綴り、ハイフンや文字の落ちた綴りを、Webster 1913 と Moby にある形に直す。形式は README.md を参照
+
+## 見出し語の綴りの誤り
+
+見出し語の 2 つ目の綴り Archae は Archaeozoic が途中で切れたもの。Archaeozoic は別の見出しにあるので外す (人の判断)
+- Archeozoic,Archae	《C》始生代(地質時代の一つ)
++ Archeozoic	《C》始生代(地質時代の一つ)
+
+上の修正に合わせて参照先を直す (人の判断)
+- Archaeozoic	=Archeozoic,Archae
++ Archaeozoic	=Archeozoic
+
+綴りを直すと、末尾の「= self-wrong」は見出し語そのものを指すので削除 (人の判断)
+- selfwrong	《名》わが身への危害 = self-wrong
++ self-wrong	《名》わが身への危害
+
+- aquaregia	《U》王水(金・白金を溶解させる混合液)
++ aqua regia	《U》王水(金・白金を溶解させる混合液)
+
+- aquavitae	《U》(ウイスキー・ブランデーのような)強い酒
++ aqua vitae	《U》(ウイスキー・ブランデーのような)強い酒
+
+- beaugeste	《名》(しばしばうわべだけの)優雅なしぐさ
++ beau geste	《名》(しばしばうわべだけの)優雅なしぐさ
+
+- cecropiamoth	《C》北米産の大きなカイコガの一種
++ cecropia moth	《C》北米産の大きなカイコガの一種
+
+- cinemaverite	《U》ドキュメンタリー式映画技法
++ cinema verite	《U》ドキュメンタリー式映画技法
+
+- fingerbowl	《C》フィンガーボール(食事中または食後に指を洗う小ばち)
++ finger bowl	《C》フィンガーボール(食事中または食後に指を洗う小ばち)
+
+- fleurdelis,fleurdelys	《C》イチハツ形の紋章(フランス王家の紋であった) / 《C》イチハツ[の花](アヤメ科多年生植物)
++ fleur-de-lis,fleur-de-lys	《C》イチハツ形の紋章(フランス王家の紋であった) / 《C》イチハツ[の花](アヤメ科多年生植物)
+
+- hawkeyed	《形》(タカのように)目の鋭い
++ hawk-eyed	《形》(タカのように)目の鋭い
+
+- hipbath	《名》腰湯,座浴
++ hip bath	《名》腰湯,座浴
+
+- lobsterpot	《C》えび取りのわな
++ lobster pot	《C》えび取りのわな
+
+- maybeetle	《C》コフキコガネ(コガネムシの一種)
++ May beetle	《C》コフキコガネ(コガネムシの一種)
+
+- onesself	=oneself
++ one's self	=oneself
+
+- steeringcommittee	《C》運営委員会
++ steering committee	《C》運営委員会

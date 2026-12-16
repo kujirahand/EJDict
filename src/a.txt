@@ -240,8 +240,8 @@ Aramaic	《U》アラム語(セム語の一種でイエスキリストの時代�
 Arbor Day	《名》《米》植樹祭(日)(Alaskaを除く米国各州で4月後半から5月初めに行う)
 Arcadia	《固》アルカディア(古代ギリシアの山間にあった理想郷) / 《C》《時にarcadia》平和な理想郷,桃源郷
 Arcadian	《形》アルカディアの / 《形》牧歌的な,田園風の,純真素朴な / 《C》アルカディア人 / 《C》純真素朴な人
-Archaeozoic	=Archeozoic,Archae
-Archeozoic,Archae	《C》始生代(地質時代の一つ)
+Archaeozoic	=Archeozoic
+Archeozoic	《C》始生代(地質時代の一つ)
 Archimedes	《固》アルキメデス(古代ギリシアの数学者・物理学者で「アルキメデスの原理」の発見者;287?‐212B.C.)
 Arctic Circle	《名》北極圏
 Arctic Ocean	《名》北極洋,北氷洋,北極海
@@ -2025,18 +2025,18 @@ aptitude test	《C》適性検査
 aptly	《副》適切に
 aptness	《U》(…の)適性,才能《+『for』+『名』》 / 《U》(…する)傾向,性向《+『to』 do》
 aqua	《U》水;溶液 / 《形》《複合語を作って》「水の…」「水に関する…」の意を表す
+aqua regia	《U》王水(金・白金を溶解させる混合液)
+aqua vitae	《U》(ウイスキー・ブランデーのような)強い酒
 aquacade	《C》水上ショー(音楽に合わせて飛込み・水中ショーなどを見せる)
 aquaculture	《U》養殖,養魚
 aqualung	《C》アクアラング(潜水用の水中呼吸器;もと商標名)
 aquamarine	《U》《C》アクアマリン,藍(らん)玉(宝石の一種) / 《U》藍緑色(青味がかった緑色) / 《形》藍緑色の
 aquanaut	《C》海洋潜水士(深海に設置された居住設備内に生活し,学術上のデータをとる人)
 aquaplane	《名》水上スキー / 《自》水上スキーに乗る
-aquaregia	《U》王水(金・白金を溶解させる混合液)
 aquarium	《C》水族館 / 《C》(魚・水生植物の飼育観察用)水そう,ガラスばち
 aquatic	《形》水生の,水の / 《形》水上の,水中で行われる
 aquatint	《U》アクアチント(食刻板画法の一種) / 《C》アクアチント版画
 aquavit	=akvavit
-aquavitae	《U》(ウイスキー・ブランデーのような)強い酒
 aqueduct	《C》送水路,水路橋
 aqueous	《形》水の,水を含んだ
 aqueous humor	《U》(眼球水晶体の)水様液,眼房水

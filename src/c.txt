@@ -1101,7 +1101,7 @@ cd.	《略》cord; cords
 cease	《自》『やむ』,終わる / 《他》…を『やめる』,中止する / 《名》終止
 ceasefire	《C》《U》休戦,休戦命令
 ceaseless	《形》絶え間のない,間断ない
-cecropiamoth	《C》北米産の大きなカイコガの一種
+cecropia moth	《C》北米産の大きなカイコガの一種
 cecum	《C》盲腸
 cedar	《U》《C》ヒマラヤスギ,セイヨウスギ / 《U》杉材
 cedar chest	《C》杉材のたんす
@@ -1784,10 +1784,10 @@ cinderblock	《C》シンダーブロック(石炭がらとセメントで作る
 cine	=cinematography
 cine-projector	《C》映写機
 cinema	《C》『映画館』(《米》movie theater) / 《名》《the ~》映画産業;《集合的に》『映画』(《米》movie[s])
+cinema verite	《U》ドキュメンタリー式映画技法
 cinematheque	《C》実験映画を見せる映画館
 cinematographer	《C》映画撮影技師;映写技師
 cinematography	《U》映画撮影法(《英》《話》cine)
-cinemaverite	《U》ドキュメンタリー式映画技法
 cinerarium	《C》納骨堂(火葬した遺骨を安置する所)
 cinnabar	《U》辰砂(しんしゃ)(水銀の主要鉱石,赤色または赤褐色)
 cinnamon	《U》シナモン(乾燥させたニッケイ樹の樹皮から作る香辛料) / 《C》ニッケイ樹;ニッケイの樹皮 / 《U》ニッケイ色,赤褐色 / 《形》ニッケイ色の,赤褐色の

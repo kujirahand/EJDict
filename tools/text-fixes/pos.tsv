@@ -241,7 +241,7 @@ Arbor Day	名
 Arcadia	固	C
 Arcadian	形	形	C	C
 Archaeozoic	-
-Archeozoic,Archae	C
+Archeozoic	C
 Archimedes	固
 Arctic Circle	名
 Arctic Ocean	名
@@ -2025,18 +2025,18 @@ aptitude test	C
 aptly	副
 aptness	U	U
 aqua	U	形
+aqua regia	U
+aqua vitae	U
 aquacade	C
 aquaculture	U
 aqualung	C
 aquamarine	U,C	U	形
 aquanaut	C
 aquaplane	名	自
-aquaregia	U
 aquarium	C	C
 aquatic	形	形
 aquatint	U	C
 aquavit	-
-aquavitae	U
 aqueduct	C
 aqueous	形
 aqueous humor	U
@@ -3567,8 +3567,8 @@ beating	C	C	U
 beatitude	U,C	固
 beatnik	C
 beau	C	C
+beau geste	名
 beau ideal,beau idéal	C
-beaugeste	名
 beaut	C	形
 beauteous	形
 beautician	C
@@ -6573,7 +6573,7 @@ cd.	-
 cease	自	他	名
 ceasefire	C,U
 ceaseless	形
-cecropiamoth	C
+cecropia moth	C
 cecum	C
 cedar	U,C	U
 cedar chest	C
@@ -7256,10 +7256,10 @@ cinderblock	C
 cine	-
 cine-projector	C
 cinema	C	名
+cinema verite	U
 cinematheque	C
 cinematographer	C
 cinematography	U
-cinemaverite	U
 cinerarium	C
 cinnabar	U
 cinnamon	U	C	U	形
@@ -14980,11 +14980,11 @@ finery	名
 fines herbes	U
 finesse	名
 finger	C	C	名	他	他
+finger bowl	C
 finger hole	C
 finger painting	U	C
 finger wave	C
 fingerboard	C
-fingerbowl	C
 fingered	形	形
 fingering	U	名
 fingerling	C
@@ -15300,7 +15300,7 @@ fleshings	C
 fleshly	形	形
 fleshpot	C
 fleshy	形	形	形
-fleurdelis,fleurdelys	C	C
+fleur-de-lis,fleur-de-lys	C	C
 flew	動
 flex	他	C
 flexi time	U
@@ -18426,8 +18426,8 @@ haversack	C
 havoc	名
 haw	C	間	自
 hawk	C	C	他	他
+hawk-eyed	形
 hawker	C	C
-hawkeyed	形
 hawkish	形	形
 hawser	C
 hawthorn	名
@@ -18939,9 +18939,9 @@ hinged	形
 hint	名	C	U	他	自
 hinterland	C,U	C,U
 hip	C	-	C	形	間
+hip bath	名
 hip huggers	名
 hip joint	C
-hipbath	名
 hipbone	C
 hipflask	C
 hipped	形	形	形
@@ -23461,7 +23461,7 @@ lobelia	名
 loblolly pine	C	U	C
 lobotomy	U,C
 lobster	C
-lobsterpot	C
+lobster pot	C
 lobule	C
 loc.cit.	副
 local	形	形	形	名	C	C	C	形
@@ -24018,6 +24018,7 @@ Mauritius	固	固
 May	固
 May Queen	C
 May apple	C
+May beetle	C
 May day	名	名
 Maya	C	固	U	形	形
 Mayflower	固
@@ -24842,7 +24843,6 @@ maximize,maximise	他
 maximum	名	C	形
 may	助	助	助	助	助	助	助	助	助	助
 maybe	副
-maybeetle	C
 mayday	C
 mayflower	C
 mayfly	C
@@ -27836,6 +27836,7 @@ once	副	副	副	名	接
 once-over	名
 oncoming	形	U
 one	形	形	形	形	形	形	U,C	C	名	U	代	代	代	代	代	C	C	代
+one's self	-
 one-armed	形
 one-armed bandit	C
 one-eyed	形
@@ -27857,7 +27858,6 @@ one-way	形	形	形
 oneness	U
 onerous	形
 oneself	代	代
-onesself	-
 ongoing	形
 onigiri	名
 onion	C
@@ -35917,6 +35917,7 @@ self-taught	形
 self-will	U
 self-willed	形
 self-winding	形
+self-wrong	名
 selfish	形
 selfless	形
 selfreliance	U
@@ -35924,7 +35925,6 @@ selfsame	形
 selfseeker	C
 selfservice	名	形
 selfstarter	C
-selfwrong	名
 sell	他	他	他	他	他	他	他	自	自	自	名	名
 seller	C	C
 sellers' market	名
@@ -38476,7 +38476,7 @@ steeplejack	C
 steer	他	他	他	自	自	自	名	C
 steerage	U	名
 steerageway	U
-steeringcommittee	C
+steering committee	C
 steeringgear	U
 steeringwheel	C
 steersman	C	C

@@ -93,15 +93,20 @@ def src_entries():
 def arpa_error(arp):
     """ARPAbet の列の誤りを返す (なければ空)。{米|英} は両方を見る ({X|X} のように同じでもよく、
     規則で決まらない英音を米音と同じに決める)。
-    EA・IA は後に R と母音が続くときだけ。英音には OH・UA も使える。"""
+    EA・IA は米音では後に R と母音が続くときだけ。英音には OH・UA も使え、
+    EA・IA も書いたとおりに使うので単独でよい。"""
     rest = arpabet.DUAL.sub("", arp)
     if "{" in rest or "}" in rest or "|" in rest:
         return "{米|英} の書き方の誤り"
     us, uk, _ = arpabet.split_dual(arp)
     bad = []
-    for side, vs in ((us, arpabet.VOWELS | arpabet.R_VOWELS), (uk, arpabet.VOWELS | set(arpabet.UK_EXTRA))):
+    for is_uk, (side, vs) in enumerate(((us, arpabet.VOWELS | arpabet.R_VOWELS), (uk, arpabet.VOWELS | set(arpabet.UK_EXTRA)))):
         ph = side.split()
         bad += [p for p in ph if p not in arpabet.TO_IPA_C and not (p[-1:] in "012" and p[:-1] in vs)]
+        # EA・IA に「後に R と母音」を求めるのは米音側だけ。英音側の EA・IA は
+        # UK_EXTRA として書いたとおりに使う (eə・ɪə) ので、単独でもよい (#97)
+        if is_uk:
+            continue
         bad += [p for i, p in enumerate(ph) if p[:-1] in arpabet.R_VOWELS
                 and not (i + 2 < len(ph) and ph[i + 1] == "R" and ph[i + 2][-1:].isdigit())]
     return f"ARPAbet の外の記号: {' '.join(dict.fromkeys(bad))}" if bad else ""

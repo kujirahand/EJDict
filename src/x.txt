@@ -1,24 +1,24 @@
 X ray,X-ray	《C》《U》《通例複数形で》『X線』,レントゲン線 / 《C》X線(レントゲン)写真,X線検査 / 《形》『X線の』,レントゲンの / 《他》…をX線で調べる(治療をする);…のX線写真を撮る
-X,x	《略》Christ / Christian / 《C》英語アルファベットの第24字 / 《C》X字形[のもの] / 《U》ローマ数字の10:IX=9,XV=15,LX=60,XC=90 / 《U》《C》(数学で)第1未知数(量) / 《C》未知(未定)の人(物・要素など) / 《C》X印(読み書きのできない人が署名の代りに用いたり,または地図・図表上の特定の地点を示したりするのに用いる符号) / 《C》(手紙などの終わりに書く)キスの印 / 《C》(18歳未満は禁止の)成人映画 / x-axis
-X-chromosome	《C》X染色体
-X-rate	《他》〈映画・本など〉を成人向きに指定する
-X-rated	《形》(映画が)成人向けの
+X,x	《略》【éks】Christ / Christian / 《C》英語アルファベットの第24字 / 《C》X字形[のもの] / 《U》ローマ数字の10:IX=9,XV=15,LX=60,XC=90 / 《U》《C》(数学で)第1未知数(量) / 《C》未知(未定)の人(物・要素など) / 《C》X印(読み書きのできない人が署名の代りに用いたり,または地図・図表上の特定の地点を示したりするのに用いる符号) / 《C》(手紙などの終わりに書く)キスの印 / 《C》(18歳未満は禁止の)成人映画 / x-axis
+X-chromosome	《C》【ékskròuməsòum | 英ékskrə̀uməsə̀um】X染色体
+X-rate	《他》【éksrèit】〈映画・本など〉を成人向きに指定する
+X-rated	《形》【éksrèitid】(映画が)成人向けの
 X-ray technician	《C》レントゲン[写真]技師(《英》radiographer)
 XL	《略》extra large
-Xanthippe	《固》クサンティッペ(Socratesの妻;悪妻の典型とされる) / 《C》口やかましい女,悪妻
-Xavier	《固》ザビエル(St. Francisco Xavier;1506‐52:スペイン人の宣教師で,1549年に初めて日本にキリスト教を伝えた)
+Xanthippe	《固》【zæntípi】クサンティッペ(Socratesの妻;悪妻の典型とされる) / 《C》口やかましい女,悪妻
+Xavier	《固》【zéiviər | 英zéiviə】ザビエル(St. Francisco Xavier;1506‐52:スペイン人の宣教師で,1549年に初めて日本にキリスト教を伝えた)
 Xe	《名》xenonの化学記号
-Xenophon	《固》クセノフォン(434?‐355?B.C.;ギリシアの歴史家)
-Xerox,zerox	《固》ゼロックス(複写印刷および複写機の商標名) / 《他》…をゼロックスで複写する
-Xmas	《名》『クリスマス』
-x-axis	《C》(グラフの)x軸,横軸
-x-radiation	《U》X線放射(照射)
+Xenophon	《固》【zénəfən】クセノフォン(434?‐355?B.C.;ギリシアの歴史家)
+Xerox,zerox	《固》【zíərɑks | 英zíərɔks】ゼロックス(複写印刷および複写機の商標名) / 《他》…をゼロックスで複写する
+Xmas	《名》【krísməs】『クリスマス』
+x-axis	《C》【éksǽksis】(グラフの)x軸,横軸
+x-radiation	《U》【éksrèidiéiʃən】X線放射(照射)
 x-ray tube	《C》X線管
-xebec	《C》3本マストの小型帆船(昔,地中海で海賊が使用した)
-xenon	《U》キセノン(希ガス元素;化学記号はXe)
-xenophobia	《U》外国[人]ぎらい
-xenophobic	《形》外国[人]ぎらいの
-xeric	《形》乾燥した,湿度の低い
-xi	《名》クシー(ギリシア語アルファベットの第14字Ξ,ξ;英語のX,xに相当)
-xylem	《U》(植物の維管束の)木[質]部
-xylophone	《C》『木琴』,シロフォン
+xebec	《C》【zíːbek】3本マストの小型帆船(昔,地中海で海賊が使用した)
+xenon	《U》【zénɑn | 英zénɔn】キセノン(希ガス元素;化学記号はXe)
+xenophobia	《U》【zènəfóubiə | 英zènəfə́ubiə】外国[人]ぎらい
+xenophobic	《形》【zènəfóubik | 英zènəfə́ubik】外国[人]ぎらいの
+xeric	《形》【zíərik】乾燥した,湿度の低い
+xi	《名》【zái】クシー(ギリシア語アルファベットの第14字Ξ,ξ;英語のX,xに相当)
+xylem	《U》【záilem】(植物の維管束の)木[質]部
+xylophone	《C》【záiləfòun | 英záiləfə̀un】『木琴』,シロフォン

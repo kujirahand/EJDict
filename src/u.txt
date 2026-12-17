@@ -1,6 +1,6 @@
-U,u	《名》uraniumの化学記号 / 《形》上流の,上流階級にふさわしい / 《形》(映画が)児童観覧用の / 《C》英語アルファベットの第21字 / 《名》U字形[のもの];a U-tube U字管
-U-boat	《C》ドイツの潜水艦(第一次および第二次世界大戦中に活躍した)
-U-turn	《C》自動車の U ターン / 《名》《俗》(方針などの)180度転換;(急激な)方向転換,逆行
+U,u	《名》【júː】uraniumの化学記号 / 《形》上流の,上流階級にふさわしい / 《形》(映画が)児童観覧用の / 《C》英語アルファベットの第21字 / 《名》U字形[のもの];a U-tube U字管
+U-boat	《C》【júːbòut | 英júːbə̀ut】ドイツの潜水艦(第一次および第二次世界大戦中に活躍した)
+U-turn	《C》【júːtə̀ːrn | 英júːtɜ̀ːn】自動車の U ターン / 《名》《俗》(方針などの)180度転換;(急激な)方向転換,逆行
 U.	《略》union / 《略》unit / 《略》university / 《略》upper
 U.S.,US	《略》《固》United States 合衆国 / 《略》unserviceable
 U.S.S.	《略》United States Senate(Senator) / 《略》《名》United States Ship 米国船
@@ -30,15 +30,15 @@ USMC	《略》《固》United States Marine Corps 米国海兵隊
 USN	《略》《固》United States Navy 米国海軍
 UT,Ut.	《略》Utah
 UV	《略》ultraviolet
-Uganda	《固》ウガンダ(アフリカ東部の独立国;首都 Kampala)
-Ukraine	《固》ウクライナ(旧ソ連南西部の共和国;豊かな農産地で首都は Kiev)
-Ukrainian	《C》ウクライナ人 / 《U》ウクライナ語 / 《形》ウクライナの,ウクライナ人(語)の
-Ulysses	《固》ユリシーズ(トロイ戦争の勇士)
+Uganda	《固》【juɡǽndə】ウガンダ(アフリカ東部の独立国;首都 Kampala)
+Ukraine	《固》【jukréin】ウクライナ(旧ソ連南西部の共和国;豊かな農産地で首都は Kiev)
+Ukrainian	《C》【jukréiniən】ウクライナ人 / 《U》ウクライナ語 / 《形》ウクライナの,ウクライナ人(語)の
+Ulysses	《固》【julísiz】ユリシーズ(トロイ戦争の勇士)
 Uncle Sam	《固》アンクルサム(米国政府・米国人を擬人化していったもの)
 Uncle Tom	《名》白人に従順な黒人[Harriet Beecher Stoweの小説 Uncle Tom's Cabin の黒人主人公の名にちなむ]
 Union Jack	《名》ユニオンジャック,英国国旗
 Union of Soviet Socialist Republics	《固》ソビエト社会主義共和国連邦(ソビエト連邦(the Soviet Union)の公式名;《略》U.S.S.R.,USSR)
-Unitarian	《C》一神論者;ユニテリアン派の信者
+Unitarian	《C》【jùːnitéəriən】一神論者;ユニテリアン派の信者
 United Arab Emirates	《固》アラブ首長国連邦
 United Arab Republic	《固》アラブ連合共和国(現在のエジプトアラブ共和国(the Arab Republic of Egypt)の旧名;《略》UAR,U.A.R.)
 United Kingdom	《固》『イギリス連合王国』(英本国のこと;大ブリテンと北アイルランドとの連合王国;公式名は the United Kingdom of Great Britain and Northern Ireland;《略》UK)
@@ -48,925 +48,925 @@ Univ.	《略》University
 Upper House	《名》上院(《英》the House of Lords,《米》the Senate の別名)
 Upper Volta	《固》オートボルタ (アフリカ西部の共和国Burkina Fasoの旧名)
 Ural Mountains	《固》ウラル山脈(ヨーロッパとアジアの自然境界をなす)
-Uranus	《固》ウラノス(ギリシア神話の天の神で世界の支配者) / 《固》天王星
-Urdu	《名》ウルドゥー語(パキスタンの公用語の一つ;Hindustani語から派生した)
+Uranus	《固》【júərənəs】ウラノス(ギリシア神話の天の神で世界の支配者) / 《固》天王星
+Urdu	《名》【úərdu | 英úədu】ウルドゥー語(パキスタンの公用語の一つ;Hindustani語から派生した)
 Ursa Major	《固》大グマ座(北斗七星(the Big Dipper)を含む星座)
 Ursa Minor	《固》小グマ座(北極星(Polaris)を含む星座)
-Uruguay	《固》ウルグアイ(南米南東部の共和国;首都は Montevideo)
-Utah	《固》ユタ州(米国西部の州;州都はSalt Lake City;《略》『UT』,『Ut.』:モルモン教徒が多いので有名)・北米インディアン,ユテ族の言葉「山の住民」の意
-Utopia	《固》ユートピア(Sir Thomas More の作 Utopia に説かれた理想郷) / 《C》《しばしば utopia》理想郷
-Utopian	《形》理想郷(国)の;《utopian》空想的な,夢物語のような / 《C》理想郷の住民,空想的社会改良家
+Uruguay	《固》【júərəɡwèi】ウルグアイ(南米南東部の共和国;首都は Montevideo)
+Utah	《固》【júːtɔ】ユタ州(米国西部の州;州都はSalt Lake City;《略》『UT』,『Ut.』:モルモン教徒が多いので有名)・北米インディアン,ユテ族の言葉「山の住民」の意
+Utopia	《固》【jutóupiə | 英jutə́upiə】ユートピア(Sir Thomas More の作 Utopia に説かれた理想郷) / 《C》《しばしば utopia》理想郷
+Utopian	《形》【jutóupiən | 英jutə́upiən】理想郷(国)の;《utopian》空想的な,夢物語のような / 《C》理想郷の住民,空想的社会改良家
 u.c.	《略》《名》upper case(活字の)大文字
 u.s.	《略》《副》上述の箇所に,前記の場所に / 《略》《副》上記のように,上述のごとく
-ubiquitous	《形》《文》同時にいたる所に存在する,偏在する
-ubiquity	《U》同時にいたる所に存在すること,偏在
-udder	《C》(雌牛・ヤギなどの)乳房
-ugh	《間》うふ,うっ,あっ(嫌悪.不満.恐怖などを表す声)
-uglily	《副》醜く,見苦しく,ぶかっこうに
-ugliness	《U》見苦しさ,醜さ
-ugly	《形》(外見・容ぼうが)『醜い』,ぶかっこうな / 《形》『不快な』,いやな(disagreeable) / 《形》(道徳的に)悪い,ひんしゅくを買う / 《形》(天候・事態などが)『険悪な』,荒れ模様の / 《形》《話》不きげんな;気むずかしい;けんか好きな
+ubiquitous	《形》《文》【jubíkwitəs】同時にいたる所に存在する,偏在する
+ubiquity	《U》【jubíkwəti】同時にいたる所に存在すること,偏在
+udder	《C》【ʌ́dər | 英ʌ́də】(雌牛・ヤギなどの)乳房
+ugh	《間》【ʌ́ɡ】うふ,うっ,あっ(嫌悪.不満.恐怖などを表す声)
+uglily	《副》【ʌ́ɡləli】醜く,見苦しく,ぶかっこうに
+ugliness	《U》【ʌ́ɡlinis】見苦しさ,醜さ
+ugly	《形》【ʌ́ɡli】(外見・容ぼうが)『醜い』,ぶかっこうな / 《形》『不快な』,いやな(disagreeable) / 《形》(道徳的に)悪い,ひんしゅくを買う / 《形》(天候・事態などが)『険悪な』,荒れ模様の / 《形》《話》不きげんな;気むずかしい;けんか好きな
 ugly duckling	《C》醜いアヒルの子(子供のときは魅力や器用さなどに乏しいがおとなになってから優秀になる人)[アンデルセンの童話から]
-uh	《間》あのー,ええ,そのー(ちゅうちょなどで次の言葉が出ないときのつなぎ語)
-uhf,UHF	《U》ultrahigh frequency 極超短波
-uhhuh	《間》うん,うん(Yes)(鼻にかけて上昇調に発音し肯定・同意を表す)
-uhuh	《間》うーん(No)(鼻にかけて発音し否定・不同意を表す)
-ukase	《C》(帝政ロシアの)勅令 / 《C》(絶対者・専制者の)命令,布告
-ukulele	《C》ウクレレ
-ulcer	《C》潰瘍
-ulcerate	《自》潰瘍を生じる / 《他》…に潰瘍を生じさせる
-ulceration	《U》潰瘍ができること / 《C》潰瘍(ulcer)
-ulcerous	《形》潰瘍性の / 《形》潰瘍になった(ulcerated)
-ullage	《名》(たる・びんなどで液体の蒸発・漏出などによる)不足量,目減り量
-ulna	《C》(人の腕,動物の前肢の)尺骨
-ulster	《C》アルスターコート(ベルト付きのゆったりした防寒用長コート)
-ult	《略》ultimate / 《略》ultimately / (また ulto)ultimo
-ulterior	《形》《話》(動機・目的などが)表面に出ない,隠れた(hidden) / 《形》向こうの,かなたの
-ultimata	《名》ultimatumの複数形
-ultimate	《形》『最後の』,最後の,究極の / 《形》『最大限の』,極限の / 《形》根本的な / 《形》最も遠い / 《C》《U》最終(究極,最高)のもの
-ultimately	《副》最後に,ついに
-ultimatum	《C》最終提案,最後通告
-ultimo	《形》先月の
-ultra	《形》極端な,過激な(extreme) / 《C》極端主義者,過激論者
-ultraconservative	《形》(特に政治に関して)超保守的な
-ultrafiche	《C》極小のシートマイクロフィルム
+uh	《間》【ʌ́】あのー,ええ,そのー(ちゅうちょなどで次の言葉が出ないときのつなぎ語)
+uhf,UHF	《U》【jùːètʃéf】ultrahigh frequency 極超短波
+uhhuh	《間》【əhʌ́】うん,うん(Yes)(鼻にかけて上昇調に発音し肯定・同意を表す)
+uhuh	《間》【ʌ́tə】うーん(No)(鼻にかけて発音し否定・不同意を表す)
+ukase	《C》【júːkeis】(帝政ロシアの)勅令 / 《C》(絶対者・専制者の)命令,布告
+ukulele	《C》【jùːkəléili】ウクレレ
+ulcer	《C》【ʌ́lsər | 英ʌ́lsə】潰瘍
+ulcerate	《自》【ʌ́lsərèit】潰瘍を生じる / 《他》…に潰瘍を生じさせる
+ulceration	《U》【ʌ̀lsəréiʃən】潰瘍ができること / 《C》潰瘍(ulcer)
+ulcerous	《形》【ʌ́lsərəs】潰瘍性の / 《形》潰瘍になった(ulcerated)
+ullage	《名》【ʌ́lidʒ】(たる・びんなどで液体の蒸発・漏出などによる)不足量,目減り量
+ulna	《C》【ʌ́lnə】(人の腕,動物の前肢の)尺骨
+ulster	《C》【ʌ́lstər | 英ʌ́lstə】アルスターコート(ベルト付きのゆったりした防寒用長コート)
+ult	《略》【ʌ́lt】ultimate / 《略》ultimately / (また ulto)ultimo
+ulterior	《形》《話》【əltíəriər | 英əltíəriə】(動機・目的などが)表面に出ない,隠れた(hidden) / 《形》向こうの,かなたの
+ultimata	《名》【ʌ̀ltiméitə】ultimatumの複数形
+ultimate	《形》【ʌ́ltəmit】『最後の』,最後の,究極の / 《形》『最大限の』,極限の / 《形》根本的な / 《形》最も遠い / 《C》《U》最終(究極,最高)のもの
+ultimately	《副》【ʌ́ltəmitli】最後に,ついに
+ultimatum	《C》【ʌ̀ltəméitəm】最終提案,最後通告
+ultimo	《形》【ʌ́ltəmòu | 英ʌ́ltəmə̀u】先月の
+ultra	《形》【ʌ́ltrə】極端な,過激な(extreme) / 《C》極端主義者,過激論者
+ultraconservative	《形》【ʌ̀ltrəkənsə́ːrvətiv | 英ʌ̀ltrəkənsɜ́ːvətiv】(特に政治に関して)超保守的な
+ultrafiche	《C》【ʌ́ltrəfìːʃ】極小のシートマイクロフィルム
 ultrahigh frequency	《名》極超短波(《略》uhf,UHF)
-ultramarine	《U》群青(ぐんじょう)(明るい空色をした顔料) / 《U》群青色 / 《形》群青色の
-ultramodern	《形》(思想・技術などが)超現代的な,最先端の
-ultrasonic	《形》超音速の
-ultrasonics	《U》超音波学
-ultrasound	《名》(金属のひずみなどを調べる)超音波
-ultraviolet	《形》紫外[線]の / 《形》《名詞の前にのみ用いて》紫外線を生じる(用いる) / 《U》紫外線
-ululate	《自》〈犬などが〉ほえる / 《自》泣き叫ぶ,わめき悲しむ
-umbel	《C》散形花序
-umber	《U》アンバー(黄褐色の天然鉱物顔料) / 《U》こげ茶色 / 《形》こげ茶色の
-umbilical	《形》へその
+ultramarine	《U》【ʌ̀ltrəməríːn】群青(ぐんじょう)(明るい空色をした顔料) / 《U》群青色 / 《形》群青色の
+ultramodern	《形》【ʌ̀ltrəmɑ́dərn | 英ʌ̀ltrəmɔ́dən】(思想・技術などが)超現代的な,最先端の
+ultrasonic	《形》【ʌ̀ltrəsɑ́nik | 英ʌ̀ltrəsɔ́nik】超音速の
+ultrasonics	《U》【ʌ̀ltrəsɑ́niks | 英ʌ̀ltrəsɔ́niks】超音波学
+ultrasound	《名》【ʌ́ltrəsaund】(金属のひずみなどを調べる)超音波
+ultraviolet	《形》【ʌ̀ltrəváiəlit】紫外[線]の / 《形》《名詞の前にのみ用いて》紫外線を生じる(用いる) / 《U》紫外線
+ululate	《自》【júːljəlèit】〈犬などが〉ほえる / 《自》泣き叫ぶ,わめき悲しむ
+umbel	《C》【ʌ́mbəl】散形花序
+umber	《U》【ʌ́mbər | 英ʌ́mbə】アンバー(黄褐色の天然鉱物顔料) / 《U》こげ茶色 / 《形》こげ茶色の
+umbilical	《形》【əmbílikəl】へその
 umbilical cord	《C》へその緒,臍帯(さいたい)
-umbilicus	《C》へそ
-umbra	《C》《U》本影(日食・月食で太陽光線がさえぎられてできる地球または月の影の部分) / 《名》(一般に)影がかかった部分,影
-umbrage	《U》(特に侮辱されたときの)不快,立腹
-umbrella	《C》傘(かさ),こうもり傘,雨傘,日傘 / 《U》《C》(一般に,傘状の)保護物,影響力
-umiak	《C》ウミアック(エスキモーの木製皮張りの舟)
-umlaut	《U》《C》母音変異(後続母音または半母音の影響による母音変化) / 《C》ウムラウト符号
-umpire	《C》(野球・テニス・バドミントン・バレー・クリケットなどの)審判員,アンパイア / 《他》…の審判をする / 《自》審判をする
-umpteen	《形》多くの(many)
-umpteenth	《形》十何度目か数えられないほどの
-un,'un	《C》《話》やつ / 《代》奴(= one)《話》(非標準)
-un-American	《形》(風俗・習慣・主義などが)米国ふうでない,非アメリカ的な
-unabashed	《形》恥ずかしがらない,平然とした
-unabated	《形》衰えない,弱らない
-unable	《形》(…することが)『できない』
-unabridged	《形》(本などが)省略のない,完全な
-unaccented	《形》アクセント(強勢)のない
-unaccompanied	《形》連れのない,ただひとりの;(…に)伴われない《+by(with)+名》 / 《形》(音楽演奏が)無伴奏の
-unaccountable	《形》説明できない,不思議な / 《形》(…に)責任がない《+for+名》
-unaccountably	《副》説明のできないほど,奇妙に
-unaccustomed	《形》《補語にのみ用いて》(…に)慣れない,不慣れの《+to+名》 / 《形》《名詞の前にのみ用いて》普通でない,いつにない
-unadopted	《形》採り入れられていない,非管理道路の
-unadorned	《形》飾り気のない,素朴な
-unadulterated	《形》混ぜ物のない,純粋の
-unadvised	《形》無分別な,軽率な
-unaffected	《形》心を動かされない,影響を受けない;(…に)影響されない《+by+名》 / 《形》気どらない,ありのままの,心からの
-unaided	《形》助けを受けない
+umbilicus	《C》【əmbíləkəs】へそ
+umbra	《C》《U》【ʌ́mbrə】本影(日食・月食で太陽光線がさえぎられてできる地球または月の影の部分) / 《名》(一般に)影がかかった部分,影
+umbrage	《U》【ʌ́mbridʒ】(特に侮辱されたときの)不快,立腹
+umbrella	《C》【əmbrélə】傘(かさ),こうもり傘,雨傘,日傘 / 《U》《C》(一般に,傘状の)保護物,影響力
+umiak	《C》【úːmiæ̀k】ウミアック(エスキモーの木製皮張りの舟)
+umlaut	《U》《C》【úmlaut】母音変異(後続母音または半母音の影響による母音変化) / 《C》ウムラウト符号
+umpire	《C》【ʌ́mpaiər | 英ʌ́mpaiə】(野球・テニス・バドミントン・バレー・クリケットなどの)審判員,アンパイア / 《他》…の審判をする / 《自》審判をする
+umpteen	《形》【ʌ́mptíːn】多くの(many)
+umpteenth	《形》【ʌ́mptíːnθ】十何度目か数えられないほどの
+un,'un	《C》《話》【ʌ́n】やつ / 《代》奴(= one)《話》(非標準)
+un-American	《形》【ʌ̀nəmérikən】(風俗・習慣・主義などが)米国ふうでない,非アメリカ的な
+unabashed	《形》【ʌ̀nəbǽʃt】恥ずかしがらない,平然とした
+unabated	《形》【ʌ̀nəbéitid】衰えない,弱らない
+unable	《形》【ənéibəl】(…することが)『できない』
+unabridged	《形》【ʌ̀nəbrídʒd】(本などが)省略のない,完全な
+unaccented	《形》【ʌ̀nǽksentid】アクセント(強勢)のない
+unaccompanied	《形》【ʌ̀nəkʌ́mpənid】連れのない,ただひとりの;(…に)伴われない《+by(with)+名》 / 《形》(音楽演奏が)無伴奏の
+unaccountable	《形》【ʌ̀nəkáuntəbəl】説明できない,不思議な / 《形》(…に)責任がない《+for+名》
+unaccountably	《副》【ʌ̀nəkáuntəbli】説明のできないほど,奇妙に
+unaccustomed	《形》《補語にのみ用いて》【ʌ̀nəkʌ́stəmd】(…に)慣れない,不慣れの《+to+名》 / 《形》《名詞の前にのみ用いて》普通でない,いつにない
+unadopted	《形》【ʌ̀nədɑ́ptid | 英ʌ̀nədɔ́ptid】採り入れられていない,非管理道路の
+unadorned	《形》【ʌ̀nədɔ́ːrnd | 英ʌ̀nədɔ́ːnd】飾り気のない,素朴な
+unadulterated	《形》【ʌ̀nədʌ́ltəreitid】混ぜ物のない,純粋の
+unadvised	《形》【ʌ̀nədváizd】無分別な,軽率な
+unaffected	《形》【ʌ̀nəféktid】心を動かされない,影響を受けない;(…に)影響されない《+by+名》 / 《形》気どらない,ありのままの,心からの
+unaided	《形》【ənéidid】助けを受けない
 unalienable	=inalienable
-unalloyed	《形》(感情などが)純粋な(pure),本物の
-unalterable	《形》変えられない,不変の
-unanimity	《U》(意見などの)完全な一致,合意
-unanimous	《形》(人か)『一致の』,同意見の / 《形》(票・意見・行動などが)『満場一致の』
-unanimously	《副》満場一致で
-unannounced	《形》来訪を告げずに,ふいに現われた
-unanswerable	《形》答えられない / 《形》反論できない
-unapproachable	《形》(人が)話しかけにくい,親しみを持てない
-unarmed	《形》武器のない,武装しない;無防備の
-unasked	《副》頼まれてもいないで
-unassailable	《形》攻撃できない,難攻不落の / 《形》否定できない,反論できない
-unassuming	《形》控え目な,謙虚な
-unattached	《形》接続(連結)されていない / 《形》婚約(結婚)していない
-unattended	《形》付き添いのない / 《形》世話をされていない
-unavailing	《形》効果のない,むだな
-unavoidable	《形》避けられない,避けがたい
-unaware	《形》気づかない,知らない
-unawares	《副》不意に,思いがけなく
-unbalance	《他》…の平衡を失わせる / 《他》〈心の安定〉をくずさせる;〈人〉を精神的に動揺させる
-unbalanced	《形》平衡(バランス)のとれていない,不安定な / 《形》(心が)平静さを失った / 《形》未決算の,未清算の
-unbar	《他》〈戸・門〉からかんぬきを抜く / 《他》《比喩的に》…を開く
-unbearable	《形》耐えられない,がまんできない
-unbearably	《副》耐えられないほど[に]
-unbeatable	《形》打倒(征服)できない
-unbeaten	《形》負けたことのない / 《形》踏まれていない / 《形》打って作られていない;よく混ぜられていない
-unbecoming	《形》似つかわしくない,不適当な;(…に)似つかわしくない《+to(for)+名》
-unbeknown	《形》(…に)知られない《+to+名》 / 《副》(…に)知られずに《+to+名》
-unbelief	《U》信じないこと,不信仰
-unbelievable	《形》信じられない
-unbelievably	《副》信じられないほど
-unbeliever	《C》信じない人,信仰のない人
-unbelieving	《形》信じない;懐疑的な / 《形》信仰心のない
-unbend	《他》〈曲がったもの〉を真っすぐに伸ばす(straighten) / 《他》…の緊張を解く,をくつろがせる / 《他》〈帆〉をゆるめる,はずす;〈船のロープ〉をゆるめる / 《自》くつろぐ,打ち解ける / 《自》〈曲がったものが〉真っすぐになる
-unbending	《形》(性格・意志など)断固とした,がんこな / 《形》曲がらない,堅い / 《形》くつろがせる
-unbent	《動》unbend の過去・過去分詞
-unbiased,unbiassed	《形》偏見のない,公平な
-unbidden	《形》招かれない / 《形》命令によらない,自発的な
-unbind	《他》〈結んだもの・包帯など〉を解く,ほどく(unfasten, loose) / 《他》…を釈放する
-unblessed	《形》神の恵みを受けない,祝福されない / 《形》罪深い,邪悪な
-unblushing	《形》恥知らずの,ずうずうしい / 《形》赤面しない
-unbolt	《他》〈戸・門など〉のかんぬきをはずす,をあける
-unborn	《形》まだ生まれない / 《形》後世の
-unbosom	《他》(人に)〈悩みなど〉を打ち明ける《+名+to+名〈人〉》
-unbound	《他》unbind の過去・過去分詞 / 《形》結ばれていない / 《形》(本などが)とじてない,製本されていない
-unbounded	《形》果てしない,無限の(boundless)
-unbowed	《形》(ひざ・腰が)曲がっていない / 《形》《文》屈服しない
-unbreakable	《形》壊れない,割れない
-unbridled	《形》(馬・ラバなどが)馬勒(ばろく)をつけていない・拘束のない,自由な・とめどのない
-unbroken	《形》壊れて(破れて)いない,完全な / 《形》とぎれない / 《形》(記録などが)破られない / 《形》(馬などが)乗り慣らされていない / 《形》(精神などが)くじけない,不屈の / 《形》(規則・約束などが)守られた
-unbuckle	《他》…の留め金をはずす
-unburden	《他》…の荷物を降ろす / 《他》(打ち明けて)〈心〉の重荷を降ろす,を軽くする / 《他》〈悩みなど〉を打ち明ける
-unbutton	《他》…のボタンをはずす
-unbuttoned	《形》ボタンをはずした(はめていない) / 《形》《まれ》くつろいだ,無頓着な
-uncalled-for	《形》適切でない,不当な / 《形》不必要な
-uncanny	《形》不気味な,異様な / 《形》(直感力などが)並はずれてよい
-uncap	《他》…の帽子をとる;…のふた(おおい)を取る
-uncared-for	《形》世話(手入れ)されていない,うっちゃらかしの
-unceasing	《形》絶え間ない,連続した
-unceremonious	《形》不作法な,ぶしつけな / 《形》儀式(形式)ばらない
-uncertain	《形》《補語にのみ用いて》(人が)『確信が持てない』,はっきり分からない / 《形》(結果などが)『確かでない』,はっきりしない,疑わしい / 《形》『変わりやすい』,不安定な / 《形》明確でない,ぼんやりした
-uncertainly	《副》確信なく;疑わしく;変わりやすく;ぼんやりと
-uncertainty	《U》確信のなさ;疑わしさ;変わりやすさ;不明確さ / 《C》《しばしば複数形で》確信のない(疑わしい,変わりやすい,不明確な)こと
-unchain	《他》…の鎖を解く,を自由にする
-unchangeable	《形》変わらない,不変の;変えられない
-unchanged	《形》変化のない,もとのままの
-unchanging	《形》変わらない,不変の
-uncharitable	《形》無慈悲な,情け容赦のない
-uncharitably	《副》無慈悲に,容赦なく
-uncharted	《形》(ある場所が)海図(地図)に載っていない,未踏の;未知の
-unchaste	《形》身持ちの悪い,不貞な,ふしだらな
-unchecked	《形》抑制(阻止)されない / 《形》(答案などが)調べて(検査して)いない
-unchristian	《形》(宗教が)キリスト教でない / 《形》キリスト教的精神に反する
-uncial	《形》アンシアル書体の / 《名》アンシアル書体(4‐8世紀にギリシア・ラテンの写本に用いられた)
-uncircumcised	《形》割礼を受けていない / 《形》ユダヤ人でない,異邦人の / 《形》異教[徒]の
-uncivil	《形》無礼な,不作法な
-uncivilized,uncivilised	《形》未開の,野蛮の
-unclad	《他》unclotheの過去・過去分詞形 / 《形》裸の,着物を着ていない
-unclasp	《他》…の留め金をはずす;〈留め金〉をゆるめる
-uncle	《C》『おじ』 / 《C》おばの夫 / 《C》《話》(年輩者に)おじさん,おっさん
-unclean	《形》汚い,不潔な / 《形》(道徳的に)汚れた
-uncleanly	《形》不潔な;汚らわしい / 《副》不潔に;汚らわしく
-uncleanness	《U》不潔[さ]
-unclear	《形》はっきりしない
-unclench	《他》〈堅く締めたもの〉を開く / 《自》開く
-uncloak	《他》…の外とうを脱がせる / 《他》…をあばく,暴露する
-unclog	《他》…から障害を除く,のじゃまをなくす
-unclose	《他》…を開く,あける / 《他》…を現す,あばく / 《自》開く,あく
-unclothe	《他》…の衣服を脱がす,を裸にする
-unclouded	《形》澄み切った,かげりのない
-uncoil	《他》〈巻いたもの〉をほどく,解く / 《自》ほどける,解ける
-uncolored,uncoloured	《形》色のついていない / 《形》誇張されていない,ありのままの
-uncomfortable	《形》(物が)『心地よくない』 / 《形》(人が)『不愉快に感じる』
-uncomfortably	《副》心地よくなく,不愉快に
-uncommitted	《形》拘束されていない / 《形》未遂の;約束していない
-uncommon	《形》『普通でない』,めったにない,並はずれた
-uncommunicative	《形》打ち解けない,話したがらない,無口な
-uncompromising	《形》妥協(譲歩)しない;がんこな
-unconcern	《U》無関心,無頓着 / 《名》(心配事に)平気,平然
-unconcerned	《形》《補語にのみ用いて》《be unconcerned with+名》(…と)かかわりがない / 《形》《補語にのみ用いて》(…に)興味がない,無関心な《+with+名》 / 《形》(…を)心配しない,気にしない《+about+名》
-unconditional	《形》無条件の,絶対な
-unconditioned	《形》無条件の,絶対の / 《形》(心理学で)生来の,本来の
-unconnected	《形》連結されていない,離れた,別々の / 《形》関係のない,関連のない
-unconquerable	《形》征服(克服)できない
-unconquerably	《副》征服(克服)できないほどに
-unconscionable	《形》良心のない,恥ずべき(shameful) / 《形》不当な,不合理な,法外な
-unconscionably	《副》非良心的に,不謹慎にも / 《副》不当に,不合理に
-unconscious	《形》(一時的に)『意識を失った』,人事不省の / 《形》《補語にのみ用いて》(…を)『気付いていない』,知らない《+of+名(doing)》 / 《形》(動作などが)無意識の,何気なしの / 《形》(精神分析で)無意識の
-unconsciously	《副》意識を失って;知らずに,無意識に,何気なく
-unconsciousness	《U》無意識;意識不明
-unconsidered	《形》考慮を欠いた / 《形》軽視された(disregarded)
-unconstitutional	《形》憲法違反の;(特に合衆国憲法に)違憲の
-uncontrollable	《形》抑制できない,手に負えない
-uncontrollably	《副》抑制できないほど,手に負えないほど
-uncontrolled	《形》抑制されない,抑えられない,自由な
-unconventional	《形》しきたりにとらわれない,型にはまらない
-uncork	《他》…のコルク(せん)を抜く
-uncountable	《形》数えられない;無数の(numberless) / 《C》不可算名詞(おもに抽象名詞・物質名詞で不定冠詞(a, an)をつけることなく,また複数形にならない)
-uncounted	《形》数えてない / 《形》多数の,無数の(innumerable)
-uncouple	《他》〈連結したもの〉を離す
-uncouth	《形》(人・行為が)洗練されてない,粗野な / 《形》無器用な,ぎごちない
-uncover	《他》…の『おおい』(ふた)『を取る』 / 《他》〈秘密など〉を『明らかにする』,暴露する / 《他》《古》(敬意を表して)〈頭〉から帽子を取る / 《自》(敬意を表して)脱帽する
-uncovered	《形》おおい(ふた)のない,むき出しの
-uncritical	《形》批評(批判)的でない,批判能力のない;無批判な
-uncross	《他》〈両腕・両足〉の交差を解く
-uncrowned	《形》[まだ]王冠を戴かない(いただかない) / 《形》王位につかずに実権を持つ
-uncrushable	《形》(布地など)しわのよらない / 《形》《おもに文》(意志が)くじけない,不屈な
-unction	《名》(聖別の印として)油を塗ること,塗油式 / 《名》(塗油の儀式に用いる)聖油 / 《名》和らげる物 / 《U》(話をするときなどの)うわべだけの感激(熱心)
-unctuous	《形》油(軟膏)のような,つるつる(すべすべ)した / 《形》うわべだけ感激した(熱心)な,お世辞たっぷりの
-uncut	《形》(一般に)切られていない,刈られていない / 《形》(小説・映画フィルムなど)未削除の / 《形》(ダイヤなど)原石のままの,未カットの
-undated	《形》日づけのない
-undaunted	《形》恐れない,ひるまない
-undeceive	《他》…の迷いをさます,誤りを悟らせる
-undecided	《形》(人が)決心のついていない;(…について)決めていない《+about+名(wh-節・句)》 / 《形》(事が)未決定の
-undeclared	《形》(課税対象物品が)税関未申告の / 《副》(戦争など)宣戦布告なしに
-undefeated	《形》不敗の
-undemonstrative	《形》感情などを表に出さない,慎み深い;内気な
-undeniable	《形》否定できない,明白な
-undeniably	《副》否定できないほどに,疑いなく,明らかに
-under	《前》《下方の場所・位置》『…の下に』,に覆われて / 《前》《内部の位置》『…の内側に』,の下に / 《前》(重荷・苦痛など)『を負って』,に圧迫されて / 《前》(支配・保護・影響など)『…を受けて』,のもとで,の状態で / 《前》《受動状態の継続》『…中』 / 《前》(分類項目)『の中に』,に属して / 《前》(地位・数量などが)『…に劣る』,より下の / 《前》(行動などの基準)に従って,基づいて / 《副》『下へ』,下に / 《副》下位に,抑圧されて,従属して / 《形》下の,下部の;下位の,劣った
-under-the-counter	《形》不法に取り引きされる / 《形》不法な,非合法の
-underachieve	《自》(特に学業で)水準以下の成績をとる
-underact	《他》…を控え目(不十分)に演技をする / 《自》控え目(不十分)に演じる
-underage	《形》規定年齢に達しない;未成年の
-underarm	《名》腋(わき)の下 / 《形》腋の下の;(野球などの)下手投げの / 《副》下手投げで
-underbelly	《名》(動物の体の)下腹部 / 《名》攻撃しやすい場所,弱点,急所
-underbid	《他》〈競争相手〉より低い値をつける / 《他》(ブリッジなどで)〈持ち札〉の実力より低くかける
-underbrush	《U》(林などの)下ばえ
-undercarriage	《C》(自動車などの)車台 / 《C》(飛行機の)着陸用装置(車輪)
-undercharge	《他》〈買い手〉に代価以下に請求する;〈商品〉に代価以下の値をつける / 《他》〈銃砲〉に不十分に装薬する / 《名》代価以下の請求 / 《名》不十分な装薬
-underclassman	《C》(大学・高校の)下級生
-underclothes	《名》下着,肌着(underwear)
+unalloyed	《形》【ʌ̀nəlɔ́id】(感情などが)純粋な(pure),本物の
+unalterable	《形》【ənɔ́ːltərəbəl】変えられない,不変の
+unanimity	《U》【jùːnənímiti】(意見などの)完全な一致,合意
+unanimous	《形》【junǽnəməs】(人か)『一致の』,同意見の / 《形》(票・意見・行動などが)『満場一致の』
+unanimously	《副》【junǽnəməsli】満場一致で
+unannounced	《形》【ʌ̀nənáunst】来訪を告げずに,ふいに現われた
+unanswerable	《形》【ənǽnsərəbəl | 英ənɑ́ːnsərəbəl】答えられない / 《形》反論できない
+unapproachable	《形》【ʌ̀nəpróutʃəbəl | 英ʌ̀nəprə́utʃəbəl】(人が)話しかけにくい,親しみを持てない
+unarmed	《形》【ənɑ́ːrmd | 英ənɑ́ːmd】武器のない,武装しない;無防備の
+unasked	《副》【ʌ̀nǽskt | 英ʌ̀nɑ́ːskt】頼まれてもいないで
+unassailable	《形》【ʌ̀nəséiləbəl】攻撃できない,難攻不落の / 《形》否定できない,反論できない
+unassuming	《形》【ʌ̀nəsúːmiŋ】控え目な,謙虚な
+unattached	《形》【ʌ̀nətǽtʃt】接続(連結)されていない / 《形》婚約(結婚)していない
+unattended	《形》【ʌ̀nəténdid】付き添いのない / 《形》世話をされていない
+unavailing	《形》【ʌ̀nəvéiliŋ】効果のない,むだな
+unavoidable	《形》【ʌ̀nəvɔ́idəbəl】避けられない,避けがたい
+unaware	《形》【ʌ̀nəwéər | 英ʌ̀nəwéə】気づかない,知らない
+unawares	《副》【ʌ̀nəwéərz | 英ʌ̀nəwéəz】不意に,思いがけなく
+unbalance	《他》【ənbǽləns】…の平衡を失わせる / 《他》〈心の安定〉をくずさせる;〈人〉を精神的に動揺させる
+unbalanced	《形》【ənbǽlənst】平衡(バランス)のとれていない,不安定な / 《形》(心が)平静さを失った / 《形》未決算の,未清算の
+unbar	《他》【ənbɑ́ːr | 英ənbɑ́ː】〈戸・門〉からかんぬきを抜く / 《他》《比喩的に》…を開く
+unbearable	《形》【ənbéərəbəl】耐えられない,がまんできない
+unbearably	《副》【ənbéərəbli】耐えられないほど[に]
+unbeatable	《形》【ənbíːtəbəl】打倒(征服)できない
+unbeaten	《形》【ənbíːtən】負けたことのない / 《形》踏まれていない / 《形》打って作られていない;よく混ぜられていない
+unbecoming	《形》【ʌ̀nbikʌ́miŋ】似つかわしくない,不適当な;(…に)似つかわしくない《+to(for)+名》
+unbeknown	《形》【ʌ̀nbinóun | 英ʌ̀nbinə́un】(…に)知られない《+to+名》 / 《副》(…に)知られずに《+to+名》
+unbelief	《U》【ʌ̀nbilíːf】信じないこと,不信仰
+unbelievable	《形》【ʌ̀nbilíːvəbəl】信じられない
+unbelievably	《副》【ʌ̀nbilíːvəbli】信じられないほど
+unbeliever	《C》【ʌ̀nbilíːvər | 英ʌ̀nbilíːvə】信じない人,信仰のない人
+unbelieving	《形》【ʌ̀nbilíːviŋ】信じない;懐疑的な / 《形》信仰心のない
+unbend	《他》【ənbénd】〈曲がったもの〉を真っすぐに伸ばす(straighten) / 《他》…の緊張を解く,をくつろがせる / 《他》〈帆〉をゆるめる,はずす;〈船のロープ〉をゆるめる / 《自》くつろぐ,打ち解ける / 《自》〈曲がったものが〉真っすぐになる
+unbending	《形》【ənbéndiŋ】(性格・意志など)断固とした,がんこな / 《形》曲がらない,堅い / 《形》くつろがせる
+unbent	《動》【ənbént】unbend の過去・過去分詞
+unbiased,unbiassed	《形》【ənbáiəst】偏見のない,公平な
+unbidden	《形》【ənbídən】招かれない / 《形》命令によらない,自発的な
+unbind	《他》【ənbáind】〈結んだもの・包帯など〉を解く,ほどく(unfasten, loose) / 《他》…を釈放する
+unblessed	《形》【ənblést】神の恵みを受けない,祝福されない / 《形》罪深い,邪悪な
+unblushing	《形》【ənblʌ́ʃiŋ】恥知らずの,ずうずうしい / 《形》赤面しない
+unbolt	《他》【ənbóult | 英ənbə́ult】〈戸・門など〉のかんぬきをはずす,をあける
+unborn	《形》【ənbɔ́ːrn | 英ənbɔ́ːn】まだ生まれない / 《形》後世の
+unbosom	《他》【ənbúzəm】(人に)〈悩みなど〉を打ち明ける《+名+to+名〈人〉》
+unbound	《他》【ənbáund】unbind の過去・過去分詞 / 《形》結ばれていない / 《形》(本などが)とじてない,製本されていない
+unbounded	《形》【ənbáundid】果てしない,無限の(boundless)
+unbowed	《形》【ənbáud】(ひざ・腰が)曲がっていない / 《形》《文》屈服しない
+unbreakable	《形》【ənbréikəbəl】壊れない,割れない
+unbridled	《形》【ʌ̀nbráidəld】(馬・ラバなどが)馬勒(ばろく)をつけていない・拘束のない,自由な・とめどのない
+unbroken	《形》【ənbróukən | 英ənbrə́ukən】壊れて(破れて)いない,完全な / 《形》とぎれない / 《形》(記録などが)破られない / 《形》(馬などが)乗り慣らされていない / 《形》(精神などが)くじけない,不屈の / 《形》(規則・約束などが)守られた
+unbuckle	《他》【ənbʌ́kəl】…の留め金をはずす
+unburden	《他》【ənbə́ːrdən | 英ənbɜ́ːdən】…の荷物を降ろす / 《他》(打ち明けて)〈心〉の重荷を降ろす,を軽くする / 《他》〈悩みなど〉を打ち明ける
+unbutton	《他》【ənbʌ́tən】…のボタンをはずす
+unbuttoned	《形》【ənbʌ́tənd】ボタンをはずした(はめていない) / 《形》《まれ》くつろいだ,無頓着な
+uncalled-for	《形》【ʌ̀nkɔ́ːldfɔ̀ːr | 英ʌ̀nkɔ́ːldfɔ̀ː】適切でない,不当な / 《形》不必要な
+uncanny	《形》【ənkǽni】不気味な,異様な / 《形》(直感力などが)並はずれてよい
+uncap	《他》【ənkǽp】…の帽子をとる;…のふた(おおい)を取る
+uncared-for	《形》【ʌ̀nkéərdfɔ̀ːr | 英ʌ̀nkéədfɔ̀ː】世話(手入れ)されていない,うっちゃらかしの
+unceasing	《形》【ənsíːsiŋ】絶え間ない,連続した
+unceremonious	《形》【ʌ̀nserəmóuniəs | 英ʌ̀nserəmə́uniəs】不作法な,ぶしつけな / 《形》儀式(形式)ばらない
+uncertain	《形》《補語にのみ用いて》【ənsə́ːrtən | 英ənsɜ́ːtən】(人が)『確信が持てない』,はっきり分からない / 《形》(結果などが)『確かでない』,はっきりしない,疑わしい / 《形》『変わりやすい』,不安定な / 《形》明確でない,ぼんやりした
+uncertainly	《副》【ənsə́ːrtənli | 英ənsɜ́ːtənli】確信なく;疑わしく;変わりやすく;ぼんやりと
+uncertainty	《U》【ənsə́ːrtənti | 英ənsɜ́ːtənti】確信のなさ;疑わしさ;変わりやすさ;不明確さ / 《C》《しばしば複数形で》確信のない(疑わしい,変わりやすい,不明確な)こと
+unchain	《他》【əntʃéin】…の鎖を解く,を自由にする
+unchangeable	《形》【əntʃéindʒəbəl】変わらない,不変の;変えられない
+unchanged	《形》【əntʃéindʒd】変化のない,もとのままの
+unchanging	《形》【əntʃéindʒiŋ】変わらない,不変の
+uncharitable	《形》【əntʃǽritəbəl】無慈悲な,情け容赦のない
+uncharitably	《副》【əntʃǽritəbli】無慈悲に,容赦なく
+uncharted	《形》【əntʃɑ́ːrtid | 英əntʃɑ́ːtid】(ある場所が)海図(地図)に載っていない,未踏の;未知の
+unchaste	《形》【əntʃéist】身持ちの悪い,不貞な,ふしだらな
+unchecked	《形》【əntʃékt】抑制(阻止)されない / 《形》(答案などが)調べて(検査して)いない
+unchristian	《形》【ənkrístʃən】(宗教が)キリスト教でない / 《形》キリスト教的精神に反する
+uncial	《形》【ʌ́nʃiəl】アンシアル書体の / 《名》アンシアル書体(4‐8世紀にギリシア・ラテンの写本に用いられた)
+uncircumcised	《形》【ənsə́ːrkəmsàizd | 英ənsɜ́ːkəmsàizd】割礼を受けていない / 《形》ユダヤ人でない,異邦人の / 《形》異教[徒]の
+uncivil	《形》【ənsívəl】無礼な,不作法な
+uncivilized,uncivilised	《形》【ənsívəlaizd】未開の,野蛮の
+unclad	《他》【ənklǽd】unclotheの過去・過去分詞形 / 《形》裸の,着物を着ていない
+unclasp	《他》【ənklǽsp | 英ənklɑ́ːsp】…の留め金をはずす;〈留め金〉をゆるめる
+uncle	《C》【ʌ́ŋkəl】『おじ』 / 《C》おばの夫 / 《C》《話》(年輩者に)おじさん,おっさん
+unclean	《形》【ənklíːn】汚い,不潔な / 《形》(道徳的に)汚れた
+uncleanly	《形》【ənklénli】不潔な;汚らわしい / 《副》不潔に;汚らわしく
+uncleanness	《U》【ənklíːnnis】不潔[さ]
+unclear	《形》【ənklíːər | 英ənklíːə】はっきりしない
+unclench	《他》【ənkléntʃ】〈堅く締めたもの〉を開く / 《自》開く
+uncloak	《他》【ənklóuk | 英ənklə́uk】…の外とうを脱がせる / 《他》…をあばく,暴露する
+unclog	《他》【ənklɑ́ɡ | 英ənklɔ́ɡ】…から障害を除く,のじゃまをなくす
+unclose	《他》【ənklóuz | 英ənklə́uz】…を開く,あける / 《他》…を現す,あばく / 《自》開く,あく
+unclothe	《他》【ənklóuð | 英ənklə́uð】…の衣服を脱がす,を裸にする
+unclouded	《形》【ʌ̀nkláudid】澄み切った,かげりのない
+uncoil	《他》【ənkɔ́il】〈巻いたもの〉をほどく,解く / 《自》ほどける,解ける
+uncolored,uncoloured	《形》【ʌ̀nkʌ́lərd | 英ʌ̀nkʌ́ləd】色のついていない / 《形》誇張されていない,ありのままの
+uncomfortable	《形》【ənkʌ́mftərbəl | 英ənkʌ́mftəbəl】(物が)『心地よくない』 / 《形》(人が)『不愉快に感じる』
+uncomfortably	《副》【ənkʌ́mftərbli | 英ənkʌ́mftəbli】心地よくなく,不愉快に
+uncommitted	《形》【ʌ̀nkəmítid】拘束されていない / 《形》未遂の;約束していない
+uncommon	《形》【ənkɑ́mən | 英ənkɔ́mən】『普通でない』,めったにない,並はずれた
+uncommunicative	《形》【ʌ̀nkəmjúːnəkèitiv】打ち解けない,話したがらない,無口な
+uncompromising	《形》【ənkɑ́mprəmàiziŋ | 英ənkɔ́mprəmàiziŋ】妥協(譲歩)しない;がんこな
+unconcern	《U》【ʌ̀nkənsə́ːrn | 英ʌ̀nkənsɜ́ːn】無関心,無頓着 / 《名》(心配事に)平気,平然
+unconcerned	《形》《補語にのみ用いて》《be unconcerned with+名》【ʌ̀nkənsə́ːrnd | 英ʌ̀nkənsɜ́ːnd】(…と)かかわりがない / 《形》《補語にのみ用いて》(…に)興味がない,無関心な《+with+名》 / 《形》(…を)心配しない,気にしない《+about+名》
+unconditional	《形》【ʌ̀nkəndíʃənəl】無条件の,絶対な
+unconditioned	《形》【ʌ̀nkəndíʃənd】無条件の,絶対の / 《形》(心理学で)生来の,本来の
+unconnected	《形》【ʌ̀nkənéktid】連結されていない,離れた,別々の / 《形》関係のない,関連のない
+unconquerable	《形》【ənkɑ́ŋkərəbəl | 英ənkɔ́ŋkərəbəl】征服(克服)できない
+unconquerably	《副》【ənkɑ́ŋkərəbli | 英ənkɔ́ŋkərəbli】征服(克服)できないほどに
+unconscionable	《形》【ənkɑ́nʃənəbəl | 英ənkɔ́nʃənəbəl】良心のない,恥ずべき(shameful) / 《形》不当な,不合理な,法外な
+unconscionably	《副》【ənkɑ́nʃənəbli | 英ənkɔ́nʃənəbli】非良心的に,不謹慎にも / 《副》不当に,不合理に
+unconscious	《形》【ənkɑ́nʃəs | 英ənkɔ́nʃəs】(一時的に)『意識を失った』,人事不省の / 《形》《補語にのみ用いて》(…を)『気付いていない』,知らない《+of+名(doing)》 / 《形》(動作などが)無意識の,何気なしの / 《形》(精神分析で)無意識の
+unconsciously	《副》【ənkɑ́nʃəsli | 英ənkɔ́nʃəsli】意識を失って;知らずに,無意識に,何気なく
+unconsciousness	《U》【ənkɑ́nʃəsnis | 英ənkɔ́nʃəsnis】無意識;意識不明
+unconsidered	《形》【ʌ̀nkənsídərd | 英ʌ̀nkənsídəd】考慮を欠いた / 《形》軽視された(disregarded)
+unconstitutional	《形》【ʌ̀nkɑnstitúːʃənəl | 英ʌ̀nkɔnstitjúːʃənəl】憲法違反の;(特に合衆国憲法に)違憲の
+uncontrollable	《形》【ʌ̀nkəntróuləbəl | 英ʌ̀nkəntrə́uləbəl】抑制できない,手に負えない
+uncontrollably	《副》【ʌ̀nkəntróuləbli | 英ʌ̀nkəntrə́uləbli】抑制できないほど,手に負えないほど
+uncontrolled	《形》【ʌ̀nkəntróuld | 英ʌ̀nkəntrə́uld】抑制されない,抑えられない,自由な
+unconventional	《形》【ʌ̀nkənvénʃənəl】しきたりにとらわれない,型にはまらない
+uncork	《他》【ənkɔ́ːrk | 英ənkɔ́ːk】…のコルク(せん)を抜く
+uncountable	《形》【ənkáuntəbəl】数えられない;無数の(numberless) / 《C》不可算名詞(おもに抽象名詞・物質名詞で不定冠詞(a, an)をつけることなく,また複数形にならない)
+uncounted	《形》【ənkáuntid】数えてない / 《形》多数の,無数の(innumerable)
+uncouple	《他》【ənkʌ́pəl】〈連結したもの〉を離す
+uncouth	《形》【ənkúːθ】(人・行為が)洗練されてない,粗野な / 《形》無器用な,ぎごちない
+uncover	《他》【ənkʌ́vər | 英ənkʌ́və】…の『おおい』(ふた)『を取る』 / 《他》〈秘密など〉を『明らかにする』,暴露する / 《他》《古》(敬意を表して)〈頭〉から帽子を取る / 《自》(敬意を表して)脱帽する
+uncovered	《形》【ənkʌ́vərd | 英ənkʌ́vəd】おおい(ふた)のない,むき出しの
+uncritical	《形》【ənkrítikəl】批評(批判)的でない,批判能力のない;無批判な
+uncross	《他》【ʌ̀nkrɔ́ːs | 英ʌ̀nkrɔ́s】〈両腕・両足〉の交差を解く
+uncrowned	《形》【ənkráund】[まだ]王冠を戴かない(いただかない) / 《形》王位につかずに実権を持つ
+uncrushable	《形》【ənkrʌ́ʃəbəl】(布地など)しわのよらない / 《形》《おもに文》(意志が)くじけない,不屈な
+unction	《名》【ʌ́ŋkʃən】(聖別の印として)油を塗ること,塗油式 / 《名》(塗油の儀式に用いる)聖油 / 《名》和らげる物 / 《U》(話をするときなどの)うわべだけの感激(熱心)
+unctuous	《形》【ʌ́ŋktʃuəs】油(軟膏)のような,つるつる(すべすべ)した / 《形》うわべだけ感激した(熱心)な,お世辞たっぷりの
+uncut	《形》【ənkʌ́t】(一般に)切られていない,刈られていない / 《形》(小説・映画フィルムなど)未削除の / 《形》(ダイヤなど)原石のままの,未カットの
+undated	《形》【əndéitid】日づけのない
+undaunted	《形》【əndɔ́ːntid】恐れない,ひるまない
+undeceive	《他》【ʌ̀ndisíːv】…の迷いをさます,誤りを悟らせる
+undecided	《形》【ʌ̀ndisáidid】(人が)決心のついていない;(…について)決めていない《+about+名(wh-節・句)》 / 《形》(事が)未決定の
+undeclared	《形》【ʌ̀ndəkléərd | 英ʌ̀ndəkléəd】(課税対象物品が)税関未申告の / 《副》(戦争など)宣戦布告なしに
+undefeated	《形》【ʌ̀ndifíːtid】不敗の
+undemonstrative	《形》【ʌ̀ndimɑ́nstrətiv | 英ʌ̀ndimɔ́nstrətiv】感情などを表に出さない,慎み深い;内気な
+undeniable	《形》【ʌ̀ndináiəbəl】否定できない,明白な
+undeniably	《副》【ʌ̀ndináiəbli】否定できないほどに,疑いなく,明らかに
+under	《前》《下方の場所・位置》【ʌ́ndər | 英ʌ́ndə】『…の下に』,に覆われて / 《前》《内部の位置》『…の内側に』,の下に / 《前》(重荷・苦痛など)『を負って』,に圧迫されて / 《前》(支配・保護・影響など)『…を受けて』,のもとで,の状態で / 《前》《受動状態の継続》『…中』 / 《前》(分類項目)『の中に』,に属して / 《前》(地位・数量などが)『…に劣る』,より下の / 《前》(行動などの基準)に従って,基づいて / 《副》『下へ』,下に / 《副》下位に,抑圧されて,従属して / 《形》下の,下部の;下位の,劣った
+under-the-counter	《形》【ʌ́ndərðəkáuntər | 英ʌ́ndəðəkáuntə】不法に取り引きされる / 《形》不法な,非合法の
+underachieve	《自》【ʌ̀ndərətʃíːv】(特に学業で)水準以下の成績をとる
+underact	《他》【ʌ̀ndərǽkt】…を控え目(不十分)に演技をする / 《自》控え目(不十分)に演じる
+underage	《形》【ʌ̀ndəréidʒ】規定年齢に達しない;未成年の
+underarm	《名》【ʌ́ndərɑ̀ːrm | 英ʌ́ndərɑ̀ːm】腋(わき)の下 / 《形》腋の下の;(野球などの)下手投げの / 《副》下手投げで
+underbelly	《名》【ʌ́ndərbèli | 英ʌ́ndəbèli】(動物の体の)下腹部 / 《名》攻撃しやすい場所,弱点,急所
+underbid	《他》【ʌ̀ndərbíd | 英ʌ̀ndəbíd】〈競争相手〉より低い値をつける / 《他》(ブリッジなどで)〈持ち札〉の実力より低くかける
+underbrush	《U》【ʌ́ndərbrʌ̀ʃ | 英ʌ́ndəbrʌ̀ʃ】(林などの)下ばえ
+undercarriage	《C》【ʌ́ndərkæ̀ridʒ | 英ʌ́ndəkæ̀ridʒ】(自動車などの)車台 / 《C》(飛行機の)着陸用装置(車輪)
+undercharge	《他》【ʌ̀ndərtʃɑ́ːrdʒ | 英ʌ̀ndətʃɑ́ːdʒ】〈買い手〉に代価以下に請求する;〈商品〉に代価以下の値をつける / 《他》〈銃砲〉に不十分に装薬する / 《名》【ʌ́ndərtʃɑ̀ːrdʒ | 英ʌ́ndətʃɑ̀ːdʒ】代価以下の請求 / 《名》不十分な装薬
+underclassman	《C》【ʌ̀ndərklǽsmən | 英ʌ̀ndəklɑ́ːsmən】(大学・高校の)下級生
+underclothes	《名》【ʌ́ndərklòuz | 英ʌ́ndəklə̀uz】下着,肌着(underwear)
 underclothing	=underclothes
-undercoat	《名》(動物の長い毛の下の短い)下毛 / 《名》(仕上げ塗り前の)下塗り
-undercook	《他》…を不十分に調理する
-undercover	《形》秘密の,秘密に行う(行われた)
-undercurrent	《C》《U》(水流・気流の)下層流,底流 / 《名》《an ~》(思想・感情などの)暗流,底流
-undercut	《他》〈競争者〉よりも安く売る(働く) / 《他》(彫刻などで)…の下を切り取る(くりぬく) / 《U》下を切り取る(くりぬく)こと / 《C》《米》(切り倒す木の下方につける)刻み目 / 《U》《英》牛の腰部の上肉
-underdeveloped	《形》発育不十分の / 《形》開発不十分の
-underdog	《C》負け犬,敗者,敗残者 / 《C》社会的(政治的)不正の犠牲者
-underdone	《形》(食べ物が)生煮えの;(肉が)生焼けの
-underdrawers	《名》(特に少し長目の)ズボン下,ズロース,パンツ
-underdress	《他》〈人〉に場所(状況)にそぐわない服装をさせる / 《自》略式(簡単)すぎる服装をする,くだけすぎた服装をする
-underemployed	《形》不完全就業の(自分のもっている能力・技術以下の職業についていることをいう)・〈人が〉パートタイムの; 不完全雇用[就業]の・能力以下の仕事に従事して(いる) ・潜在失業の・(機械・設備など)十分活用されていない・仕事がつまっていない
-underestimate	《他》〈価値・質・量・能力など〉を実際より低く評価する(見積もる) / 《C》《U》過小評価
-underexpose	《他》〈写真のフィルム〉を露出不足にする
-underexposure	《U》(写真)露出不足
-underfelt	《U》床とカーペットの間に敷くフェルト地
-underfloor	《形》(特に暖房装置が)床面下施工の
-underfoot	《副》足の下に,地面に / 《副》《米》じゃまになって
-undergarment	《C》下着,肌着
-undergird	《他》…にしっかりした基礎を与える,を強化する
-undergo	《他》〈変化・検査など〉を『受ける』,経験する(experience) / 《他》〈困難など〉に耐える,あう
-undergone	《他》undergo の過去分詞
-undergraduate	《C》大学生,学部在学生 / 《形》学部学生の
-underground	《形》『地下の』 / 《形》《比喩的に》『地下の』,秘密の,隠れた / 《形》(運動・映画・出版物などについて)前衛的(実験的)な,アングラの / 《副》『地下に(で)』 / 《副》秘密のうちに,隠れて / 《C》(政府や占領軍に反抗する)『地下秘密組織』 / 《名》《英》《the ~》『地下鉄』
-undergrowth	《U》(林などの)下ばえ
-underhand	《形》(野球などで)下手投げの / 《形》秘密の,ずるい / 《副》下手投げで / 《副》こそこそとずるく,陰険に
+undercoat	《名》【ʌ́ndərkòut | 英ʌ́ndəkə̀ut】(動物の長い毛の下の短い)下毛 / 《名》(仕上げ塗り前の)下塗り
+undercook	《他》【ʌ̀ndərkúk | 英ʌ̀ndəkúk】…を不十分に調理する
+undercover	《形》【ʌ̀ndərkʌ́vər | 英ʌ̀ndəkʌ́və】秘密の,秘密に行う(行われた)
+undercurrent	《C》《U》【ʌ́ndərkə̀ːrənt | 英ʌ́ndəkʌ̀rənt】(水流・気流の)下層流,底流 / 《名》《an ~》(思想・感情などの)暗流,底流
+undercut	《他》【ʌ̀ndərkʌ́t | 英ʌ̀ndəkʌ́t】〈競争者〉よりも安く売る(働く) / 《他》(彫刻などで)…の下を切り取る(くりぬく) / 《U》【ʌ́ndərkʌ̀t | 英ʌ́ndəkʌ̀t】下を切り取る(くりぬく)こと / 《C》《米》(切り倒す木の下方につける)刻み目 / 《U》《英》牛の腰部の上肉
+underdeveloped	《形》【ʌ̀ndərdivéləpt | 英ʌ̀ndədivéləpt】発育不十分の / 《形》開発不十分の
+underdog	《C》【ʌ́ndərdɔ̀ːɡ | 英ʌ́ndədɔ̀ɡ】負け犬,敗者,敗残者 / 《C》社会的(政治的)不正の犠牲者
+underdone	《形》【ʌ́ndərdʌ́n | 英ʌ́ndədʌ́n】(食べ物が)生煮えの;(肉が)生焼けの
+underdrawers	《名》【ʌ́ndərdrɔ̀ːrz | 英ʌ́ndədrɔ̀ːz】(特に少し長目の)ズボン下,ズロース,パンツ
+underdress	《他》【ʌ̀ndərdrés | 英ʌ̀ndədrés】〈人〉に場所(状況)にそぐわない服装をさせる / 《自》略式(簡単)すぎる服装をする,くだけすぎた服装をする
+underemployed	《形》【ʌ̀ndərimplɔ́id】不完全就業の(自分のもっている能力・技術以下の職業についていることをいう)・〈人が〉パートタイムの; 不完全雇用[就業]の・能力以下の仕事に従事して(いる) ・潜在失業の・(機械・設備など)十分活用されていない・仕事がつまっていない
+underestimate	《他》【ʌ̀ndəréstəmèit】〈価値・質・量・能力など〉を実際より低く評価する(見積もる) / 《C》《U》【ʌ̀ndəréstəmit】過小評価
+underexpose	《他》【ʌ̀ndərikspóuz | 英ʌ̀ndərikspə́uz】〈写真のフィルム〉を露出不足にする
+underexposure	《U》【ʌ̀ndərikspóuʒər | 英ʌ̀ndərikspə́uʒə】(写真)露出不足
+underfelt	《U》【ʌ́ndərfèlt | 英ʌ́ndəfèlt】床とカーペットの間に敷くフェルト地
+underfloor	《形》【ʌ́ndərflɔ̀ːr | 英ʌ́ndəflɔ̀ː】(特に暖房装置が)床面下施工の
+underfoot	《副》【ʌ̀ndərfút | 英ʌ̀ndəfút】足の下に,地面に / 《副》《米》じゃまになって
+undergarment	《C》【ʌ́ndərɡɑ̀ːrmənt | 英ʌ́ndəɡɑ̀ːmənt】下着,肌着
+undergird	《他》【ʌ̀ndərɡə́ːrd | 英ʌ̀ndəɡɜ́ːd】…にしっかりした基礎を与える,を強化する
+undergo	《他》【ʌ̀ndərɡóu | 英ʌ̀ndəɡə́u】〈変化・検査など〉を『受ける』,経験する(experience) / 《他》〈困難など〉に耐える,あう
+undergone	《他》【ʌ̀ndərɡɔ́ːn | 英ʌ̀ndəɡɔ́n】undergo の過去分詞
+undergraduate	《C》【ʌ̀ndərɡrǽdʒuit | 英ʌ̀ndəɡrǽdʒuit】大学生,学部在学生 / 《形》学部学生の
+underground	《形》【ʌ́ndərɡràund | 英ʌ́ndəɡràund】『地下の』 / 《形》《比喩的に》『地下の』,秘密の,隠れた / 《形》(運動・映画・出版物などについて)前衛的(実験的)な,アングラの / 《副》【ʌ̀ndərɡráund | 英ʌ̀ndəɡráund】『地下に(で)』 / 《副》秘密のうちに,隠れて / 《C》【ʌ́ndərɡràund | 英ʌ́ndəɡràund】(政府や占領軍に反抗する)『地下秘密組織』 / 《名》《英》《the ~》『地下鉄』
+undergrowth	《U》【ʌ́ndərɡròuθ | 英ʌ́ndəɡrə̀uθ】(林などの)下ばえ
+underhand	《形》【ʌ́ndərhæ̀nd | 英ʌ́ndəhæ̀nd】(野球などで)下手投げの / 《形》秘密の,ずるい / 《副》下手投げで / 《副》こそこそとずるく,陰険に
 underhanded	=underhand
-underhung	《形》(下あごが)上あごよりも突き出た / 《形》(建築)下受け式の
-underlay	《名》(品質の維持と保温のためにカーペットの下に敷く)下敷き
-underlie	《自》…の下に横たわる,下にある / 《他》〈行動・理論など〉の基礎となる,根拠となる
-underline	《他》〈語句〉に『下線を引く』 / 《他》…を強調する / 《名》(強調または斜体字を示す)下線,アンダーライン
-underling	《C》部下,下役,手下
-underlying	《形》下にある,下に横たわる / 《形》基礎的な,基本的な
-undermanned	《形》(船が)通常の人員を欠いている / 《形》(職場などに)人手が足りない,要員不足の
-undermentioned	《形》下記の,後述の
-undermine	《他》…の下を掘る,下に穴(トンネル)を掘る / 《他》(浸食作用で)…の土台を壊す(削る) / 《他》〈健康・名声など〉を知らないうちに(徐々に)害する,弱める
-undermost	《形》最下位の,最低の / 《副》最下位で,最低で
-underneath	《前》…『の下に(を)』 / 《前》…の見かけのもとで / 《副》『下に』,下の方に / 《名》底,下側;最下部
-undernourish	《他》…に十分の栄養を与えない,を栄養不足にする
-undernourished	《形》栄養不足(不良)の
-undernourishment	《U》栄養不足(不良)
-underpants	《名》パンツ,ズボン下
-underpart	《C》(物の)下部,下側;(動物の)腹部
-underpass	《C》(鉄道・橋・道路の下を通る)地下道,ガード下通路
-underpay	《他》〈労働者など〉に賃金を十分に支払わない,不当に安い給料を払う
-underpin	《他》(支柱・けたなどで)…を下から支える,に基礎(根拠)を与える《+名+with(by)+名》
-underpinning	《名》(壁や建造物などを)下から支えるもの(石,コンクリート,柱など);土台,基礎 / 《名》支持,支援;支援物質
-underplay	《他》〈役〉を押えて演じる;〈場面など〉を控え目に表現する / 《自》控え目に演技する
-underpopulated	《形》(土地の)人口が少ない,人口不足の
-underprivileged	《形》(社会的・経済的・肉体的に)恵まれない / 《名》《the underprivileged》《集合的に》《複数扱い》恵まれない人々
-underproduction	《U》低生産(通常以下また需要より少ない生産)
-underproof	《形》(酒が)標準強度以下の(標準強度の酒(米で50%,英で57%)よりもアルコール含有分の少ない)
-underquote	《他》(特定の競争相手よりも)…に安い値をつける,を安く見積もる(underbid)
-underrate	《他》〈人・能力・物事〉を過小評価する,見くびる
+underhung	《形》【ʌ̀ndərhʌ́ŋ | 英ʌ̀ndəhʌ́ŋ】(下あごが)上あごよりも突き出た / 《形》(建築)下受け式の
+underlay	《名》【ʌ́ndərlèi | 英ʌ́ndəlèi】(品質の維持と保温のためにカーペットの下に敷く)下敷き
+underlie	《自》【ʌ̀ndərlái | 英ʌ̀ndəlái】…の下に横たわる,下にある / 《他》〈行動・理論など〉の基礎となる,根拠となる
+underline	《他》【ʌ̀ndərláin | 英ʌ̀ndəláin】〈語句〉に『下線を引く』 / 《他》…を強調する / 《名》【ʌ́ndərlàin | 英ʌ́ndəlàin】(強調または斜体字を示す)下線,アンダーライン
+underling	《C》【ʌ́ndərliŋ | 英ʌ́ndəliŋ】部下,下役,手下
+underlying	《形》【ʌ̀ndərláiiŋ | 英ʌ̀ndəláiiŋ】下にある,下に横たわる / 《形》基礎的な,基本的な
+undermanned	《形》【ʌ̀ndərmǽnd | 英ʌ̀ndəmǽnd】(船が)通常の人員を欠いている / 《形》(職場などに)人手が足りない,要員不足の
+undermentioned	《形》【ʌ̀ndərménʃənd | 英ʌ̀ndəménʃənd】下記の,後述の
+undermine	《他》【ʌ̀ndərmáin | 英ʌ̀ndəmáin】…の下を掘る,下に穴(トンネル)を掘る / 《他》(浸食作用で)…の土台を壊す(削る) / 《他》〈健康・名声など〉を知らないうちに(徐々に)害する,弱める
+undermost	《形》【ʌ́ndərmòust | 英ʌ́ndəmə̀ust】最下位の,最低の / 《副》最下位で,最低で
+underneath	《前》【ʌ̀ndərníːθ | 英ʌ̀ndəníːθ】…『の下に(を)』 / 《前》…の見かけのもとで / 《副》『下に』,下の方に / 《名》底,下側;最下部
+undernourish	《他》【ʌ̀ndərnə́ːriʃ | 英ʌ̀ndənʌ́riʃ】…に十分の栄養を与えない,を栄養不足にする
+undernourished	《形》【ʌ̀ndərnə́ːriʃt | 英ʌ̀ndənʌ́riʃt】栄養不足(不良)の
+undernourishment	《U》【ʌ̀ndərnə́ːriʃmənt | 英ʌ̀ndənʌ́riʃmənt】栄養不足(不良)
+underpants	《名》【ʌ́ndərpæ̀nts | 英ʌ́ndəpæ̀nts】パンツ,ズボン下
+underpart	《C》【ʌ́ndərpɑ̀ːrt | 英ʌ́ndəpɑ̀ːt】(物の)下部,下側;(動物の)腹部
+underpass	《C》【ʌ́ndərpæ̀s | 英ʌ́ndəpɑ̀ːs】(鉄道・橋・道路の下を通る)地下道,ガード下通路
+underpay	《他》【ʌ̀ndərpéi | 英ʌ̀ndəpéi】〈労働者など〉に賃金を十分に支払わない,不当に安い給料を払う
+underpin	《他》【ʌ̀ndərpín | 英ʌ̀ndəpín】(支柱・けたなどで)…を下から支える,に基礎(根拠)を与える《+名+with(by)+名》
+underpinning	《名》【ʌ́ndərpìniŋ | 英ʌ́ndəpìniŋ】(壁や建造物などを)下から支えるもの(石,コンクリート,柱など);土台,基礎 / 《名》支持,支援;支援物質
+underplay	《他》【ʌ̀ndərpléi | 英ʌ̀ndəpléi】〈役〉を押えて演じる;〈場面など〉を控え目に表現する / 《自》控え目に演技する
+underpopulated	《形》【ʌ̀ndərpɑ́pjəleitid | 英ʌ̀ndəpɔ́pjəleitid】(土地の)人口が少ない,人口不足の
+underprivileged	《形》【ʌ́ndərprívəlidʒd | 英ʌ́ndəprívəlidʒd】(社会的・経済的・肉体的に)恵まれない / 《名》《the underprivileged》《集合的に》《複数扱い》恵まれない人々
+underproduction	《U》【ʌ̀ndərprədʌ́kʃən | 英ʌ̀ndəprədʌ́kʃən】低生産(通常以下また需要より少ない生産)
+underproof	《形》【ʌ́ndərprúːf | 英ʌ́ndəprúːf】(酒が)標準強度以下の(標準強度の酒(米で50%,英で57%)よりもアルコール含有分の少ない)
+underquote	《他》【ʌ̀ndərkwóut | 英ʌ̀ndəkwə́ut】(特定の競争相手よりも)…に安い値をつける,を安く見積もる(underbid)
+underrate	《他》【ʌ̀ndəréit】〈人・能力・物事〉を過小評価する,見くびる
 underscore	=underline
-undersea	《形》海中の / =underseas
-underseas	《副》海中に(を)
-undersecretary	《C》次官
-undersell	《他》〈競争相手〉より安く売る;〈品物〉を投げ売りする
-undersexed	《形》性にあまり関心を示さない,性欲の弱い
-undershirt	《C》《米》肌着,シャツ(《英》vest)
-undershoot	《他》〈飛行機が〉〈滑走路〉の手前で着陸する / 《他》〈弾丸・矢などが〉〈目標・的〉まで達しない
-undershorts	《C》(男子・子供用の)パンツ
-undershot	《他》undershoot の過去・過去分詞 / 《形》(水車が)下を流れる水で回転する / 《形》下あごが上あごより突き出た
-underside	《名》下側,下面,底面
-undersigned	《形》(書類の)末尾に署名した(された) / 《C》署名人,署名者
-undersized	《形》普通より小さい,小型の
-underskirt	《C》アンダースカート(スカートの下にはくもの;ペチコートなど)
-underslung	《形》(自動車の車台などが)懸下式の,重心の低い
-understaffed	《形》職員(人員)の不足した
-understand	《他》〈事〉を『理解する』,の意味をつかむ / 《他》〈人〉を理解する,の気持ち(立場)が分かる / 《他》〈物事〉に『精通している』,をよく知っている / 《他》…と推測する,思う:《understand+名+to do》…が…すると思う / 《他》《understand+that 節》…であると聞いている / 《自》『理解する』,意味をつかむ(が分かる) / 《自》聞いている / 《自》人の立場を理解する
-understandable	《形》分かりやすい,理解できる
-understandably	《副》理解できるように,むりもない話だが
-understanding	《U》(…の)『理解』,意味をつかむこと《+of+名》 / 《U》《しばしば an~》(…に)『精通』,熟達《+of+名》 / 《U》『意見』,結論 / 《U》《時に an~》(相手の立場の)共感 / 《C》《単数形で》同意,一致 / 《U》『理解力』,知力,知性(intelligence) / 《形》相手の立場を理解している,思いやりのある,話せる
-understate	《他》…を控え目(内輪)に言う
-understatement	《名》控え目(内輪)に言うこと / 《C》その言葉・控えめな言葉[表現] 《誇張表現の反対で,控えめに表現してかえって強い印象を与える表現方法》
-understood	《動》understandの過去・過去分詞 / 《形》了承された,合意された / 《形》(文中で)省略されているがそれと分かる(例えば He is older than my father [is].の文の[is]のこと);言外の,暗黙の
-understudy	《C》代役の俳優 / 《他》〈役〉を代役としてけいこする / 《他》〈別の俳優〉の代役を演ずる
-undersurface	《名》下面,底面 / 《形》水面下の,水中の
-undertake	《他》〈仕事など〉に『着手する』 / 《他》〈仕事など〉を『引き受ける』 / 《他》《undertake+that 節》…であることを保証(断言)する
-undertaker	《C》(また《米》mortician)葬儀屋 / 《C》(1とアクセントの違いに注意)引受人,請負人
-undertaking	《C》『事業』,企業,仕事 / 《C》約束,保証 / 《U》葬儀屋業
-underthings	《C》女性用下着(underclothes)
-undertone	《名》低音;小声 / 《名》抑えた(隠された)感情 / 《C》《U》柔らかな(薄い)色,かすかな基調色
-undertook	《他》undertake の過去
-undertow	《名》引き波,海面下の逆流
-undervalue	《他》…を実際の価値よりも低く評価する / 《他》…を軽視する,見くびる
-underwaist	《C》アンダーウエスト(他のブラウスの下に着るブラウス) / 《C》下着を留めるブラウス
-underwater	《形》水面下の,水中の / 《副》水面下に(を),水中で(を)
-underwear	《U》下着,肌着
-underweight	《形》重量不足の / 《U》標準以下の重量
-underwent	《他》undergoの過去
-underworld	《名》暗黒街,悪の世界 / 《名》《しばしば Underworld》(ギリシア,ローマの神話の)あの世,冥土
-underwrite	《他》…の費用負担を承諾する / 《他》〈保険証書〉に署名する / 《他》…に保険をつける / 《他》《おもに過去分詞形で》…の下に書く;〈文書など〉に署名する / 《他》〈株式・債券など〉を引き受ける / 《自》保険業を営む
-underwriter	《C》保険業者 / 《C》証券引受業者
-undeserved	《形》(賞罰・批判などを)受けるに値しない,不当な
-undesirable	《形》好ましくない,望ましくない / 《C》好ましくない人
-undetected	《形》見つけられない,発見されない
-undeveloped	《形》(肉体・精神が)未発達の / 《形》(土地などが)未開発の,未発展の
-undies	《名》(特に婦人用の)下着
-undigested	《形》消化されない
-undignified	《形》威厳のない,品位のない
-undischarged	《形》(船の積み荷が)荷揚げされていない / 《形》(銃が)未発射の / 《形》(勘定・借金が)未払いの / 《形》(法的に)返済不履行の
-undisciplined	《形》訓練を受けてない;規律を守らない
-undiscovered	《形》発見されていない,未知の
-undisguised	《形》あからさまの,むき出しの
-undisputed	《形》異論(疑問)の余地のない
-undistinguished	《形》区別されない;有名でない,平凡な
-undisturbed	《形》乱されない,じゃまされない;静かな
-undivided	《形》(比較変化なし)分裂(分割)していない,欠けたところのない
-undo	《他》〈結び目など〉を『開く』,ゆるめる,〈ボタンなど〉をはずす / 《他》〈包みなど〉を『開ける』;〈かんぬきなど〉をはずす / 《他》〈一度やったこと〉を『元どおりにする』,取り消す / 《他》《文》《しばしば受動態で》…を破滅させる,だめにしてしまう
-undoing	《名》(一度したことを)元どおりにすること,取り消し / 《名》破滅,没落 / 《C》破滅の原因
-undomesticated	《形》(動物が)飼いならせない,人になれない / 《形》(人が)家庭的でない
-undone	《他》undo の過去分詞 / 《形》解いた,ほどいた,ゆるめた / 《形》してない,未完の
-undoubted	《形》疑いのない,確かな
-undoubtedly	《副》疑いなく,確かに
+undersea	《形》【ʌ́ndərsìː | 英ʌ́ndəsìː】海中の / =underseas
+underseas	《副》【ʌ́ndərsíːz | 英ʌ́ndəsíːz】海中に(を)
+undersecretary	《C》【ʌ̀ndərsékrətèri | 英ʌ̀ndəsékrətəri】次官
+undersell	《他》【ʌ̀ndərsél | 英ʌ̀ndəsél】〈競争相手〉より安く売る;〈品物〉を投げ売りする
+undersexed	《形》【ʌ́ndərsèkst | 英ʌ́ndəsèkst】性にあまり関心を示さない,性欲の弱い
+undershirt	《C》《米》【ʌ́ndərʃə̀ːrt | 英ʌ́ndəʃɜ̀ːt】肌着,シャツ(《英》vest)
+undershoot	《他》【ʌ̀ndərʃúːt | 英ʌ̀ndəʃúːt】〈飛行機が〉〈滑走路〉の手前で着陸する / 《他》〈弾丸・矢などが〉〈目標・的〉まで達しない
+undershorts	《C》【ʌ́ndərʃɔ̀ːrts | 英ʌ́ndəʃɔ̀ːts】(男子・子供用の)パンツ
+undershot	《他》【ʌ́ndərʃɑ̀t | 英ʌ́ndəʃɔ̀t】undershoot の過去・過去分詞 / 《形》(水車が)下を流れる水で回転する / 《形》下あごが上あごより突き出た
+underside	《名》【ʌ́ndərsàid | 英ʌ́ndəsàid】下側,下面,底面
+undersigned	《形》【ʌ̀ndərsáind | 英ʌ̀ndəsáind】(書類の)末尾に署名した(された) / 《C》署名人,署名者
+undersized	《形》【ʌ́ndərsáizd | 英ʌ́ndəsáizd】普通より小さい,小型の
+underskirt	《C》【ʌ́ndərskə̀ːrt | 英ʌ́ndəskɜ̀ːt】アンダースカート(スカートの下にはくもの;ペチコートなど)
+underslung	《形》【ʌ́ndərslʌ́ŋ | 英ʌ́ndəslʌ́ŋ】(自動車の車台などが)懸下式の,重心の低い
+understaffed	《形》【ʌ̀ndərstǽft | 英ʌ̀ndəstɑ́ːft】職員(人員)の不足した
+understand	《他》【ʌ̀ndərstǽnd | 英ʌ̀ndəstǽnd】〈事〉を『理解する』,の意味をつかむ / 《他》〈人〉を理解する,の気持ち(立場)が分かる / 《他》〈物事〉に『精通している』,をよく知っている / 《他》…と推測する,思う:《understand+名+to do》…が…すると思う / 《他》《understand+that 節》…であると聞いている / 《自》『理解する』,意味をつかむ(が分かる) / 《自》聞いている / 《自》人の立場を理解する
+understandable	《形》【ʌ̀ndərstǽndəbəl | 英ʌ̀ndəstǽndəbəl】分かりやすい,理解できる
+understandably	《副》【ʌ̀ndərstǽndəbli | 英ʌ̀ndəstǽndəbli】理解できるように,むりもない話だが
+understanding	《U》【ʌ̀ndərstǽndiŋ | 英ʌ̀ndəstǽndiŋ】(…の)『理解』,意味をつかむこと《+of+名》 / 《U》《しばしば an~》(…に)『精通』,熟達《+of+名》 / 《U》『意見』,結論 / 《U》《時に an~》(相手の立場の)共感 / 《C》《単数形で》同意,一致 / 《U》『理解力』,知力,知性(intelligence) / 《形》相手の立場を理解している,思いやりのある,話せる
+understate	《他》【ʌ̀ndərstéit | 英ʌ̀ndəstéit】…を控え目(内輪)に言う
+understatement	《名》【ʌ́ndərsteitmənt | 英ʌ́ndəsteitmənt】控え目(内輪)に言うこと / 《C》その言葉・控えめな言葉[表現] 《誇張表現の反対で,控えめに表現してかえって強い印象を与える表現方法》
+understood	《動》【ʌ̀ndərstúd | 英ʌ̀ndəstúd】understandの過去・過去分詞 / 《形》了承された,合意された / 《形》(文中で)省略されているがそれと分かる(例えば He is older than my father [is].の文の[is]のこと);言外の,暗黙の
+understudy	《C》【ʌ́ndərstʌ̀di | 英ʌ́ndəstʌ̀di】代役の俳優 / 《他》〈役〉を代役としてけいこする / 《他》〈別の俳優〉の代役を演ずる
+undersurface	《名》【ʌ́ndərsə̀ːrfis | 英ʌ́ndəsɜ̀ːfis】下面,底面 / 《形》水面下の,水中の
+undertake	《他》【ʌ̀ndərtéik | 英ʌ̀ndətéik】〈仕事など〉に『着手する』 / 《他》〈仕事など〉を『引き受ける』 / 《他》《undertake+that 節》…であることを保証(断言)する
+undertaker	《C》【ʌ̀ndərtéikər | 英ʌ̀ndətéikə】(また《米》mortician)葬儀屋 / 《C》【ʌ́ndərtèikər | 英ʌ́ndətèikə】(1とアクセントの違いに注意)引受人,請負人
+undertaking	《C》【ʌ̀ndərtéikiŋ | 英ʌ̀ndətéikiŋ】『事業』,企業,仕事 / 《C》約束,保証 / 《U》葬儀屋業
+underthings	《C》【ʌ́ndərθìŋz | 英ʌ́ndəθìŋz】女性用下着(underclothes)
+undertone	《名》【ʌ́ndərtòun | 英ʌ́ndətə̀un】低音;小声 / 《名》抑えた(隠された)感情 / 《C》《U》柔らかな(薄い)色,かすかな基調色
+undertook	《他》【ʌ̀ndərtúk | 英ʌ̀ndətúk】undertake の過去
+undertow	《名》【ʌ́ndərtòu | 英ʌ́ndətə̀u】引き波,海面下の逆流
+undervalue	《他》【ʌ̀ndərvǽlju | 英ʌ̀ndəvǽlju】…を実際の価値よりも低く評価する / 《他》…を軽視する,見くびる
+underwaist	《C》【ʌ́ndərwèist | 英ʌ́ndəwèist】アンダーウエスト(他のブラウスの下に着るブラウス) / 《C》下着を留めるブラウス
+underwater	《形》【ʌ̀ndərwɔ́ːtər | 英ʌ̀ndəwɔ́ːtə】水面下の,水中の / 《副》水面下に(を),水中で(を)
+underwear	《U》【ʌ́ndərwèər | 英ʌ́ndəwèə】下着,肌着
+underweight	《形》【ʌ́ndərwéit | 英ʌ́ndəwéit】重量不足の / 《U》【ʌ́ndərwèit | 英ʌ́ndəwèit】標準以下の重量
+underwent	《他》【ʌ̀ndərwént | 英ʌ̀ndəwént】undergoの過去
+underworld	《名》【ʌ́ndərwə̀ːrld | 英ʌ́ndəwɜ̀ːld】暗黒街,悪の世界 / 《名》《しばしば Underworld》(ギリシア,ローマの神話の)あの世,冥土
+underwrite	《他》【ʌ̀ndəráit】…の費用負担を承諾する / 《他》〈保険証書〉に署名する / 《他》…に保険をつける / 《他》《おもに過去分詞形で》…の下に書く;〈文書など〉に署名する / 《他》〈株式・債券など〉を引き受ける / 《自》保険業を営む
+underwriter	《C》【ʌ́ndəràitər | 英ʌ́ndəràitə】保険業者 / 《C》証券引受業者
+undeserved	《形》【ʌ̀ndizə́ːrvd | 英ʌ̀ndizɜ́ːvd】(賞罰・批判などを)受けるに値しない,不当な
+undesirable	《形》【ʌ̀ndizáiərəbəl】好ましくない,望ましくない / 《C》好ましくない人
+undetected	《形》【ʌ̀nditéktid】見つけられない,発見されない
+undeveloped	《形》【ʌ̀ndivéləpt】(肉体・精神が)未発達の / 《形》(土地などが)未開発の,未発展の
+undies	《名》【ʌ́ndiz】(特に婦人用の)下着
+undigested	《形》【ʌ̀ndidʒéstid】消化されない
+undignified	《形》【əndíɡnifàid】威厳のない,品位のない
+undischarged	《形》【ʌ̀ndistʃɑ́ːrdʒd | 英ʌ̀ndistʃɑ́ːdʒd】(船の積み荷が)荷揚げされていない / 《形》(銃が)未発射の / 《形》(勘定・借金が)未払いの / 《形》(法的に)返済不履行の
+undisciplined	《形》【əndísiplind】訓練を受けてない;規律を守らない
+undiscovered	《形》【ʌ̀ndəskʌ́vərd | 英ʌ̀ndəskʌ́vəd】発見されていない,未知の
+undisguised	《形》【ʌ̀ndisɡáizd】あからさまの,むき出しの
+undisputed	《形》【ʌ̀ndispjúːtid】異論(疑問)の余地のない
+undistinguished	《形》【ʌ̀ndəstíŋɡwiʃt】区別されない;有名でない,平凡な
+undisturbed	《形》【ʌ̀ndistə́ːrbd | 英ʌ̀ndistɜ́ːbd】乱されない,じゃまされない;静かな
+undivided	《形》【ʌ̀ndiváidid】(比較変化なし)分裂(分割)していない,欠けたところのない
+undo	《他》【əndúː】〈結び目など〉を『開く』,ゆるめる,〈ボタンなど〉をはずす / 《他》〈包みなど〉を『開ける』;〈かんぬきなど〉をはずす / 《他》〈一度やったこと〉を『元どおりにする』,取り消す / 《他》《文》《しばしば受動態で》…を破滅させる,だめにしてしまう
+undoing	《名》【əndúːiŋ】(一度したことを)元どおりにすること,取り消し / 《名》破滅,没落 / 《C》破滅の原因
+undomesticated	《形》【ʌ̀ndəméstikèitid】(動物が)飼いならせない,人になれない / 《形》(人が)家庭的でない
+undone	《他》【əndʌ́n】undo の過去分詞 / 《形》解いた,ほどいた,ゆるめた / 《形》してない,未完の
+undoubted	《形》【əndáutid】疑いのない,確かな
+undoubtedly	《副》【əndáutidli】疑いなく,確かに
 undreamed-of	《形》夢にも思わない
-undress	《他》…を着物を脱がせる / 《自》着物を脱ぐ / 《名》(礼服に対して)平服,ふだん着 / 《U》はだか
-undressed	《形》着物を脱いだ,裸[同然]の
-undue	《形》過度の,はなはだしい / 《形》不当な,不法な
-undulant	《形》波打つ,波のように動く,波状の
-undulate	《自》〈麦畑などが〉波のようにうねる / 《自》〈地面が〉起伏する / 《他》…を波立たせる,うねらせる
-undulation	《U》(水面などの)波動,うねり;(土地の)起伏 / 《C》連続する波形(起伏)の一つ
-unduly	《副》過度に,はなはだしく;不当に
-undying	《形》不死の,永遠の,終りのない
-unearned	《形》働いて得たのではない / 《形》(賞罰などが)受けるに値しない,不相応な / 《形》まだ得ていない,未収の
-unearth	《他》…を発掘する,掘り出す / 《他》(調査などで)〈事実・証拠など〉を明るみに出す,あばく,明らかにする
-unearthly	《形》この世のものとは思われない,超自然的な / 《形》無気味な,怪しい / 《形》《話》途方もない
-unease	《U》不安,懸念
-uneasily	《副》不安のうちに,心配して;窮屈そうに
-uneasiness	《U》不安,心配;窮屈,堅苦しさ
-uneasy	《形》(人が)『心の落ち着かない』,不安な,心配な / 《形》(物事が)『落ち着きのない』,心地よくない,窮屈な / 《形》『ぎごちない』,不自然な
-uneconomic	《形》むだづかいをする,浪費の / 《形》不経済な
-uneducated	《形》無教育の,無学の
-unemployable	《形》(年齢・欠陥などで)雇えない,雇用できない
-unemployed	《形》仕事のない,失業した / 《形》利用してない,遊ばせてある / 《名》失業者
-unemployment	《U》失業,失職 / 《名》失業者[数]
-unending	《形》果てしない,永遠の
-unenlightened	《形》あることによく通じていない / 《形》無学の,無知の / 《形》偏見をもつ
-unenviable	《形》あまりうらやましくない,あまり欲しくない
-unequal	《形》(量・質・価値などが)等しくない / 《形》つり合わない,かたよった,不公平な / 《形》(力・能力などが)不適当な;(…に)適さない,耐えられない《+to+名》 / 《形》不規則的な,均一でない
-unequaled,unequalled	《形》匹敵するものがない,無比の
-unequivocal	《形》あいまいでない,明確な
-unerring	《形》誤りのない,的をはずれない,確実な
-unessential	《形》本質的(重要)でない / 《C》本質的(重要)でないもの
-uneven	《形》まっすぐでない,平行でない / 《形》(表面などが)平らでない,なめらかでない,でこぼこのある / 《形》(性質・色・形などが)一様でない,むらのある / 《形》つり合わない,かたよった,不公平な / 《形》奇数の(odd)
-uneventful	《形》波乱のない,平穏無事な
-unexampled	《形》前例のない,空前の
-unexceptionable	《形》非の打ちどころがない,申し分のない
-unexceptionably	《副》申し分なく
-unexceptional	《形》例外でない,通例の / 《形》例外を認めない / 《形》《unexceptionableと混同して》非の打ちどころがない
-unexpected	《形》『予期しない』,思いがけない
-unexpectedly	《副》『思いがけなく』
-unexpectedness	《U》思いがけないこと,不意,意外
-unexplained	《形》説明されない
-unexplored	《形》探検されない,前人未踏の;未調査の
-unfailing	《形》尽きることのない,絶えない / 《形》信頼できる / 《形》不変の,一定の
-unfair	《形》不公平な,不当な,かたよった / 《形》(商取引などが)公正でない,不正の
-unfaithful	《形》不誠実な,誠意のない / 《形》不貞の;(…に)不貞な《+to+名》 / 《形》不正確な
-unfaltering	《形》とまらない,とどまることを知らない / 《形》ちゅうちょしない
-unfamiliar	《形》『よく知らない』,未知の見慣れない,聞き慣れない / 《形》《補語にのみ用いて》(物事を)よく知らない,未知の《+with+名》
-unfasten	《他》〈結んだもの・締めたもの〉を解く,緩める;開ける / 《自》〈結んだものなどが〉解ける,緩む
-unfathomable	《形》深さが測れない,底なしの / 《形》不可解な,はかりしれない
-unfathomed	《形》測り知れない,深遠な
-unfavorable,unfavourable	《形》不利な,都合の悪い,逆の / 《形》(批評などが)好意的でない,批判的な / 《形》(要求などに)否定的な
-unfavorably,unfavourably	《副》不利に;好意的でなく
-unfeeling	《形》無感覚の / 《形》無情な,冷酷な(cruel)
-unfeelingly	《副》冷淡に,無情に;容赦せずに
-unfeigned	《形》偽らない,真実の(genuine)
-unfettered	《形》束縛されない,苦労のない;自由な,(責任などから)解放された
-unfinished	《形》未完成の / 《形》(塗装などの)仕上げをしていない,荒削りの
-unfit	《形》《補語にのみ用いて》(物事が)『適当でない』,ふさわしくない / 《形》適任でない,不適格な / 《形》(人が)不適当な,欠陥がある / 《他》(…に対して)〈人〉を不適当(不適格)にする《+名〈人〉+for+名》
-unfix	《他》…をはずす,緩める / 《他》〈心・気持ち〉をぐらつかせる
-unflagging	《形》衰えない,疲れを知らない
-unflappable	《形》あわててばたばたしない,冷静であわてない
-unflappably	《副》ばたばたせずに,あわてずに
-unfledged	《形》(ひな鳥が)まだ羽がはえそろっていない / 《形》経験不足の,未熟な
-unflinching	《形》ひるまない,しりごみしない;断固たる
-unfold	《他》〈折りたたまれたもの〉を『広げる』,開く / 《他》〈計画など〉をしだいに明らかにする(知らせていく) / 《自》〈花びらなどが〉『広がる』,開く / 《自》〈物事が〉(しだいに)はっきりしてくる,分かってくる;展開する
-unforeseen	《形》予知しない,思いがけない(unexpected)
-unforgettable	《形》忘れられない,いつまでも記憶に残る
-unforgettably	《副》忘れられないで,いつまでも記憶に残って
-unforgivable	《形》許せない,勘弁できない
-unformed	《形》まだ形をなさない,定形のない / 《形》未発達の,未熟の
-unfortunate	《形》『不運な』,不幸な / 《形》不適当な,不適切な / 《C》不運な人,不幸な人
-unfortunately	《副》『不幸にも』,運悪く,あいにく
-unfounded	《形》根拠のない,事実無根の(groundless)
-unfrequented	《形》人がほとんど(全然)いない,人通りの少ない,人けのとだえた
-unfriendly	《形》友情のない,不親切な / 《形》都合の悪い,不利な
-unfrock	《他》(修道士・司祭などから)〈聖位・職権など〉を剥奪する《+名+from+名》
-unfurl	《他》〈巻いた物〉を広げる,開く / 《自》〈巻いた物が〉広がる,開く
-unfurnished	《形》家具の備えてない
-ungainliness	《U》(動作・態度などの)ぶ格好さ,見苦しさ
-ungainly	《形》(動作が)ぶかっこうな,ぶざまな
-ungenerous	《形》物惜しみをする,けちけちする / 《形》不当な,不正な
-unglued	《形》取り乱した;狂気の
-ungodly	《形》神を恐れない,不信心の / 《形》《話》ひどい,無茶な / 《形》(時刻が)とんでもない / 《形》罪深い
-ungovernable	《形》統御できない,抑えきれない
-ungracious	《形》無作法な,粗野な
-ungrammatical	《形》文法的に正しくない
-ungrateful	《形》ありがたく思わない,恩知らずの / 《形》いやな,不快な
-ungrudging	《形》物惜しみしない,快く与える,心からの
-ungrudgingly	《副》気前よく,けちけちしないで,心から
-unguarded	《形》油断した,不注意の,うっかりした / 《形》保護されていない,無防備の
-unguent	《名》軟こう;こう薬
-unguentary	《形》軟膏の(に関する)
-ungulate	《形》ひづめのある,有蹄の / 《C》有蹄類
-unhallowed	《形》聖別(祝別)されない,あがめられない / 《形》《文》悪に染まった,邪悪な
-unhand	《他》…から手を放す
-unhappily	《副》《文全体を修飾して》不運にも,運悪く,あいにく / 《副》不幸に,みじめに
-unhappiness	《U》不幸,不運
-unhappy	《形》『悲しい』,気の滅入る / 《形》(物事が)不幸な,不運な,みじめな / 《形》(物事が)適切でない,適当でない,まずい
-unharmed	《形》傷害を受けていない,無事な(safe)
-unharness	《他》〈馬・ロバなど〉の馬具を取りはずす
-unhealthiness	《U》不健康,不健全
-unhealthy	《形》(人が)健康でない,病弱の;健康でないことを示す / 《形》(場所・気候などが)健康によくない / 《形》道徳上よくない,不健全な
-unheard	《形》聞こえない / 《形》聞いてもらえない,弁明を許されない
-unheard-of	《形》聞いたことがない,未知の / 《形》前代未聞の,途方もない
-unheeded	《形》注意されない,顧みられない,無視された
-unhinge	《他》〈ドアなど〉のちょうつがいをはずす / 《他》〈人・心〉を乱す,狂わせる
-unhitch	《他》〈馬など〉を解き放す;〈連結してあるもの〉をはずす
-unholiness	《U》不浄,不道徳,汚れ,不信心
-unholy	《形》神聖でない,不浄の / 《形》罪深い,不道徳な / 《形》《話》ひどい,とんでもない
-unhook	《他》…のホック(留め金)をはずす,をかぎからはずす / 《自》〈ホックやかぎが〉はずれる
-unhoped-for	《形》思いがけない,予期しない,意外な
-unhorse	《他》〈人〉をくら(馬)から落とす,落馬させる
-unhurt	《形》けが(傷)のない
-unicameral	《形》(議会が)一院制の
-unicellular	《形》単細胞の
-unicorn	《C》一角獣(想像上の動物) / 《C》(紋章として使われるライオンの尾をした)一角獣
-unicycle	《C》(スポーツまたは曲芸用の)一輪車
-unidentified	《形》未確認の,正体不明の
-unidirectional	《形》一方だけに作用する,一定方向の
-unification	《U》(…の)統一,合一《+of+名》
-uniform	《形》(標準・状態などが)『不変の』,一定の / 《形》(形・型などが)『同一の』,一様な,画一的な / 《C》(特に学校・警察・軍隊などの)『制服』,ユニフォーム / 《他》…に制服を貸与する(着せる) / 《他》…を同一(一様)にする
-uniformed	《形》制服を着た,制服姿の
-uniformity	《U》一定,不変 / 《C》一定の物 / 《U》同一性,画一性 / 《C》画一的な物
-uniformly	《副》変わらずに,一様に,一律に,むらなく
-unify	《他》…を一つにする,統一する,結束させる(unite) / 《他》…を同一(一様)にする
-unihemispheric	《形》(脳の)片方の半球だけの(片方の脳を休ませる睡眠などにいう)
-unilateral	《形》一方の,片側だけの
+undress	《他》【əndrés】…を着物を脱がせる / 《自》着物を脱ぐ / 《名》(礼服に対して)平服,ふだん着 / 《U》はだか
+undressed	《形》【əndrést】着物を脱いだ,裸[同然]の
+undue	《形》【əndúː | 英əndjúː】過度の,はなはだしい / 《形》不当な,不法な
+undulant	《形》【ʌ́ndʒələnt】波打つ,波のように動く,波状の
+undulate	《自》【ʌ́ndʒəlèit】〈麦畑などが〉波のようにうねる / 《自》〈地面が〉起伏する / 《他》…を波立たせる,うねらせる
+undulation	《U》【ʌ̀ndʒəléiʃən】(水面などの)波動,うねり;(土地の)起伏 / 《C》連続する波形(起伏)の一つ
+unduly	《副》【ʌ̀ndúːli | 英ʌ̀ndjúːli】過度に,はなはだしく;不当に
+undying	《形》【əndáiiŋ】不死の,永遠の,終りのない
+unearned	《形》【ənə́ːrnd | 英ənɜ́ːnd】働いて得たのではない / 《形》(賞罰などが)受けるに値しない,不相応な / 《形》まだ得ていない,未収の
+unearth	《他》【ənə́ːrθ | 英ənɜ́ːθ】…を発掘する,掘り出す / 《他》(調査などで)〈事実・証拠など〉を明るみに出す,あばく,明らかにする
+unearthly	《形》【ənə́ːrθli | 英ənɜ́ːθli】この世のものとは思われない,超自然的な / 《形》無気味な,怪しい / 《形》《話》途方もない
+unease	《U》【əníːz】不安,懸念
+uneasily	《副》【əníːzəli】不安のうちに,心配して;窮屈そうに
+uneasiness	《U》【əníːzinis】不安,心配;窮屈,堅苦しさ
+uneasy	《形》【əníːzi】(人が)『心の落ち着かない』,不安な,心配な / 《形》(物事が)『落ち着きのない』,心地よくない,窮屈な / 《形》『ぎごちない』,不自然な
+uneconomic	《形》【ʌ̀nikənɑ́mik | 英ʌ̀nikənɔ́mik】むだづかいをする,浪費の / 《形》不経済な
+uneducated	《形》【ənédʒukèitid】無教育の,無学の
+unemployable	《形》【ʌ̀nemplɔ́iəbəl】(年齢・欠陥などで)雇えない,雇用できない
+unemployed	《形》【ʌ̀nemplɔ́id】仕事のない,失業した / 《形》利用してない,遊ばせてある / 《名》失業者
+unemployment	《U》【ʌ̀nimplɔ́imənt】失業,失職 / 《名》失業者[数]
+unending	《形》【ənéndiŋ】果てしない,永遠の
+unenlightened	《形》【ʌ̀ninláitənd】あることによく通じていない / 《形》無学の,無知の / 《形》偏見をもつ
+unenviable	《形》【ənénviəbəl】あまりうらやましくない,あまり欲しくない
+unequal	《形》【əníːkwəl】(量・質・価値などが)等しくない / 《形》つり合わない,かたよった,不公平な / 《形》(力・能力などが)不適当な;(…に)適さない,耐えられない《+to+名》 / 《形》不規則的な,均一でない
+unequaled,unequalled	《形》【əníːkwəld】匹敵するものがない,無比の
+unequivocal	《形》【ʌ̀nikwívəkəl】あいまいでない,明確な
+unerring	《形》【ənə́ːriŋ | 英ənɜ́ːriŋ】誤りのない,的をはずれない,確実な
+unessential	《形》【ʌ̀nəsénʃəl】本質的(重要)でない / 《C》本質的(重要)でないもの
+uneven	《形》【əníːvən】まっすぐでない,平行でない / 《形》(表面などが)平らでない,なめらかでない,でこぼこのある / 《形》(性質・色・形などが)一様でない,むらのある / 《形》つり合わない,かたよった,不公平な / 《形》奇数の(odd)
+uneventful	《形》【ʌ̀nivéntfəl】波乱のない,平穏無事な
+unexampled	《形》【ʌ̀niɡzǽmpəld | 英ʌ̀niɡzɑ́ːmpəld】前例のない,空前の
+unexceptionable	《形》【ʌ̀niksépʃənəbəl】非の打ちどころがない,申し分のない
+unexceptionably	《副》【ʌ̀niksépʃənəbli】申し分なく
+unexceptional	《形》【ʌ̀niksépʃənəl】例外でない,通例の / 《形》例外を認めない / 《形》《unexceptionableと混同して》非の打ちどころがない
+unexpected	《形》【ʌ̀nikspéktid】『予期しない』,思いがけない
+unexpectedly	《副》【ʌ̀nikspéktidli】『思いがけなく』
+unexpectedness	《U》【ʌ̀nikspéktidnis】思いがけないこと,不意,意外
+unexplained	《形》【ʌ̀nikspléind】説明されない
+unexplored	《形》【ʌ̀niksplɔ́ːrd | 英ʌ̀niksplɔ́ːd】探検されない,前人未踏の;未調査の
+unfailing	《形》【ənféiliŋ】尽きることのない,絶えない / 《形》信頼できる / 《形》不変の,一定の
+unfair	《形》【ənféər | 英ənféə】不公平な,不当な,かたよった / 《形》(商取引などが)公正でない,不正の
+unfaithful	《形》【ənféiθfəl】不誠実な,誠意のない / 《形》不貞の;(…に)不貞な《+to+名》 / 《形》不正確な
+unfaltering	《形》【ənfɔ́ːltəriŋ】とまらない,とどまることを知らない / 《形》ちゅうちょしない
+unfamiliar	《形》【ʌ̀nfəmíljər | 英ʌ̀nfəmíljə】『よく知らない』,未知の見慣れない,聞き慣れない / 《形》《補語にのみ用いて》(物事を)よく知らない,未知の《+with+名》
+unfasten	《他》【ənfǽsən | 英ənfɑ́ːsən】〈結んだもの・締めたもの〉を解く,緩める;開ける / 《自》〈結んだものなどが〉解ける,緩む
+unfathomable	《形》【ənfǽðəməbəl】深さが測れない,底なしの / 《形》不可解な,はかりしれない
+unfathomed	《形》【ənfǽðəmd】測り知れない,深遠な
+unfavorable,unfavourable	《形》【ənféivərəbəl】不利な,都合の悪い,逆の / 《形》(批評などが)好意的でない,批判的な / 《形》(要求などに)否定的な
+unfavorably,unfavourably	《副》【ənféivərəbli】不利に;好意的でなく
+unfeeling	《形》【ənfíːliŋ】無感覚の / 《形》無情な,冷酷な(cruel)
+unfeelingly	《副》【ənfíːliŋli】冷淡に,無情に;容赦せずに
+unfeigned	《形》【ənféind】偽らない,真実の(genuine)
+unfettered	《形》【ənfétərd | 英ənfétəd】束縛されない,苦労のない;自由な,(責任などから)解放された
+unfinished	《形》【ənfíniʃt】未完成の / 《形》(塗装などの)仕上げをしていない,荒削りの
+unfit	《形》《補語にのみ用いて》【ənfít】(物事が)『適当でない』,ふさわしくない / 《形》適任でない,不適格な / 《形》(人が)不適当な,欠陥がある / 《他》(…に対して)〈人〉を不適当(不適格)にする《+名〈人〉+for+名》
+unfix	《他》【ənfíks】…をはずす,緩める / 《他》〈心・気持ち〉をぐらつかせる
+unflagging	《形》【ənflǽɡiŋ】衰えない,疲れを知らない
+unflappable	《形》【ənflǽpəbəl】あわててばたばたしない,冷静であわてない
+unflappably	《副》【ənflǽpəbli】ばたばたせずに,あわてずに
+unfledged	《形》【ənflédʒd】(ひな鳥が)まだ羽がはえそろっていない / 《形》経験不足の,未熟な
+unflinching	《形》【ənflíntʃiŋ】ひるまない,しりごみしない;断固たる
+unfold	《他》【ənfóuld | 英ənfə́uld】〈折りたたまれたもの〉を『広げる』,開く / 《他》〈計画など〉をしだいに明らかにする(知らせていく) / 《自》〈花びらなどが〉『広がる』,開く / 《自》〈物事が〉(しだいに)はっきりしてくる,分かってくる;展開する
+unforeseen	《形》【ʌ̀nfɔrsíːn | 英ʌ̀nfɔːsíːn】予知しない,思いがけない(unexpected)
+unforgettable	《形》【ʌ̀nfərɡétəbəl | 英ʌ̀nfəɡétəbəl】忘れられない,いつまでも記憶に残る
+unforgettably	《副》【ʌ̀nfərɡétəbli | 英ʌ̀nfəɡétəbli】忘れられないで,いつまでも記憶に残って
+unforgivable	《形》【ʌ̀nfərɡívəbəl | 英ʌ̀nfəɡívəbəl】許せない,勘弁できない
+unformed	《形》【ənfɔ́ːrmd | 英ənfɔ́ːmd】まだ形をなさない,定形のない / 《形》未発達の,未熟の
+unfortunate	《形》【ənfɔ́ːrtʃənit | 英ənfɔ́ːtʃənit】『不運な』,不幸な / 《形》不適当な,不適切な / 《C》不運な人,不幸な人
+unfortunately	《副》【ənfɔ́ːrtʃənətli | 英ənfɔ́ːtʃənətli】『不幸にも』,運悪く,あいにく
+unfounded	《形》【ənfáundid】根拠のない,事実無根の(groundless)
+unfrequented	《形》【ʌ̀nfrikwéntid】人がほとんど(全然)いない,人通りの少ない,人けのとだえた
+unfriendly	《形》【ənfréndli】友情のない,不親切な / 《形》都合の悪い,不利な
+unfrock	《他》【ənfrɑ́k | 英ənfrɔ́k】(修道士・司祭などから)〈聖位・職権など〉を剥奪する《+名+from+名》
+unfurl	《他》【ənfə́ːrl | 英ənfɜ́ːl】〈巻いた物〉を広げる,開く / 《自》〈巻いた物が〉広がる,開く
+unfurnished	《形》【ənfə́ːrniʃt | 英ənfɜ́ːniʃt】家具の備えてない
+ungainliness	《U》【ənɡéinlinis】(動作・態度などの)ぶ格好さ,見苦しさ
+ungainly	《形》【ənɡéinli】(動作が)ぶかっこうな,ぶざまな
+ungenerous	《形》【əndʒénərəs】物惜しみをする,けちけちする / 《形》不当な,不正な
+unglued	《形》【ənɡlúːd】取り乱した;狂気の
+ungodly	《形》【ənɡɑ́dli | 英ənɡɔ́dli】神を恐れない,不信心の / 《形》《話》ひどい,無茶な / 《形》(時刻が)とんでもない / 《形》罪深い
+ungovernable	《形》【ənɡʌ́vərnəbəl | 英ənɡʌ́vənəbəl】統御できない,抑えきれない
+ungracious	《形》【ənɡréiʃəs】無作法な,粗野な
+ungrammatical	《形》【ʌ̀nɡrəmǽtikəl】文法的に正しくない
+ungrateful	《形》【ənɡréitfəl】ありがたく思わない,恩知らずの / 《形》いやな,不快な
+ungrudging	《形》【ənɡrʌ́dʒiŋ】物惜しみしない,快く与える,心からの
+ungrudgingly	《副》【ənɡrʌ́dʒiŋli】気前よく,けちけちしないで,心から
+unguarded	《形》【ənɡɑ́ːrdid | 英ənɡɑ́ːdid】油断した,不注意の,うっかりした / 《形》保護されていない,無防備の
+unguent	《名》【ʌ́ŋɡwənt】軟こう;こう薬
+unguentary	《形》【ʌ́ŋɡwəntèri | 英ʌ́ŋɡwəntəri】軟膏の(に関する)
+ungulate	《形》【ʌ́ŋɡjəlit】ひづめのある,有蹄の / 《C》有蹄類
+unhallowed	《形》【ənhǽloud | 英ənhǽləud】聖別(祝別)されない,あがめられない / 《形》《文》悪に染まった,邪悪な
+unhand	《他》【ənhǽnd】…から手を放す
+unhappily	《副》《文全体を修飾して》【ənhǽpəli】不運にも,運悪く,あいにく / 《副》不幸に,みじめに
+unhappiness	《U》【ənhǽpinis】不幸,不運
+unhappy	《形》【ənhǽpi】『悲しい』,気の滅入る / 《形》(物事が)不幸な,不運な,みじめな / 《形》(物事が)適切でない,適当でない,まずい
+unharmed	《形》【ənhɑ́ːrmd | 英ənhɑ́ːmd】傷害を受けていない,無事な(safe)
+unharness	《他》【ənhɑ́ːrnis | 英ənhɑ́ːnis】〈馬・ロバなど〉の馬具を取りはずす
+unhealthiness	《U》【ənhélθinis】不健康,不健全
+unhealthy	《形》【ənhélθi】(人が)健康でない,病弱の;健康でないことを示す / 《形》(場所・気候などが)健康によくない / 《形》道徳上よくない,不健全な
+unheard	《形》【ənhə́ːrd | 英ənhɜ́ːd】聞こえない / 《形》聞いてもらえない,弁明を許されない
+unheard-of	《形》【ənhə́ːrdəv | 英ənhɜ́ːdəv】聞いたことがない,未知の / 《形》前代未聞の,途方もない
+unheeded	《形》【ənhíːdid】注意されない,顧みられない,無視された
+unhinge	《他》【ənhíndʒ】〈ドアなど〉のちょうつがいをはずす / 《他》〈人・心〉を乱す,狂わせる
+unhitch	《他》【ənhítʃ】〈馬など〉を解き放す;〈連結してあるもの〉をはずす
+unholiness	《U》【ənhóulinis | 英ənhə́ulinis】不浄,不道徳,汚れ,不信心
+unholy	《形》【ənhóuli | 英ənhə́uli】神聖でない,不浄の / 《形》罪深い,不道徳な / 《形》《話》ひどい,とんでもない
+unhook	《他》【ənhúk】…のホック(留め金)をはずす,をかぎからはずす / 《自》〈ホックやかぎが〉はずれる
+unhoped-for	《形》【ənhóuptfɔ̀ːr | 英ənhə́uptfɔ̀ː】思いがけない,予期しない,意外な
+unhorse	《他》【ənhɔ́ːrs | 英ənhɔ́ːs】〈人〉をくら(馬)から落とす,落馬させる
+unhurt	《形》【ʌ̀nhə́ːrt | 英ʌ̀nhɜ́ːt】けが(傷)のない
+unicameral	《形》【jùːnəkǽmərəl】(議会が)一院制の
+unicellular	《形》【jùːniséljələr | 英jùːniséljələ】単細胞の
+unicorn	《C》【júːnəkɔ̀ːrn | 英júːnəkɔ̀ːn】一角獣(想像上の動物) / 《C》(紋章として使われるライオンの尾をした)一角獣
+unicycle	《C》【júːnisàikəl】(スポーツまたは曲芸用の)一輪車
+unidentified	《形》【ʌ̀naidéntifaid】未確認の,正体不明の
+unidirectional	《形》【jùːnidirékʃənəl】一方だけに作用する,一定方向の
+unification	《U》【jùːnifikéiʃən】(…の)統一,合一《+of+名》
+uniform	《形》【júːnəfɔrm | 英júːnəfɔːm】(標準・状態などが)『不変の』,一定の / 《形》(形・型などが)『同一の』,一様な,画一的な / 《C》(特に学校・警察・軍隊などの)『制服』,ユニフォーム / 《他》…に制服を貸与する(着せる) / 《他》…を同一(一様)にする
+uniformed	《形》【júːnəfɔ̀ːrmd | 英júːnəfɔ̀ːmd】制服を着た,制服姿の
+uniformity	《U》【jùːnifɔ́ːrmiti | 英jùːnifɔ́ːmiti】一定,不変 / 《C》一定の物 / 《U》同一性,画一性 / 《C》画一的な物
+uniformly	《副》【júːnəfɔrmli | 英júːnəfɔːmli】変わらずに,一様に,一律に,むらなく
+unify	《他》【júːnəfài】…を一つにする,統一する,結束させる(unite) / 《他》…を同一(一様)にする
+unihemispheric	《形》【jùːnihèmisfírik | 英jùːnihèmisférik】(脳の)片方の半球だけの(片方の脳を休ませる睡眠などにいう)
+unilateral	《形》【jùːnilǽtərəl】一方の,片側だけの
 unilateral disarmament	《U》一方的軍備廃棄,一方的軍縮
-unimaginable	《形》想像できない,思いもつかない
-unimaginative	《形》想像力のない,独創性に欠ける
-unimpeachable	《形》非難(疑問)の余地がない,申し分のない
-unimpeachably	《副》申し分なく,疑わしくなく
-unimportant	《形》『重要でない』,取るに足りない
-uninformed	《形》情報が不十分な,知らされていない・知識のない・十分な知識[情報]をもたない(でする) ・〈人が〉知らされていない・無知の
-uninhabitable	《形》住居に適さない,住めない
-uninhabited	《形》人の住まない,無人の
-uninhibited	《形》(特に言動が)抑制されない,拘束のない,おおっぴらの
-unintelligent	《形》理解力(知性)に欠ける,愚かな
-unintelligible	《形》(話し方・文章などが)理解できない,訳の分からない
-unintelligibly	《副》分かりにくく,理解しがたく
-unintentional	《形》故意でない,わざとしたのではない
-unintentionally	《副》わざとでなく,無意識に
-uninterested	《形》無関心な;(…に)興味をいだかない《+in+名》
-uninterrupted	《形》とぎれない,連続した
-uninvited	《形》招かれていない;差し出がましい
-union	《U》(…の,の間の)『結合』,合同,合併;調和,一致《+of(between)+名》 / 《C》『結合したもの』,結合体,統一組織 / 《固》《the Union》アメリカ合衆国;(南北戦争時に)連邦政府側についた北部諸州 / 《固》《the Union》英連合王国(1706年イングランドとスコットランドが合併) / 《C》『労働組合』,同盟,ユニオン / 《C》《U》結婚[生活] / 《C》連合旗章(米国国旗の白星;英国国旗の3本十字の三国連合旗章など) / 《C》(機械の部品をつなぐ)接合管
+unimaginable	《形》【ʌ̀nimǽdʒinəbəl】想像できない,思いもつかない
+unimaginative	《形》【ʌ̀nimǽdʒənətiv】想像力のない,独創性に欠ける
+unimpeachable	《形》【ʌ̀nimpíːtʃəbəl】非難(疑問)の余地がない,申し分のない
+unimpeachably	《副》【ʌ̀nimpíːtʃəbli】申し分なく,疑わしくなく
+unimportant	《形》【ʌ̀nimpɔ́ːrtənt | 英ʌ̀nimpɔ́ːtənt】『重要でない』,取るに足りない
+uninformed	《形》【ʌ̀ninfɔ́ːrmd | 英ʌ̀ninfɔ́ːmd】情報が不十分な,知らされていない・知識のない・十分な知識[情報]をもたない(でする) ・〈人が〉知らされていない・無知の
+uninhabitable	《形》【ʌ̀ninhǽbitəbəl】住居に適さない,住めない
+uninhabited	《形》【ʌ̀ninhǽbitid】人の住まない,無人の
+uninhibited	《形》【ʌ̀ninhíbitid】(特に言動が)抑制されない,拘束のない,おおっぴらの
+unintelligent	《形》【ʌ̀nintélidʒənt】理解力(知性)に欠ける,愚かな
+unintelligible	《形》【ʌ̀nintélidʒəbəl】(話し方・文章などが)理解できない,訳の分からない
+unintelligibly	《副》【ʌ̀nintélidʒəbli】分かりにくく,理解しがたく
+unintentional	《形》【ʌ̀ninténʃənəl】故意でない,わざとしたのではない
+unintentionally	《副》【ʌ̀ninténʃənəli】わざとでなく,無意識に
+uninterested	《形》【əníntəristid】無関心な;(…に)興味をいだかない《+in+名》
+uninterrupted	《形》【ʌ̀nintərʌ́ptid】とぎれない,連続した
+uninvited	《形》【ʌ̀ninváitid】招かれていない;差し出がましい
+union	《U》【júːnjən】(…の,の間の)『結合』,合同,合併;調和,一致《+of(between)+名》 / 《C》『結合したもの』,結合体,統一組織 / 《固》《the Union》アメリカ合衆国;(南北戦争時に)連邦政府側についた北部諸州 / 《固》《the Union》英連合王国(1706年イングランドとスコットランドが合併) / 《C》『労働組合』,同盟,ユニオン / 《C》《U》結婚[生活] / 《C》連合旗章(米国国旗の白星;英国国旗の3本十字の三国連合旗章など) / 《C》(機械の部品をつなぐ)接合管
 union shop	《C》ユニオンショップ(全従業員が労働組合に加入する制度の企業体)
-unionism	《U》(特に)労働組合主義 / 《U》《Unionism》(特に米国南北戦争時の)連邦主義 / 《U》《英》連合主義(大英帝国時代に全属領を中央政府に統合しようとした政策)
-unionist	《C》労働組合員,労働組合主義者 / 《C》《Unionist》《米》(南北戦争のとき南北分離に反対して)連邦主義者 / 《C》《Unionist》《英》(アイルランド独立に反対した)統一党員
-unionize,unionise	《他》…を労働組合に組織する;…を労働組合に加入させる / 《他》…を労働組合の規約に従わせる
-unique	《形》『ただ一つしかない』,唯一[無二]の / 《形》『比類のない』,無比の,卓絶した / 《形》《話》『珍しい』(rare);独特の,特異な
-unisex	《形》(デザイン・スタイルなどが)男女両方の共通の / 《U》男女両用であること
-unisexual	《形》(動植物が)単性の,雌雄いずれかの器官しかない
-unison	《U》(…との)一致,調和《+with+名》 / 《U》ユニゾン,同音;斉唱
-unit	《C》《集合的に》『構成単位』;(学習の)『単元』;(全体を構成する)部門,部隊 / 《C》(特定用途の)設備[一式],器具[一そろい] / 《C》(測定基準としての)『単位』;(…の)単位《+of+名》,(…する)単位《+for doing》 / 《C》正の最小整数(1)
+unionism	《U》【júːnjənìzəm】(特に)労働組合主義 / 《U》《Unionism》(特に米国南北戦争時の)連邦主義 / 《U》《英》連合主義(大英帝国時代に全属領を中央政府に統合しようとした政策)
+unionist	《C》【júːnjənist】労働組合員,労働組合主義者 / 《C》《Unionist》《米》(南北戦争のとき南北分離に反対して)連邦主義者 / 《C》《Unionist》《英》(アイルランド独立に反対した)統一党員
+unionize,unionise	《他》【júːnjənàiz】…を労働組合に組織する;…を労働組合に加入させる / 《他》…を労働組合の規約に従わせる
+unique	《形》【juníːk】『ただ一つしかない』,唯一[無二]の / 《形》『比類のない』,無比の,卓絶した / 《形》《話》『珍しい』(rare);独特の,特異な
+unisex	《形》【júːnisèks】(デザイン・スタイルなどが)男女両方の共通の / 《U》男女両用であること
+unisexual	《形》【jùːnisékʃuəl】(動植物が)単性の,雌雄いずれかの器官しかない
+unison	《U》【júːnisən】(…との)一致,調和《+with+名》 / 《U》ユニゾン,同音;斉唱
+unit	《C》《集合的に》【júːnit】『構成単位』;(学習の)『単元』;(全体を構成する)部門,部隊 / 《C》(特定用途の)設備[一式],器具[一そろい] / 《C》(測定基準としての)『単位』;(…の)単位《+of+名》,(…する)単位《+for doing》 / 《C》正の最小整数(1)
 unit pricing	《U》単位価格表示
 unit trust	《C》投資信託会社
-unite	《他》…を『結合させる』,一つにする / 《他》(結婚によって)…を結びつける《+名+in+名》 / 《他》〈性質・才能などを〉兼ね備える,あわせ持つ / 《自》結合する
-united	《形》一致協力した,協調の / 《形》共同した,提携した,団結した / 《形》連合した,合併した
-unitize,unitise	《他》…を一つ[の単位]にまとめる,単一体(統一体)にする
-unity	《U》『単一性,統一性』 / 《C》単一体,統一体 / 《C》《U》(古典劇構成での)一致 / 《U》(…との)『協調』,調和《+with+名》
+unite	《他》【junáit】…を『結合させる』,一つにする / 《他》(結婚によって)…を結びつける《+名+in+名》 / 《他》〈性質・才能などを〉兼ね備える,あわせ持つ / 《自》結合する
+united	《形》【junáitid】一致協力した,協調の / 《形》共同した,提携した,団結した / 《形》連合した,合併した
+unitize,unitise	《他》【júːnətaiz】…を一つ[の単位]にまとめる,単一体(統一体)にする
+unity	《U》【júːniti】『単一性,統一性』 / 《C》単一体,統一体 / 《C》《U》(古典劇構成での)一致 / 《U》(…との)『協調』,調和《+with+名》
 univ.	《略》universal / 《略》university
-univalent	《形》(化学で)一価の
-univalve	《C》単殻軟体動物(カタツムリなど) / 《形》単殻の
-universal	《形》『すべての人々の』,万人共通の;全世界の / 《形》普遍的な,一般的な,全般的な
+univalent	《形》【jùːnəvéilənt】(化学で)一価の
+univalve	《C》【júːnəvæ̀lv】単殻軟体動物(カタツムリなど) / 《形》単殻の
+universal	《形》【jùːnəvə́ːrsəl | 英jùːnəvɜ́ːsəl】『すべての人々の』,万人共通の;全世界の / 《形》普遍的な,一般的な,全般的な
 universal joint	《C》自在(万能)継ぎ手,ユニバーサルジョイント
 universal product code	《C》商品包装の上に磁気印刷された製品コード;黒い線の列で表わされ磁気ペンで触れると自動的に計算機に記録される;《略》UPC
-universalist	《C》普遍主義者 / 《C》《Universalist》ユニバーサリスト(万人救済説(Universalism)を信じるキリスト教の一派の信者)
-universality	《U》普遍性,一般性
-universalize,universalise	《他》…を一般化する,普遍化する
-universally	《副》いたる所に(で);一般に
-universe	《名》《the universe,時に the Universe》『宇宙』(cosmos);森羅万象;[全]人類(humankind) / 《C》世界,領域,分野
-university	《C》『[総合]大学』 / 《U》《the university》《集合的に》大学生,大学当局
-unjust	《形》『不正な』;不公平な,不当な
-unjustly	《副》不正に;不公平に
-unkempt	《形》(髪が)くしを入れてない,もじゃもじゃの / 《形》(服装・外見などが)だらしがない
-unkind	《形》『不親切な』,薄情な / 《形》(天候が)荒々しい,きびしい(harsh)
-unkindly	《副》不親切に,薄情に / 《副》意地悪く,ひねくれて / 《副》荒々しく,きびしく
-unknowing	《形》知らない,気づかない
-unknown	《形》『知られていない』,不明の,無名の / 《形》『未確認の』,未発見の,未知の
-unlace	《他》〈靴など〉のひもを緩める,ひもを解く
-unlatch	《他》〈戸など〉の掛け金をはずす
-unlawful	《形》不法の,非合法的な・違法の
-unlearn	《他》〈学んだこと〉を忘れる;〈考え・習慣など〉を捨て去る
-unlearned	《形》学問のない;(…に)通じていない《+in+名》 / 《形》教育のない・学んで覚えたのでない; 無学な, 無教育な・学ばないで知っている
-unleash	《他》…の皮ひもをはずす / 《他》…を[どっと]解き放つ
-unleavened	《形》パン種を入れない / 《形》《比喩的に》新たな影響を受けていない;改善されない
-unless	《接》『もし…でなければ』,…でないかぎり
-unlettered	《形》無学の,無教育の(uneducated) / 《形》読み書きのできない,文盲の(illiterate)
-unlike	《前》『…と[は]違って』,と異なって / 《形》…に似ていない;…らしくない / 《形》『似ていない』,異なる
-unlikelihood	《U》(…が)ありそうもないこと,(…の)見込みのなさ《+of+名(doing)》
-unlikeliness	《U》ありそうもないこと,見込みのなさ(unlikelihood)
-unlikely	《形》《補語にのみ用いて》『ありそうもない』,考えられない / 《形》うまくいきそうもない,見込み(将来性)のない
-unlimber	《他》〈大砲〉の前車をはずす / 《他》…の使用(行動)の準備をする / 《自》発砲の準備をする / 《自》使用(行動)の準備をする,行動の準備をする / 《形》柔軟でない,しなやかではない / 《他》柔軟にする,しなやかにする
-unlimited	《形》(空間的に)限りない,果てしない(boundless) / 《形》無制限の,無条件の / 《形》過度の,非常な(excessive)
-unload	《他》(…から)〈荷・乗客〉を『降ろす』《+名+from+名》 / 《他》〈船・車など〉の積み荷を降ろす / 《他》〈銃・大砲など〉から弾丸を抜く / 《他》(また《英》off-load)〈悩みなど〉を口にする;(人)〈悩みなど〉を打ち明ける《+名+to(on)+名〈人〉》 / 《他》《話》〈不用品など〉を処分する / 《自》〈船などが〉積み荷を降ろす
-unlock	《他》〈戸・箱など〉の錠を開ける / 《他》〈つかんでいた手など〉を離す / 《他》〈秘密など〉をもらす,打ち明ける / 《自》錠が開く / 《自》拘束が解かれる(緩む)
-unlooked-for	《形》《文》意外な,予期しない(unexpected)
-unloose	《他》(…から)〈鳥・捕虜など〉を離してやる,解放する《+名+from+名》 / 《他》〈つかんだ手など〉を緩める,解く
-unloosen	《他》…を緩める,解く,はずす
-unlucky	《形》(人が)『不運な』,つきのない / 《形》《文》(物事が)縁起の悪い,不吉な;あいにくの
-unmade	《形》作られていない;(寝床の準備などが)できていない
-unman	《他》…の勇気をくじく,…をめめしくする
-unmanly	《形》男らしくない,ひきょうな / 《形》めめしい,柔弱な
-unmanned	《形》(船・宇宙船など)乗組員がいない,無人の
-unmannerly	《形》無作法な,ぶしつけな / 《副》無作法に,ぶしつけに
-unmarked	《形》印(傷跡)のついていない / 《形》注目されていない / 《形》未評価の;未修正の,未添削の
-unmarried	《形》未婚の,独身の
-unmask	《他》…の仮面(変装)をはぐ / 《他》…の真相をあばく / 《自》仮面を取る;正体(真相)を現す
-unmatched	《形》比類のない / 《形》無比の / 《形》釣り合わない / 《形》一致しない
-unmeaning	《形》無意味な,くだらない・(顔・表情などが)うつろな
-unmeasured	《形》無限の,際限のない
-unmentionable	《形》口に出せない;口にするのも恥ずかしい / 《C》下着;ズボン
-unmerciful	《形》無慈悲な,残酷な
-unmindful	《形》(…を)気にかけない,(…に)むとんじゃくな《+of+名(wh-節)》
-unmistakable	《形》まぎれもない,明らかな
-unmistakably	《副》まぎれもなく,明らかに
-unmitigated	《形》和らげられない,軽減されない / 《形》正真正銘の,全くの
-unmoral	《形》道徳に関係がない,道徳を超越している
-unmoved	《形》(人が)動じない,冷静な;(目的・決意などが)確固とした
-unnamed	《形》名のついてない;名ざしされていない
-unnatural	《形》不自然な;異常な / 《形》人情に反する,極悪非道の / 《形》人工的な,わざとらしい(artificial)
-unnecessarily	《副》不必要に,無用に,よけいに
-unnecessary	《形》『必要のない』,無用の,よけいな
-unnerve	《他》…の勇気(気力)を失わせる;…の冷静さを失わせる
-unnoticed	《形》人目につかない;注目されない;顧みられない
-unnumbered	《形》番号の付いていない / 《形》数えきれない,無数の
-unobserved	《形》観察されない,気づかれない / 《形》(規則・慣習などが)守られない
-unobtrusive	《形》控え目な,目立たない
-unoccupied	《形》(家・敷地などが)占有されていない,人の住んでない / 《形》(人が)暇な,ぶらぶらしている / 《形》(領土などが)占領されていない
-unofficial	《形》非公式の,公式でない;私的な
-unopened	《形》開かれていない;開封されていない;(書籍が)ページを切っていない
-unorganized,unorganised	《形》未編成の,まとまっていない / 《形》組合に加入してない
-unorthodox	《形》正統でない,伝統に則さない
-unpack	《他》開いて…の中身を取り出す / 《他》(…から)…を取り出す《+名+from+名》 / 《他》…から荷[など]を降ろす
-unpaid	《形》未払いの,未納の / 《形》無給の,無報酬の
-unparalleled	《形》並ぶもののない,比類(前例)のない
-unparliamentary	《形》議院内の慣行に反する,議院内であるまじき言動をとる
-unperson	《C》(特に政治的に)失脚した人,左遷された人
-unpick	《他》〈ししゅう・編物など〉をほどく;〈着物など〉の縫い目をほどく
-unpin	《他》…からピンを抜く,…をピンを抜いてゆるめる / 《他》〈人〉の着物を脱がせる
-unplaced	《形》(競技・試合などで)入賞していない,等外の
-unplayable	《形》(クリケットで)球がうまく飛んで打ち返されない:(ゴルフボールの位置が)打球不可能な位置の / 《形》(競技場が)競技[総行]に不適当な / 《形》(破損や録音状態が不良で)レコードが満足にかけられない / 《形》(曲が難しすぎて)演奏できない
-unpleasant	《形》『不愉快な』,不快感を与える,いやな
-unplug	《他》〈電気器具〉のプラグを抜く / 《他》…の栓(せん)を抜く
-unpopular	《形》人気(人望)のない,不評の;はやらない
-unpopularity	《U》不人気,不評判
-unpopulated	《形》居住者のいない,人の住んでいない
-unpracticed,unpractised	《形》経験の乏しい,技量の足りない,未熟な / 《形》実用にならない,実地に試みていない
-unprecedented	《形》先例のない,未曽有の
-unpredictable	《形》予言できない,予知不可能な
-unprejudiced	《形》偏見のない,公平な
-unpremeditated	《形》前もって考えてない,故意でない
-unprepared	《形》準備なしの,即席の;(…の)用意(覚悟)ができていない《+for+名》
-unpretentious	《形》もったいぶらない,見えを張らない,控え目の
-unprincipled	《形》無節操な,定見のない;不道徳な,破廉恥な
-unprintable	《形》印刷(出版)に不適当な
-unprofessional	《形》職業の習慣(倫理)に反する / 《形》専門的でない,専門外の,しろうとの
-unprofitable	《形》利益がない,もうからない / 《形》成果(実り)のない,むだな
-unprompted	《形》(特に言動が)自発的な,自由意志の
-unprotected	《形》保護されていない,保護者のない / 《形》無防備の,無装甲の / 《形》神の保護を受けない,保護されていない; (セックスで)コンドームをつけない
-unprovoked	《形》(特に悪い行為が)正当な理由(動機)のない,いわれのない
-unqualified	《形》《補語にのみ用いて》(…する)資格のない《+to+do》;(…に)不適任な《+for+名》 / 《形》制限されない,無条件の;全くの
-unquestionable	《形》疑いのない,明白な;非の打ち所のない
-unquestionably	《副》疑いなく,確かに,明白に
-unquestioned	《形》疑われない,問題にされない;尋問されない
-unquestioning	《形》疑わない;無条件の
-unquiet	《形》平静でない,落着きのない,不安な
-unquote	《他》引用文を終わる
-unravel	《他》〈編物など〉を解く;〈もつれ〉をほどく / 《他》〈難問など〉を解明する / 《自》ほどける
-unread	《形》(書籍などが)まだ読まれていない / 《形》学識のない
-unreadable	《形》読んでおもしろくない,退屈な / 《形》読めない,読みにくい,判読できない
-unready	《形》準備ができていない
-unreal	《形》実体のない;非現実的な,架空の / 《形》信じられぬほどすばらしい
-unrealistic	《形》(作風などが)非現実主義の,非写実的な / 《形》(計画などが)現実的(実際的)でない
-unreasonable	《形》(人・行為などが)『理性を欠く』,無分別な / 《形》法外な,けたはずれの
-unreasonably	《副》無分別に,不合理に,法外に
-unreasoning	《形》理性を働かさない,思慮のない
-unreconstructed	《形》頭の切替えのできない,旧思想の
-unregenerate	《形》悔い改めない,更生しない / 《形》強情な,がんこな
-unrelated	《形》無関係の;語られていない
-unrelenting	《形》(人・決意などが)ゆるがない,強固な;容赦しない;(…が)ゆるがない《+『in』+『名』》 / 《形》(速度・強さなどが)減少しない,緩まない
-unreliable	《形》当てにならない,信頼できない
-unrelieved	《形》単調さを破るもののない,変化のない
-unremitting	《形》休む(絶える)ことがない,根気強い;(…に)根気強い《+in+名》
-unrequited	《形》報われない,無報酬の
-unreserved	《形》遠慮のない,率直な / 《形》制限(制約)のない,無条件の
-unreservedly	《副》遠慮なく,率直に;無条件に
-unresponsive	《形》反応(手ごたえ)のない
-unrest	《U》(政治的・経済的な)不安,不穏;(心の)落着きのなさ,不安,心配
-unrestrained	《形》抑制されない,遠慮のない / 《形》任意の
-unrip	《他》…を切り開く,引き裂く;〈織物・編物など〉をほどく,明らかにする
-unripe	《形》(果実などが)未熟の / 《形》(時機などが)早すぎる;(人が)未発達の
-unrivaled,unrivalled	《形》無比の,抜群の;(…では)無比の《+『in』+『名』》(incomparable)
-unroll	《他》〈巻いた物〉を広げる,開く / 《他》…を現す,明らかにする,明示する / 《自》開く,広がる
-unruffled	《形》平静(冷静)な,平穏な;(水面などが)波立たない,静かな
-unruliness	《U》従順でないこと,がんこ,気まま,無法
-unruly	《形》規則に従わない,気ままな,始末に負えない
-unsaddle	《他》〈馬〉から鞍(くら)をはずす / 《他》〈人〉を落馬させる
-unsafe	《形》危険な(dangerous)
-unsaid	《他》unsay の過去・過去分詞 / 《形》言わない,話さない
-unsalted	《形》無塩の
-unsanitary	《形》非衛生的な,不潔な
-unsatisfactory	《形》(物事が)不満足な,不十分な
-unsatisfied	《形》満たされない,満足していない;(…に)満足していない《+『with』(『by』)+『名』》
-unsaturated	《形》(有機化合物が)不飽和の / 《形》(一定温度で)さらに溶解可能の
-unsavory,unsavoury	《形》いやな味(におい)がする,まずい,うまくない / 《形》(道徳的に)悪い,不快な
-unsay	《他》〈言ったこと〉を取り消す,撤回する,言わなかったことにする
-unscathed	《形》無傷の,けがをしていない
-unschooled	《形》教育(訓練)を受けていない,無学の
-unscientific	《形》非科学的な,科学的でない
-unscramble	《他》〈混乱したもの〉を元どおりにする,整頓する / 《他》〈混線した通信など〉を分かるようにする,〈暗号〉を解読する
-unscrew	《他》…のねじを抜く(緩める),を回してはずす / 《自》ねじが抜ける(緩む)
-unscripted	《形》(ラジオ・テレビ放送で話題・談話が)台本なしの,草稿なしの
-unscrupulous	《形》善悪をわきまえない,無節操な,破廉恥な
-unseal	《他》…の封を切る,を開封する;…を開く(open)
-unseasonable	《形》時候(季節)はずれの,不順の / 《形》時を得ない,その場にふさわしくない
-unseasonably	《副》時候(季節)はずれに;時(場所)をわきまえず
-unseat	《他》(馬が)〈騎手〉を[くらから]振り落とす(unsaddle) / 《他》…を免職(失格)させる;〈議員〉の議席をなくす
-unseeing	《形》目で見ていない,気づいていない
-unseemly	《形》時(場所)をわきまえない,無作法な / 《副》時期(場所)をわきまえずに
-unseen	《形》気づかれない,見られていない / 《形》目に見えない / 《形》下調べしていない,即席の
-unselfish	《形》利己的でない,私心のない,寛大な
-unselfishness	《U》無私,無欲
-unserviceable	《形》(壊れたり使い古して)使用できない,役に立たない
-unsettle	《他》〈人心〉を動揺させる,不安にさせる / 《他》〈固定・安定した物〉をぐらぐらにする,不安定にする
-unsettled	《形》『落ち着かない』,不安定な / 《形》『未決定の』;未解決の / 《形》未払いの,清算していない / 《形》人のいない,定住民のない
-unsex	《他》…の性的能力を奪う,〈特に女性〉を女らしくなくする
-unsexed	《形》(ひなが)雌雄に選別されていない
-unshackle	《他》…をかせをはずす;…を解放する
-unshaded	《形》陰のない;(絵画が)陰影をつけない / 《形》日よけ(おおい)のついていない;(電気スタンドなどが)シェードのついていない
-unshakable	《形》揺り動かすことのできない,揺るぎない,確固とした(firm)
-unshaken	《形》揺れない,びくともしない
-unsheathe	《他》〈刀など〉をさやから抜く
-unshod	《形》《文》(人が)靴をはいてない,はだしの / 《形》(馬が)蹄鉄を打ってない
-unshorn	《形》(羊などが)毛を刈取られていない
-unsightliness	《U》見苦しさ,不体裁
-unsightly	《形》見苦しい,みっともない,目ざわりな
-unskilled	《形》未熟な;経験(技量)不足の / 《形》熟練(訓練)を必要としない
-unskillful,unskilful	《形》へたな,不器用な,未熟な
-unsnap	《他》…のスナップをはずして脱ぐ
-unsnarl	《他》…のもつれを解く(ほどく)
-unsociable	《形》打ち解けない,人づき合いの悪い
-unsocial	《形》非社会的な;非社交的な;家庭生活が優先する
-unsolved	《形》未解決の,未解答の
-unsophisticated	《形》世慣れていない,人ずれしてない,素朴な,うぶな
-unsound	《形》(建物・考え方などが)堅固でない,ぐらついている / 《形》根拠のない,正しい判断に基づかない,論理的でない / 《形》安全(安定)性のない,当てにならない / 《形》(心・身体が)健康でない,病的な,不健康な
-unsparing	《形》けちけちしない,物惜しみをしない / 《形》遠慮会釈のない
-unspeakable	《形》口では言えない,言語に絶する,ひどい
-unspeakably	《副》口では言えないほど,なんともひどい
-unspoiled	《形》害されない,損なわれない
-unspoken	《形》口に出さない,無言の
-unspotted	《形》《古》道徳的に潔白な,非の打ち所のない / 《形》はん点のない,まだらでない
-unstable	《形》(物が)不安定な,ぐらぐらする / 《形》情緒不安定な,落ち着のない / 《形》(気候・経済などが)安定性のない,不安定な / 《形》(化合物が)分解しやすい
-unsteady	《形》ぐらぐらする(shaky) / 《形》不安定な,一定しない / 《形》(行為などが)むらのある,あてにできない
-unstop	《他》…の栓を抜く,口を開ける / 《他》〈下水溝〉から詰まった物を取り除く
-unstressed	《形》(音声が)アクセントのない;強調されない
-unstrung	《他》unstring の過去・過去分詞 / 《形》(弦楽器・弓などが)弦をはずした(緩めた) / 《形》自制心を失った,取り乱した
-unstuck	《形》しっかり留められてない,くっついていない / 《形》うまくいかない
-unstudied	《形》(行為などが)自然な,わざとらしくない
-unsubstantial	《形》がんじょうでない,もろい,弱い / 《形》実質(実体)のない;非現実的な,空想的な
-unsuccessful	《形》不成功の,失敗の;(…に)失敗する《+in+名(doing)》
-unsuitable	《形》不適当な,ふさわしくない;(…に)不適な《+for(to)+名》
-unsuited	《形》不適当な,適合しない;(…に)不適当な《+to(for)+名》
-unsullied	《形》汚れがない, 汚点のない; 非の打ち所のない
-unsung	《形》詩歌でたたえられていない / 《形》歌われない
-unsure	《形》不安定な,不確実な
-unsurpassed	《形》勝るものがない,卓絶した,無比の
-unsuspected	《形》疑われない,怪しまれない / 《形》思いもよらない
-unsuspecting	《形》疑わない,怪しまない
-unswerving	《形》(意志などが)確固とした,不動の
-unsympathetic	《形》思いやりがない;(…に)同情しない《+to+名》
-untamed	《形》飼い慣らされていない,言うことをきかない
-untangle	《他》…のもつれを解く,をほどく / 《他》〈混乱・事件など〉を解明する,解決する
-untapped	《形》(たるなどが)口を切っていない / 《形》利用されていない
-untaught	《形》教えられて会得したのではない / 《形》無学の,無教育の
-untenable	《形》擁護(支持)できない;維持できない
-unthinkable	《形》全く考えられない;《話》とてもありそうもない
-unthinking	《形》考えのない,軽率な / 《形》思考力のない,気がつかない
-unthought-of	《形》思いもよらない,意外な
-untidily	《副》だらしなく;無精に;乱雑に
-untidiness	《U》だらしないこと;無精;乱雑
-untidy	《形》だらしがない;無精な;乱雑な
-untie	《他》〈結び目・包みなど〉を解く,ほどく / 《他》(…から)…のひもを解いて放す;(…から)…を放す,自由にする《+名+from+名》
-until	《前》《継続の期限》『…まで[ずっと]』 / 《接》《否定語の後に》『…までは[しない]』,…になって初めて[…する] / 《接》《継続の期限》『…する時まで[ずっと]』 / 《副》《結果》(…して)『ついに』 / 《接》《否定の主節に対して》『…するまでは[…しない]』,…して初めて[…する](before)
-untimeliness	《U》時機を失していること,時機の悪さ
-untimely	《形》早すぎる,まだその時期できない / 《形》おりの悪い,時機を得ない / 《副》早すぎて,おり悪く
-untinged	《形》なんの兆候も示さない
-untiring	《形》疲れない,疲れを知らない / 《形》たゆまない,不屈の
-unto	《前》…に,の方へ,まで(to)
-untold	《形》話されない,明らかにされない / 《形》数え切れない,計り知れない
-untouchable	《形》触れてはならない / 《形》遠すぎて手が届かない;統制の及ばない / 《形》(不愉快で)触れる気になれない;さわると危険な / 《C》不可触賤民(インドの最下層民)
-untouched	《形》触れられない / 《形》使われていない;食べられていない / 《形》心を動かされない,感動を受けない
-untoward	《形》都合の悪い,不運な / 《形》始末に負えない,強情な
-untrained	《形》訓練を受けていない,練習を積んでない
-untried	《形》試みられていない,試験されてない / 《形》未審理の,公判を受けていない
-untrodden	《形》踏まれていない,前人未踏の
-untrue	《形》真実でない,虚偽の;(…に対して)不誠実な《+to+名》 / 《形》寸法が合わない,不正確な
-untruth	《U》《C》真実でないこと,虚偽 / 《C》偽り,うそ
-untruthful	《形》真実性に欠ける,事実に反する / 《形》うそをつく
-untutored	《形》訓練(教育)を受けていない
-untwist	《自》よりがもどる,ほどける / 《他》〈糸〉のよりをもどす,〈もつれ〉をほどく
-unused	《形》使用していない / 《形》《補語にのみ用いて》(…に)慣れていない《+to+名(doing)》
-unusual	《形》『普通でない』,異常な;まれな,珍しい(rare) / 《形》独特の,特有の
-unusually	《副》『異常に』,一風変わって / 《副》《話》非常に,ひどく
-unutterable	《形》言いようのない,言語に絶する / 《形》発音できない
-unutterably	《副》言語に絶するほどに,非常に
-unvarnished	《形》ニスを塗ってない / 《形》(言葉・描写などが)飾りのない,ありのままの
-unveil	《他》…のベールを取る,おおいをはずす / 《他》…を明らかにする,打ち明ける / 《自》ベールを脱ぐ;正体を明らかにする
-unversed	《形》(…を)経験していない,(…に)熟達していない《+in+名》
-unvoiced	《形》声に出さない,口に出さない / 《形》無声の,無声音の
-unwanted	《形》要求されない,不必要な
-unwarranted	《形》正しいと認められない,是認されない,不当な
-unwary	《形》油断した,不注意な
-unwed	《形》(特に女性が)結婚していない,未婚の
-unwelcome	《形》歓迎されない,喜ばれない
-unwell	《形》(特に短い時間)体の具合が悪い,気分がすぐれない / 《形》月経中である
-unwholesome	《形》体に悪い,健康に害がある / 《形》(道徳的に)有害な,不健全な
-unwieldiness	《U》扱いにくいこと / 《U》ぶかっこうな(見苦しい)こと
-unwieldy	《形》(形・大きさの点で)持ちにくい,扱いにくい,動かしにくい / 《形》ぶかっこうな
-unwilling	《形》気が進まない,いやいやながらの,不本意の
-unwillingly	《副》いやいやながら,しぶしぶ
-unwind	《他》〈巻いたもの〉をほどく / 《他》〈もつれ〉を解く / 《自》〈巻いたものが〉ほどける / 《自》《話》緊張がほぐれる
-unwise	《形》分別のない,思慮が足りない,ばかな
-unwitting	《形》知らず知らずの,無意識の
-unwonted	《形》いつにない,まれな
-unworthy	《形》『価値のない』,つまらない / 《形》《補語にのみ用いて》(…に)『ふさわしくない』,あるまじき《+of+名》
-unwound	《動》unwind の過去・過去分詞
-unwrap	《他》〈包んだ物〉をあける;…の包装を解く / 《自》開く
-unwritten	《形》書かれていない,記録されていない;口頭の / 《形》(成文化されてなく)慣習による
-unyielding	《形》(人・性格が)屈しない,がん固な;(物が)曲がらない,堅い
-unzip	《他》…のチャック(ジッパー)を開ける / 《自》チャック(ジッパー)が開く
-up	《副》《上への動作》『上へ』,上のほうへ / 《副》《上の位置》『上に』,上のほうで / 《副》『起こして』,立てて,直立して / 《副》(地図・紙面などの)『上へ(に)』,北のほうへ(に) / 《副》(遠くから)『近くへ,中心へ』;(周辺から)中心へ;(川下から)川上へ;(地方から)都会へ / 《副》(大きさ・量・価値・地位などが)『上のほうへ』,高く / 《副》(話者,話題の場所へ)『近づいて』,追いついて / 《副》『活動して』,活動状態に / 《副》(物事・人が)現れて・起こって / 《副》『すっかり』,完全に,終わって,…し尽くして / 《副》保管(貯蔵)して;くるんだ(閉ざした)状態に / 《間》《動詞を省略した命令文で》 / 《副》(野球・クリケットで)打席へ / 《副》(競技で)勝ち越して / 《副》(対抗の競技で)おのおの / 《前》《移動・位置》『…の高いほうへ』,をのぼって;…の上のほうに / 《前》(川の)『上流へ』;(流れ・風)に逆らって;…の内陸(奥地)のほうへ / 《前》(自分が今いる所,またはある地点から前方へ)『…に沿って』 / 《形》『上へ向かう』,(列車などが)上りの;上り坂の,(情勢などが)上向きの / 《名》上り,上昇,上り坂 / 《U》上昇気運,向上,幸運 / 《C》上りの列車(バス・エレベーターなど) / 《名》値上がり / 《他》…を持ち上げる / 《他》…を増大する,〈賃金・物価など〉を引き上げる / 《他》〈人〉を昇進させる / 《自》立ち上がる,起き上がる / 《自》《and を伴って》急に(突然)…する
+universalist	《C》【jùːnəvə́ːrsəlist | 英jùːnəvɜ́ːsəlist】普遍主義者 / 《C》《Universalist》ユニバーサリスト(万人救済説(Universalism)を信じるキリスト教の一派の信者)
+universality	《U》【jùːnəvərsǽləti | 英jùːnəvəsǽləti】普遍性,一般性
+universalize,universalise	《他》【jùːnəvə́ːrsəlàiz | 英jùːnəvɜ́ːsəlàiz】…を一般化する,普遍化する
+universally	《副》【jùːnəvə́ːrsəli | 英jùːnəvɜ́ːsəli】いたる所に(で);一般に
+universe	《名》《the universe,時に the Universe》【júːnəvə̀ːrs | 英júːnəvɜ̀ːs】『宇宙』(cosmos);森羅万象;[全]人類(humankind) / 《C》世界,領域,分野
+university	《C》【jùːnəvə́ːrsiti | 英jùːnəvɜ́ːsiti】『[総合]大学』 / 《U》《the university》《集合的に》大学生,大学当局
+unjust	《形》【əndʒʌ́st】『不正な』;不公平な,不当な
+unjustly	《副》【əndʒʌ́stli】不正に;不公平に
+unkempt	《形》【ənkémpt】(髪が)くしを入れてない,もじゃもじゃの / 《形》(服装・外見などが)だらしがない
+unkind	《形》【ənkáind】『不親切な』,薄情な / 《形》(天候が)荒々しい,きびしい(harsh)
+unkindly	《副》【ənkáindli】不親切に,薄情に / 《副》意地悪く,ひねくれて / 《副》荒々しく,きびしく
+unknowing	《形》【ənnóuiŋ | 英ənnə́uiŋ】知らない,気づかない
+unknown	《形》【ənnóun | 英ənnə́un】『知られていない』,不明の,無名の / 《形》『未確認の』,未発見の,未知の
+unlace	《他》【ənléis】〈靴など〉のひもを緩める,ひもを解く
+unlatch	《他》【ənlǽtʃ】〈戸など〉の掛け金をはずす
+unlawful	《形》【ənlɔ́ːfəl】不法の,非合法的な・違法の
+unlearn	《他》【ənlə́ːrn | 英ənlɜ́ːn】〈学んだこと〉を忘れる;〈考え・習慣など〉を捨て去る
+unlearned	《形》【ənlə́ːrnid | 英ənlɜ́ːnid】学問のない;(…に)通じていない《+in+名》 / 《形》教育のない・学んで覚えたのでない; 無学な, 無教育な・学ばないで知っている
+unleash	《他》【ənlíːʃ】…の皮ひもをはずす / 《他》…を[どっと]解き放つ
+unleavened	《形》【ənlévənd】パン種を入れない / 《形》《比喩的に》新たな影響を受けていない;改善されない
+unless	《接》【ənlés】『もし…でなければ』,…でないかぎり
+unlettered	《形》【ənlétərd | 英ənlétəd】無学の,無教育の(uneducated) / 《形》読み書きのできない,文盲の(illiterate)
+unlike	《前》【ənláik】『…と[は]違って』,と異なって / 《形》…に似ていない;…らしくない / 《形》『似ていない』,異なる
+unlikelihood	《U》【ənláiklihùd】(…が)ありそうもないこと,(…の)見込みのなさ《+of+名(doing)》
+unlikeliness	《U》【ənláiklinis】ありそうもないこと,見込みのなさ(unlikelihood)
+unlikely	《形》《補語にのみ用いて》【ənláikli】『ありそうもない』,考えられない / 《形》うまくいきそうもない,見込み(将来性)のない
+unlimber	《他》【ənlímbər | 英ənlímbə】〈大砲〉の前車をはずす / 《他》…の使用(行動)の準備をする / 《自》発砲の準備をする / 《自》使用(行動)の準備をする,行動の準備をする / 《形》柔軟でない,しなやかではない / 《他》柔軟にする,しなやかにする
+unlimited	《形》【ənlímitid】(空間的に)限りない,果てしない(boundless) / 《形》無制限の,無条件の / 《形》過度の,非常な(excessive)
+unload	《他》【ənlóud | 英ənlə́ud】(…から)〈荷・乗客〉を『降ろす』《+名+from+名》 / 《他》〈船・車など〉の積み荷を降ろす / 《他》〈銃・大砲など〉から弾丸を抜く / 《他》(また《英》off-load)〈悩みなど〉を口にする;(人)〈悩みなど〉を打ち明ける《+名+to(on)+名〈人〉》 / 《他》《話》〈不用品など〉を処分する / 《自》〈船などが〉積み荷を降ろす
+unlock	《他》【ənlɑ́k | 英ənlɔ́k】〈戸・箱など〉の錠を開ける / 《他》〈つかんでいた手など〉を離す / 《他》〈秘密など〉をもらす,打ち明ける / 《自》錠が開く / 《自》拘束が解かれる(緩む)
+unlooked-for	《形》《文》【ənlúktfɔ́ːr | 英ənlúktfɔ́ː】意外な,予期しない(unexpected)
+unloose	《他》【ənlúːs】(…から)〈鳥・捕虜など〉を離してやる,解放する《+名+from+名》 / 《他》〈つかんだ手など〉を緩める,解く
+unloosen	《他》【ənlúːsən】…を緩める,解く,はずす
+unlucky	《形》【ənlʌ́ki】(人が)『不運な』,つきのない / 《形》《文》(物事が)縁起の悪い,不吉な;あいにくの
+unmade	《形》【ənméid】作られていない;(寝床の準備などが)できていない
+unman	《他》【ənmǽn】…の勇気をくじく,…をめめしくする
+unmanly	《形》【ənmǽnli】男らしくない,ひきょうな / 《形》めめしい,柔弱な
+unmanned	《形》【ənmǽnd】(船・宇宙船など)乗組員がいない,無人の
+unmannerly	《形》【ənmǽnərli | 英ənmǽnəli】無作法な,ぶしつけな / 《副》無作法に,ぶしつけに
+unmarked	《形》【ənmɑ́ːrkt | 英ənmɑ́ːkt】印(傷跡)のついていない / 《形》注目されていない / 《形》未評価の;未修正の,未添削の
+unmarried	《形》【ənmǽrid】未婚の,独身の
+unmask	《他》【ənmǽsk | 英ənmɑ́ːsk】…の仮面(変装)をはぐ / 《他》…の真相をあばく / 《自》仮面を取る;正体(真相)を現す
+unmatched	《形》【ənmǽtʃt】比類のない / 《形》無比の / 《形》釣り合わない / 《形》一致しない
+unmeaning	《形》【ənmíːniŋ】無意味な,くだらない・(顔・表情などが)うつろな
+unmeasured	《形》【ənméʒərd | 英ənméʒəd】無限の,際限のない
+unmentionable	《形》【ənménʃənəbəl】口に出せない;口にするのも恥ずかしい / 《C》下着;ズボン
+unmerciful	《形》【ənmə́ːrsifəl | 英ənmɜ́ːsifəl】無慈悲な,残酷な
+unmindful	《形》【ənmáindfəl】(…を)気にかけない,(…に)むとんじゃくな《+of+名(wh-節)》
+unmistakable	《形》【ʌ̀nmistéikəbəl】まぎれもない,明らかな
+unmistakably	《副》【ʌ̀nmistéikəbli】まぎれもなく,明らかに
+unmitigated	《形》【ənmítəɡèitid】和らげられない,軽減されない / 《形》正真正銘の,全くの
+unmoral	《形》【ənmɑ́rəl | 英ənmɔ́rəl】道徳に関係がない,道徳を超越している
+unmoved	《形》【ənmúːvd】(人が)動じない,冷静な;(目的・決意などが)確固とした
+unnamed	《形》【ənnéimd】名のついてない;名ざしされていない
+unnatural	《形》【ənnǽtʃərəl】不自然な;異常な / 《形》人情に反する,極悪非道の / 《形》人工的な,わざとらしい(artificial)
+unnecessarily	《副》【ʌ̀nnèsəsérəli】不必要に,無用に,よけいに
+unnecessary	《形》【ənnésisèri | 英ənnésisəri】『必要のない』,無用の,よけいな
+unnerve	《他》【ənnə́ːrv | 英ənnɜ́ːv】…の勇気(気力)を失わせる;…の冷静さを失わせる
+unnoticed	《形》【ənnóutist | 英ənnə́utist】人目につかない;注目されない;顧みられない
+unnumbered	《形》【ənnʌ́mbərd | 英ənnʌ́mbəd】番号の付いていない / 《形》数えきれない,無数の
+unobserved	《形》【ʌ̀nəbzə́ːrvd | 英ʌ̀nəbzɜ́ːvd】観察されない,気づかれない / 《形》(規則・慣習などが)守られない
+unobtrusive	《形》【ʌ̀nəbtrúːsiv】控え目な,目立たない
+unoccupied	《形》【ənɑ́kjəpàid | 英ənɔ́kjəpàid】(家・敷地などが)占有されていない,人の住んでない / 《形》(人が)暇な,ぶらぶらしている / 《形》(領土などが)占領されていない
+unofficial	《形》【ʌ̀nəfíʃəl】非公式の,公式でない;私的な
+unopened	《形》【ənóupənd | 英ənə́upənd】開かれていない;開封されていない;(書籍が)ページを切っていない
+unorganized,unorganised	《形》【ənɔ́ːrɡənàizd | 英ənɔ́ːɡənàizd】未編成の,まとまっていない / 《形》組合に加入してない
+unorthodox	《形》【ənɔ́ːrθədɑ̀ks | 英ənɔ́ːθədɔ̀ks】正統でない,伝統に則さない
+unpack	《他》【ənpǽk】開いて…の中身を取り出す / 《他》(…から)…を取り出す《+名+from+名》 / 《他》…から荷[など]を降ろす
+unpaid	《形》【ənpéid】未払いの,未納の / 《形》無給の,無報酬の
+unparalleled	《形》【ənpǽrəlèld】並ぶもののない,比類(前例)のない
+unparliamentary	《形》【ʌ̀npɑrləméntəri | 英ʌ̀npɑːləméntəri】議院内の慣行に反する,議院内であるまじき言動をとる
+unperson	《C》【ʌ́npə̀ːrsən | 英ʌ́npɜ̀ːsən】(特に政治的に)失脚した人,左遷された人
+unpick	《他》【ənpík】〈ししゅう・編物など〉をほどく;〈着物など〉の縫い目をほどく
+unpin	《他》【ənpín】…からピンを抜く,…をピンを抜いてゆるめる / 《他》〈人〉の着物を脱がせる
+unplaced	《形》【ənpléist】(競技・試合などで)入賞していない,等外の
+unplayable	《形》【ənpléiəbəl】(クリケットで)球がうまく飛んで打ち返されない:(ゴルフボールの位置が)打球不可能な位置の / 《形》(競技場が)競技[総行]に不適当な / 《形》(破損や録音状態が不良で)レコードが満足にかけられない / 《形》(曲が難しすぎて)演奏できない
+unpleasant	《形》【ənplézənt】『不愉快な』,不快感を与える,いやな
+unplug	《他》【ənplʌ́ɡ】〈電気器具〉のプラグを抜く / 《他》…の栓(せん)を抜く
+unpopular	《形》【ənpɑ́pjələr | 英ənpɔ́pjələ】人気(人望)のない,不評の;はやらない
+unpopularity	《U》【ʌ̀npɑpjəlǽriti | 英ʌ̀npɔpjəlǽriti】不人気,不評判
+unpopulated	《形》【ənpɑ́pjulèitid | 英ənpɔ́pjulèitid】居住者のいない,人の住んでいない
+unpracticed,unpractised	《形》【ənprǽktist】経験の乏しい,技量の足りない,未熟な / 《形》実用にならない,実地に試みていない
+unprecedented	《形》【ənprésidèntid】先例のない,未曽有の
+unpredictable	《形》【ʌ̀npridíktəbəl】予言できない,予知不可能な
+unprejudiced	《形》【ənprédʒədist】偏見のない,公平な
+unpremeditated	《形》【ʌ̀npriméditèitid】前もって考えてない,故意でない
+unprepared	《形》【ʌ̀npripéərd | 英ʌ̀npripéəd】準備なしの,即席の;(…の)用意(覚悟)ができていない《+for+名》
+unpretentious	《形》【ʌ̀npriténʃəs】もったいぶらない,見えを張らない,控え目の
+unprincipled	《形》【ʌ̀nprínsəpəld】無節操な,定見のない;不道徳な,破廉恥な
+unprintable	《形》【ʌ̀npríntəbəl】印刷(出版)に不適当な
+unprofessional	《形》【ʌ̀nprəféʃənəl】職業の習慣(倫理)に反する / 《形》専門的でない,専門外の,しろうとの
+unprofitable	《形》【ənprɑ́fitəbəl | 英ənprɔ́fitəbəl】利益がない,もうからない / 《形》成果(実り)のない,むだな
+unprompted	《形》【ənprɑ́mptid | 英ənprɔ́mptid】(特に言動が)自発的な,自由意志の
+unprotected	《形》【ʌ̀nprətéktid】保護されていない,保護者のない / 《形》無防備の,無装甲の / 《形》神の保護を受けない,保護されていない; (セックスで)コンドームをつけない
+unprovoked	《形》【ʌ̀nprəvóukt | 英ʌ̀nprəvə́ukt】(特に悪い行為が)正当な理由(動機)のない,いわれのない
+unqualified	《形》《補語にのみ用いて》【ənkwɑ́lifàid | 英ənkwɔ́lifàid】(…する)資格のない《+to+do》;(…に)不適任な《+for+名》 / 《形》制限されない,無条件の;全くの
+unquestionable	《形》【ənkwéstʃənəbəl】疑いのない,明白な;非の打ち所のない
+unquestionably	《副》【ənkwéstʃənəbli】疑いなく,確かに,明白に
+unquestioned	《形》【ənkwéstʃənd】疑われない,問題にされない;尋問されない
+unquestioning	《形》【ənkwéstʃəniŋ】疑わない;無条件の
+unquiet	《形》【ənkwáiit】平静でない,落着きのない,不安な
+unquote	《他》【ənkwóut | 英ənkwə́ut】引用文を終わる
+unravel	《他》【ənrǽvəl】〈編物など〉を解く;〈もつれ〉をほどく / 《他》〈難問など〉を解明する / 《自》ほどける
+unread	《形》【ənréd】(書籍などが)まだ読まれていない / 《形》学識のない
+unreadable	《形》【ənríːdəbəl】読んでおもしろくない,退屈な / 《形》読めない,読みにくい,判読できない
+unready	《形》【ənrédi】準備ができていない
+unreal	《形》【ənríːəl】実体のない;非現実的な,架空の / 《形》信じられぬほどすばらしい
+unrealistic	《形》【ʌ̀nriəlístik】(作風などが)非現実主義の,非写実的な / 《形》(計画などが)現実的(実際的)でない
+unreasonable	《形》【ənríːzənəbəl】(人・行為などが)『理性を欠く』,無分別な / 《形》法外な,けたはずれの
+unreasonably	《副》【ənríːzənəbli】無分別に,不合理に,法外に
+unreasoning	《形》【ənríːzəniŋ】理性を働かさない,思慮のない
+unreconstructed	《形》【ʌ̀nrikənstrʌ́ktid】頭の切替えのできない,旧思想の
+unregenerate	《形》【ʌ̀nridʒénərit】悔い改めない,更生しない / 《形》強情な,がんこな
+unrelated	《形》【ʌ̀nriléitid】無関係の;語られていない
+unrelenting	《形》【ʌ̀nriléntiŋ】(人・決意などが)ゆるがない,強固な;容赦しない;(…が)ゆるがない《+『in』+『名』》 / 《形》(速度・強さなどが)減少しない,緩まない
+unreliable	《形》【ʌ̀nriláiəbəl】当てにならない,信頼できない
+unrelieved	《形》【ʌ̀nrilíːvd】単調さを破るもののない,変化のない
+unremitting	《形》【ʌ̀nrimítiŋ】休む(絶える)ことがない,根気強い;(…に)根気強い《+in+名》
+unrequited	《形》【ʌ̀nrikwáitid】報われない,無報酬の
+unreserved	《形》【ʌ̀nrizə́ːrvd | 英ʌ̀nrizɜ́ːvd】遠慮のない,率直な / 《形》制限(制約)のない,無条件の
+unreservedly	《副》【ʌ̀nrizə́ːrvidli | 英ʌ̀nrizɜ́ːvidli】遠慮なく,率直に;無条件に
+unresponsive	《形》【ʌ̀nrispɑ́nsiv | 英ʌ̀nrispɔ́nsiv】反応(手ごたえ)のない
+unrest	《U》【ənrést】(政治的・経済的な)不安,不穏;(心の)落着きのなさ,不安,心配
+unrestrained	《形》【ʌ̀nristréind】抑制されない,遠慮のない / 《形》任意の
+unrip	《他》【ʌ̀nríp】…を切り開く,引き裂く;〈織物・編物など〉をほどく,明らかにする
+unripe	《形》【ənráip】(果実などが)未熟の / 《形》(時機などが)早すぎる;(人が)未発達の
+unrivaled,unrivalled	《形》【ənráivəld】無比の,抜群の;(…では)無比の《+『in』+『名』》(incomparable)
+unroll	《他》【ənróul | 英ənrə́ul】〈巻いた物〉を広げる,開く / 《他》…を現す,明らかにする,明示する / 《自》開く,広がる
+unruffled	《形》【ənrʌ́fəld】平静(冷静)な,平穏な;(水面などが)波立たない,静かな
+unruliness	《U》【ənrúːlinis】従順でないこと,がんこ,気まま,無法
+unruly	《形》【ənrúːli】規則に従わない,気ままな,始末に負えない
+unsaddle	《他》【ənsǽdəl】〈馬〉から鞍(くら)をはずす / 《他》〈人〉を落馬させる
+unsafe	《形》【ənséif】危険な(dangerous)
+unsaid	《他》【ənséd】unsay の過去・過去分詞 / 《形》言わない,話さない
+unsalted	《形》【ənsɔ́ːltid】無塩の
+unsanitary	《形》【ənsǽnəteri | 英ənsǽnətəri】非衛生的な,不潔な
+unsatisfactory	《形》【ʌ̀nsætisfǽktəri】(物事が)不満足な,不十分な
+unsatisfied	《形》【ənsǽtisfàid】満たされない,満足していない;(…に)満足していない《+『with』(『by』)+『名』》
+unsaturated	《形》【ənsǽtʃərèitid】(有機化合物が)不飽和の / 《形》(一定温度で)さらに溶解可能の
+unsavory,unsavoury	《形》【ənséivəri】いやな味(におい)がする,まずい,うまくない / 《形》(道徳的に)悪い,不快な
+unsay	《他》【ənséi】〈言ったこと〉を取り消す,撤回する,言わなかったことにする
+unscathed	《形》【ənskéiðd】無傷の,けがをしていない
+unschooled	《形》【ənskúːld】教育(訓練)を受けていない,無学の
+unscientific	《形》【ʌ̀nsaiəntífik】非科学的な,科学的でない
+unscramble	《他》【ənskrǽmbəl】〈混乱したもの〉を元どおりにする,整頓する / 《他》〈混線した通信など〉を分かるようにする,〈暗号〉を解読する
+unscrew	《他》【ənskrúː】…のねじを抜く(緩める),を回してはずす / 《自》ねじが抜ける(緩む)
+unscripted	《形》【ənskríptid】(ラジオ・テレビ放送で話題・談話が)台本なしの,草稿なしの
+unscrupulous	《形》【ənskrúːpjələs】善悪をわきまえない,無節操な,破廉恥な
+unseal	《他》【ənsíːl】…の封を切る,を開封する;…を開く(open)
+unseasonable	《形》【ənsíːzənəbəl】時候(季節)はずれの,不順の / 《形》時を得ない,その場にふさわしくない
+unseasonably	《副》【ənsíːzənəbli】時候(季節)はずれに;時(場所)をわきまえず
+unseat	《他》【ənsíːt】(馬が)〈騎手〉を[くらから]振り落とす(unsaddle) / 《他》…を免職(失格)させる;〈議員〉の議席をなくす
+unseeing	《形》【ənsíːiŋ】目で見ていない,気づいていない
+unseemly	《形》【ənsíːmli】時(場所)をわきまえない,無作法な / 《副》時期(場所)をわきまえずに
+unseen	《形》【ənsíːn】気づかれない,見られていない / 《形》目に見えない / 《形》下調べしていない,即席の
+unselfish	《形》【ənsélfiʃ】利己的でない,私心のない,寛大な
+unselfishness	《U》【ənsélfiʃnəs】無私,無欲
+unserviceable	《形》【ənsə́ːrvisəbəl | 英ənsɜ́ːvisəbəl】(壊れたり使い古して)使用できない,役に立たない
+unsettle	《他》【ənsétəl】〈人心〉を動揺させる,不安にさせる / 《他》〈固定・安定した物〉をぐらぐらにする,不安定にする
+unsettled	《形》【ənsétəld】『落ち着かない』,不安定な / 《形》『未決定の』;未解決の / 《形》未払いの,清算していない / 《形》人のいない,定住民のない
+unsex	《他》【ənséks】…の性的能力を奪う,〈特に女性〉を女らしくなくする
+unsexed	《形》【ənsékst】(ひなが)雌雄に選別されていない
+unshackle	《他》【ənʃǽkəl】…をかせをはずす;…を解放する
+unshaded	《形》【ənʃéidid】陰のない;(絵画が)陰影をつけない / 《形》日よけ(おおい)のついていない;(電気スタンドなどが)シェードのついていない
+unshakable	《形》【ənʃéikəbəl】揺り動かすことのできない,揺るぎない,確固とした(firm)
+unshaken	《形》【ənʃéikən】揺れない,びくともしない
+unsheathe	《他》【ənʃíːð】〈刀など〉をさやから抜く
+unshod	《形》《文》【ənʃɑ́d | 英ənʃɔ́d】(人が)靴をはいてない,はだしの / 《形》(馬が)蹄鉄を打ってない
+unshorn	《形》【ənʃɔ́ːrn | 英ənʃɔ́ːn】(羊などが)毛を刈取られていない
+unsightliness	《U》【ənsáitlinis】見苦しさ,不体裁
+unsightly	《形》【ənsáitli】見苦しい,みっともない,目ざわりな
+unskilled	《形》【ənskíld】未熟な;経験(技量)不足の / 《形》熟練(訓練)を必要としない
+unskillful,unskilful	《形》【ənskílfəl】へたな,不器用な,未熟な
+unsnap	《他》【ənsnǽp】…のスナップをはずして脱ぐ
+unsnarl	《他》【ənsnɑ́ːrl | 英ənsnɑ́ːl】…のもつれを解く(ほどく)
+unsociable	《形》【ənsóuʃəbəl | 英ənsə́uʃəbəl】打ち解けない,人づき合いの悪い
+unsocial	《形》【ənsóuʃəl | 英ənsə́uʃəl】非社会的な;非社交的な;家庭生活が優先する
+unsolved	《形》【ənsɑ́lvd | 英ənsɔ́lvd】未解決の,未解答の
+unsophisticated	《形》【ʌ̀nsəfístəkèitid】世慣れていない,人ずれしてない,素朴な,うぶな
+unsound	《形》【ənsáund】(建物・考え方などが)堅固でない,ぐらついている / 《形》根拠のない,正しい判断に基づかない,論理的でない / 《形》安全(安定)性のない,当てにならない / 《形》(心・身体が)健康でない,病的な,不健康な
+unsparing	《形》【ənspéəriŋ】けちけちしない,物惜しみをしない / 《形》遠慮会釈のない
+unspeakable	《形》【ənspíːkəbəl】口では言えない,言語に絶する,ひどい
+unspeakably	《副》【ənspíːkəbli】口では言えないほど,なんともひどい
+unspoiled	《形》【ənspɔ́ild】害されない,損なわれない
+unspoken	《形》【ənspóukən | 英ənspə́ukən】口に出さない,無言の
+unspotted	《形》《古》【ənspɑ́tid | 英ənspɔ́tid】道徳的に潔白な,非の打ち所のない / 《形》はん点のない,まだらでない
+unstable	《形》【ənstéibəl】(物が)不安定な,ぐらぐらする / 《形》情緒不安定な,落ち着のない / 《形》(気候・経済などが)安定性のない,不安定な / 《形》(化合物が)分解しやすい
+unsteady	《形》【ənstédi】ぐらぐらする(shaky) / 《形》不安定な,一定しない / 《形》(行為などが)むらのある,あてにできない
+unstop	《他》【ənstɑ́p | 英ənstɔ́p】…の栓を抜く,口を開ける / 《他》〈下水溝〉から詰まった物を取り除く
+unstressed	《形》【ənstrést】(音声が)アクセントのない;強調されない
+unstrung	《他》【ənstrʌ́ŋ】unstring の過去・過去分詞 / 《形》(弦楽器・弓などが)弦をはずした(緩めた) / 《形》自制心を失った,取り乱した
+unstuck	《形》【ənstʌ́k】しっかり留められてない,くっついていない / 《形》うまくいかない
+unstudied	《形》【ənstʌ́did】(行為などが)自然な,わざとらしくない
+unsubstantial	《形》【ʌ̀nsəbstǽnʃəl】がんじょうでない,もろい,弱い / 《形》実質(実体)のない;非現実的な,空想的な
+unsuccessful	《形》【ʌ̀nsəksésfəl】不成功の,失敗の;(…に)失敗する《+in+名(doing)》
+unsuitable	《形》【ənsúːtəbəl】不適当な,ふさわしくない;(…に)不適な《+for(to)+名》
+unsuited	《形》【ənsúːtid】不適当な,適合しない;(…に)不適当な《+to(for)+名》
+unsullied	《形》【ənsʌ́lid】汚れがない, 汚点のない; 非の打ち所のない
+unsung	《形》【ənsʌ́ŋ】詩歌でたたえられていない / 《形》歌われない
+unsure	《形》【ənʃúər | 英ənʃúə】不安定な,不確実な
+unsurpassed	《形》【ʌ̀nsərpǽst | 英ʌ̀nsəpɑ́ːst】勝るものがない,卓絶した,無比の
+unsuspected	《形》【ʌ̀nsəspéktid】疑われない,怪しまれない / 《形》思いもよらない
+unsuspecting	《形》【ʌ̀nsəspéktiŋ】疑わない,怪しまない
+unswerving	《形》【ʌ̀nswə́ːrviŋ | 英ʌ̀nswɜ́ːviŋ】(意志などが)確固とした,不動の
+unsympathetic	《形》【ʌ̀nsimpəθétik】思いやりがない;(…に)同情しない《+to+名》
+untamed	《形》【əntéimd】飼い慣らされていない,言うことをきかない
+untangle	《他》【əntǽŋɡəl】…のもつれを解く,をほどく / 《他》〈混乱・事件など〉を解明する,解決する
+untapped	《形》【əntǽpt】(たるなどが)口を切っていない / 《形》利用されていない
+untaught	《形》【ʌ̀ntɔ́ːt】教えられて会得したのではない / 《形》無学の,無教育の
+untenable	《形》【ənténəbəl】擁護(支持)できない;維持できない
+unthinkable	《形》【ənθíŋkəbəl】全く考えられない;《話》とてもありそうもない
+unthinking	《形》【ənθíŋkiŋ】考えのない,軽率な / 《形》思考力のない,気がつかない
+unthought-of	《形》【ənθɔ́ːtʌ́v】思いもよらない,意外な
+untidily	《副》【əntáidəli】だらしなく;無精に;乱雑に
+untidiness	《U》【əntáidinis】だらしないこと;無精;乱雑
+untidy	《形》【əntáidi】だらしがない;無精な;乱雑な
+untie	《他》【əntái】〈結び目・包みなど〉を解く,ほどく / 《他》(…から)…のひもを解いて放す;(…から)…を放す,自由にする《+名+from+名》
+until	《前》《継続の期限》【əntíl】『…まで[ずっと]』 / 《接》《否定語の後に》『…までは[しない]』,…になって初めて[…する] / 《接》《継続の期限》『…する時まで[ずっと]』 / 《副》《結果》(…して)『ついに』 / 《接》《否定の主節に対して》『…するまでは[…しない]』,…して初めて[…する](before)
+untimeliness	《U》【əntáimlinis】時機を失していること,時機の悪さ
+untimely	《形》【əntáimli】早すぎる,まだその時期できない / 《形》おりの悪い,時機を得ない / 《副》早すぎて,おり悪く
+untinged	《形》【əntíndʒd】なんの兆候も示さない
+untiring	《形》【əntáiəriŋ】疲れない,疲れを知らない / 《形》たゆまない,不屈の
+unto	《前》【ʌ́ntu】…に,の方へ,まで(to)
+untold	《形》【əntóuld | 英əntə́uld】話されない,明らかにされない / 《形》数え切れない,計り知れない
+untouchable	《形》【əntʌ́tʃəbəl】触れてはならない / 《形》遠すぎて手が届かない;統制の及ばない / 《形》(不愉快で)触れる気になれない;さわると危険な / 《C》不可触賤民(インドの最下層民)
+untouched	《形》【əntʌ́tʃt】触れられない / 《形》使われていない;食べられていない / 《形》心を動かされない,感動を受けない
+untoward	《形》【ʌ̀ntəwɔ́ːrd | 英ʌ̀ntəwɔ́ːd】都合の悪い,不運な / 《形》始末に負えない,強情な
+untrained	《形》【əntréind】訓練を受けていない,練習を積んでない
+untried	《形》【əntráid】試みられていない,試験されてない / 《形》未審理の,公判を受けていない
+untrodden	《形》【əntrɑ́dən | 英əntrɔ́dən】踏まれていない,前人未踏の
+untrue	《形》【əntrúː】真実でない,虚偽の;(…に対して)不誠実な《+to+名》 / 《形》寸法が合わない,不正確な
+untruth	《U》《C》【əntrúːθ】真実でないこと,虚偽 / 《C》偽り,うそ
+untruthful	《形》【əntrúːθfəl】真実性に欠ける,事実に反する / 《形》うそをつく
+untutored	《形》【əntúːtərd | 英əntjúːtəd】訓練(教育)を受けていない
+untwist	《自》【əntwíst】よりがもどる,ほどける / 《他》〈糸〉のよりをもどす,〈もつれ〉をほどく
+unused	《形》【ənjúːzd】使用していない / 《形》《補語にのみ用いて》(…に)慣れていない《+to+名(doing)》
+unusual	《形》【ənjúːʒuəl】『普通でない』,異常な;まれな,珍しい(rare) / 《形》独特の,特有の
+unusually	《副》【ənjúːʒuəli】『異常に』,一風変わって / 《副》《話》非常に,ひどく
+unutterable	《形》【ənʌ́tərəbəl】言いようのない,言語に絶する / 《形》発音できない
+unutterably	《副》【ənʌ́tərəbli】言語に絶するほどに,非常に
+unvarnished	《形》【ənvɑ́ːrniʃt | 英ənvɑ́ːniʃt】ニスを塗ってない / 《形》(言葉・描写などが)飾りのない,ありのままの
+unveil	《他》【ənvéil】…のベールを取る,おおいをはずす / 《他》…を明らかにする,打ち明ける / 《自》ベールを脱ぐ;正体を明らかにする
+unversed	《形》【ənvə́ːrst | 英ənvɜ́ːst】(…を)経験していない,(…に)熟達していない《+in+名》
+unvoiced	《形》【ənvɔ́ist】声に出さない,口に出さない / 《形》無声の,無声音の
+unwanted	《形》【ənwɑ́ntid | 英ənwɔ́ntid】要求されない,不必要な
+unwarranted	《形》【ənwɑ́rəntid | 英ənwɑ́ːrəntid】正しいと認められない,是認されない,不当な
+unwary	《形》【ənwéəri】油断した,不注意な
+unwed	《形》【ənwéd】(特に女性が)結婚していない,未婚の
+unwelcome	《形》【ənwélkəm】歓迎されない,喜ばれない
+unwell	《形》【ənwél】(特に短い時間)体の具合が悪い,気分がすぐれない / 《形》月経中である
+unwholesome	《形》【ənhóulsəm | 英ənhə́ulsəm】体に悪い,健康に害がある / 《形》(道徳的に)有害な,不健全な
+unwieldiness	《U》【ənwíːldinis】扱いにくいこと / 《U》ぶかっこうな(見苦しい)こと
+unwieldy	《形》【ənwíːldi】(形・大きさの点で)持ちにくい,扱いにくい,動かしにくい / 《形》ぶかっこうな
+unwilling	《形》【ənwíliŋ】気が進まない,いやいやながらの,不本意の
+unwillingly	《副》【ənwíliŋli】いやいやながら,しぶしぶ
+unwind	《他》【ənwáind】〈巻いたもの〉をほどく / 《他》〈もつれ〉を解く / 《自》〈巻いたものが〉ほどける / 《自》《話》緊張がほぐれる
+unwise	《形》【ənwáiz】分別のない,思慮が足りない,ばかな
+unwitting	《形》【ənwítiŋ】知らず知らずの,無意識の
+unwonted	《形》【ənwóuntid | 英ənwə́untid】いつにない,まれな
+unworthy	《形》【ənwə́ːrði | 英ənwɜ́ːði】『価値のない』,つまらない / 《形》《補語にのみ用いて》(…に)『ふさわしくない』,あるまじき《+of+名》
+unwound	《動》【ʌ̀nwáund】unwind の過去・過去分詞
+unwrap	《他》【ənrǽp】〈包んだ物〉をあける;…の包装を解く / 《自》開く
+unwritten	《形》【ənrítən】書かれていない,記録されていない;口頭の / 《形》(成文化されてなく)慣習による
+unyielding	《形》【ənjíːldiŋ】(人・性格が)屈しない,がん固な;(物が)曲がらない,堅い
+unzip	《他》【ənzíp】…のチャック(ジッパー)を開ける / 《自》チャック(ジッパー)が開く
+up	《副》《上への動作》【ʌ́p】『上へ』,上のほうへ / 《副》《上の位置》『上に』,上のほうで / 《副》『起こして』,立てて,直立して / 《副》(地図・紙面などの)『上へ(に)』,北のほうへ(に) / 《副》(遠くから)『近くへ,中心へ』;(周辺から)中心へ;(川下から)川上へ;(地方から)都会へ / 《副》(大きさ・量・価値・地位などが)『上のほうへ』,高く / 《副》(話者,話題の場所へ)『近づいて』,追いついて / 《副》『活動して』,活動状態に / 《副》(物事・人が)現れて・起こって / 《副》『すっかり』,完全に,終わって,…し尽くして / 《副》保管(貯蔵)して;くるんだ(閉ざした)状態に / 《間》《動詞を省略した命令文で》 / 《副》(野球・クリケットで)打席へ / 《副》(競技で)勝ち越して / 《副》(対抗の競技で)おのおの / 《前》《移動・位置》『…の高いほうへ』,をのぼって;…の上のほうに / 《前》(川の)『上流へ』;(流れ・風)に逆らって;…の内陸(奥地)のほうへ / 《前》(自分が今いる所,またはある地点から前方へ)『…に沿って』 / 《形》『上へ向かう』,(列車などが)上りの;上り坂の,(情勢などが)上向きの / 《名》上り,上昇,上り坂 / 《U》上昇気運,向上,幸運 / 《C》上りの列車(バス・エレベーターなど) / 《名》値上がり / 《他》…を持ち上げる / 《他》…を増大する,〈賃金・物価など〉を引き上げる / 《他》〈人〉を昇進させる / 《自》立ち上がる,起き上がる / 《自》《and を伴って》急に(突然)…する
 up and up,up-and-up	《形》正直な,信用できる,公正な
-up-and-coming	《形》(人が)成功しそうな,有望な,将来性のある
-up-to-date	《形》『最新の』,最新流行の,当世ふうの
-up-to-the-minute	《形》最新の,最新情報を採り入れた = up to the minute
-upbeat	《C》(音楽で)上拍,弱拍 / 《形》陽気な,楽天的な
-upbraid	《他》(…で)〈人〉をひどくしかる;〈人〉を非難する《+名〈人〉+with(for)+名(doing)》
-upbringing	《U》(子供の時に受けた)教育,しつけ
-upchuck	《自》吐く,もどす / 《他》…を吐く,もどす
-upcoming	《形》やって来る,やがて起こる(現れる),まもなく公開される
-upcountry	《形》内陸の,奥地の(から来た) / 《副》内陸に(で),奥地へ(で)
-update	《他》…を最新のものにする / 《C》最新情報
-updraft	《C》上昇気流,上向き通風
-upend	《他》…を逆さまにする,逆さまに立てる / 《他》《話》〈人〉をやっつける
-upfront	《形》先行投資の;前もっての / 《形》人目をひく,顕著な / 《形》率直な
-upgrade	《C》上りこうばい,上り坂 / 《形》上り坂の,上り坂にある / 《他》〈人〉を昇格させる / 《他》…の品質を改良する
-upheaval	《名》(地面の)隆起 / 《名》(社会状態などの)大変動,激変
-upheld	《他》uphold の過去・過去分詞
-uphill	《形》上りの,上り坂の / 《副》丘(坂)の上へ;上の方へ
-uphold	《他》…を『支える』,持ち上げる / 《他》…を『支持する』,弁護する(support) / 《他》〈判決など〉を確認する,支持する(confirm)
-upholder	《C》支持者,後援者
-upholster	《他》〈いす・ソファー〉に詰め物をする,クッション(おおい)を取り付ける / 《他》〈部屋〉にじゅうたん(家具)を取り付ける
-upholsterer	《C》いす張り職人;室内装飾人
-upholstery	《U》いす張り業(技術);室内装飾業 / 《名》《集合的に》(いす張り用の)詰め物,掛け布;(カーテン・じゅうたん・いすなどの)室内装飾品
-upkeep	《U》(土地・家屋・機械などの)維持 / 《名》維持費
-upland	《名》高地,台地 / 《形》高地の
-uplift	《他》…をあげる,持ち上げる / 《他》〈精神〉を高揚する,〈意気〉を盛んにする / 《他》(社会的・道徳的・知的に)…を向上させる / 《U》《C》持ち上げること;(道徳的・社会的・知的)向上;精神的高揚 / 《C》(土地の)隆起
-upmost	《形》最高の,最上の,一番の,最重要の,真っ先に =uppermost
-upon	《前》『…の上に』
-upper	《形》(場所・位置が)『上のほうの』,上部の / 《形》『上級の』,上位の / 《形》奥地の,上流の / 《C》靴の甲皮(こうがわ)(かかとより上の部分) / 《C》覚醒剤(これの反意語はdowner:鎮静剤)
+up-and-coming	《形》【ʌ́pʌ́nkʌ́miŋ】(人が)成功しそうな,有望な,将来性のある
+up-to-date	《形》【ʌ́ptədéit】『最新の』,最新流行の,当世ふうの
+up-to-the-minute	《形》【ʌ́ptəðəmínit】最新の,最新情報を採り入れた = up to the minute
+upbeat	《C》【ʌ́pbìːt】(音楽で)上拍,弱拍 / 《形》陽気な,楽天的な
+upbraid	《他》【əpbréid】(…で)〈人〉をひどくしかる;〈人〉を非難する《+名〈人〉+with(for)+名(doing)》
+upbringing	《U》【ʌ́pbrìŋiŋ】(子供の時に受けた)教育,しつけ
+upchuck	《自》【ʌ́ptʃʌ̀k】吐く,もどす / 《他》…を吐く,もどす
+upcoming	《形》【ʌ́pkəmiŋ】やって来る,やがて起こる(現れる),まもなく公開される
+upcountry	《形》【ʌ́pkʌ̀ntri】内陸の,奥地の(から来た) / 《副》内陸に(で),奥地へ(で)
+update	《他》【əpdéit】…を最新のものにする / 《C》【ʌ́pdeit】最新情報
+updraft	《C》【ʌ́pdræ̀ft | 英ʌ́pdrɑ̀ːft】上昇気流,上向き通風
+upend	《他》【ʌ̀pénd】…を逆さまにする,逆さまに立てる / 《他》《話》〈人〉をやっつける
+upfront	《形》【əpfrʌ́nt】先行投資の;前もっての / 《形》人目をひく,顕著な / 《形》率直な
+upgrade	《C》【ʌ́pɡrèid】上りこうばい,上り坂 / 《形》【ʌ́pɡréid】上り坂の,上り坂にある / 《他》【ʌ̀pɡréid】〈人〉を昇格させる / 《他》…の品質を改良する
+upheaval	《名》【əphíːvəl】(地面の)隆起 / 《名》(社会状態などの)大変動,激変
+upheld	《他》【əphéld】uphold の過去・過去分詞
+uphill	《形》【ʌ́phíl】上りの,上り坂の / 《副》丘(坂)の上へ;上の方へ
+uphold	《他》【əphóuld | 英əphə́uld】…を『支える』,持ち上げる / 《他》…を『支持する』,弁護する(support) / 《他》〈判決など〉を確認する,支持する(confirm)
+upholder	《C》【əphóuldər | 英əphə́uldə】支持者,後援者
+upholster	《他》【əphóulstər | 英əphə́ulstə】〈いす・ソファー〉に詰め物をする,クッション(おおい)を取り付ける / 《他》〈部屋〉にじゅうたん(家具)を取り付ける
+upholsterer	《C》【əphóulstərər | 英əphə́ulstərə】いす張り職人;室内装飾人
+upholstery	《U》【əphóulstəri | 英əphə́ulstəri】いす張り業(技術);室内装飾業 / 《名》《集合的に》(いす張り用の)詰め物,掛け布;(カーテン・じゅうたん・いすなどの)室内装飾品
+upkeep	《U》【ʌ́pkip】(土地・家屋・機械などの)維持 / 《名》維持費
+upland	《名》【ʌ́plənd】高地,台地 / 《形》高地の
+uplift	《他》【əplíft】…をあげる,持ち上げる / 《他》〈精神〉を高揚する,〈意気〉を盛んにする / 《他》(社会的・道徳的・知的に)…を向上させる / 《U》《C》【ʌ́plift】持ち上げること;(道徳的・社会的・知的)向上;精神的高揚 / 《C》(土地の)隆起
+upmost	《形》【ʌ́pmòust | 英ʌ́pmə̀ust】最高の,最上の,一番の,最重要の,真っ先に =uppermost
+upon	《前》【əpɑ́n | 英əpɔ́n】『…の上に』
+upper	《形》【ʌ́pər | 英ʌ́pə】(場所・位置が)『上のほうの』,上部の / 《形》『上級の』,上位の / 《形》奥地の,上流の / 《C》靴の甲皮(こうがわ)(かかとより上の部分) / 《C》覚醒剤(これの反意語はdowner:鎮静剤)
 upper class	《名》上流階級(社会) =upperclass =upper-class
 upper crust	《C》《U》最上流階級, 貴族階級 / 《U》《the~》《単数・複数扱い》《話》上流社会
 upper hand	《U》優勢,優位,支配
-uppercase	《名》大文字[活字] / 《形》大文字の(で印刷された)
-upperclass	《形》上流の,上流階級の / 《形》(米国高校・大学で)上級の
-upperclassman	《C》(大学・高校の)上級生(3年生または4年生)
-uppercut	《C》(ボクシングで)アッパーカット / 《他》…にアッパーカットを食わせる
-uppermost	《形》最上の,最高の / 《形》最優先の,最有力の / 《副》最高に,最上に;まっ先に
-uppish	《形》高慢な,生意気な
+uppercase	《名》【ʌ́pərkèis | 英ʌ́pəkèis】大文字[活字] / 《形》大文字の(で印刷された)
+upperclass	《形》【ʌ́pərklæs | 英ʌ̀pəklɑ́ːs】上流の,上流階級の / 《形》(米国高校・大学で)上級の
+upperclassman	《C》【ʌ̀pərklǽsmən | 英ʌ̀pəklɑ́ːsmən】(大学・高校の)上級生(3年生または4年生)
+uppercut	《C》【ʌ́pərkʌ̀t | 英ʌ́pəkʌ̀t】(ボクシングで)アッパーカット / 《他》…にアッパーカットを食わせる
+uppermost	《形》【ʌ́pərmòust | 英ʌ́pəmə̀ust】最上の,最高の / 《形》最優先の,最有力の / 《副》最高に,最上に;まっ先に
+uppish	《形》【ʌ́piʃ】高慢な,生意気な
 uppity	=uppish
-upraise	《他》《おもに文》…を持ち上げる,起こす / 《他》〈地層〉を隆起させる
-upright	《形》『まっすぐに立った』,直立した / 《形》『心のまっすぐな』,正直な / 《C》まっすぐなもの,(建築の)直立材 / 《副》(上方に)まっすぐに,直立して
+upraise	《他》《おもに文》【əpréiz】…を持ち上げる,起こす / 《他》〈地層〉を隆起させる
+upright	《形》【ʌ́pràit】『まっすぐに立った』,直立した / 《形》『心のまっすぐな』,正直な / 《C》まっすぐなもの,(建築の)直立材 / 《副》(上方に)まっすぐに,直立して
 upright piano	《C》竪型ピアノ
-uprising	《C》暴動,反乱
-uproar	《U》《C》大騒ぎ,騒動;騒音
-uproarious	《形》騒々しい,騒然たる / 《形》爆笑させる,ひどくおかしい
-uproot	《他》…を根こそぎ引き抜く / 《他》…を根絶する / 《他》(慣れ親しんだ場所から)〈人〉を追い立てる
+uprising	《C》【ʌ́pràiziŋ】暴動,反乱
+uproar	《U》《C》【ʌ́prɔr | 英ʌ́prɔː】大騒ぎ,騒動;騒音
+uproarious	《形》【əprɔ́ːriəs】騒々しい,騒然たる / 《形》爆笑させる,ひどくおかしい
+uproot	《他》【əprúːt】…を根こそぎ引き抜く / 《他》…を根絶する / 《他》(慣れ親しんだ場所から)〈人〉を追い立てる
 ups and downs	《C》上がり下がり,上下,高低,浮き沈み,好調と不調,栄枯盛衰,良い時と悪い時,気持ちの浮き沈み
-upscale	《名》収入と学歴が平均以上と見なされる階層
-upset	《他》…を『ひっくり返す』,転覆させる / 《他》〈計画など〉を『だめにする』,だいなしにする,狂わす / 《他》〈人〉の『心を乱す』,をろうばいさせる / 《他》〈体など〉の調子を狂わせる / 《他》《米》(競技などで)〈相手〉を思いがけなく負かす / 《形》ひっくり返った / 《形》(計画などが)だいなしの,狂った / 《形》《補語にのみ用いて》(精神的に)混乱した,ろうばいした / 《形》(体などの)調子がおかしくなった / 《U》《C》『転倒』,転落 / 《C》(計画・心などの)『混乱』,乱れ;(体の)不調 / 《C》《話》けんか / 《C》《米》(競技などでの)番狂わせ
-upshift	《他》(自動車の)ギアを高速伝動に入れる / 《名》ギアを高速伝動に入れること,シフトアップ / 《自》シフトアップする
-upshot	《C》結果,結末,結論(outcome)
-upside	《名》上側,上部,上方
-upside-down	《副》『さかさに』,転倒して / 《副》混乱して,ごたごたと= upside down / 《形》さかさまの,転倒して / 《形》混乱した,乱雑な
-upsilon	《名》ユプシロン(ギリシヤ語アルファベット第20字Υ,υ;英語のU,uまたはY,yに相当)
-upstage	《副》舞台の奥へ(で) / 《形》舞台の奥の / 《形》《話》お高くとまった / 《他》〈他の俳優〉から観客の注意をそらす,を食う,の人気をさらう
-upstairs	《副》階上へ(で),2階へ(で) / 《形》階上の,2階の / 《名》階上;2階;(…の)上の階《+of+名》
-upstanding	《形》直立した;りっぱな体格の / 《形》(性格が)まっすぐな,りっぱな,正直な
-upstart	《C》(成功したことを鼻にかけている)成り上がり者 / 《形》成り上がりの
-upstate	《形》州の北部の,中心都市から離れた / 《副》州の北部へ(で)
-upstream	《副》上流に,流れをさかのぼって / 《形》上流の
-upstroke	《C》(特に)上へ向けた筆使い,(運筆の)はね
-upsurge	《C》《U》(波・感情などの)わき上がり,高まり
-upswing	《C》(振り子などの)上振れ / 《C》《U》(…での)著しい上昇,発展,躍進《+in+名》
-uptake	《U》《the uptake》《話》理解,了解 / 《C》(鉱山などで空気や煙の)吸い上げパイプ
-uptick	《名》(株価などの)上昇,上向き
-uptight	《形》緊張した、いらいらした;(…を)気に病んでいる《+about+名》
-uptown	《名》(都心から離れた)山の手,住宅地域 / 《形》(《名》《副》とアクセントの違いに注意)山の手の / 《副》山の手へ(で)
-upturn	《名》(価格などの)上昇;(事業などの)好転《+in+名》
-upturned	《形》先が上を向いた / 《形》《名詞の前にのみ用いて》ひっくり返った,掘り返された
-upward	《副》『上のほうへ』,上向きに / 《副》(地位・階級などが)『上位へ』 / 《副》(数量などが)…以上,さらに多く / 《副》(…から)以降 / 《副》(大都市・水源・内陸)のほうへ / 《形》『上向きの』,上昇する
+upscale	《名》【ʌ́pskeil】収入と学歴が平均以上と見なされる階層
+upset	《他》【əpsét】…を『ひっくり返す』,転覆させる / 《他》〈計画など〉を『だめにする』,だいなしにする,狂わす / 《他》〈人〉の『心を乱す』,をろうばいさせる / 《他》〈体など〉の調子を狂わせる / 《他》《米》(競技などで)〈相手〉を思いがけなく負かす / 《形》ひっくり返った / 《形》(計画などが)だいなしの,狂った / 《形》《補語にのみ用いて》(精神的に)混乱した,ろうばいした / 《形》(体などの)調子がおかしくなった / 《U》《C》【ʌ́pset】『転倒』,転落 / 《C》(計画・心などの)『混乱』,乱れ;(体の)不調 / 《C》《話》けんか / 《C》《米》(競技などでの)番狂わせ
+upshift	《他》【ʌ́pʃìft】(自動車の)ギアを高速伝動に入れる / 《名》ギアを高速伝動に入れること,シフトアップ / 《自》シフトアップする
+upshot	《C》【ʌ́pʃɑ̀t | 英ʌ́pʃɔ̀t】結果,結末,結論(outcome)
+upside	《名》【ʌ́psàid】上側,上部,上方
+upside-down	《副》【ʌ́psàiddáun】『さかさに』,転倒して / 《副》混乱して,ごたごたと= upside down / 《形》さかさまの,転倒して / 《形》混乱した,乱雑な
+upsilon	《名》【júːpsəlɑ̀n | 英júːpsəlɔ̀n】ユプシロン(ギリシヤ語アルファベット第20字Υ,υ;英語のU,uまたはY,yに相当)
+upstage	《副》【ʌ́pstéidʒ】舞台の奥へ(で) / 《形》舞台の奥の / 《形》《話》お高くとまった / 《他》〈他の俳優〉から観客の注意をそらす,を食う,の人気をさらう
+upstairs	《副》【ʌ́pstèərz | 英ʌ́pstèəz】階上へ(で),2階へ(で) / 《形》階上の,2階の / 《名》階上;2階;(…の)上の階《+of+名》
+upstanding	《形》【əpstǽndiŋ】直立した;りっぱな体格の / 《形》(性格が)まっすぐな,りっぱな,正直な
+upstart	《C》【ʌ́pstɑ̀ːrt | 英ʌ́pstɑ̀ːt】(成功したことを鼻にかけている)成り上がり者 / 《形》成り上がりの
+upstate	《形》【ʌ́pstéit】州の北部の,中心都市から離れた / 《副》州の北部へ(で)
+upstream	《副》【ʌ́pstrim】上流に,流れをさかのぼって / 《形》上流の
+upstroke	《C》【ʌ́pstròuk | 英ʌ́pstrə̀uk】(特に)上へ向けた筆使い,(運筆の)はね
+upsurge	《C》《U》【ʌ́psə̀ːrdʒ | 英ʌ́psɜ̀ːdʒ】(波・感情などの)わき上がり,高まり
+upswing	《C》【ʌ́pswìŋ】(振り子などの)上振れ / 《C》《U》(…での)著しい上昇,発展,躍進《+in+名》
+uptake	《U》《the uptake》《話》【ʌ́ptèik】理解,了解 / 《C》(鉱山などで空気や煙の)吸い上げパイプ
+uptick	《名》【ʌ́ptìk】(株価などの)上昇,上向き
+uptight	《形》【əptáit】緊張した、いらいらした;(…を)気に病んでいる《+about+名》
+uptown	《名》【ʌ́ptáun】(都心から離れた)山の手,住宅地域 / 《形》(《名》《副》とアクセントの違いに注意)山の手の / 《副》山の手へ(で)
+upturn	《名》【ʌ́ptə̀ːrn | 英ʌ́ptɜ̀ːn】(価格などの)上昇;(事業などの)好転《+in+名》
+upturned	《形》【əptə́ːrnd | 英əptɜ́ːnd】先が上を向いた / 《形》《名詞の前にのみ用いて》ひっくり返った,掘り返された
+upward	《副》【ʌ́pwərd | 英ʌ́pwəd】『上のほうへ』,上向きに / 《副》(地位・階級などが)『上位へ』 / 《副》(数量などが)…以上,さらに多く / 《副》(…から)以降 / 《副》(大都市・水源・内陸)のほうへ / 《形》『上向きの』,上昇する
 upward mobility	《U》経済的・社会的な地位向上の傾向(可能性)
 upwards	=upward
-uracil	《U》ウラシル(核酸の加水分解で得られる針状結晶)
+uracil	《U》【júərəsil】ウラシル(核酸の加水分解で得られる針状結晶)
 uraemia	=uremia
-uranic	《形》ウランの,ウランを含む
-uranium	《U》ウラン,ウラニウム(放射性金属元素;化学記号はU)
-urb	《名》(隣接の郊外住宅地に対しての)市街地域
-urban	《形》都市(都会)の / 《形》都市に住む
+uranic	《形》【jurǽnik】ウランの,ウランを含む
+uranium	《U》【juréiniəm】ウラン,ウラニウム(放射性金属元素;化学記号はU)
+urb	《名》【ə́ːrb | 英ɜ́ːb】(隣接の郊外住宅地に対しての)市街地域
+urban	《形》【ə́ːrbən | 英ɜ́ːbən】都市(都会)の / 《形》都市に住む
 urban guerrilla	《C》都市ゲリラ(政治的地下組織で暴動や誘拐(ゆうかい)などに関係する)
 urban renewal	《U》都市再開発,都市改造
 urban sprawl	《名》スプロール現象(都市が郊外へ向かって不規則に広がっていくこと)
-urbane	《形》都会ふうの;洗練された;礼儀正しい
-urbanite	《C》都市居住者,都会人
-urbanity	《U》都会ふう;洗練;礼儀正しさ / 《C》《複数形で》礼儀正しい作法(ふるまい)
-urbanization,urbanisation	《U》(地方の)都市化;(言葉・態度などの)洗練化,都会化
-urbanize,urbanise	《他》〈地方〉を都会化する
-urbanology	《U》都市学,都市問題研究
-urchin	《C》いたずら小僧,わんぱく小僧 / =sea urchin
-urea	《U》尿素(にょうそ)
-uremia	《U》尿毒症
-ureter	《C》尿管(じん臓から膀胱(ぼうこう)に尿を送る筋肉質の管)
-urethra	《C》尿道
-urge	《他》〈人・馬など〉を『駆り立てる』,〈進行・活動など〉を急がせる,早める / 《他》〈人〉を『促す』,せきたてる:《urge+名〈人〉+to do》〈人〉をせかして…させる / 《他》(人に)…を『力説する』,強く主張する(支持する,すすめる)《+名+upon(on)+名〈人〉》 / 《名》《しばしば an ~》強い衝動,駆り立てる欲望:《urge for(to)+名》…への衝動
-urgency	《U》さし迫ったこと,切迫,緊急
-urgent	《形》『急を要する』,緊急の / 《形》『しつこい』,うるさく頼む
-uric	《形》尿の,尿に関する(含まれている),尿から得られる
-urinal	《C》(壁に備えつけた男子用の)小便便器 / 《名》しびん
-urinalysis	《U》《C》尿検査,検尿
+urbane	《形》【ərbéin | 英əbéin】都会ふうの;洗練された;礼儀正しい
+urbanite	《C》【ə́ːrbənàit | 英ɜ́ːbənàit】都市居住者,都会人
+urbanity	《U》【ə̀ːrbǽnəti | 英ɜ̀ːbǽnəti】都会ふう;洗練;礼儀正しさ / 《C》《複数形で》礼儀正しい作法(ふるまい)
+urbanization,urbanisation	《U》【ə̀ːrbənəzéiʃən | 英ɜ̀ːbənəzéiʃən】(地方の)都市化;(言葉・態度などの)洗練化,都会化
+urbanize,urbanise	《他》【ə́ːrbənàiz | 英ɜ́ːbənàiz】〈地方〉を都会化する
+urbanology	《U》【ə̀ːrbənɑ́lədʒi | 英ɜ̀ːbənɔ́lədʒi】都市学,都市問題研究
+urchin	《C》【ə́ːrtʃin | 英ɜ́ːtʃin】いたずら小僧,わんぱく小僧 / =sea urchin
+urea	《U》【juríːə】尿素(にょうそ)
+uremia	《U》【juríːmiə】尿毒症
+ureter	《C》【juríːtər | 英juríːtə】尿管(じん臓から膀胱(ぼうこう)に尿を送る筋肉質の管)
+urethra	《C》【juríːθrə】尿道
+urge	《他》【ə́ːrdʒ | 英ɜ́ːdʒ】〈人・馬など〉を『駆り立てる』,〈進行・活動など〉を急がせる,早める / 《他》〈人〉を『促す』,せきたてる:《urge+名〈人〉+to do》〈人〉をせかして…させる / 《他》(人に)…を『力説する』,強く主張する(支持する,すすめる)《+名+upon(on)+名〈人〉》 / 《名》《しばしば an ~》強い衝動,駆り立てる欲望:《urge for(to)+名》…への衝動
+urgency	《U》【ə́ːrdʒənsi | 英ɜ́ːdʒənsi】さし迫ったこと,切迫,緊急
+urgent	《形》【ə́ːrdʒənt | 英ɜ́ːdʒənt】『急を要する』,緊急の / 《形》『しつこい』,うるさく頼む
+uric	《形》【júərik】尿の,尿に関する(含まれている),尿から得られる
+urinal	《C》【júərənəl】(壁に備えつけた男子用の)小便便器 / 《名》しびん
+urinalysis	《U》《C》【jùərənǽlisis】尿検査,検尿
 urinary	《形》尿の;泌尿(ひにょう)[器]の
 urinary bladder	《C》膀胱(ぼうこう)
-urinate	《自》小便する
-urine	《U》尿,小便
-urn	《C》つぼ,(特に)骨つぼ / 《C》(大型の)コーヒー(紅茶)沸かし
-urogenital	《形》泌尿生殖器の
-urology	《U》泌尿器学,泌尿科学
-ursine	《形》クマの,クマに関する,クマに似た
-urticaria	《U》じんましん(蕁麻疹)
-us	《代》《we の目的格》『我々を(に)』,『私たちを(に)』
-usable,useable	《形》使用できる,用いられる
-usage	《U》(物の)『用い方』,用法 / 《C》《U》(言語の)『慣用[法]』,語法
-use	《他》〈道具など〉を『使う』,用いる / 《他》…を『費す』,消費する / 《他》《副詞[句]を伴って》〈人など〉を『扱う』 / 《他》…を自分の都合のいいように利用する / 《U》『使用』,利用 / 《U》『役に立つこと』,効用,利益(usefulness) / 《U》使う必要(場合),使用する機会,入り用 / 《C》《U》使用の目的,用途 / 《U》使用する権利 / 《U》使い方 / 《U》(身体などを)使う能力
+urinate	《自》【júərənèit】小便する
+urine	《U》【júərin】尿,小便
+urn	《C》【ə́ːrn | 英ɜ́ːn】つぼ,(特に)骨つぼ / 《C》(大型の)コーヒー(紅茶)沸かし
+urogenital	《形》【jùəroudʒénitəl | 英jùərəudʒénitəl】泌尿生殖器の
+urology	《U》【jurɑ́lədʒi | 英jurɔ́lədʒi】泌尿器学,泌尿科学
+ursine	《形》【ə́ːrsain | 英ɜ́ːsain】クマの,クマに関する,クマに似た
+urticaria	《U》【ə̀ːrtəkéəriə | 英ɜ̀ːtəkéəriə】じんましん(蕁麻疹)
+us	《代》《we の目的格》【ʌ́s】『我々を(に)』,『私たちを(に)』
+usable,useable	《形》【júːzəbəl】使用できる,用いられる
+usage	《U》【júːsidʒ】(物の)『用い方』,用法 / 《C》《U》(言語の)『慣用[法]』,語法
+use	《他》【júːz】〈道具など〉を『使う』,用いる / 《他》…を『費す』,消費する / 《他》《副詞[句]を伴って》〈人など〉を『扱う』 / 《他》…を自分の都合のいいように利用する / 《U》【júːs】『使用』,利用 / 《U》『役に立つこと』,効用,利益(usefulness) / 《U》使う必要(場合),使用する機会,入り用 / 《C》《U》使用の目的,用途 / 《U》使用する権利 / 《U》使い方 / 《U》(身体などを)使う能力
 used	《形》『使い古しの』,使用した / 《形》(…に)『慣れている』《+to+名(doing)》 / 《助》『…するのが常だった』,よく…したものだ / 《助》『以前は…した』
-useful	《形》『役に立つ』,有用な
-useless	《形》『無益な』,むだな / 《形》『役に立たない』,使いものにならない
-user	《C》使用者,消費者 / 《U》財産権[の使用]
-usher	《C》(教会・劇場などの)『案内人』;《おもに英》(法廷などの)門衛 / 《C》《米》(結婚式の)先導役 / 《他》(…へ)…を案内する《+名+to(into, in)+名》
-usherette	《C》(教会・劇場などの)女子案内係(役)
+useful	《形》【júːsfəl】『役に立つ』,有用な
+useless	《形》【júːslis】『無益な』,むだな / 《形》『役に立たない』,使いものにならない
+user	《C》【júːzər | 英júːzə】使用者,消費者 / 《U》財産権[の使用]
+usher	《C》【ʌ́ʃər | 英ʌ́ʃə】(教会・劇場などの)『案内人』;《おもに英》(法廷などの)門衛 / 《C》《米》(結婚式の)先導役 / 《他》(…へ)…を案内する《+名+to(into, in)+名》
+usherette	《C》【ʌ̀ʃərét】(教会・劇場などの)女子案内係(役)
 usu.	《略》usual / 《略》usually
-usual	《形》『いつもの』,通例の,おきまりの
-usually	《副》『普通は』,通例,通常,いつもは
-usurer	《C》高利貸し
-usurious	《形》高利貸しの;高利をむさぼる
-usurp	《他》〈権利・地位など〉を横領する,強奪する
-usurpation	《U》《C》(権利・地位などの)強奪,横領
-usurper	《C》強奪者,横領者
-usury	《U》高利貸し業 / 《U》(法外な・違法な)高利
-utensil	《C》『用具』,器具;道具
-uterine	《形》子宮の / 《形》同母異父の
-uterus	《C》子宮(womb)
-utile	《形》有益な,役に立つ
-utilitarian	《形》功利的な;実用の,実利の / 《形》功利主義の / 《C》功利論者,功利主義者
-utilitarianism	《U》功利説(主義)(「最大多数の最大幸福」を主義とする倫理学説)
-utility	《U》『役に立つこと』 / 《C》《しばしば複数形で》(ガス・電気・水道などの)『公益事業』
-utilization,utilisation	《名》利用
-utilize,utilise	《他》…を『利用する』,役立たせる
-utmost	《形》『最大の』,最高の / 《形》『最も遠い』,いちばん端の / 《U》(程度・数量・能力などの)最大限度,極限
-utter	《形》『全くの』,完全な / 《他》〈音声・言葉など〉を『発する』,口に出す / 《他》〈考え・意見など〉を述べる,表現する
-utterance	《U》(言葉を)発すること,発声 / 《U》発表力,話しぶり / 《C》言葉,表現;言説,意見;(言語学で)発話
-utterly	《副》『全く』,すっかり,完全に(completely)
-uttermost	《形》最も遠く離れた,最もはずれの / 《形》最大限の,極度の / 《U》最大限度,極限
-uvula	《C》口蓋(こうがい)垂,のどびこ
-uvular	《形》口蓋垂の(に関する),口蓋垂音の / 《C》口蓋垂音
+usual	《形》【júːʒuəl】『いつもの』,通例の,おきまりの
+usually	《副》【júːʒuəli】『普通は』,通例,通常,いつもは
+usurer	《C》【júːʒərər | 英júːʒərə】高利貸し
+usurious	《形》【juʒúəriəs】高利貸しの;高利をむさぼる
+usurp	《他》【jusə́ːrp | 英jusɜ́ːp】〈権利・地位など〉を横領する,強奪する
+usurpation	《U》《C》【jùːsərpéiʃən | 英jùːsəpéiʃən】(権利・地位などの)強奪,横領
+usurper	《C》【jusə́ːrpər | 英jusɜ́ːpə】強奪者,横領者
+usury	《U》【júːʒəri】高利貸し業 / 《U》(法外な・違法な)高利
+utensil	《C》【juténsəl】『用具』,器具;道具
+uterine	《形》【júːtərin】子宮の / 《形》同母異父の
+uterus	《C》【júːtərəs】子宮(womb)
+utile	《形》【júːtil】有益な,役に立つ
+utilitarian	《形》【jùtilitéəriən】功利的な;実用の,実利の / 《形》功利主義の / 《C》功利論者,功利主義者
+utilitarianism	《U》【jutìlitéəriənìzəm】功利説(主義)(「最大多数の最大幸福」を主義とする倫理学説)
+utility	《U》【jutíliti】『役に立つこと』 / 《C》《しばしば複数形で》(ガス・電気・水道などの)『公益事業』
+utilization,utilisation	《名》【jùːtəlaizéiʃən】利用
+utilize,utilise	《他》【júːtəlaiz】…を『利用する』,役立たせる
+utmost	《形》【ʌ́tmòust | 英ʌ́tmə̀ust】『最大の』,最高の / 《形》『最も遠い』,いちばん端の / 《U》(程度・数量・能力などの)最大限度,極限
+utter	《形》【ʌ́tər | 英ʌ́tə】『全くの』,完全な / 《他》〈音声・言葉など〉を『発する』,口に出す / 《他》〈考え・意見など〉を述べる,表現する
+utterance	《U》【ʌ́tərəns】(言葉を)発すること,発声 / 《U》発表力,話しぶり / 《C》言葉,表現;言説,意見;(言語学で)発話
+utterly	《副》【ʌ́tərli | 英ʌ́təli】『全く』,すっかり,完全に(completely)
+uttermost	《形》【ʌ́tərmòust | 英ʌ́təmə̀ust】最も遠く離れた,最もはずれの / 《形》最大限の,極度の / 《U》最大限度,極限
+uvula	《C》【júːvjələ】口蓋(こうがい)垂,のどびこ
+uvular	《形》【júːvjələr | 英júːvjələ】口蓋垂の(に関する),口蓋垂音の / 《C》口蓋垂音
 ux.	《略》(法律で)wife [ラテン語 uxor より]
-uxorious	《形》奥さん孝行の,妻に甘すぎる
+uxorious	《形》【əksɔ́ːriəs】奥さん孝行の,妻に甘すぎる

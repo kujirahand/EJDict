@@ -170,6 +170,15 @@ def strip_entry(body, rows=None):
     return SENSE_SEP.join(out)
 
 
+def verify_entry(body, rows):
+    """適用結果が冪等で、期待する【...】を除けば元の本文に戻るかを検証する。
+    未適用・適用済みのどちらの body でも使える。"""
+    new_body, _ = apply_to_entry(body, rows)
+    if apply_to_entry(new_body, rows)[0] != new_body:
+        return False
+    return strip_entry(new_body, rows) == strip_entry(body, rows)
+
+
 def iter_entries():
     for path in sorted(SRC.glob("*.txt")):
         lines = path.read_text(encoding="utf-8").splitlines()
@@ -219,20 +228,14 @@ def main():
                 rows = data.get(hw)
                 if rows:
                     new_body, n = apply_to_entry(body, rows)
-                    if args.verify:
-                        twice, _ = apply_to_entry(new_body, rows)
-                        if twice != new_body:
-                            verify_errors += 1
-                            if verify_errors <= 3:
-                                print(f"冪等性エラー: {hw}", file=sys.stderr)
+                    if args.verify and not verify_entry(body, rows):
+                        verify_errors += 1
+                        if verify_errors <= 3:
+                            print(f"検証失敗: {hw}", file=sys.stderr)
                     if n:
                         changed_entries += 1
                         total_brackets += n
                         file_changed = True
-                        if args.verify and strip_entry(new_body, rows) != body:
-                            verify_errors += 1
-                            if verify_errors <= 3:
-                                print(f"検証失敗: {hw}", file=sys.stderr)
                         line = f"{hw}\t{new_body}"
             new_lines.append(line)
         if args.apply and file_changed:

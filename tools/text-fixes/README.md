@@ -19,6 +19,8 @@
 | `scripts/check.py` | `fixes.txt` を作る。誤りの検出 (機械的な検査と LLM)、LLM の修正案、2 つのモデルの突き合わせ、採否の記録 |
 | `scripts/pos.py` | 訳語の区分ごとに品詞を付ける。品詞と同時に区分の誤りと修正案を LLM に出させ、2 つのモデルを突き合わせ、採否を記録し、`fixes-pos.txt` と `pos.tsv` を書き出す |
 | `scripts/scan.py` | 区分の一部を 2 つのローカル LLM に調べさせ、突き合わせる (品詞の付け直し、名詞の《U》《C》・固有名詞、品詞以外のタグの付け漏れ) |
+| `checked.json` | 不自然な読みの点検 (#92) で点検済みの見出し語の一覧。1 回 100 語ずつランダムに点検し、済んだ語をここに記録して重複を避ける |
+| `scripts/audit_sample.py` | #92 の点検用に、未チェックの見出し語をランダムに抽出する (既定 100 語)。`--record FILE` で点検済みを `checked.json` に記録し、`--status` で進捗を表示する |
 | `scripts/pronunciation.py` | `pronunciation.tsv` を扱う。`check` で `src/` と照合し、`convert` で ARPAbet から発音の列を作り直す。初期データを作った手順 (Moby の変換、LLM による生成と判定、区分への割り当て) のサブコマンドも持つ |
 | `scripts/arpabet.py` | ARPAbet と発音の表記の変換 (米音・英音の IPA、Moby と IPA からの変換)。直接実行して変換を試せる |
 | `scripts/common.py` | スクリプトに共通の定義 (`src/` の読み込み、区分への分割、誤りの種類、`pos.tsv` の読み込み、区分のタグの読み取りなど) |

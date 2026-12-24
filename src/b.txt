@@ -1821,7 +1821,7 @@ bombast	《U》【bɑ́mbæst | 英bɔ́mbæst】大げさな言葉,大言壮語
 bombastic	《形》【bɑmbǽstik | 英bɔmbǽstik】(言葉などが)大げさな,大言壮語の
 bombastically	《副》【bɑmbǽstikli | 英bɔmbǽstikli】大げさに,誇張して
 bomber	《C》【bɑ́mər | 英bɔ́mə】爆撃機 / 《C》爆撃手 / 《C》爆撃魔
-bombproof	《形》【bɑ́mprùːf | 英bɔ́mprùːf】防弾の,爆弾の通らない
+bombproof	《形》【bɑ́mprùːf | 英bɔ́mprùːf】防爆の,爆弾に耐える
 bombshell	《C》【bɑ́mʃèl | 英bɔ́mʃèl】爆弾,砲弾 / 《C》《話》爆発的な事を起こす人(物)
 bombsight	《C》【bɑ́msàit | 英bɔ́msàit】(軍用機の)爆撃照準器
 bombsite	《C》【bɑ́msàit | 英bɔ́msàit】(空爆による)都市の被爆地
@@ -1895,7 +1895,7 @@ booking office	《C》(駅の)出札所,切符売場
 bookish	《形》【búkiʃ】本好きの,勉強好きの / 《形》《軽べつした》机上の,実際的でない / 《形》堅苦しい,学者ぶった
 bookkeeping	《U》【búkkìːpiŋ】簿記
 booklet	《C》【búklit】小冊子,パンフレット
-bookmaker	《C》【búkmèikər | 英búkmèikə】(競馬の)のも屋,賭(か)け業
+bookmaker	《C》【búkmèikər | 英búkmèikə】(特に競馬で)賭(か)けを請け負う人,賭け屋
 bookmark	《C》【búkmɑ̀ːrk | 英búkmɑ̀ːk】(本の)しおり
 bookmobile	《C》【búkməbìːl】移動図書館
 bookplate	《C》【búkplèit】蔵書票(本の所有者名のはいった小片)
@@ -1942,7 +1942,7 @@ boozer	《C》【búːzər | 英búːzə】大酒飲み
 boozy	《形》《話》【búːzi】酔っぱらった,大酒飲み
 bop	《他》【bɑ́p | 英bɔ́p】(げんこつ・棒などで)…をなぐる,打つ《+『名』+『with』+『名』》 / 《C》打撃,殴打
 bor.	《略》borough
-boracic	《形》【bərǽsik】硼砂(ほうしゃ)を含んだ
+boracic	《形》【bərǽsik】ホウ素の,ホウ素を含む
 boracic acid	=boric acid
 borate	《C》《U》【bɔ́ːreit】硼酸塩,硼酸エステル
 borax	《U》【bɔ́ːræks】硼砂

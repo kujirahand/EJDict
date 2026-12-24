@@ -1744,7 +1744,7 @@ anthrax	《U》【ǽnθræks】炭疽(たんそ)熱(家畜の伝染病である�
 anthrop.	《略》anthropological / 《略》anthropology
 anthropocentric	《形》【æ̀nθrəpouséntrik | 英æ̀nθrəpəuséntrik】人間中心的な(万事を人間の経験・価値観で解釈する)
 anthropoid	《形》【ǽnθrəpɔ̀id】人間に似た / 《C》類人猿
-anthropoid ape	《C》人間以外の霊長類(例:チンパンジーやゴリラ)
+anthropoid ape	《C》類人猿(チンパンジー,ゴリラ,テナガザルなど)
 anthropological	《形》【æ̀nθrəpəlɑ́dʒikəl | 英æ̀nθrəpəlɔ́dʒikəl】人類学[上]の
 anthropologist	《C》【æ̀nθrəpɑ́lədʒist | 英æ̀nθrəpɔ́lədʒist】人類学者
 anthropology	《U》【æ̀nθrəpɑ́lədʒi | 英æ̀nθrəpɔ́lədʒi】人類学

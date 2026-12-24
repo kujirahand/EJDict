@@ -1082,7 +1082,7 @@ aim	《他》【éim】(…に)〈銃・矢・ミサイルなど〉の『ねら�
 aimless	《形》【éimlis】目的のない,あてのない
 ain't	《助》【éint】are notの短縮形 / 《助》am not, is notの短縮形 / 《助》has not, have notの短縮形
 air	《U》【éər | 英éə】『空気』,大気 / 《U》《the ~》『空中』,空間,空(sky) / 《C》《古》そよ風,微風(breeze) / 《C》《文》(音楽の)ふし,旋律(melody) / 《C》様子,態度,風さい / 《C》《複数形で》気どった様子 / 《他》〈衣服など〉を空気にさらす,風にあてる / 《他》〈部屋〉に風を通す / 《他》〈うわさ・意見など〉を言いふらす
-air cavalry	《名》空挺部隊
+air cavalry	《名》航空騎兵隊(ヘリコプターなどを用いる偵察・戦闘部隊)
 air chief marshal	《C》英空軍大将
 air coach	《C》低料金の普通旅客機(エコノミークラス) / 《C》空港送迎バス
 air commodore	《C》英空軍准将
@@ -1166,7 +1166,7 @@ airspace	《U》【éərspeis | 英éəspeis】空積(部屋など密閉した�
 airspeed	《U》【éərspìːd | 英éəspìːd】(飛行機の)対空速度,対気速度
 airstrip	《C》【éərstrìp | 英éəstrìp】(通例一時的なまたは緊急時の)滑走路
 airtight	《形》【éərtàit | 英éətàit】空気を通さない,気密の / 《形》つけ入るすきのない,水ももらさぬ
-airwaves	《名》【éərwèivz | 英éəwèivz】放送機関(ラジオ・テレビなど)
+airwaves	《名》《複数形》【éərwèivz | 英éəwèivz】(ラジオ・テレビの放送に使う)電波,放送波;放送[時間]
 airway	《C》【éərwèi | 英éəwèi】航空路 / 《C》(鉱山などの)通風路 / 《名》《複数形》航空会社
 airwoman	《C》【éərwùmən | 英éəwùmən】女流飛行家
 airworthy	《形》【éərwə̀ːrði | 英éəwɜ̀ːði】(航空機またはその部品が)航空に耐える,耐空性の

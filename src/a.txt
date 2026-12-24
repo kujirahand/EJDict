@@ -824,8 +824,8 @@ adrift	《副》【ədríft】(船などが)漂って / 《副》(人が)あて�
 adroit	《形》【ədrɔ́it】器用な,機敏な;(…に)巧みな《+『at』(『in』)+『名』(doing)》
 adsorb	《他》【ædsɔ́ːrb | 英ædsɔ́ːb】〈ガス・液体など〉を吸着する
 adsorbate	《名》【ædsɔ́ːrbeit | 英ædsɔ́ːbeit】吸着物
-adsorption	《U》【ædsɔ́ːrpʃən | 英ædsɔ́ːpʃən】吸着[作用](密度の高い層で気体・液体・溶解物質を漉(こ)して取る作用)
-adulate	《自》《しばしば受動態で》【ǽdʒəlèit】(人に取り入るために)…にへつらう,追従(ついしょう)する
+adsorption	《U》【ædsɔ́ːrpʃən | 英ædsɔ́ːpʃən】吸着[作用](気体や溶液中の物質が固体・液体の表面に集まる現象)
+adulate	《他》《しばしば受動態で》【ǽdʒəlèit】(人に取り入るために)…にへつらう,追従(ついしょう)する
 adulation	《U》【æ̀dʒəléiʃən】(…に対する)へつらい,おせじ《+『for』+『名』》
 adulator	《C》【ǽdʒəleitər | 英ǽdʒəleitə】へつらう人,おべっか使い
 adulatory	《形》【ǽdʒələtɔ̀ːri | 英ǽdʒələtəri】こびへつらう,おもねる

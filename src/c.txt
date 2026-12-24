@@ -4447,7 +4447,7 @@ cut-and-dried	《形》【kʌ̀təndráid】あらかじめ決められた,前�
 cut-price	《形》【kʌ́tpràis】(品物などが)安値の / 《形》(商店などが)安売りをしている
 cut-rate	《形》【kʌ́trèit】安売りの
 cutaneous	《形》【kjutéiniəs】皮膚の,皮膚を冒す
-cutaway	《形》【kʌ́təwèi】(上着の前のすそを)斜めに切り取った / 《米》=morning coat / 《英》=tailcoat
+cutaway	《形》【kʌ́təwèi】(上着の前のすそを)斜めに切り取った / 《C》《米》=morning coat / 《C》《英》=tailcoat
 cutback	《名》【kʌ́tbæ̀k】(割合・量などの)削減,減少 / 《C》(映画で)カットバック(ある画面から他の画面に移り,再びもとの画面にもどること)
 cute	《形》【kjúːt】(子供・物などが)『かわいい』,気のきいた
 cuticle	《名》【kjúːtikəl】(動物の体表をおおう)表皮;(つめのつけ根の)あま皮
@@ -4495,7 +4495,7 @@ cylindrical	《形》【silíndrikəl】円筒[形]の
 cymbal	《C》【símbəl】シンバル(金属製の打楽器の一種)
 cymbalist	《C》【símbəlist】シンバル演奏者(家)
 cyme	《C》【sáim】集散花序(植物の花の咲き方の一つ)
-cymose	《形》【sáimous | 英sáiməus】有限花序の一種(枝の先端に花が咲く構造)
+cymose	《形》【sáimous | 英sáiməus】集散花序の,集散花序を有する
 cynic	《C》【sínik】(人間の善良さを信じない)皮肉屋,冷笑家 / 《C》《Cynic》キニク(犬儒)学派の人 / 《名》《the Cynics》キニク(犬儒)学派 / =cynical / 《形》《Cynic》キニク(犬儒)学派の
 cynical	《形》【sínikəl】皮肉な,冷笑的な,世をすねた
 cynicism	《C》【sínisìzəm】皮肉,冷笑;皮肉癖 / 《C》皮肉な言葉 / 《名》《Cynicism》犬儒主義

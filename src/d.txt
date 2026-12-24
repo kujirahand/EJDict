@@ -456,7 +456,7 @@ deciliter,decilitre	《C》【désəlìːtər | 英désəlìːtə】デシリッ
 decimal	《形》【désəməl】小数の / 《形》十進法の / 《C》小数
 decimal fraction	=decimal《名》
 decimal point	《C》小数点
-decimal system	《固》《the ~》十進法
+decimal system	《名》《the ~》十進法
 decimalize,decimalise	《他》【désəməlàiz】〈通貨など〉を十進法にする
 decimate	《他》【désəmèit】〈疫病・災害・戦争などが〉〈多くの人・動物など〉を殺す[10人に1人を選んで殺した古代ローマの軍隊の刑罰法から]
 decimation	《U》《C》【dèsəméiʃən】大量殺害
@@ -519,7 +519,7 @@ decrement	《U》【dékrəmənt】減少,漸減 / 《C》減少高(量)
 decrepit	《形》【dikrépit】使い古した;老衰した
 decrepitude	《U》【dikrépitùːd | 英dikrépitjùːd】老衰,老いぼれになった状態
 decrescendo	《自》【dikriʃéndou | 英dikriʃéndəu】(音楽で)しだいに弱くなる / 《副》しだいに弱く
-decriminalize	《他》【dìːkríminəlaiz】(財産・能力などを考慮して)…を免罪する
+decriminalize	《他》【dìːkríminəlaiz】…を非犯罪化する,犯罪でなくする
 decry	《他》【dikrái】…を非難する,けなす
 dedicate	《他》【dédəkèit】(…に)…を『奉納する』,献納する《+『名』+『to』+『名』》 / 《他》(…に)〈時間・精力など〉を『ささげる』《+『名』+『to』+『名』(do『ing』)》 / 《他》(…に)〈著者など〉を献呈する《+『名』+『to』+『名』》
 dedicated	《形》【dédəkèitid】(理想・信念・目的などに)打ち込んでいる,ひたむきな

@@ -849,7 +849,7 @@ golden jubilee	《C》(特に国王・女王即位の)50年祭
 golden mean	《U》中庸,中道 / =golden section
 golden oriole	《C》コウライウグイス(黒・黄の羽毛を持つヨーロッパ産の鳥)
 golden rule	《名》黄金律(キリストの山上の垂訓中の次の言葉を指す.All things whatsoever ye would that men should do to you, do ye even so to them.(何事でも人々からしてほしいと望むことは、人々にもそのとおりにせよ。))
-golden section	《U》黄金分割(直線を2分するときの最も美的な比率,ほぼ1対1.681)
+golden section	《U》黄金分割(直線を2分するときの最も美的な比率,ほぼ1対1.618)
 golden syrup	《U》濃い糖みつ(パンにつけたり料理に用いる)
 golden wedding,golden wedding anniversary	《C》金婚式(結婚50周年記念日)
 goldenrod	《名》【ɡóuldənrɑ̀d | 英ɡə́uldənrɔ̀d】アキノキリンソウ(黄色の小花をつけるキク科の植物)

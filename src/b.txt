@@ -1304,14 +1304,14 @@ binge	《C》【bíndʒ】(飲み食いしての)浮かれ騒ぎ,どんちゃん
 bingo	《名》【bíŋɡou | 英bíŋɡəu】ビンゴゲーム(数を記したカードで縦・横・斜めに数字を合わせる賭(か)けごと)
 binnacle	《C》【bínəkəl】羅針儀台
 binocular	《形》【bənɑ́kjələr | 英bənɔ́kjələ】両眼用の / 《形》両眼を使う / 《C》双眼鏡,双眼望鏡
-binomial	《形》【bainóumiəl | 英bainə́umiəl】二項式の / 《形》二名法による(動・植物を属名・種名の2つの名前によって分ける) / 《C》二項式 / 《U》(動・植物の分類の)二名範
+binomial	《形》【bainóumiəl | 英bainə́umiəl】二項式の / 《形》二名法による(動・植物を属名・種名の2つの名前によって分ける) / 《C》二項式 / 《U》(動・植物の分類の)二名法
 bioastronautics	《U》【bàiouæ̀strənɔ́ːtiks | 英bàiəuæ̀strənɔ́ːtiks】宇宙航空生物学(宇宙飛行が生命に与える影響を研究する学問)
 biochemical	《形》【bàioukémikəl | 英bàiəukémikəl】生化学の
 biochemist	《C》【bàioukémist | 英bàiəukémist】生化学者
 biochemistry	《U》【bàioukémistri | 英bàiəukémistri】生化学
-biocide	《名》【báiəsaid】(特に)植物の生命を破壊する化学物質
+biocide	《名》【báiəsaid】生物を殺す化学物質,殺生物剤
 bioclean	《形》【báiouklin | 英báiəuklin】有害な細菌が[ほとんど]ない
-biodegradable	《形》【bàioudiɡréidəbəl | 英bàiəudiɡréidəbəl】(紙や台所くずのように)腐敗還元できる
+biodegradable	《形》【bàioudiɡréidəbəl | 英bàiəudiɡréidəbəl】(紙や台所くずのように)微生物などによって分解できる,生分解性の
 biodiversity	《U》【bàioudəvə́ːrsəti | 英bàiəudəvɜ́ːsəti】生物多様性
 biog	《略》biographical / 《略》biography / 《略》biographer
 biogeography	《U》【báioudʒiɑ́ɡrəfi | 英báiəudʒiɔ́ɡrəfi】生物地理学(生物分布の研究)

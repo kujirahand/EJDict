@@ -2442,7 +2442,7 @@ atilt	《形》《補語にのみ用いて》【ətílt】傾いた,傾斜した
 atishoo	=achoo (くしゃみの音) / =atchoo (くしゃみの音)
 atlas	《C》【ǽtləs】『地図帳』 / 《C》図解,表解
 atm.	《略》atmosphere / 《略》atmospheric
-atmosphere	《名》《the ~》【ǽtməsfìər | 英ǽtməsfìə】(地球を取り巻く)『大気』 / 《C》(特定の場所の)『空気』 / 《C》『雰囲気』,環境,周囲の状況 / 《C》気圧単位(1cm²に1.013ダインの力が働いたときの圧力《略》『atm』.)
+atmosphere	《名》《the ~》【ǽtməsfìər | 英ǽtməsfìə】(地球を取り巻く)『大気』 / 《C》(特定の場所の)『空気』 / 《C》『雰囲気』,環境,周囲の状況 / 《C》気圧単位(1気圧は101325パスカル《略》『atm』.)
 atmospheric pressure	=air pressure
 atmospheric,atmospherical	《形》【atmospheric æ̀tməsférik; atmospherical æ̀tməsférikəl】大気の;大気中の,大気によって起こる
 atmospherics	《名》【æ̀tməsfériks】空電(大気中の電磁波の妨害により受信器に混じる雑音)

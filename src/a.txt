@@ -1343,8 +1343,8 @@ alpaca	《C》【ælpǽkə】アルパカ(南米の羊に似た動物) / 《U》
 alpenhorn	《C》【ǽlpənhɔ̀ːrn | 英ǽlpənhɔ̀ːn】アルペンホーン(スイスの牛飼い用の長い木笛)
 alpenstock	《C》【ǽlpənstɑ̀k | 英ǽlpənstɔ̀k】アルペンストック,登山づえ
 alpha	《名》【ǽlfə】アルファ(ギリシア語アルファベットの第1字Α,α;英語のA,aに相当) / 《名》アルファ星(星座の主星)
-alpha particle	《C》アルファ粒子(核分裂の際に放出する)
-alpha ray	《名》アルファ線(原子核分裂のときのアルファ粒子(alpha particle)の流れ)
+alpha particle	《C》アルファ粒子(放射性崩壊などで放出されるヘリウムの原子核)
+alpha ray	《名》アルファ線(放射性崩壊などで放出されるアルファ粒子(alpha particle)の流れ)
 alpha rhythm	《名》アルファリズム(脳波の波形のこと)
 alphabet	《C》【ǽlfəbèt】アルファベット(言語の音声を表す記号の体系をいい,現代英語ではaからzまでの26文字の総称)[ギリシア語のα(alpha),β(beta)からきた語] / 《U》《the ~》初歩,いろは
 alphabetical	《形》【æ̀lfəbétikəl】アルファベット順の,ABC順の

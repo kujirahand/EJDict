@@ -619,7 +619,7 @@ acid	《形》【ǽsid】酸性の / 《形》酸味のある,すっぱい(sour)
 acid rain	《U》酸性雨
 acid test	《C》厳しい検査,吟味
 acidhead	《C》《米》《俗》【ǽsidhed】LSDの常用者(俗語で侮蔑的なニュアンスを含む)
-acidify	《他》【əsídəfài】…をすっぱくする;…を酸性化する / 《自》酸化する
+acidify	《他》【əsídəfài】…をすっぱくする;…を酸性化する / 《自》酸性になる
 acidity	《U》【əsíditi】酸味;酸度
 acidosis	《U》【æ̀sidóusis | 英æ̀sidə́usis】酸性症,酸中毒(血液中のアルカリ濃度が異常に低い状態)
 acidulate	《他》【əsídʒəlèit】…をすっぱくする,酸性化する

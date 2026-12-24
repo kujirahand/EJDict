@@ -1804,7 +1804,7 @@ circuit	《U》《C》【sə́ːrkit | 英sɜ́ːkit】『回ること』;一周
 circuit breaker	《C》電気回路しゃ断器,ブレーカー
 circuit court	《C》巡回裁判所
 circuit rider	《C》巡回説教師
-circuitous	《形》【sərkjúːitəs | 英səkjúːitəs】遠回りの,回り道の / 《形》遠回しの / 《副》遠回しに
+circuitous	《形》【sərkjúːitəs | 英səkjúːitəs】遠回りの,回り道の / 《形》遠回しの
 circuitry	《名》【sə́ːrkitri | 英sɜ́ːkitri】電気回路 / 《名》電気回路構成物(真空管など)
 circular	《形》【sə́ːrkjələr | 英sɜ́ːkjələ】『円形の』,丸い / 《形》回転して動く / 《形》循環的な,旋回する;回遊する / 《C》(公衆に配布する)案内状,広告ビラ
 circular saw	《C》丸のこぎり

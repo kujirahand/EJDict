@@ -98,7 +98,7 @@ Berber	《C》【bə́ːrbər | 英bɜ́ːbə】(北アフリカに住む)ベル
 Bering Sea	《固》ベーリング海
 Bering Strait	《固》ベーリング海峡
 Berkeley	《固》【bə́ːrkli | 英bɜ́ːkli】バークレイ(米国カリフォルニア西部の都市)
-Berlin	《固》【bərlín | 英bəlín】ベルリン(もとドイツの首都で,現在は東西ドイツ領に分かれる)
+Berlin	《固》【bərlín | 英bəlín】ベルリン(ドイツの首都;かつて東西に分断されていた)
 Bermuda	《固》【bərmjúːdə | 英bəmjúːdə】バミューダ諸島(米国東方大西洋上にある英国植民地の群島;保養地)
 Bermuda onion	《C》バミューダタマネギ(平たくて軽い味のタマネギ)
 Bermuda shorts	《C》バミューダショーツ(男女用のひざ上までの半ズボン)
@@ -132,7 +132,7 @@ Bnai Brith	《固》ユダヤ人の国際的共済組織
 Boccaccio	《固》【boukɑ́tʃiòu | 英bəukǽtʃiə̀u】ボッカチオ(『Giovanni~』;1313‐75;イタリアの作家・詩人)
 Boer	《C》【bɔ́ːr | 英bɔ́ː】ボーア人(オランダ系の南アフリカ移住者)
 Bogota	《固》【bəɡóutə | 英bɔ̀ɡətɑ́ː】ボゴタ(南米コロンビア共和国の首都)
-Bohemia	《固》【bouhíːmiə | 英bəuhíːmiə】ボヘミア(チェコスロバキア西部の地方で,もと王国)
+Bohemia	《固》【bouhíːmiə | 英bəuhíːmiə】ボヘミア(チェコ西部の地方で,もと王国)
 Bohemian	《形》【bouhíːmiən | 英bəuhíːmiən】ボヘミアの;ボヘミア人(語)の / 《形》《bohemian》放浪する;伝統にとらわれない / 《C》ボヘミア人 / 《U》ボヘミア語 / 《C》《bohemian》伝統にとらわれない自由な生活をする人
 Boise	《固》【bɔ́izi】ボイジー(米国Idaho州の州都)
 Bol.	《略》Bolivia

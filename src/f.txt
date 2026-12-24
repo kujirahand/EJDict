@@ -10,7 +10,7 @@ F.O.S.	《略》《名》free on steamer 汽船渡し
 F.O.T.	《略》《名》free on truck トラック渡し
 FAA	《略》《固》Federal Aviation Agency 米国連邦航空局
 FAO	《略》《固》Food and Agriculture Organization(国連の)食糧農業機構
-FAdm	《名》Fleet Admiral海軍元帥
+FAdm	《略》《名》Fleet Admiral海軍元帥
 FBI	《略》《固》Federal Bureau of Investigation《米》連邦捜査局
 FCC	《略》《固》Federal Communications Commission《米》連邦通信委員会
 FDA	《略》《固》Food and Drug Administration《米》食品医薬品局
@@ -32,7 +32,7 @@ Fahr.	《略》Fahrenheit
 Fahrenheit	《形》【fǽrənhàit】華氏温度計の,華氏の / 《固》華氏温度計[華氏温度計を発明したドイツの物理学者(1686‐1736)の名から]
 Far East	《固》極東(中国,日本など)
 Father Christmas	=Santa Claus
-Fathers Day	《固》父の日(6月の第3日曜日で父親への感謝を示す日)
+Father's Day	《固》父の日(6月の第3日曜日で父親への感謝を示す日)
 Faust	《固》【fáust】ファウスト(全知全能を望み悪魔に魂を売ったドイツの伝説的な人物;Goetheがこれを悲劇に仕組んだ)
 Fauve	《名》【fóuv | 英fə́uv】野獣派(20世紀初頭のフランス絵画の一派;マチス,ルオーなど)
 Fe	《名》ironの化学記号

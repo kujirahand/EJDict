@@ -426,7 +426,7 @@ electric discharge	《U》《C》放電
 electric eel	《C》デンキウナギ
 electric eye	《C》光電管
 electric fence	《C》電流を通した鉄条網
-electric field	《C》電界,電磁場
+electric field	《C》電界,電場
 electric furnace	《C》電気炉
 electric guitar	《C》エレキ(電気)ギター
 electric heater	《C》電気ストーブ

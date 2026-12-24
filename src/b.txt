@@ -1,4 +1,4 @@
-B,b	《C》【bíː】英語アルファベットの第2字 / 《U》(音階の)ロ音,ロ調 / 《C》《米》(学校の成績の)B
+B,b	《C》【bíː】英語アルファベットの第2字 / 《U》(音階の)ロ音,ロ調 / 《C》《米》(学校の成績の)B / 《名》《B》boronの化学記号
 B-girl	《C》【bíːɡə̀ːrl | 英bíːɡɜ̀ːl】(酒場・バーなどの)ホステス,女給
 B.	《略》bachelor / 《略》bacillus / 《略》(野球の)base / 《略》bass; basso / 《略》Bible / 《略》book / 《略》born / 《略》British / 《略》(チェスの)bishop
 B.A.	《略》《C》Bachelor of Arts文学士
@@ -23,7 +23,7 @@ B/D	《略》bank draft / 《略》《C》bills discounted 割引手形 / 《略
 B/E	《略》《C》bill of exchange為替手形
 B/F	《略》《U》brought forward(帳簿で前ページ・前期より)繰り越し
 B/L	《略》《C》bill of lading(船荷証券)
-B1	《形》【bíːwən】black(鉛筆の軟度を示す;硬度は『H』(=hard)で表す) / 《名》boronの化学記号
+B1	《形》【bíːwən】black(鉛筆の軟度を示す;硬度は『H』(=hard)で表す)
 BBB	《略》《固》Better Business Bureau 商務改善協会
 BBC	《略》《固》British Broadcasting Corporation 英国放送協会
 BLT	《略》bacon, lettuce and tomato [sandwich]

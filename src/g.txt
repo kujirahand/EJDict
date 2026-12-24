@@ -52,7 +52,7 @@ General Assembly	《固》国連総会 / 《名》(米国の)州議会(《略》
 Geneva	《固》【dʒəníːvə】ジュネーブ(スイスの都市)
 Genghis Khan	《固》ジンギスカン(1162?‐1227;モンゴル帝国の創設者)
 Genl.	《略》《名》General 将軍
-Genoa	《固》【dʒénouə | 英dʒénəuə】ジェノバ(イタリア北西部の商港;イタリア名Geneva)
+Genoa	《固》【dʒénouə | 英dʒénəuə】ジェノバ(イタリア北西部の商港;イタリア名Genova)
 Gents	《U》《C》【dʒénts】男性用公衆便所(《米》men's room)
 George	《固》【dʒɔ́ːrdʒ | 英dʒɔ́ːdʒ】聖ジョージ(Saint(St.)~;英国の伝説的英雄;Englandの守護聖者) / 《固》6人の英国王の名(George1世からGeorge6世まで)
 Georgia	《固》【dʒɔ́ːrdʒə | 英dʒɔ́ːdʒə】ジョージア州(米国南東部の州;州都はAtlanta;《略》Ga.,GA)
@@ -117,7 +117,7 @@ Grecian	《形》【ɡríːʃən】ギリシア[人]の(Greek);古代ギリシ�
 Greece	《固》【ɡríːs】『ギリシア』(首都はAthens)
 Greek	《C》【ɡríːk】『ギリシア人』 / 《U》『ギリシア語』 / 《U》訳の分からない言葉 / 《形》ギリシアの;ギリシア人の;ギリシア語の
 Greek Orthodox Church	=Orthodox Church
-Greenland	《固》【ɡríːnlənd】グリーンランド(北大西洋と北極海の間にある世界最大の島(Kalatdlit Nunat);1979年、デンマークから自治領として独立)
+Greenland	《固》【ɡríːnlənd】グリーンランド(北大西洋と北極海の間にある世界最大の島(Kalaallit Nunaat);1979年に自治権を得たデンマーク王国の自治地域)
 Greenwich	《固》【ɡrínitʃ】グリニッジ(大ロンドン市東南部の地区;もと王立天文台があり,経度零度の地点である)
 Greenwich Time,Greenwich Mean Time	《U》グリニッジ標準時(《略》『GMT,G.M.T.』)
 Greenwich Village	《固》グレニッチビレジ(ニューヨーク市マンハッタン区端の伝統的に画家・文士などが多く住む地域)

@@ -685,7 +685,7 @@ inconsequent	《形》【inkɑ́nsəkwènt | 英inkɔ́nsəkwènt】論理的で
 inconsequential	《形》【ìnkɑnsəkwénʃəl | 英ìnkɔnsəkwénʃəl】重要でない, 取るに足りない
 inconsiderable	《形》【ìnkənsídərəbəl】重要でない,取るに足りない,ささいな
 inconsiderate	《形》【ìnkənsídərit】思いやりのない;思慮のない,無分別な
-inconsistency	《U》【ìnkənsístənsi】不一致,矛盾した事(物)
+inconsistency	《U》《C》【ìnkənsístənsi】不一致,矛盾した事(物)
 inconsistent	《形》【ìnkənsístənt】食い違っている,矛盾する
 inconsolable	《形》【ìnkənsóuləbəl | 英ìnkənsə́uləbəl】慰められない;あきらめがつかない
 inconspicuous	《形》【ìnkənspíkjuəs】目立たない,注意を引かない
@@ -1068,7 +1068,7 @@ ingraft	=engraft
 ingrain	《他》【inɡréin】〔習慣・信念などを〕深く根付かせる / 《他》染み込ませる / 《形》〔性格・習慣などが〕生まれつきの / 《形》根深い / 《C》(織物の)先染めの糸で織った布
 ingrained	《形》【inɡréind】深くしみ込んだ
 ingrate	《C》【ínɡrèit】恩知らず[の人]
-ingratiate	《自》【inɡréiʃièit】気に入られるようにする, 迎合する
+ingratiate	《他》【inɡréiʃièit】《oneselfを目的語にして》気に入られるようにする,迎合する
 ingratiate oneself with	《他》…に取り入る, …の機嫌を取る
 ingratiating	《形》【inɡréiʃièitiŋ】気に入られようとする,取り入るような
 ingratitude	《U》【inɡrǽtitùːd | 英inɡrǽtitjùːd】忘恩,恩知らず

@@ -1790,7 +1790,7 @@ mistime	《他》【mistáim】…の時機を誤る / 《他》(スポーツで
 mistiness	《U》【místinis】霧が深いこと / 《U》おぼろげ,ぼんやりしていること
 mistletoe	《名》【mísəltòu | 英mísəltə̀u】ヤドリギ / 《C》ヤドリギの小枝(クリスマスの装飾用)
 mistook	《他》【mistúk】mistakeの過去形
-mistral	《固》《the~》【místrəl】ミストラル(南フランスに吹く乾燥した冷たい北風)
+mistral	《名》《the~》【místrəl】ミストラル(南フランスに吹く乾燥した冷たい北風)
 mistranslate	《他》【mìstrænsléit】…を誤訳する / 《自》誤訳する
 mistreat	《他》【mistríːt】…を虐待する
 mistreatment	《U》【mistríːtmənt】虐待

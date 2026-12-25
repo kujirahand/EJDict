@@ -3675,7 +3675,7 @@ cottager	《C》【kɑ́tidʒər | 英kɔ́tidʒə】小さな家に住む人;�
 cotter pin	《C》脱出止めピン(機械のゆるみを防止する割りピン)
 cotter,cottar	《C》【kɑ́tər | 英kɔ́tə】(機械の)くさび栓(せん) / =cotter pin / 《C》小作人
 cotton	《名》【kɑ́tən | 英kɔ́tən】『綿』,綿花 / 《C》綿の木(cotton plant) / 《名》『綿布』,もめん / 《名》綿糸,もめん糸 / 《形》綿製の
-cotton candy	《名》綿菓子,綿あめ(《米》candy floss)
+cotton candy	《名》綿菓子,綿あめ(《英》candy floss)
 cotton gin	《C》綿繰り機械(綿と繊維を綿の実から分離する機械)
 cotton waste	《U》くず綿(機械掃除用)
 cotton wool	《名》脱脂綿
@@ -3927,7 +3927,7 @@ cranky	《形》【krǽŋki】風変りな,気違いめいた / 《形》(機械
 cranny	《C》【krǽni】(壁・岩などの)小さい割れ目,ひび
 crap	《U》【krǽp】うんこ,くそ,糞 / 《U》《C》《a~》うんこをすること / 《U》ほら,たわごと / 《U》がらくた,ごみ / 《自》うんこをする / 《間》ふん,ばかばかしい / =craps
 crape	=crepe
-crappie	《C》【krǽpi】クラッピー(中米産の小型のマンボウ類の魚)
+crappie	《C》【krǽpi】クラッピー(北米産のサンフィッシュ科の淡水魚)
 crappy	《形》【krǽpi】質の悪い,できの悪い
 craps	《U》【krǽps】(2個のさいころを用いた)サイコロばくち
 crapshooter	《C》【krǽpʃùːtər | 英krǽpʃùːtə】さいころ賭博師

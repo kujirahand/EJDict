@@ -1338,9 +1338,9 @@ petty cash	《U》(金銭を扱う窓口業務で手元に用意しておく)小
 petty jury	《C》小陪審(12人で構成され民事・刑事事件を審理する)
 petty larceny	《U》軽窃盗罪行為
 petty officer	《C》海軍下士官
-petty officer first class	《C》米海軍二等兵曹
-petty officer second class	《C》米海軍三等兵曹
-petty officer third class	《C》米海軍四等兵曹
+petty officer first class	《C》米海軍一等兵曹
+petty officer second class	《C》米海軍二等兵曹
+petty officer third class	《C》米海軍三等兵曹
 petulance	《U》【pétʃələns】(つまらないことを原因とする)(…に対する)不きげん,気むずかしさ《+『at』+『名』》
 petulant	《形》【pétʃələnt】(つまらないことで,または理由もなく)不きげんな,すねた
 petunia	《C》【pətúːniə | 英pətjúːniə】ツクバネアザガオ(いろいろな色の花をつける)

@@ -231,7 +231,7 @@ narcotic	《形》【nɑrkɑ́tik | 英nɑːkɔ́tik】麻酔性の / 《形》�
 narcotism	《U》【nɑ́ːrkətìzəm | 英nɑ́ːkətìzəm】麻薬中毒;(麻酔による)昏睡(こんすい)
 narcotize,narcotise	《他》【nɑ́ːrkətàiz | 英nɑ́ːkətàiz】…に麻酔をかける;…を鈍くさせる
 nard	《名》【nɑ́ːrd | 英nɑ́ːd】甘松(かんしょう)香(古代人が用いた香油)
-nares	《C》【néəriz】鼻孔(びこう),単数形は「nare」
+nares	《C》《複数形》【néəriz】鼻孔(びこう),単数形は「naris」または「nare」
 nark	=narc / 《C》たれ込み屋 / 《他》…を怒らせる,悩ませる / 《自》不平を言う
 narky	《形》【nɑ́ːrki | 英nɑ́ːki】ふきげんな
 narrate	《他》【nǽreit | 英nəréit】…の話をする,を物語る,述べる / 《自》(ドラマなどで)語り手になる

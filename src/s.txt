@@ -51,7 +51,7 @@ Saint Patrick's Day	《固》聖パトリック祭(アイルランドの守護�
 Saint Valentine's Day	= Valentine's Day
 Saipan	《固》【saipǽn】サイパン島(西太平洋の北マリアナ諸島の島;同諸島の首府キャピトルヒルがある)
 Sakhalin	《固》サハリン,樺太(からふと)(北海道の北方のロシア領の島)
-Salisbury	《固》【sɔ́ːlzbəri】ソールズベリー(アフリカ南部Zimbabweの首都)
+Salisbury	《固》【sɔ́ːlzbəri】ソールズベリー(ジンバブエの首都Harareの旧称)
 Salisbury steak	《C》ソールズベリーステーキ(ハンバーグステーキの一種)
 Salk vaccine	《名》(小児麻痺予防用)ソークワクチン[J.E.Salkの名にちなむ]
 Salome	《固》【səlóumi | 英sələ́umi】サロメ(ヘロデ王に頼み,ヨハネの首を得たヘロデ王の後妻の娘)
@@ -167,7 +167,7 @@ Sherpa	《C》【ʃə́ːrpə | 英ʃɜ́ːpə】シェルパ族[の人](Himalay
 Shetland	《固》【ʃétlənd】シェトランド諸島(スコットランド北部にある群島)
 Shetland pony	《C》シェトランド馬(シェトランド原産の毛のあらいがんじょうな小馬)
 Shetland wool	《U》シェトランド諸島産の柔らかい羊毛
-Shiva	《固》【ʃíːvə】シバ(ヒンズー教の神;Brhama,Vishnuに次ぐ第三番目の神)
+Shiva	《固》【ʃíːvə】シバ(ヒンズー教の神;Brahma,Vishnuとともに三神一体をなす)
 Shrove Tuesday	《名》ざんげの火曜日(灰の水曜日(Ash Wednesday)の前日)
 Shylock	《C》【ʃáilɑk | 英ʃáilɔk】冷酷な高利貸し[Shakespeare作「ヴェニスの商人」の金貸しの名から]
 Si	《名》siliconの化学記号
@@ -1175,7 +1175,7 @@ sectional	《形》【sékʃənəl】組み立て式の / 《形》部分的な,
 sectionalism	《U》【sékʃənəlìzəm】地域主義,地域偏重[主義];派閥主義
 sector	《C》【séktər | 英séktə】扇形 / 《C》軍事作戦地区 / 《C》(事業などの)部門
 secular	《形》【sékjələr | 英sékjələ】宗教に関係のない,世俗的な,現世[尊重]の / 《形》(聖職者が)修道院に住まない,修道会に所属しない
-secularism	《U》【sékjələrìzəm】世俗(現世)主義 / 《U》政治宗教分離論,教員宗教分離論
+secularism	《U》【sékjələrìzəm】世俗(現世)主義 / 《U》政治宗教分離論,教育と宗教の分離論
 secularist	《C》【sékjələrìst】俗主義者,教育(政治)宗教分離論者 / 《形》世俗(現世)主義の
 secularization,secularisation	《U》【sèkjələraizéiʃən】世俗化,一般化;教育(政治)と宗教の分離
 secularize,secularise	《他》【sékjələràiz】…を世俗化する;…を宗教から分離する

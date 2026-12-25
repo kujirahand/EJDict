@@ -1638,7 +1638,7 @@ chloride	《名》【klɔ́ːraid】塩化物
 chloride of lime	《U》さらし粉
 chlorinate	《他》【klɔ́ːrənèit】(特に殺菌のために)…を塩素で処理する
 chlorination	《U》【klɔ̀ːrinéiʃən】塩素処理;塩素殺菌
-chlorine	《U》【klɔ́ːrin】塩素(化学記号は『CL』)
+chlorine	《U》【klɔ́ːrin】塩素(化学記号は『Cl』)
 chlorite	《名》【klɔ́ːrait】緑泥石
 chloroform	《U》【klɔ́ːrəfɔ̀ːrm | 英klɔ́ːrəfɔ̀ːm】クロロホルム(麻酔薬として用いる) / 《他》…にクロロホルムで麻酔する
 chloromycetin	《U》【klɔ̀ːroumaisíːtən | 英klɔ̀ːrəumaisíːtən】クロロマイセチン(抗生物質の一種;商標名)

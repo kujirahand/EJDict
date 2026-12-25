@@ -830,7 +830,7 @@ outgeneral	《他》【àutdʒénərəl】…に作戦勝ちする
 outgo	《名》【áutɡou | 英áutɡəu】支出,出費;流出 / 《他》【autɡóu | 英autɡə́u】…より早く行く / 《他》…にまさる
 outgoing	《形》【áutɡòuiŋ | 英áutɡə̀uiŋ】(人か)外向的な,社交的な / 《形》出て行く,去って行く / 《U》《C》出て行くこと,出発 / 《名》《複数形で》《おもに英》支出,出費(expenditure)
 outgone	《他》【àutɡɔ́ːn | 英àutɡɔ́n】outgoの過去分詞
-outgrew	《自》【àutɡrúː】outgrowの過去
+outgrew	《他》【àutɡrúː】outgrowの過去
 outgrow	《他》【àutɡróu | 英àutɡrə́u】…が合わないほど大きくなる / 《他》(年とともに)…から脱する / 《他》…より背が高くなる
 outgrown	《他》【àutɡróun | 英àutɡrə́un】outgrowの過去分詞
 outgrowth	《C》【áutɡròuθ | 英áutɡrə̀uθ】(一般に)自然に発生してくる物;若枝,こぶ,はれもの / 《C》自然に生じる結果

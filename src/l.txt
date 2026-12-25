@@ -1578,4 +1578,4 @@ lyricism	《U》【lírisìzəm】叙情詩調,叙情味,リリシズム
 lyricist	《C》【lírisist】叙情詩人 / 《C》(流行歌・歌謡曲などの)作詞家
 lyrist	《C》【láiərist】リラ(lyre)の弾奏者 / =lyricist
 lysergic acid diethylamide	=LSD
-lysin	《U》【láisin】リジン(細胞溶解素), = lysine
+lysin	《U》【láisin】リジン(細胞溶解素)

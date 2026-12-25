@@ -832,7 +832,7 @@ thickness	《U》《C》【θíknis】厚さ,太さ,濃さ,密集,繁茂 / 《C�
 thickset	《形》【θíksét】(生け垣などが)生い茂った,密集した / 《形》(体などが)ずんぐりした
 thief	《C》【θíːf】『泥棒』,(特に)こそどろ,空き巣
 thieve	《他》【θíːv】〈物〉を盗む(steal) / 《自》盗む,空き巣を働く
-thievery	【θíːvəri】thieving
+thievery	《U》【θíːvəri】盗み,窃盗
 thieves	《名》【θíːvz】thiefの複数形
 thieving	《U》【θíːviŋ】盗み / 《形》盗癖のある,盗みを働いた
 thievish	《形》【θíːviʃ】盗癖のある;泥棒のような;こそこそやる
@@ -923,7 +923,7 @@ three-decker	《C》【θríːdékər | 英θríːdékə】(昔の)三層甲板�
 three-dimensional	《形》【θrìːdiménʃənəl】三次元の,立体の;立体感のある
 three-halfpence	《名》【θríːhéipəns】1ペンス半
 three-legged race	《C》二人三脚競走
-three-quarter	《形》【θríːkwɔ́ːrtər | 英θríːkwɔ́ːtə】4分の3の,7分の
+three-quarter	《形》【θríːkwɔ́ːrtər | 英θríːkwɔ́ːtə】4分の3の
 threefold	《形》【θríːfòuld | 英θríːfə̀uld】3倍の,3重の / 《副》3倍に,3重に
 threepence	《C》【θrípəns】旧3ペンス硬貨 / 《U》旧3ペンス[の金額・価値]
 threepenny bit	《C》旧3ペンス硬貨(12角貨で真鍮ニッケル合金)

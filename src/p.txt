@@ -1705,7 +1705,7 @@ pinsetter	《C》【pínsètər | 英pínsètə】ピンセッター(ボウリ�
 pinspotter	=pinsetter
 pinstripe	《名》【pínstraip】(織物の)極細縞(じま);極細縞の織物(衣服)
 pint	《C》【páint】パイント(液量および穀量の単位;《英》では約0.57リットル,《米》では約0.47リットル)
-pintable	《C》【páintəbəl】ピンボール機,パチンコ機(《米》pinball machine)
+pintable	《C》【píntèibəl】ピンボール機,パチンコ機(《米》pinball machine)
 pinto	《形》【píntou | 英píntəu】まだらの,ぶちの / 《C》まだらの馬(小馬)
 pintsize,pintsized	《形》【pintsize páintsaiz; pintsized páintsaizd】比較的小さい / 《形》重要でない,ささいな
 pinup	《C》【pínʌ̀p】ピンで壁にとめる美人写真,ピンナップ

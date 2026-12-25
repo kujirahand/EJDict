@@ -621,7 +621,7 @@ wellborn	《形》【wélbɔ́ːrn | 英wélbɔ́ːn】家柄(生まれ)のよ�
 wellhead	《C》【wélhèd】泉,水源 / 《名》(物事の)源
 wellington	《C》【wéliŋtən】ひざまでのゴム長靴
 wellspring	《C》【wélspriŋ】(無限に供給できる)源泉
-welsh	《自》【wélʃ】(人のかけ金・借金を)踏み倒す《+on+名》 / 《他》(人の約束を)破る《+on+名》
+welsh	《自》【wélʃ】(人のかけ金・借金を)踏み倒す《+on+名》 / 《自》(人の約束を)破る《+on+名》
 welsher	《C》【wélʃər | 英wélʃə】かけ金を踏み倒す人 / 《C》義務を回避する人
 welt	《C》【wélt】(靴の底と上皮との)継ぎ目皮 / 《C》縁飾り,へりかがり / 《C》みみずばれ
 welter	《自》【wéltər | 英wéltə】(泥などの中を)転がり回る,のたうち回る《+in+名》 / 《名》《a welter》(…の)ごたごたした群れ,混乱したもの《+of+名》
@@ -1288,7 +1288,7 @@ workman	=workingman / 《C》《形容詞を伴って》仕事の…な人
 workmanlike	《形》【wə́ːrkmənlàik | 英wɜ́ːkmənlàik】職人らしい,腕ききの
 workmanship	《U》【wə́ːrkmənʃìp | 英wɜ́ːkmənʃìp】(職人の)手腕,技量 / 《U》《C》(仕事の)できばえ,手ぎわ / 《名》制作品,製品,細工
 workout	《名》【wə́ːrkàut | 英wɜ́ːkàut】運動,練習,トレーニング
-workpeople	《C》【wə́ːrkpìːpəl | 英wɜ́ːkpìːpəl】[工場]労働者,工員
+workpeople	《C》《複数形》【wə́ːrkpìːpəl | 英wɜ́ːkpìːpəl】[工場]労働者,工員
 workroom	《C》【wə́ːrkrùːm | 英wɜ́ːkrùːm】仕事部屋,作業室
 worksheet	《C》【wə́ːrkʃìːt | 英wɜ́ːkʃìːt】作業票 / 《C》検討事項(計画)の下書き用紙
 workshop	《C》【wə́ːrkʃɑ̀p | 英wɜ́ːkʃɔ̀p】仕事場,工作場 / 《C》《米》(セミナー形式の)研究会,討論会

@@ -2045,7 +2045,7 @@ pneumatically	《副》【numǽtikli | 英njumǽtikli】圧縮空気を含んで
 pneumatics	《U》【numǽtiks | 英njumǽtiks】気学,気体力学
 pneumoconiosis	《U》【nùːməkòunióusis | 英njùːməkə̀uniə́usis】肺塵(じん)症(塵やほこりを吸いこんで起こる肺の病気)
 pneumonia	《名》【numóunjə | 英njumə́uniə】肺炎
-poach	《自》【póutʃ | 英pə́utʃ】(卵・魚など)を熱湯に落として煮る / 《自》(…を)密猟(密漁)する《+『for』+『名』》 / 《自》(狩猟や釣りのために)…に侵入する《+『on』(『upon』)+『名』》 / 《他》…を密猟(密漁)する,盗み取る / 《自》(狩猟や釣りなどのために)…に侵入する
+poach	《他》【póutʃ | 英pə́utʃ】(卵・魚など)を熱湯に落として煮る / 《自》(…を)密猟(密漁)する《+『for』+『名』》 / 《自》(狩猟や釣りのために)…に侵入する《+『on』(『upon』)+『名』》 / 《他》…を密猟(密漁)する,盗み取る / 《自》(狩猟や釣りなどのために)…に侵入する
 poacher	《C》【póutʃər | 英pə́utʃə】密猟(密漁)者,侵入者
 pock	《C》【pɑ́k | 英pɔ́k】あばた
 pocked	=pockmarked

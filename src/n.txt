@@ -11,7 +11,7 @@ N.H.,NH	《略》New Hampshire
 N.J.,NJ	《略》New Jersey
 N.M.,NM,N.Mex.	《略》New Mexico
 N.S.	《略》Nova Scotia / 《略》New Style
-N.T.P.	《略》《U》normal temperature and pressure 平常体温ならびに血圧
+N.T.P.	《略》《U》normal temperature and pressure 標準温度・圧力
 N.Y.,NY	《略》New York
 N.Y.C.	《略》New York City
 N.Z.	《略》New Zealand
@@ -22,7 +22,7 @@ NATO	《略》North Atlantic Treaty Organization
 NB	《略》Nebraska
 NBS	《略》《固》National Bureau of Standards《米》規格基準局
 NCO	《略》《C》Noncommissioned Officer陸軍下士官
-NEA	《略》《固》National Education Association《米》連邦教育委員会
+NEA	《略》《固》National Education Association《米》全米教育協会(教育者らの団体)
 NEB	《略》《固》New English Bible新英訳聖書
 NET	《略》《固》National Educational Television 米教育テレビジョン
 NF,N.F.	《略》《U》no funds預金なし(銀行から小切手払出入への通知) / 《略》Norman French

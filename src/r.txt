@@ -220,7 +220,7 @@ radio beacon	《C》無線標識[局]
 radio beam	《C》(飛行機を誘導する)ラジオ電波;無線ビーム
 radio frequency	《名》無線周波数
 radio wave	《C》電波
-radioactive	《形》【rèidiouǽktiv | 英rèidiəuǽktiv】(光・熱を)放射する / 《形》発光する,発熱する / 《形》放射性の,放射能のある(による)
+radioactive	《形》【rèidiouǽktiv | 英rèidiəuǽktiv】放射性の,放射能のある(による);放射線を放出する
 radioactivity	《U》【rèidiouæktíviti | 英rèidiəuæktíviti】放射能;放射性
 radiocarbon	《U》【rèidioukɑ́ːrbən | 英rèidiəukɑ́ːbən】放射性炭素(生物体の年代測定に用いる)
 radiogenic	《形》【rèidioudʒénik | 英rèidiəudʒénik】放射能物質の崩壊で生じた
@@ -815,7 +815,7 @@ reduce	《他》【ridúːs | 英ridjúːs】(あるところまで)〈数量な
 reducible	《形》【ridúːsəbəl | 英ridjúːsəbəl】縮小(減少)できる,弱められる / 《形》(化合物が)還元できる / 《形》(数式が)約分できる
 reduction	《U》《C》【ridʌ́kʃən】(…を)『減らすこと』,減少,縮小,格下げ,(…の)割り引き《+『in』+『名』》 / 《C》減少(縮小)した量;割引額 / 《C》縮図,縮写 / 《U》換算約分
 redundancy	《U》【ridʌ́ndənsi】余分な言葉を使うこと,冗長,冗漫 / 《名》余分なもの;不必要な言葉
-redundancy pay	《U》自宅待機従業員に対する特別手当て
+redundancy pay	《U》人員削減による解雇に伴う手当
 redundant	《形》【ridʌ́ndənt】余計な; 冗長な, くどい; 豊富な; 《英》 解雇された, (労働力が)余剰な・余分な表現が多い・(物などが)余分な,必要以上の
 reduplicate	《他》【ridúːplikèit | 英ridjúːplikèit】…を倍加する;反復する,繰返す(repeat)
 redwing	《C》【rédwìŋ】ヨーロッパ産のツグミの一種;羽がところどころ赤い
@@ -1812,7 +1812,7 @@ rocky	《形》【rɑ́ki | 英rɔ́ki】岩の多い;岩から成る / 《形�
 rococo	《U》【rəkóukou | 英rəkə́ukəu】ロココ式(18世紀の華麗な美術・建築・装飾・音楽の様式) / 《形》ロココ式の / 《形》(建築・家具・文体など)飾りの多い・はでな;俗悪な
 rod	《C》【rɑ́d | 英rɔ́d】(木製・金属製などの)『棒,つえ』,さお;釣りざお / 《名》(刑罰に用いる)木のむち;《the ~》むち打ち,せっかん / 《名》ロッド(長さの単位;『5』1/2yards,約5m) / 《C》(目の)桿(かん)状体(弱い光にも感じる網膜細胞) / 《C》《米》《俗》ピストル
 rode	《動》【róud | 英rə́ud】rideの過去形
-rodent	《C》【róudənt | 英rə́udənt】齧歯(げっし)類の動物(ネズミ・ウサギ・リス・ビーバーの類) / 《形》齧歯類の / 《形》かじる;かじるのに適した
+rodent	《C》【róudənt | 英rə́udənt】齧歯(げっし)類の動物(ネズミ・リス・ビーバーの類) / 《形》齧歯類の / 《形》かじる;かじるのに適した
 rodeo	《名》【róudiòu | 英rə́udiə̀u】(牧牛の)かり集め / 《C》ロデオ(カウボーイが荒馬を乗り回したり,投げなわで牛を捕らえたりする公開競技会)
 rodomontade	《名》【rɑ̀dəmɑntéid | 英rɔ̀dəmɔntéid】大言壮語
 roe	《名》【róu | 英rə́u】魚卵,はららご / 《C》ノロジカ(ヨーロッパ,アジア産の小型のシカ)

@@ -84,7 +84,7 @@ Satan	《固》【séitən】(キリスト教でいう)『サタン』,魔王,�
 Satanism	《U》【séitənizəm】悪魔崇拝;悪魔教
 Saturday	《名》【sǽtərdi | 英sǽtədi】『土曜日』(Saturn's dayの意;《略》『Sat.』)
 Saturday-night Special	《C》安くて入手しやすい小口径短銃 = Saturday night Special
-Saturn	《固》【sǽtərn | 英sǽtən】サトゥルヌス(ローマ神話の農業の神;ギリシア神話のCronus(クロノス)にあたる) / 《U》土星
+Saturn	《固》【sǽtərn | 英sǽtən】サトゥルヌス(ローマ神話の農業の神;ギリシア神話のCronus(クロノス)にあたる) / 《固》土星
 Saudi Arabia	《固》サウジアラビア(中央アラビアの王国;首都はRiyadh)
 Saul	《固》【sɔ́ːl】サウル(旧約聖書でイスラエル初代の王;新約聖書で使徒パウロのもとの名)
 Sauterne,Sauternes	《U》【soutə́ːrn | 英səutɜ́ːn】ソーテルヌ
@@ -1728,7 +1728,7 @@ shave	《他》【ʃéiv】〈ひげなど〉を『そる』《+『off』+『名
 shaved ice	《名》かき氷
 shaven	《動》【ʃéivən】shaveの過去分詞・そってある・そった
 shaver	《C》【ʃéivər | 英ʃéivə】そる人;そり道具,削り道具;電気かみそり / 《C》《話》若者,小僧
-shaving	《U》【ʃéiviŋ】そること,ひげそり;削ること / 《U》《複数形で》削りくず,かんなくず
+shaving	《U》【ʃéiviŋ】そること,ひげそり;削ること / 《C》《複数形で》削りくず,かんなくず
 shaving cream	《U》ひげそり用クリーム
 shawl	《C》【ʃɔ́ːl】ショール,肩掛け
 she	《代》【ʃíː】『彼女は』,『彼女が』 / 《代》《月・船・汽車・都市・国などを指して》それは,それが / 《C》女,婦人;(動物の)雌
@@ -1981,7 +1981,7 @@ show jumping	《U》(馬術の)障害飛越
 show window	《C》ショーウインドー(店頭で商品を陳列する窓)
 showboat	《C》【ʃóubòut | 英ʃə́ubə̀ut】演芸船,ショーボート(舞台設備を持ち,芸人団を乗せて川沿いの町々を巡業する汽船)
 showcase	《C》【ʃóukeis | 英ʃə́ukeis】(店や博物館の)陳列ケース,陳列だな
-showdown	《C》【ʃóudàun | 英ʃə́udàun】最終的決着,和解,どたん場;(もくろみなどを)包み隠さず公表すること
+showdown	《C》【ʃóudàun | 英ʃə́udàun】最終的対決,決着,どたん場;(もくろみなどを)包み隠さず公表すること
 shower	《C》《U》《しばしば複数形で》【ʃáuər | 英ʃáuə】『にわか雨』,にわか雪(あられ) ・(涙・弾丸・祝福・批判などの)『雨』,(…の)洪水《+『of』+『名』》 / 《C》《米》共同して金を集めてお祝いのプレゼントを贈ること,祝い品贈呈会(特に結婚や出産を控えた婦人を祝って贈物をするパーティー) ・(また『shower bath』) / 《名》『シャワー』 / 《他》…に『水を注ぐ』・…を『降り注ぐ』 / 《自》《itを主語にして》にわか雨が降る・(…に)降り注ぐ《+『on』(『upon』)+『名』》 / 《自》シャワーを浴びる
 shower bath	《C》シャワー装置,シャワー室
 showery	《形》【ʃáuəri】にわか雨の多い
@@ -2897,7 +2897,7 @@ socialism	《U》【sóuʃəlìzəm | 英sə́uʃəlìzəm】『社会主義』
 socialist	《C》【sóuʃələst | 英sə́uʃələst】社会主義者 / 《C》《通例Socialist》社会党員 / 《形》社会主義の;社会主義者の
 socialistic	《形》【sòuʃəlístik | 英sə̀uʃəlístik】社会主義の,社会主義的な
 socialite	《C》【sóuʃəlàit | 英sə́uʃəlàit】社交界の名士
-socialization,socialisation	《U》【sòuʃələzéiʃən | 英sə̀uʃələzéiʃən】社会主義化 / 《U》社交的にすること
+socialization,socialisation	《U》【sòuʃələzéiʃən | 英sə̀uʃələzéiʃən】社会化;社会主義化 / 《U》社交的にすること
 socialize,socialise	《他》【sóuʃəlàiz | 英sə́uʃəlàiz】〈国・制度など〉を社会主義化する / 《他》〈人〉を社会生活に順応させる / 《自》社会的活動に参加する;打ち解けてつき合う
 socialized medicine	《U》医療社会化制度
 socially	《副》【sóuʃəli | 英sə́uʃəli】社会的に,社会によって / 《副》社交上;社交的に

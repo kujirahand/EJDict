@@ -131,7 +131,7 @@ Nipponese	=Japanese
 Nisei	《C》【níːséi】二世(米国在住日本人の2代目)
 Nissen hut	《C》かまぼこ型組立兵舎,英国の技師 Peter Nissenの名前に由来する
 Nixon	《固》【níksən】ニクソン(『Richard Milhous~』;1913‐;米国第37代大統領1969‐74)
-No	《U》nobeliumの化学記号
+No	《名》nobeliumの化学記号
 No.,no.	《略》《C》《数字の前に用い,冠詞をつけず》『…番』,第…号,…番地 / 《略》north / 《略》northern
 Noah	《固》【nóuə | 英nə́uə】ノア(ユダヤの信仰厚い家長;大洪水(the Flood)のとき,神の命により箱舟(ark)を作り,家族とすべての動物一つがいずつを入れて難を逃れた:旧約聖書「創世記」)
 Noah's ark	《固》ノアの箱舟
@@ -168,7 +168,7 @@ Nov.	《略》November
 Nova Scotia	《固》ノウァスコシア(カナダ南東部の半島,またその州)
 November	《名》【nouvémbər | 英nəuvémbə】11月(《略》Nov.)
 Novocaine	《U》【nóuvəkèin | 英nə́uvəkèin】ノボカイン(特に歯科治療などの局所麻酔剤の商標名)
-Np	《U》neptuniumの化学記号
+Np	《名》neptuniumの化学記号
 Number Ten	《固》No.10 Downing Streetダウニング街10番地(英国首相官邸所在地で政府中枢部)
 Numbers	《固》【nʌ́mbərz | 英nʌ́mbəz】民数記(旧約聖書の第四書)
 Nv.	《略》Nevada

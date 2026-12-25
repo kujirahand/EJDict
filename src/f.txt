@@ -1922,7 +1922,7 @@ front burner	《名》最優先
 front door	《C》玄関,正面玄関
 front office	《名》(会社などの)本社,本部,(特に)総務部,首脳部
 front-page	《形》【frʌ́ntpéidʒ】重要な,新聞の一面記事に価する
-front-rank	《名》【frʌ̀ntrǽŋk】一流,第一級
+front-rank	《形》【frʌ̀ntrǽŋk】一流の,第一級の
 frontage	《名》【frʌ́ntidʒ】(建物・地所の)正面,前面 / 《名》(建物・地所の)正面幅,間口 / 《名》(建物・地所の)向き
 frontal	《形》【frʌ́ntəl】正面の,前面の
 frontbench	《名》【frʌ́ntbèntʃ】大臣,野党の幹部(議会で正面に近い席につくことから)

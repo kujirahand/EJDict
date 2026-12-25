@@ -4893,7 +4893,7 @@ surv.	《略》survey / 《略》surveying / 《略》surveyor
 surveillance	《U》【sərvéiləns | 英səvéiləns】(特に容疑者・囚人などの)監視,見張り / 《U》監督,指揮
 survey	《他》【sə́ːrvei | 英sɜ́ːvei】(全体的に)〈景色など〉を『見渡す』,〈情勢など〉を『概観する』 / 《他》(状態・価値などを確かめるため詳細に)…を『調査する』,検分する / 《他》〈土地〉を『測量する』 / 《自》土地を測量する / 《C》《U》(…の)(詳細な)『調査』,検分《+of+名》 / 《C》(…を)『見渡すこと』,(…の)概観《+of+名》 / 《C》《U》(土地の)測量 / 《C》測量図
 surveying	《U》【sərvéiiŋ | 英səvéiiŋ】測量;測量学;測量の職員
-surveyor	《C》【sərvéiər | 英səvéiə】測量技師;建築物鑑定士;《しばしば Surveyor》検査官
+surveyor	《C》【səvéiər | 英səvéiə】測量技師;建築物鑑定士;《しばしば Surveyor》検査官
 survival	《U》【sərváivəl | 英səváivəl】(…が)生き残ること,(…の)生存,残存《+of+名》 / 《C》生存者,残存者;残存物,遺物
 survival kit	《C》救命用具(緊急時に必要な衣服・食糧・薬品など)
 survive	《動》【sərváiv | 英səváiv】…の後まで生きる, …より長生きする; 助かる; 耐える・生き残る; 残存する
@@ -5058,7 +5058,7 @@ swivel	《C》【swívəl】さる環(かん),回し継ぎ手(片方が自由に
 swiz	《名》【swíz】失望;詐欺,ぺてん
 swizzle	《C》【swízəl】スウィズル(ラム酒・ライムジュース・砕き氷・砂糖などを混ぜたカクテル)
 swizzle stick	《C》あわ立て棒(ハイボールやカクテルをかき混ぜるのに使う棒)
-swob	【swɑ́b | 英swɔ́b】=swab
+swob	【swɑ́b | 英swɔ́b】swab
 swollen	《動》【swóulən | 英swə́ulən】swell の過去分詞 / 《形》膨れた,はれあがった;(…で)膨れた《+with+名》 / 《形》《名詞の前にのみ用いて》誇大な,大げさな
 swollen head	=swelled head
 swoon	《C》《U》【swúːn】気絶,卒倒(faint) / 《自》《文またはおどけて》無我夢中になる / 《自》気絶する,卒倒する

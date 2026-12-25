@@ -441,7 +441,7 @@ hard cash	《U》現金,即金
 hard cider	=cider 2
 hard coal	《U》無煙炭
 hard court	《C》アスファルト(コンクリート)テニスコート
-hard currency	《名》(ドルなど)他国通貨に容易に換えられる硬貨
+hard currency	《名》(ドルなど)他国通貨に容易に換えられる通貨
 hard drink	《名》アルコール分の強い飲料(ウイスキーなど)
 hard drinker	《C》大酒飲み
 hard drug	《名》麻薬(ヘロインなど)

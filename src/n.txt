@@ -246,7 +246,7 @@ narrowly	《副》【nǽrouli | 英nǽrəuli】狭く,細く;限定して / 《�
 narrowness	《U》【nǽrounis | 英nǽrəunis】(幅が)狭いこと / 《U》(範囲などが)限られていること
 narthex	《C》【nɑ́ːrθeks | 英nɑ́ːθeks】拝廊(教会の正面入口から本堂に至る広間になっている廊下)
 narwhal	《C》【nɑ́ːrwəl | 英nɑ́ːwəl】イッカク(寒帯の海に住む鯨の一種で,雄には角のような長いきばが一本ある)
-nasal	《形》《名詞の前にのみ用いて》【néizəl】鼻の / 《形》鼻声の / 《形》(音声が)鼻音の / 《C》《U》(音声で)鼻音;鼻音字([m][n][g])
+nasal	《形》《名詞の前にのみ用いて》【néizəl】鼻の / 《形》鼻声の / 《形》(音声が)鼻音の / 《C》《U》(音声で)鼻音([m][n][ŋ]);鼻音字
 nasalization,nasalisation	《名》【nèizəlaizéiʃən】鼻音化
 nasalize,nasalise	《他》【néizəlàiz】…を鼻声で発音する,鼻音化する / 《自》鼻声で言う
 nascent	《形》【nǽsənt】始まりの,初期の

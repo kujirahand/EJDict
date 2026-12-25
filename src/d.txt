@@ -1594,7 +1594,7 @@ disjoin	《他》【disdʒɔ́in】…を引き離す,分離する
 disjoint	《形》【disdʒɔ́int】〈数学〉共通部分を持たない / 《形》交差しない / 《他》分離する / 《他》関節を外す
 disjointed	《形》【disdʒɔ́intid】(考え・文章などが)支離滅裂の,脈絡を欠いた
 disjointedly	《副》【disdʒɔ́intidli】ばらばらに,とりとめなく
-disjunctive	《形》【disdʒʌ́ŋktiv】(文法で)隣接的な / 《C》隣接的接続詞(but,either,orなど)
+disjunctive	《形》【disdʒʌ́ŋktiv】(文法で)対立・選択を表す / 《C》対立・選択を表す接続詞(but,either,orなど)
 disk	《C》【dísk】『円盤』;円盤の表面 / 《C》植物,動物の平たく丸い組織・部分;椎間板(ついかんばん) / 《C》(数学で)円板(円によって囲まれた範囲) / 《C》レコード
 disk jockey	《C》ディスクジョッキー(おしゃべりを交え音楽を聞かせるラジオ番組のアナウンサー)
 dislike	《他》【disláik】…を『嫌う』(進行形にできない) / 《U》《C》(…を)『嫌いなこと』,いや気,嫌悪《+『for』(『of』)+『名』(do『ing』)》

@@ -75,7 +75,7 @@ Leonardo da Vinci	《固》レオナルドダビンチ(1452‐1519;イタリア�
 Lesotho	《固》【ləsúːtu】レソト(アフリカ南部の王国;もと英国領)
 Levant	《固》【livǽnt】レバント(地中海東部の沿岸地方;特にその地方の諸国)
 Levantine	《C》【lévəntàin】レバント地方の人 / 《形》レバント地方の
-Levite	《固》【lévait】レビ(レビ族の祖;旧約聖書「創世記」) / 《C》レビ族の人,レビ人(ユダヤの神殿で祭司の補佐を務めた者)
+Levite	《C》【líːvait】レビ族の人,レビ人(ユダヤの神殿で祭司の補佐を務めた者)
 Leviticus	《固》【livítəkəs】レビ記(旧約聖書中の一書)
 Lexington	《固》【léksiŋtən】レキシントン(米国Massachusetts州東部の町;米国独立戦争の最初の戦いが行われた場所)
 Li	《名》lithiumの化学記号

@@ -792,7 +792,7 @@ patrolman	《C》【pətróulmən | 英pətrə́ulmən】巡回者,巡視者 / �
 patron	《C》【péitrən】(個人・主義・事業などの)『後援者』,保護者,パトロン《+『of』,『名』》 / 《C》(商店・レストランなどの)『お得意』,顧客《+『of』+『名』》
 patron saint	《C》(個人・グループ・職業・土地・国家などの)守護聖人
 patronage	《U》【pǽtrənidʒ】(パトロンとしての)後援,保護,奨励 / 《名》《しばしばa~》(店・ホテルなどの)ひいき,愛顧 / 《名》恩着せがましい態度 / 《U》(官職の)任命権;(政府との契約などの)授与権《+『of』+『名』》 / 《C》(任命権内にある)官職;授与権事項
-patroness	【péitrənis】patronの女性形
+patroness	《C》【péitrənis】patronの女性形
 patronize,patronise	《他》【péitrənàiz】〈芸術家・施設など〉を後援する,保護する,奨励する / 《他》〈商店・ホテルなど〉をひいきにする,の得意客となる / 《他》〈人〉に恩人ぶる,恩を着せる
 patronizing,patronising	《形》【patronizing péitrənàiziŋ; patronising pǽtrənàiziŋ】恩人ぶる,恩着せがましい;横柄な
 patronymic	《形》【pæ̀trənímik】父や祖父の名にちなんだ / 《C》父や祖父の名にちなんだ名前

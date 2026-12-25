@@ -9,7 +9,7 @@ O.S.F.	《略》《固》Order of St.Francisフランシスコ修道会
 OAP	《略》《C》Old Age Pensioner 老齢年金受給者
 OAS	《略》《固》Organization of American States 米州機構
 OAU	《略》《固》Organization of African Unity アフリカ統一機構
-OCAS	《略》《固》Organization of Central American States 米中央州機構
+OCAS	《略》《固》Organization of Central American States 中米諸国機構
 OCD	《略》《U》Obsessive-Compulsive Disorder(強迫性障害;強迫神経症)
 OCR	《略》《他》~をOCR処理する、~をスキャナで読み込んでデジタル化する / 《略》《C》=optical character reader 光学式文字読取装置 / 《略》《U》=optical character recognition 光学式文字認識
 OCS	《略》《C》officer candidate school(軍の)幹部候補生学校

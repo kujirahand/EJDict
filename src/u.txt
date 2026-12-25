@@ -161,7 +161,7 @@ unbelievably	《副》【ʌ̀nbilíːvəbli】信じられないほど
 unbeliever	《C》【ʌ̀nbilíːvər | 英ʌ̀nbilíːvə】信じない人,信仰のない人
 unbelieving	《形》【ʌ̀nbilíːviŋ】信じない;懐疑的な / 《形》信仰心のない
 unbend	《他》【ənbénd】〈曲がったもの〉を真っすぐに伸ばす(straighten) / 《他》…の緊張を解く,をくつろがせる / 《他》〈帆〉をゆるめる,はずす;〈船のロープ〉をゆるめる / 《自》くつろぐ,打ち解ける / 《自》〈曲がったものが〉真っすぐになる
-unbending	《形》【ənbéndiŋ】(性格・意志など)断固とした,がんこな / 《形》曲がらない,堅い / 《形》くつろがせる
+unbending	《形》【ənbéndiŋ】(性格・意志など)断固とした,がんこな / 《形》曲がらない,堅い / 《形》打ち解けない,堅苦しい
 unbent	《動》【ənbént】unbend の過去・過去分詞
 unbiased,unbiassed	《形》【ənbáiəst】偏見のない,公平な
 unbidden	《形》【ənbídən】招かれない / 《形》命令によらない,自発的な
@@ -683,7 +683,7 @@ unreserved	《形》【ʌ̀nrizə́ːrvd | 英ʌ̀nrizɜ́ːvd】遠慮のない
 unreservedly	《副》【ʌ̀nrizə́ːrvidli | 英ʌ̀nrizɜ́ːvidli】遠慮なく,率直に;無条件に
 unresponsive	《形》【ʌ̀nrispɑ́nsiv | 英ʌ̀nrispɔ́nsiv】反応(手ごたえ)のない
 unrest	《U》【ənrést】(政治的・経済的な)不安,不穏;(心の)落着きのなさ,不安,心配
-unrestrained	《形》【ʌ̀nristréind】抑制されない,遠慮のない / 《形》任意の
+unrestrained	《形》【ʌ̀nristréind】抑制されない,遠慮のない / 《形》自然な,のびのびした
 unrip	《他》【ʌ̀nríp】…を切り開く,引き裂く;〈織物・編物など〉をほどく,明らかにする
 unripe	《形》【ənráip】(果実などが)未熟の / 《形》(時機などが)早すぎる;(人が)未発達の
 unrivaled,unrivalled	《形》【ənráivəld】無比の,抜群の;(…では)無比の《+『in』+『名』》(incomparable)

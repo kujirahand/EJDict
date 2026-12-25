@@ -1373,7 +1373,7 @@ micrometer	《C》【maikrɑ́mitər | 英maikrɔ́mitə】測微計,マイク�
 microminiaturization	《U》【màikroumìniətʃərizéiʃən | 英màikrəumìniətʃərizéiʃən】(電子装置などの)超小型化
 micron	《C》【máikrɑn | 英máikrɔn】ミクロン(100万分の1メートル;記号はμ)
 microorganism	《C》【màikrouɔ́ːrɡənìzəm | 英màikrəuɔ́ːɡənìzəm】微生物
-microphone	《C》【máikrəfòun | 英máikrəfə̀un】『マイクロフォン』,拡声器
+microphone	《C》【máikrəfòun | 英máikrəfə̀un】『マイクロフォン』,マイク
 microplastic	《名》【máikrouplæ̀stik | 英máikrəuplæ̀stik】マイクロプラスチック(5ミリ未満のプラスチックの破片)
 microscope	《C》【máikrəskòup | 英máikrəskə̀up】『顕微鏡』
 microscopic	《形》【màikrəskɑ́pik | 英màikrəskɔ́pik】顕微鏡の,顕微鏡による / 《形》《しばしば《話》》非常に小さい,微細な / 《形》非常に綿密な

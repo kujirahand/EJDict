@@ -1004,7 +1004,7 @@ equally	《副》【íːkwəli】『平等に』,同等に;『均一に』,均�
 equanimity	《U》【ìːkwənímiti】(心の)落ち着き,平静,冷静
 equate	《他》【ikwéit】(…と)…が等しいと見なす,を等しく扱う《+『名』+『with』+『名』》 / 《他》(…と)…を等しくする《+『名』+『with(to)』+『名』》 / 《他》(数学で)…を等式化する
 equation	《C》【ikwéiʒən】等式; 方程式
-equator	《固》【ikwéitər | 英ikwéitə】(地球・天体の)『赤道』
+equator	《名》【ikwéitər | 英ikwéitə】(地球・天体の)『赤道』
 equatorial	《形》【ìːkwətɔ́ːriəl】(地球・天体の)赤道の,赤道上の / 《形》赤道特有の
 equerry	《C》【ékwəri】(英国王室の)侍従
 equestrian	《形》【ikwéstriən】馬術の;馬上の / 《C》騎手;(特に)曲馬師
@@ -1047,7 +1047,7 @@ erelong	《副》【eərlɔ́ːŋ | 英eəlɔ́ŋ】まもなく,遠からず
 eremite	=hermit
 erg	《C》【ə́ːrɡ | 英ɜ́ːɡ】エルグ(エネルギーの単位)
 ergo	《接》【ə́ːrɡou | 英ɜ́ːɡəu】それ故に,したがって
-ergonomics	《C》【ə̀ːrɡənɑ́miks | 英ɜ̀ːɡənɔ́miks】人体工学
+ergonomics	《U》【ə̀ːrɡənɑ́miks | 英ɜ̀ːɡənɔ́miks】人体工学
 ergot	《名》【ə́ːrɡət | 英ɜ́ːɡət】麦角(ばっかく)病(麦角菌によるライ麦など穀物の病気) / 《U》麦角(止血剤・子宮収縮剤用)
 ermine	《C》【ə́ːrmin | 英ɜ́ːmin】白テン,オコジョ(北国地域に住むエゾイタチ) / 《U》アーミンの毛皮
 erode	《他》【iróud | 英irə́ud】〈酸などが〉〈金属類〉を腐食する;〈水滴・雨・波などが〉…を浸食する

@@ -3533,7 +3533,7 @@ cornet	《C》【kɔrnét | 英kɔ́ːnit】コルネット(管楽器の一種) 
 cornfield	《C》《米》【kɔ́ːrnfìːld | 英kɔ́ːnfìːld】とうもろこし畑 / 《C》《英》穀草畑,小麦畑
 cornflakes	《名》【kɔ́ːrnflèiks | 英kɔ́ːnflèiks】コーンフレーク(とうもろこしをつぶして焼いた薄片;牛乳,砂糖などを入れ朝食に食べる)
 cornflour	=cornstarch
-cornflower	《C》【kɔ́ːrnflàuər | 英kɔ́ːnflàuə】ヤグルマギク[の花](北米産)
+cornflower	《C》【kɔ́ːrnflàuər | 英kɔ́ːnflàuə】ヤグルマギク[の花](地中海沿岸原産)
 cornhusk	《C》【kɔ́ːrnhʌ̀sk | 英kɔ́ːnhʌ̀sk】とうもろこしの皮
 cornice	《C》【kɔ́ːrnis | 英kɔ́ːnis】じゃ腹(壁や柱の上部・軒下などに取り付けた突起状の装飾物) / 《C》(室内の壁と天井との間の)繰形(くりがた) / 《C》雪庇(せっぴ),雪ひさし
 cornmeal	《U》【kɔ́ːrnmíːl | 英kɔ́ːnmíːl】ひき割りとうもろこし
@@ -3592,7 +3592,7 @@ corrigible	《形》【kɔ́ːridʒəbəl | 英kɔ́ridʒəbəl】訂正しう�
 corroborate	《他》【kərɑ́bərèit | 英kərɔ́bərèit】〈意見・信念など〉を確証する,裏付ける
 corroboration	《名》【kərɑ̀bəréiʃən | 英kərɔ̀bəréiʃən】確証すること,事実を裏付けること / 《名》確証のための情報,裏付け
 corroborative	《形》【kərɑ́bəreitiv | 英kərɔ́bəreitiv】確証の,確証的な
-corroborator	《C》【kərɑ́bəreitər | 英kərɔ́bəreitə】確証のある人(物,情報,事実)
+corroborator	《C》【kərɑ́bəreitər | 英kərɔ́bəreitə】裏付けをする人(物,情報,事実)
 corroboree	《名》【kərɑ́bəri | 英kərɔ́bəri】オーストラリア原住民の祭;その踊り(歌) / 《C》《話》騒々しいパーティー(踊り)
 corrode	《他》【kəróud | 英kərə́ud】…を浸食する,腐食する / 《自》腐食する
 corrosion	《U》【kəróuʒən | 英kərə́uʒən】(特に金属の)腐食,腐食状態 / 《名》(腐食による)さび

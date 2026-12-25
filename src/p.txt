@@ -2985,7 +2985,7 @@ prison breaking	《U》脱獄,牢(ろう)破り
 prison camp	《C》捕虜収容所
 prison visitor	《C》囚人(捕虜)慰問者
 prisoner	《C》【prízənər | 英prízənə】(服役中の)『囚人』;(未決の)拘置人,刑事被告人 / =prisoner of war / 《C》自由を奪われた人,動きがとれなくなった人(動物) / 《C》捕虜
-prisoner of war	《C》捕虜(《略》『PPX,P.O.W.』)
+prisoner of war	《C》捕虜(《略》『POW,P.O.W.』)
 prissily	《副》【prísəli】いやに礼儀正しく,きちんとして,とりすまして
 prissiness	《U》【prísənəs】いやに礼儀正しいこと,とりすましていること
 prissy	《形》【prísi】やかましい,こうるさい

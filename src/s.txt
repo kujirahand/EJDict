@@ -4539,14 +4539,14 @@ subtraction	《名》【səbtrǽkʃən】引き算;控除
 subtractive	《形》【səbtrǽktiv】引き算の;控除の
 subtrahend	《C》【sʌ́btrəhènd】(数学で)減数
 subtropical	《形》【səbtrɑ́pikəl | 英səbtrɔ́pikəl】亜熱帯の
-subtropics	《固》【səbtrɑ́piks | 英səbtrɔ́piks】亜熱帯地方
+subtropics	《名》《複数形》《the~》【səbtrɑ́piks | 英səbtrɔ́piks】亜熱帯地方
 suburb	《C》【sʌ́bə̀ːrb | 英sʌ́bɜ̀ːb】(都市の近くの住宅地区としての)『郊外』,近郊 / 《名》《the suburbs》《集合的に》(中心街に対して都市の)郊外[住宅地]
 suburban	《形》【səbə́ːrbən | 英səbɜ́ːbən】郊外の / 《形》郊外じみた,やぼったい,偏狭な
 suburbanite	《C》【səbə́ːrbənàit | 英səbɜ́ːbənàit】郊外居住者
 suburbia	《名》《集合的に》【səbə́ːrbiə | 英səbɜ́ːbiə】郊外 / 《名》《集合的に》郊外居住者 / 《U》郊外居住者の生活様式
 subvention	《C》【səbvénʃən】(政府などからの)補助金,助成金
 subversion	《U》【səbvə́ːrʒən | 英səbvɜ́ːʒən】転覆,打倒,破壊
-subversive	《形》【səbvə́ːrziv | 英səbvɜ́ːziv】くつがえす,転覆する,破壊する / 《C》破壊活動分子
+subversive	《形》【səbvə́ːrziv | 英səbvɜ́ːziv】(体制などを)くつがえそうとする,破壊的な / 《C》破壊活動分子
 subvert	《他》【səbvə́ːrt | 英səbvɜ́ːt】〈政府など〉をくつがえす,破壊する / 《他》《まれ》〈忠誠心・信仰・主義など〉を破壊する,堕落させる,腐敗させる
 subway	《C》《U》《米》【sʌ́bwèi】『地下鉄』(《英》underground, tube) / 《C》地下道(underpass)
 subzero	《形》【sʌ́bzìərou | 英sʌ́bzìərəu】(特に)華氏零度以下の,氷点下の

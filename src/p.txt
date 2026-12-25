@@ -980,7 +980,7 @@ pen-and-ink	《形》《名詞の前にのみ用いて》【pènəníŋk】ペ�
 penal	《形》【píːnəl】(特に,法的な)刑罰の / 《形》刑事上の
 penal servitude	《U》(強制労働を伴う)懲役
 penal settlement	《C》犯罪者植民地,流刑地
-penalization,penalisation	《名》【pìːnəlaizéiʃən】有罪;刑罰
+penalization,penalisation	《名》【pìːnəlaizéiʃən】罰すること;刑罰
 penalize,penalise	《他》【píːnəlaiz】(法律・規則などで)(…に対して)…を罰する,に有罪の宣告をする《+『名』+『for』+『名』(do『ing』)》 / 《他》(競技などで…に対して)…に罰(ペナルティー)を課す《+『名』+『for』+『名』(do『ing』)》
 penalty	《C》《U》【pénəlti】『刑罰』,処罰 / 《C》《U》(ある行為・状態に伴う)不利益 / 《C》『罰金』,違約金,反則金 / 《C》(スポーツ・競技で,反則に対する)『罰則』,ペナルティー;(前回の勝者に対する)ハンディキャップ
 penalty area	《C》(サッカーの)反則区域

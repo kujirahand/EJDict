@@ -625,7 +625,7 @@ satchel	《C》【sǽtʃəl】肩掛けカバン(教科書などを入れる通�
 sate	《他》【séit】〈欲望・食欲など〉を満足させる / 《他》《受動態で》(…で)〈人〉を飽き飽きさせる《+『名』+『with』+『名』》
 sateen	《U》【sætíːn】(サテン(satin)に似せた)綿じゅす
 satellite	《C》【sǽtəlait】衛星(主惑星を回転する天体物)・人工衛星・衛星国家・従者
-satiable	《形》【séiʃiəbəl】十分に満足させる,飽き飽きさせる
+satiable	《形》【séiʃiəbəl】満たすことができる,満足させられる
 satiate	=sate
 satiety	《U》【sətáiiti】満腹,満喫,飽き飽きすること
 satin	《U》【sǽtən】しゅす,サテン / =satiny
@@ -1379,7 +1379,7 @@ semifinal	《形》【sèmifáinəl】準決勝の / 《C》準決勝
 semimonthly	《形》【sèmimʌ́nθli】半月ごとの,月2回の / 《副》半月ごとに,月2回 / 《C》月2回の刊行物
 seminal	《形》【sémənəl】独創的な,将来性のある / 《形》(比較変化なし)精液の
 seminar	《C》【sémənɑ̀ːr | 英sémənɑ̀ː】(指導教授のもとで行う大学の)研究(演習)グループ,研究会,演習,セミナー,ゼミナール
-seminarian	《C》【sèmənéəriən】(体にカトリックの)神学校の学生(神学生)
+seminarian	《C》【sèmənéəriən】神学校の学生(神学生)
 seminarist	《C》【séminərìst】神学校の学生
 seminary	《C》【sémənèri | 英sémənəri】(聖職者を養成する)神学校 / 《C》《古》(high school以上の)学校,(特に女子の)専門学校
 semiofficial	《形》【sèmiəfíʃəl】半官半民の
@@ -1496,7 +1496,7 @@ sera	《C》【síərə】serumの複数形
 seraglio	《C》【sirǽljou | 英sirǽljəu】(イスラム教国の)後宮,ハレム
 serape	《C》【sərǽpi】セラーペ(ラテンアメリカで用いるはでな色彩肩掛けまたはひざ掛け)
 seraph	《C》【sérəf】最高位の天使(聖書の中の人の形をした3対の翼のある天使)
-seraphic	《形》【sirǽfik】天使のような;気高く神神(こうごう)しい
+seraphic	《形》【sirǽfik】天使のような;気高く神々(こうごう)しい
 seraphim	《C》【sérəfim】seraphの複数形
 sere	《形》【síər | 英síə】枯れた,しなびた
 serenade	《名》【sèrənéid】セレナード,小夜(さよ)曲 / 《他》〈人〉のためにセレナードを歌う(演奏する) / 《自》セレナードを演奏する

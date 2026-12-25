@@ -74,7 +74,7 @@ Th.	《略》Thursday
 Th.D.	《略》《名》Doctor of Theology 神学博士
 Thai	《形》【tái】タイの / 《形》タイ人の / 《形》タイ語の / 《C》タイ人 / 《U》タイ語
 Thailand	《固》【táilənd】タイ(東南アジア中部の王国;首都は Bangkok)
-Thailander	=Thai 2
+Thailander	《C》タイ人
 Thames	《固》【témz】テムズ川(英国南部の川;ロンドン市内を流れる)
 Thanksgiving Day	《名》感謝祭(《米》では今は11月の第4木曜日,カナダでは10月の第2月曜日;turkey(七面鳥)やpumpkin pie(カボチャのパイ)などの料理で祝う)
 Theban	《形》【θíːbən】(ギリシア・エジプトの)テーベの / 《C》(ギリシア・エジプトの)テーベ人

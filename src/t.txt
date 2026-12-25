@@ -1538,10 +1538,10 @@ trade price	《名》卸値段
 trade school	《C》職業学校
 trade wind	《C》貿易風(熱帯地方で赤道の北側では北東から,南側では南東から吹く)
 trademark	《C》【tréidmɑ̀ːrk | 英tréidmɑ̀ːk】商標 / 《C》(ある人に特有の)行動様式 / 《他》…に商標を付ける / 《他》…を商標として登録する
-tradeoff	《C》【tréidɔ̀ːf | 英tréidɔ̀f】取り引き
+tradeoff	《C》【tréidɔ̀ːf | 英tréidɔ̀f】トレードオフ,一方を得るために他方を犠牲にすること
 trader	《C》【tréidər | 英tréidə】商人,貿易業者
 tradesman	《C》【tréidzmən】商人,(特に)小売商人 / 《C》(得意先に注文を聞いて回る)御用聞き
-tradespeople	《C》【tréidzpìːpəl】小売商人
+tradespeople	《C》《複数形》【tréidzpìːpəl】小売商人
 trading	《形》【tréidiŋ】商業に従事する / 《形》[物々]交換する
 trading estate	《C》(国または地方自治体の)産業地区
 trading post	post 《名》4

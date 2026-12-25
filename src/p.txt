@@ -2773,7 +2773,7 @@ presbyter	《C》【prézbitər | 英prézbitə】(キリスト教の)長老(=el
 presbytery	《C》【prézbitèri | 英prézbitəri】(教会堂の聖歌隊席裏の)内陣・(長老教会の)中会;中会管轄区域・(カトリック教の)司祭館・(キリスト教)長老会(管轄区)・(集合的) 中会管轄下の全教会; (教会の)司祭席
 preschool	《形》《名詞の前にのみ用いて》【príːskúːl】小学校入学前の,学齢未満の / 《C》【príːskùːl】幼稚園より手前の児童の通う幼稚園予科のような施設(保育園=day-care centerとは異なる)
 prescience	《U》【príːʃiəns】予知,先見の明
-prescient	《形》【présiənt】予測できる,推測可能な
+prescient	《形》【présiənt】先見の明のある,未来を予見できる
 prescribe	《他》【priskráib】〈守るべき規則・方針など〉を『規定する』,『勧める』,指示する / 《他》《『prescribe』+『名』〈人〉+『名』〈薬〉=『prescribe』+『名』+『for』+『名』》〈人〉に〈薬〉を処方する / 《自》規定する,指示する / 《自》(病人・病気に対して)処方を書く
 prescribed	《形》【priskráibd】定められた / 《形》処方された
 prescript	《C》【príːskript】規定,指令

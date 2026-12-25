@@ -3426,7 +3426,7 @@ psychosexual	《形》【sàikousékʃuəl | 英sàikəusékʃuəl】性心理�
 psychosis	《名》【saikóusis | 英saikə́usis】(重度の)精神病,精神異常
 psychosomatic	《形》【sàikousoumǽtik | 英sàikəusəumǽtik】精神と身体の,心身相関の
 psychotherapist	《C》【sàikouθérəpist | 英sàikəuθérəpist】精神(心理)療法医
-psychotherapy	《U》【sàikouθérəpi | 英sàikəuθérəpi】精神催眠療法,心理療法
+psychotherapy	《U》【sàikouθérəpi | 英sàikəuθérəpi】精神療法,心理療法
 psychotic	《形》【saikɑ́tik | 英saikɔ́tik】精神病の / 《C》精神病患者
 psychotically	《副》【saikɑ́tikli | 英saikɔ́tikli】精神病的に,精神病患者のように
 pt.	《略》pint[s] / 《略》part / 《略》point / 《略》payment
@@ -3447,7 +3447,7 @@ pubic	《形》【pjúːbik】恥丘の,恥骨の
 pubis	《C》【pjúːbis】恥骨
 publ.	《略》public / 《略》publication / 《略》published / 《略》publisher
 public	《形》《名詞の前にのみ用いて》【pʌ́blik】『公の』,『公共の』,公衆の / 《形》公開の / 《形》《名詞の前にのみ用いて》『公務の』,公務に従事する / 《形》一般に知れ渡っている,周知の / 《名》《the~》《集合的に》『一般の人々』,公衆 / 《名》《the~》《a~》…界,…仲間
-public address system	《C》拡声装置一式(マイク・アンプ・スピーカーなどを含む;《略》『PT』)
+public address system	《C》拡声装置一式(マイク・アンプ・スピーカーなどを含む;《略》『PA』)
 public assistance	《U》生活保護費
 public bar	《C》酒場(public house)の一室;(旅館・ホテルの)バー
 public company	《C》株式公開の会社

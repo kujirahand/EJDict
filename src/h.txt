@@ -1320,7 +1320,7 @@ honeydew	《名》【hʌ́nidùː | 英hʌ́nidjùː】暑い季節に植物の�
 honeydew melon	《C》甘露メロン(甘味の強いメロンの一種)
 honeyed	《形》【hʌ́nid】みつをもった,みつで甘味をつけた;みつのように甘い
 honeymoon	《C》【hʌ́nimùːn】新婚旅行(休暇),ハネムーン / 《C》《U》みつ月;幸福な期間 / 《自》(…で)新婚休暇を過ごす,(…へ)新婚旅行をする《+『in』(『at』)+『名』》
-honeymoon bridge	《C》二人するブリッジ
+honeymoon bridge	《C》二人でするブリッジ
 honeymooner	《C》【hʌ́nimùːnər | 英hʌ́nimùːnə】新婚旅行者
 honeysuckle	《名》【hʌ́nisʌ̀kəl】スイカズラ(常緑のつる植物)
 honk	《名》【hɑ́ŋk | 英hɔ́ŋk】ガンの鳴き声 / 《名》(自動車などの)警笛の音 / 《自》〈ガンが〉鳴く / 《自》〈人・自動車が〉警笛を鳴らす / 《他》〈自動車の警笛〉を鳴らす
@@ -1722,7 +1722,7 @@ hwy.	《略》highway
 hyacinth	《C》【háiəsinθ】ヒヤシンス / 《U》ヒヤシンス色(青みがかったスミレ色)
 hyaena,hyena	=hyena / 《C》ハイエナ(アジア・アフリカ産; 死肉を食べ夜行性で,ほえ声は悪魔の笑い声にたとえられる)語源はギリシア語「雌豚」の意・貪欲な人
 hyalite	《U》【háiəlàit】玉滴石
-hybrid	《C》【háibrid】(動植物の)雑種,(物の)混成物 / 《C》混種語(語源の異なる二つ以上の要素から成る語;たとえばshortageは英語(short)とフランス語(hybridage)の混種語) / 《形》雑種(混成)の
+hybrid	《C》【háibrid】(動植物の)雑種,(物の)混成物 / 《C》混種語(語源の異なる二つ以上の要素から成る語;たとえばshortageは英語のshortとフランス語由来の接尾辞-ageから成る) / 《形》雑種(混成)の
 hybridization,hybridisation	《U》【hybridization hàibridaizéiʃən; hybridisation hàibridizéiʃən】交配,異種混合
 hybridize,hybridise	《他》【háibridàiz】〈異種〉を交配させる,…の雑種を作る / 《自》雑種を生む
 hydrangea	《C》【haidréindʒə】アジサイ(紫陽花)

@@ -2293,7 +2293,7 @@ popularity	《U》【pɑ̀pjəlǽriti | 英pɔ̀pjəlǽriti】(人の間での)�
 popularization,popularisation	《U》【pɑ̀pjələrəzéiʃən | 英pɔ̀pjələrəzéiʃən】大衆化,普及
 popularize,popularise	《他》【pɑ́pjuləràiz | 英pɔ́pjuləràiz】…を大衆向きにする,一般向にする / 《他》…を普及させる,広める / 《他》…の評判をよくする
 popularly	《副》【pɑ́pjələrli | 英pɔ́pjələli】一般に(generally) / 《副》大衆に分かるように,通俗的に / 《副》大衆の手の届くように,安く
-populate	《他》【pɑ́pjulèit | 英pɔ́pjulèit】(植民のために)…に人を移住させる,植民する / 《自》《しばしば受動態で》〈ある所〉に住む
+populate	《他》【pɑ́pjulèit | 英pɔ́pjulèit】(植民のために)…に人を移住させる,植民する / 《他》《しばしば受動態で》〈ある所〉に住む
 population	《U》《C》【pɑ̀pjəléiʃən | 英pɔ̀pjəléiʃən】『人口』,住民の数 / 《名》《the~》《集合的に》(一定地域の)『全住民』 / 《名》《the~》(特定階層の)人々,連中 / 《U》《C》(一定の区域内にいる)動植物の個体数
 populism	《U》【pɑ́pjəlìzəm | 英pɔ́pjəlìzəm】(米国の)人民党(Populist Party)の主義(政策)
 populous	《形》【pɑ́pjuləs | 英pɔ́pjuləs】人口の多い,人口密度の高い
@@ -2367,7 +2367,7 @@ positiveness	《U》【pɑ́zitivnis | 英pɔ́zitivnis】明白さ,確実性;�
 positivism	《U》【pɑ́zitivìzəm | 英pɔ́zitivìzəm】実証主義 / 《U》積極性,明確性
 positron	《C》【pɑ́zitrɑ̀n | 英pɔ́zitrɔ̀n】陽電子,ポジトロン
 poss.	《略》possible
-posse	《C》【pɑ́si | 英pɔ́si】(米国:保安官(sheriff)が犯人逮捕などのために召集する)武装隊・民兵隊・武装隊・捜索隊・《話》(通例共通の目的を持った)群衆・《話》 (大)集団・《米》 (麻薬犯罪などに関わる)ジャマイカ人暴力団
+posse	《C》【pɑ́si | 英pɔ́si】(米国:保安官(sheriff)が犯人逮捕などのために召集する)武装隊・民兵隊・捜索隊・《話》(通例共通の目的を持った)群衆・《話》 (大)集団・《米》 (麻薬犯罪などに関わる)ジャマイカ人暴力団
 possess	《他》【pəzés】(財産として)…を『所有する』,持っている / 《他》(性質・特性として)…を持っている,備えている / 《他》《しばしば受動態で》〈悪霊・悪い考えなどが〉〈人〉に『とりつく』,に乗り移る
 possessed	《形》【pəzést】(強い感情・悪霊・狂気などに)とりつかれた,常軌を逸した / 《形》《文》《補語にのみ用いて》《『be possessed of』+『名』》(…を)持っている
 possession	《U》【pəzéʃən】(…の)『所有』,所持《+『of』+『名』》 / 《C》《しばしば複数形で》『所有物』;財産(property) / 《C》領地,領土 / 《U》(悪魔などに)とりつかれること

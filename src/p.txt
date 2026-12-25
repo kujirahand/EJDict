@@ -2880,7 +2880,7 @@ preventive	《形》【privéntiv】予防の,防止する,妨げる;(…を)予
 preventive detention	《名》予防拘禁(おもに政治上の理由で裁判をせずに容疑者を拘束すること) / 《名》《英》予備拘置
 preview,prevue	《C》【príːvjùː】試写会,試演会,(展覧会などの)内見(ないけん) / 《U》《C》予習 / 《C》予告編,予告番組 / 《他》…の試写(試演)を見る(見せる)
 previous	《形》《名詞の前にのみ用いて》【príːviəs】(時間・順序の上で)『前の』,先の,以前の / 《形》《補語にのみ用いて》《話》早まった,せっかちすぎる
-previous conviction	《名》判例
+previous conviction	《名》前科,以前の有罪判決
 previously	《副》【príːviəsli】『以前に』,先に;前もって
 prevision	《U》【privíʒən】(…の)予知,事前の知識《+『of』+『名』》 / 《C》(…の)予感,虫の知らせ《+『of』+『名』》
 prewar	《形》【príːwɔ́ːr | 英príːwɔ́ː】戦前の
@@ -2904,7 +2904,7 @@ prie-dieu	《C》【pridjə́ːr | 英pridjɜ́ː】(ひざ台つきの)祈祷(�
 prier,pryer	《C》【práiər | 英práiə】せんさく好きな人 / =prier
 priest	《C》【príːst】(一般に)『聖職者』,僧,神官 / 《C》(カトリック教会・英国国教会の)司祭
 priest-ridden	《形》【príːstrìdən】(国・統治者が)聖職者(僧侶)に支配されている
-priestess	《C》【príːstis】尼僧
+priestess	《C》【príːstis】女祭司,女性の聖職者
 priesthood	《U》【príːsthud】聖職,僧職 / 《名》《集合的に;the~》聖職者,僧
 priestliness	《U》【príːstlinis】僧らしさ
 priestly	《形》【príːstli】聖職者の,僧の;僧らしい

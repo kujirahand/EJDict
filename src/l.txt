@@ -792,7 +792,7 @@ librarian	《C》【laibréəriən】司書,図書館員,図書係
 library	《C》【láibrèri | 英láibrəri】『図書館』,図書室 / 《C》(個人の)書斎,読書室 / 《名》『蔵書』 / 《C》叢書
 librettist	《C》【librétist】オペラの歌詞(libretto)の作者
 libretto	《C》【librétou | 英librétəu】オペラの歌詞(台本)
-lice	《C》【láis】louseの複数形
+lice	《名》《複数扱い》【láis】louseの複数形
 license,licence	《U》《C》【láisəns】(法的な)『許可』,免許,認可 / 《C》『許可証』,免許状;鑑札 / 《U》勝手気まま,放縦 / 《U》(詩・音楽などの)破格 / 《他》〈法機関が〉…に許可を与える;(…することを)…に許可する《+『名』+『to』 do》
 licensed	《形》【láisənst】公に許可された,免許をとった;酒類販売を許された / 《形》世間に認められた
 licensee	《C》【làisənsíː】免許(許可)を得た人;(特に)酒類販売免許を受けた人

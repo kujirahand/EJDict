@@ -321,7 +321,7 @@ Swift	《固》【swíft】スウィフト(Jonathan Swift;1667‐1745;英国の�
 Swiss	《名》【swís】『スイス人』;《the ~》《集合的に》スイス人,スイス国民 / 《形》『スイスの』;スイス人の
 Swiss chard	《名》=chard 不断草,スイスチャード
 Swiss cheese	《名》スイスチーズ(薄黄色の穴の多い固いチーズ)
-Swiss roll	《C》ジャム(クリーム)入りロールパン,ゼリーロール
+Swiss roll	《C》ジャム(クリーム)入りロールケーキ,ゼリーロール
 Switz.	《略》Switzerland
 Switzerland	《固》【swítsərlənd | 英swítsələnd】『スイス』(ヨーロッパ中部の共和国;首都はBern)
 Sydney	《固》【sídni】シドニー(オーストラリア最大の都市;東海岸にある海港)
@@ -788,7 +788,7 @@ scenic	《形》【síːnik】景色の,風景の;景色のよい / 《形》舞
 scenically	《副》【síːnikli】風光明媚に / 《副》舞台的に
 scent	《U》《C》【sént】『におい』(smell),かおり,香気 / 《C》《単数形で》(動物・人が残す)『臭跡』 / 《C》《単数形で》(人・物を見つけ出す)経路,方法,手がかり / 《U》《しばしばA~》嗅覚 / 《U》《おもに英》香水 / 《他》〈猟犬などが〉…をかぎつける《+『out』+『名,』+『名』+『out』》 / 《他》〈人が〉…をかぎつける,感づく;〈…だ〉と感づく《+『that節』》 / 《他》《通例受動態で》…に香水をつける;(香水などで)…をにおわせる,よいかおりにする《+『with』+『名』》
 scentless	《形》【séntlis】かおりのない
-scepter,sceptre	《C》【séptər | 英séptə】(王権の象徴として王(女王)が手に持つ)笏(しゃく) / 《U》《the~》王位,王権 / 《C》幽霊,お化け / 《C》こわいもの,恐ろしいもの / =scepter
+scepter,sceptre	《C》【séptər | 英séptə】(王権の象徴として王(女王)が手に持つ)笏(しゃく) / 《U》《the~》王位,王権
 sceptic	=skeptic
 sceptical	=skeptical
 scepticism	=skepticism

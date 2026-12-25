@@ -1279,7 +1279,7 @@ metagalaxy	《名》【mètəɡǽləksi】全宇宙(銀河系・星雲などす�
 metal	《C》【métəl】(個々の)『金属』 / 《U》(材料としての)金属 / 《U》合金(真ちゅう,真銅など) / 《U》気性,気質 / 《U》《英》(舗装用・鉄道用の)砕石 / 《他》…に金属をかぶせる / 《他》《英》〈道路〉に砕石を敷く
 metalanguage	《U》【métəlæ̀ŋɡwidʒ】メタ言語(言語を論じるための表現・語句)
 metallic	《形》【mətǽlik】金属の,金属質の / 《形》金属を含む / 《形》金属に似た,金属特有の
-metalloid	《C》【métəlɔ̀id】半金属(金属ではないが,金属の性質を持っている元素;砒(ひ)素,炭素など)
+metalloid	《C》【métəlɔ̀id】半金属(金属と非金属の中間の性質を持つ元素;砒(ひ)素,ケイ素など)
 metallurgical	《形》【mètələ́ːrdʒikəl | 英mètəlɜ́ːdʒikəl】冶金(やきん)学の
 metallurgist	《C》【métələ̀ːrdʒist | 英métəlɜ̀ːdʒist】冶金学者,冶金技術者
 metallurgy	《U》【métələ̀ːrdʒi | 英métəlɜ̀ːdʒi】冶金学

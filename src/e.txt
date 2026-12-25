@@ -691,7 +691,7 @@ enamored,enamoured	《形》【inǽmərd | 英inǽməd】(…に)夢中の,心�
 enc.	《略》enclosed / 《略》enclosure
 encamp	《他》【enkǽmp】〈兵士・部隊など〉を野営させる / 《自》(テントで)〈部隊などが〉野営する
 encampment	《U》【enkǽmpmənt】野営[すること] / 《C》野営地
-encapsulate	《他》【enkǽpsəlèit】…をカプセルに入れる / 《他》〈事実など〉を矮(わい)小化する
+encapsulate	《他》【enkǽpsəlèit】…をカプセルに入れる / 《他》〈事実など〉を簡潔に要約する
 encase	《他》【enkéis】(箱・袋などに)…を入れる,包む《+『名』+『in』+『名』》
 encaustic	《形》【enkɔ́ːstik】(れんが・タイルなどが)ろう画の,ろう焼き付けした
 encephalitis	《U》【ensèfəláitis】脳炎
